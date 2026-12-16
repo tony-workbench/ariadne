@@ -1,0 +1,89 @@
+{
+ "agent": null,
+ "backend": "sim",
+ "backend_label": "Simulated model (local stand-in, no API key)",
+ "base_sign": "OPEN",
+ "consent": null,
+ "error": null,
+ "fault_next": null,
+ "frame": "isolated",
+ "goal": {
+  "keep_edits": true,
+  "need_mib": null,
+  "offline_restore": true
+ },
+ "job": null,
+ "local_sign": null,
+ "observed": {
+  "connects_local": 199,
+  "connects_remote": 0,
+  "installed": true,
+  "opens": {},
+  "phase_remote": {},
+  "remote_targets": [],
+  "scope": "this Python process only (audit hooks); other processes not measured",
+  "watched": [
+   "protected",
+   "not_scanned"
+  ]
+ },
+ "original_exists": false,
+ "original_rel": "projects/shop-app",
+ "phase": "isolated",
+ "project": {
+  "exists": false,
+  "name": "shop-app",
+  "rel": "projects/shop-app"
+ },
+ "quota": {
+  "archive": 36.6,
+  "fixed": 48.0,
+  "free": 43.4,
+  "index": 0.0,
+  "preview": 0.0,
+  "project": 0.0,
+  "quota": 320.0,
+  "receipts": 0.0,
+  "render_cache": 0.0,
+  "staging": 192.0,
+  "used": 276.6
+ },
+ "receipt": {
+  "archive_digest": "b526a27026c64e2b688c341834fa06ebd59e21cef3c46947505550409519267c",
+  "archive_location": "archives/shop-app-run-bc186248f5.zip",
+  "before_bytes": 201326592,
+  "before_mib": 192.0,
+  "checked_files": 10,
+  "consent_id": null,
+  "failure_reason": null,
+  "file_count": 10,
+  "item_id": "P1",
+  "launch_check": {
+   "ms": 55,
+   "ok": true,
+   "port": 45653,
+   "sign_matches": true
+  },
+  "manifest_digest": "de9553be108f5d11f7cb54c3b5c7919210f9e0e862b72a5f347ceb3c67670423",
+  "net_bytes": 162918058,
+  "net_mib": 155.4,
+  "prove_ms": 2864,
+  "restore_location_id": null,
+  "retained_bytes": 38408534,
+  "retained_mib": 36.6,
+  "run_id": "run-bc186248f5",
+  "sign_at_verify": "HALT",
+  "state": "verified",
+  "verified_at": "2026-12-13T10:28:11Z"
+ },
+ "recorded_from_real_run": true,
+ "remote_sign": "OPEN",
+ "render": null,
+ "render_need_mib": 96.0,
+ "restore": null,
+ "server_time": 1797157691.2982507,
+ "shop_port": null,
+ "shop_url": null,
+ "short_mib": 52.6,
+ "skip_render": false
+}

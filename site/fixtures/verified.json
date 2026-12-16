@@ -1,0 +1,186 @@
+{
+ "agent": {
+  "agent_id": "agent-1797157655798",
+  "backend": "sim",
+  "goal": {
+   "keep_edits": true,
+   "need_mib": 16.0,
+   "offline_restore": true
+  },
+  "label": "Simulated model (local stand-in, no API key)",
+  "outcome": "approval",
+  "question": "Remove the original folder and keep the archive?",
+  "receipt": {
+   "archive_digest": "276daf406f27be16e332814a824298e8a640612fb14537151982395bd7fc6a29",
+   "archive_location": "archives/shop-app-run-3a402e2693.zip",
+   "before_bytes": 201326594,
+   "checked_files": 10,
+   "consent_id": null,
+   "failure_reason": null,
+   "file_count": 10,
+   "item_id": "P1",
+   "launch_check": {
+    "ms": 53,
+    "ok": true,
+    "port": 43595,
+    "sign_matches": true
+   },
+   "manifest_digest": "0ae0ad39192b0c1a51752ada79257161cff958c1bc4f45093c016b2f44f058ce",
+   "net_bytes": 162918056,
+   "offline_restore": true,
+   "prove_ms": 2714,
+   "restore_location_id": null,
+   "retained_bytes": 38408538,
+   "run_id": "run-3a402e2693",
+   "sign_at_verify": "KIWI 7",
+   "state": "verified",
+   "trial_cleared": true,
+   "verified_at": "2026-12-13T10:27:39Z"
+  },
+  "run_id": "run-3a402e2693",
+  "running": false,
+  "steps": [
+   {
+    "ms": 53,
+    "n": 1,
+    "observation": {
+     "changed_files": 1,
+     "status": "mismatch",
+     "tool": "compare_base"
+    },
+    "request_fields": [
+     "allowed",
+     "goal",
+     "item",
+     "observations"
+    ],
+    "tool": "compare_base",
+    "why": "check if the remote copy has every edit"
+   },
+   {
+    "ms": 52,
+    "n": 2,
+    "observation": {
+     "checked_files": 10,
+     "net_mib": 155.4,
+     "offline_ok": true,
+     "status": "verified",
+     "tool": "prove_archive"
+    },
+    "request_fields": [
+     "allowed",
+     "goal",
+     "item",
+     "observations"
+    ],
+    "tool": "prove_archive",
+    "why": "remote copy would lose the local edit"
+   },
+   {
+    "ms": 51,
+    "n": 3,
+    "observation": {
+     "status": "asked",
+     "tool": "ask_user"
+    },
+    "request_fields": [
+     "allowed",
+     "goal",
+     "item",
+     "observations"
+    ],
+    "tool": "ask_user",
+    "why": "proof passed; the person must approve removal"
+   }
+  ]
+ },
+ "backend": "sim",
+ "backend_label": "Simulated model (local stand-in, no API key)",
+ "base_sign": "OPEN",
+ "consent": {
+  "consent_id": "consent-c12b8f96ed",
+  "expires_in_s": 299
+ },
+ "error": null,
+ "fault_next": null,
+ "frame": "verified",
+ "goal": {
+  "keep_edits": true,
+  "need_mib": null,
+  "offline_restore": true
+ },
+ "job": null,
+ "local_sign": "KIWI 7",
+ "observed": {
+  "connects_local": 194,
+  "connects_remote": 0,
+  "installed": true,
+  "opens": {},
+  "phase_remote": {},
+  "remote_targets": [],
+  "scope": "this Python process only (audit hooks); other processes not measured",
+  "watched": [
+   "protected",
+   "not_scanned"
+  ]
+ },
+ "original_exists": true,
+ "original_rel": "projects/shop-app",
+ "phase": "verified",
+ "project": {
+  "exists": true,
+  "name": "shop-app",
+  "rel": "projects/shop-app"
+ },
+ "quota": {
+  "archive": 36.6,
+  "fixed": 48.0,
+  "free": 43.4,
+  "index": 0.0,
+  "preview": 0.0,
+  "project": 192.0,
+  "quota": 320.0,
+  "receipts": 0.0,
+  "render_cache": 0.0,
+  "staging": 0.0,
+  "used": 276.6
+ },
+ "receipt": {
+  "archive_digest": "276daf406f27be16e332814a824298e8a640612fb14537151982395bd7fc6a29",
+  "archive_location": "archives/shop-app-run-3a402e2693.zip",
+  "before_bytes": 201326594,
+  "before_mib": 192.0,
+  "checked_files": 10,
+  "consent_id": null,
+  "failure_reason": null,
+  "file_count": 10,
+  "item_id": "P1",
+  "launch_check": {
+   "ms": 53,
+   "ok": true,
+   "port": 43595,
+   "sign_matches": true
+  },
+  "manifest_digest": "0ae0ad39192b0c1a51752ada79257161cff958c1bc4f45093c016b2f44f058ce",
+  "net_bytes": 162918056,
+  "net_mib": 155.4,
+  "prove_ms": 2714,
+  "restore_location_id": null,
+  "retained_bytes": 38408538,
+  "retained_mib": 36.6,
+  "run_id": "run-3a402e2693",
+  "sign_at_verify": "KIWI 7",
+  "state": "verified",
+  "verified_at": "2026-12-13T10:27:39Z"
+ },
+ "recorded_from_real_run": true,
+ "remote_sign": "OPEN",
+ "render": null,
+ "render_need_mib": 96.0,
+ "restore": null,
+ "server_time": 1797157659.8942685,
+ "shop_port": null,
+ "shop_url": null,
+ "short_mib": 52.6,
+ "skip_render": false
+}

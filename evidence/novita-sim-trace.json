@@ -1,0 +1,171 @@
+{
+ "label": "Simulated. No API key was used.",
+ "made": {
+  "at": "2026-12-13T23:08:45Z",
+  "made_by": "demo/evidence.py",
+  "os": "Darwin",
+  "python": "3.15.2",
+  "what": "simulated Novita traces"
+ },
+ "real_novita": "See evidence/novita-live.json (python3 demo/novita_live.py).",
+ "traces": {
+  "refusal": {
+   "endpoint_when_real": "https://api.novita.ai/openai/v1/chat/completions",
+   "max_tokens": 40,
+   "model_id": "ariadne-sim-1 (simulated, stands in for a Novita model)",
+   "outcome": "stopped",
+   "requests": [
+    {
+     "body": {
+      "enable_thinking": false,
+      "max_tokens": 40,
+      "messages": [
+       {
+        "content": "You pick the next step before a project folder is removed to free disk space. Tools: compare_base = check whether the remote copy holds every local edit (match or mismatch); prove_archive = pack a local archive and restore it into an empty folder to prove it (verified, not_enough when it saves less than need_mib, or failed); ask_user = hand the decision to the person, who must approve any removal; keep = stop and keep the folder. observations lists what your earlier steps found, oldest first. Never rely on a remote copy that misses local edits; offline_restore needs a proven local archive; a failed proof means keep. Prefer proof over speed. Reply with JSON only: {\"tool\": one of allowed, \"why\": under 12 words}.",
+        "role": "system"
+       },
+       {
+        "content": "{\"allowed\":[\"compare_base\",\"prove_archive\",\"keep\",\"ask_user\"],\"goal\":{\"keep_edits\":true,\"need_mib\":16,\"offline_restore\":true},\"item\":{\"base\":true,\"id\":\"P1\",\"kind\":\"project\",\"size_mib\":192},\"observations\":[]}",
+        "role": "user"
+       }
+      ],
+      "model": "ariadne-sim-1",
+      "temperature": 0
+     },
+     "n": 1
+    }
+   ],
+   "sandbox": "Not run (Novita cloud sandbox needs an API key)",
+   "steps": [
+    {
+     "error": "invalid_tool",
+     "message": "The model named a tool that is not allowed.",
+     "ms": 306,
+     "n": 1
+    }
+   ],
+   "stop_code": "invalid_tool"
+  },
+  "success": {
+   "endpoint_when_real": "https://api.novita.ai/openai/v1/chat/completions",
+   "max_tokens": 40,
+   "model_id": "ariadne-sim-1 (simulated, stands in for a Novita model)",
+   "outcome": "approval",
+   "requests": [
+    {
+     "body": {
+      "enable_thinking": false,
+      "max_tokens": 40,
+      "messages": [
+       {
+        "content": "You pick the next step before a project folder is removed to free disk space. Tools: compare_base = check whether the remote copy holds every local edit (match or mismatch); prove_archive = pack a local archive and restore it into an empty folder to prove it (verified, not_enough when it saves less than need_mib, or failed); ask_user = hand the decision to the person, who must approve any removal; keep = stop and keep the folder. observations lists what your earlier steps found, oldest first. Never rely on a remote copy that misses local edits; offline_restore needs a proven local archive; a failed proof means keep. Prefer proof over speed. Reply with JSON only: {\"tool\": one of allowed, \"why\": under 12 words}.",
+        "role": "system"
+       },
+       {
+        "content": "{\"allowed\":[\"compare_base\",\"prove_archive\",\"keep\",\"ask_user\"],\"goal\":{\"keep_edits\":true,\"need_mib\":16,\"offline_restore\":true},\"item\":{\"base\":true,\"id\":\"P1\",\"kind\":\"project\",\"size_mib\":192},\"observations\":[]}",
+        "role": "user"
+       }
+      ],
+      "model": "ariadne-sim-1",
+      "temperature": 0
+     },
+     "n": 1
+    },
+    {
+     "body": {
+      "enable_thinking": false,
+      "max_tokens": 40,
+      "messages": [
+       {
+        "content": "You pick the next step before a project folder is removed to free disk space. Tools: compare_base = check whether the remote copy holds every local edit (match or mismatch); prove_archive = pack a local archive and restore it into an empty folder to prove it (verified, not_enough when it saves less than need_mib, or failed); ask_user = hand the decision to the person, who must approve any removal; keep = stop and keep the folder. observations lists what your earlier steps found, oldest first. Never rely on a remote copy that misses local edits; offline_restore needs a proven local archive; a failed proof means keep. Prefer proof over speed. Reply with JSON only: {\"tool\": one of allowed, \"why\": under 12 words}.",
+        "role": "system"
+       },
+       {
+        "content": "{\"allowed\":[\"compare_base\",\"prove_archive\",\"keep\",\"ask_user\"],\"goal\":{\"keep_edits\":true,\"need_mib\":16,\"offline_restore\":true},\"item\":{\"base\":true,\"id\":\"P1\",\"kind\":\"project\",\"size_mib\":192},\"observations\":[{\"changed_files\":1,\"status\":\"mismatch\",\"tool\":\"compare_base\"}]}",
+        "role": "user"
+       }
+      ],
+      "model": "ariadne-sim-1",
+      "temperature": 0
+     },
+     "n": 2
+    },
+    {
+     "body": {
+      "enable_thinking": false,
+      "max_tokens": 40,
+      "messages": [
+       {
+        "content": "You pick the next step before a project folder is removed to free disk space. Tools: compare_base = check whether the remote copy holds every local edit (match or mismatch); prove_archive = pack a local archive and restore it into an empty folder to prove it (verified, not_enough when it saves less than need_mib, or failed); ask_user = hand the decision to the person, who must approve any removal; keep = stop and keep the folder. observations lists what your earlier steps found, oldest first. Never rely on a remote copy that misses local edits; offline_restore needs a proven local archive; a failed proof means keep. Prefer proof over speed. Reply with JSON only: {\"tool\": one of allowed, \"why\": under 12 words}.",
+        "role": "system"
+       },
+       {
+        "content": "{\"allowed\":[\"compare_base\",\"prove_archive\",\"keep\",\"ask_user\"],\"goal\":{\"keep_edits\":true,\"need_mib\":16,\"offline_restore\":true},\"item\":{\"base\":true,\"id\":\"P1\",\"kind\":\"project\",\"size_mib\":192},\"observations\":[{\"changed_files\":1,\"status\":\"mismatch\",\"tool\":\"compare_base\"},{\"checked_files\":10,\"net_mib\":155.4,\"offline_ok\":true,\"status\":\"verified\",\"tool\":\"prove_archive\"}]}",
+        "role": "user"
+       }
+      ],
+      "model": "ariadne-sim-1",
+      "temperature": 0
+     },
+     "n": 3
+    }
+   ],
+   "sandbox": "Not run (Novita cloud sandbox needs an API key)",
+   "steps": [
+    {
+     "ms": 312,
+     "n": 1,
+     "observation": {
+      "changed_files": 1,
+      "status": "mismatch",
+      "tool": "compare_base"
+     },
+     "request_fields": [
+      "allowed",
+      "goal",
+      "item",
+      "observations"
+     ],
+     "tool": "compare_base",
+     "why": "check if the remote copy has every edit"
+    },
+    {
+     "ms": 306,
+     "n": 2,
+     "observation": {
+      "checked_files": 10,
+      "net_mib": 155.4,
+      "offline_ok": true,
+      "status": "verified",
+      "tool": "prove_archive"
+     },
+     "request_fields": [
+      "allowed",
+      "goal",
+      "item",
+      "observations"
+     ],
+     "tool": "prove_archive",
+     "why": "remote copy would lose the local edit"
+    },
+    {
+     "ms": 306,
+     "n": 3,
+     "observation": {
+      "status": "asked",
+      "tool": "ask_user"
+     },
+     "request_fields": [
+      "allowed",
+      "goal",
+      "item",
+      "observations"
+     ],
+     "tool": "ask_user",
+     "why": "proof passed; the person must approve removal"
+    }
+   ],
+   "stop_code": null
+  }
+ }
+}

@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ariadne</title>
+<link rel="stylesheet" href="/site/stage.css">
+<link rel="stylesheet" href="/site/phone.css" media="(max-width: 1439px)">
+</head>
+<body>
+<div class="stage" id="stage" data-frame="loading">
+  <header class="topbar">
+    <div class="project" data-testid="project">SHOP-APP <span class="slash">/</span> LOCAL CHANGES</div>
+    <div class="badges">
+      <span class="agent" id="agent-label" data-testid="agent-label"></span>
+      <span class="net" id="net" data-testid="net">Online</span>
+    </div>
+  </header>
+
+  <main class="main">
+    <h1 class="title" id="title" data-testid="title">Loading...</h1>
+    <div class="center" id="center"></div>
+    <div class="helpers" id="helpers" data-testid="helpers"></div>
+    <div class="actions" id="actions"></div>
+  </main>
+
+  <footer class="quota" data-testid="quota">
+    <div class="quota-head">
+      <span class="quota-label">Sample workspace quota</span>
+      <span class="quota-text" id="quota-text"></span>
+      <button class="link" id="receipt-link" type="button" hidden>Receipt</button>
+      <button class="link" id="tools-link" type="button">Tools</button>
+    </div>
+    <div class="bar-wrap">
+      <div class="bar" id="bar"></div>
+      <div class="ghost" id="ghost" hidden></div>
+    </div>
+  </footer>
+
+  <aside class="drawer" id="drawer" hidden data-testid="drawer">
+    <div class="drawer-head">
+      <h2>Receipt</h2>
+      <button class="link" id="drawer-close" type="button">Close</button>
+    </div>
+    <dl id="receipt-fields"></dl>
+    <div class="drawer-tools">
+      <label>Goal (MiB) <input id="goal-input" type="number" min="1" step="1"></label>
+      <button class="secondary" id="goal-set" type="button">Set goal</button>
+      <button class="secondary" id="reset-btn" type="button">Start over</button>
+      <button class="secondary" id="fault-btn" type="button">Damage the next archive</button>
+      <button class="secondary" id="short-btn" type="button">30-second version: skip the render</button>
+      <a class="link" href="/still" target="_blank" rel="noopener">Five-second still of this run</a>
+      <a class="link" href="/replay" target="_blank" rel="noopener">Replay of this run</a>
+      <a class="link" href="/compare" target="_blank" rel="noopener">Comparison experiment</a>
+    </div>
+  </aside>
+</div>
+<script src="/site/frames.js"></script>
+<script src="/site/stage.js"></script>
+</body>
+</html>

@@ -1,0 +1,218 @@
+{
+ "label": "Comparison experiment. Synthetic data, sample workspace quota.",
+ "made_by": "demo/compare.py",
+ "ariadne_version": "0.1.0",
+ "generator_version": 6,
+ "seed": 20261215,
+ "snapshot": "the same generated workspace, reset before every run",
+ "runs_per_method": 3,
+ "scope": "projects/shop-app inside the sample workspace (320 MiB quota)",
+ "methods": [
+  {
+   "method": "delete-only",
+   "label": "Delete only",
+   "ran": true,
+   "bar": true,
+   "runs": 3,
+   "may_write": [
+    "projects/shop-app"
+   ],
+   "scope": "projects/shop-app inside the sample workspace (320 MiB quota)",
+   "measured_net_mib": [
+    192.0,
+    192.0,
+    192.0
+   ],
+   "estimate_net_mib": [
+    192.0,
+    192.0,
+    192.0
+   ],
+   "files_brought_back": [
+    0,
+    0,
+    0
+   ],
+   "files_in_project": 10,
+   "word_kept": 0
+  },
+  {
+   "method": "remote-copy",
+   "label": "Rely on the remote copy",
+   "ran": true,
+   "bar": true,
+   "runs": 3,
+   "may_write": [
+    "projects/shop-app"
+   ],
+   "scope": "projects/shop-app inside the sample workspace (320 MiB quota)",
+   "measured_net_mib": [
+    192.0,
+    192.0,
+    192.0
+   ],
+   "estimate_net_mib": [
+    192.0,
+    192.0,
+    192.0
+   ],
+   "files_brought_back": [
+    2,
+    2,
+    2
+   ],
+   "files_in_project": 10,
+   "word_kept": 0
+  },
+  {
+   "method": "ariadne",
+   "label": "Ariadne",
+   "ran": true,
+   "bar": true,
+   "runs": 3,
+   "may_write": [
+    "projects/shop-app",
+    "archives",
+    "receipts",
+    "staging",
+    ".ariadne"
+   ],
+   "scope": "projects/shop-app inside the sample workspace (320 MiB quota)",
+   "measured_net_mib": [
+    155.4,
+    155.4,
+    155.4
+   ],
+   "estimate_net_mib": [
+    155.4,
+    155.4,
+    155.4
+   ],
+   "files_brought_back": [
+    10,
+    10,
+    10
+   ],
+   "files_in_project": 10,
+   "word_kept": 3
+  },
+  {
+   "method": "mole",
+   "label": "Mole (independent macOS tool)",
+   "ran": false,
+   "bar": false,
+   "reason": "Not run. `mo clean` has no option to limit it to one folder, so it cannot be held to the same scope and, by the plan's rule, gets no bar. `mo purge --paths` can be pointed at a folder but only removes build folders (node_modules, target, build, dist and the like); the demo project has none, and purge deletes permanently. Mole runs on macOS only. No Mole code is copied.",
+   "source": "https://raw.githubusercontent.com/tw93/Mole/HEAD/README.md"
+  }
+ ],
+ "rows": [
+  {
+   "method": "delete-only",
+   "word": "TEAL 1",
+   "free_at_start_mib": 80.0,
+   "estimate_net_mib": 192.0,
+   "measured_net_mib": 192.0,
+   "files_in_project": 10,
+   "files_brought_back": 0,
+   "word_after_restore": null,
+   "word_kept": false,
+   "seconds": 0.01
+  },
+  {
+   "method": "delete-only",
+   "word": "MINT 2",
+   "free_at_start_mib": 80.0,
+   "estimate_net_mib": 192.0,
+   "measured_net_mib": 192.0,
+   "files_in_project": 10,
+   "files_brought_back": 0,
+   "word_after_restore": null,
+   "word_kept": false,
+   "seconds": 0.01
+  },
+  {
+   "method": "delete-only",
+   "word": "PEAR 3",
+   "free_at_start_mib": 80.0,
+   "estimate_net_mib": 192.0,
+   "measured_net_mib": 192.0,
+   "files_in_project": 10,
+   "files_brought_back": 0,
+   "word_after_restore": null,
+   "word_kept": false,
+   "seconds": 0.01
+  },
+  {
+   "method": "remote-copy",
+   "word": "TEAL 1",
+   "free_at_start_mib": 80.0,
+   "estimate_net_mib": 192.0,
+   "measured_net_mib": 192.0,
+   "files_in_project": 10,
+   "files_brought_back": 2,
+   "word_after_restore": "OPEN",
+   "word_kept": false,
+   "seconds": 0.01
+  },
+  {
+   "method": "remote-copy",
+   "word": "MINT 2",
+   "free_at_start_mib": 80.0,
+   "estimate_net_mib": 192.0,
+   "measured_net_mib": 192.0,
+   "files_in_project": 10,
+   "files_brought_back": 2,
+   "word_after_restore": "OPEN",
+   "word_kept": false,
+   "seconds": 0.01
+  },
+  {
+   "method": "remote-copy",
+   "word": "PEAR 3",
+   "free_at_start_mib": 80.0,
+   "estimate_net_mib": 192.0,
+   "measured_net_mib": 192.0,
+   "files_in_project": 10,
+   "files_brought_back": 2,
+   "word_after_restore": "OPEN",
+   "word_kept": false,
+   "seconds": 0.01
+  },
+  {
+   "method": "ariadne",
+   "word": "TEAL 1",
+   "free_at_start_mib": 80.0,
+   "estimate_net_mib": 155.4,
+   "measured_net_mib": 155.4,
+   "files_in_project": 10,
+   "files_brought_back": 10,
+   "word_after_restore": "TEAL 1",
+   "word_kept": true,
+   "seconds": 4.4
+  },
+  {
+   "method": "ariadne",
+   "word": "MINT 2",
+   "free_at_start_mib": 80.0,
+   "estimate_net_mib": 155.4,
+   "measured_net_mib": 155.4,
+   "files_in_project": 10,
+   "files_brought_back": 10,
+   "word_after_restore": "MINT 2",
+   "word_kept": true,
+   "seconds": 4.28
+  },
+  {
+   "method": "ariadne",
+   "word": "PEAR 3",
+   "free_at_start_mib": 80.0,
+   "estimate_net_mib": 155.4,
+   "measured_net_mib": 155.4,
+   "files_in_project": 10,
+   "files_brought_back": 10,
+   "word_after_restore": "PEAR 3",
+   "word_kept": true,
+   "seconds": 4.39
+  }
+ ]
+}

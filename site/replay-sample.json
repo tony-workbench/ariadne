@@ -1,0 +1,271 @@
+{
+ "event_count": 18,
+ "events": [
+  {
+   "at": "2026-12-13T09:26:14Z",
+   "generated": false,
+   "generator_version": 6,
+   "h": "517bd4770a7619cd24794d519e096b0f353932de064c9fdb31d5f060b89765cc",
+   "kind": "reset",
+   "seed": 20261215,
+   "seq": 1,
+   "t": 1797153974.453
+  },
+  {
+   "at": "2026-12-13T09:26:14Z",
+   "h": "ee82e1c20241df101e7034e481fa6e55ae99168452472d0091347050f3c1662b",
+   "kind": "sign_saved",
+   "seq": 2,
+   "sign": "KIWI 7",
+   "t": 1797153974.464
+  },
+  {
+   "agent_id": "agent-1797153974467",
+   "allowed": [
+    "compare_base",
+    "prove_archive",
+    "keep",
+    "ask_user"
+   ],
+   "at": "2026-12-13T09:26:14Z",
+   "backend": "sim",
+   "goal": {
+    "keep_edits": true,
+    "need_mib": 16.0,
+    "offline_restore": true
+   },
+   "h": "21a76dedd455caef027e4813e25f63bb3f23a3693baa9b64b80d77b3ede4c130",
+   "item": {
+    "base": true,
+    "id": "P1",
+    "kind": "project",
+    "size_mib": 192
+   },
+   "kind": "agent_start",
+   "label": "Simulated model (local stand-in, no API key)",
+   "seq": 3,
+   "t": 1797153974.47
+  },
+  {
+   "at": "2026-12-13T09:26:14Z",
+   "changed": [
+    "sign.json"
+   ],
+   "changed_files": 1,
+   "h": "3c1d2f5ac2152ad3f7392ab05bd4f21f6fd2b4d0e989a45a14ce6cb7eebb7487",
+   "item_id": "P1",
+   "kind": "compare_base",
+   "local_sign": "KIWI 7",
+   "remote_sign": "OPEN",
+   "seq": 4,
+   "status": "mismatch",
+   "t": 1797153974.726
+  },
+  {
+   "agent_id": "agent-1797153974467",
+   "at": "2026-12-13T09:26:14Z",
+   "backend": "sim",
+   "h": "edc8be048c4f0809fc95e7a2e5ffa27251104f48e98b86cf0f971eeb3c461de9",
+   "kind": "agent_step",
+   "ms": 52,
+   "n": 1,
+   "observation": {
+    "changed_files": 1,
+    "status": "mismatch",
+    "tool": "compare_base"
+   },
+   "seq": 5,
+   "t": 1797153974.727,
+   "tool": "compare_base",
+   "why": "check if the remote copy has every edit"
+  },
+  {
+   "at": "2026-12-13T09:26:15Z",
+   "h": "65452bba0c29ffcdf1d8f7adae62949c74ae619af841310b23b2645db6d2f4ca",
+   "item_id": "P1",
+   "kind": "prove_start",
+   "run_id": "run-626a0eb945",
+   "seq": 6,
+   "t": 1797153975.788
+  },
+  {
+   "archive_digest": "276daf406f27be16e332814a824298e8a640612fb14537151982395bd7fc6a29",
+   "at": "2026-12-13T09:26:18Z",
+   "before_bytes": 201326594,
+   "checked_files": 10,
+   "file_count": 10,
+   "h": "353f96c32a3c97b7580968c1fbb9ae3dd2e97b4cb2bd75053f4ca3ffa96343ff",
+   "kind": "prove_done",
+   "launch_ok": true,
+   "manifest_digest": "0ae0ad39192b0c1a51752ada79257161cff958c1bc4f45093c016b2f44f058ce",
+   "ms": 2945,
+   "need_bytes": 16777216,
+   "net_bytes": 162918056,
+   "retained_bytes": 38408538,
+   "run_id": "run-626a0eb945",
+   "seq": 7,
+   "sign_at_verify": "KIWI 7",
+   "state": "verified",
+   "t": 1797153978.738
+  },
+  {
+   "agent_id": "agent-1797153974467",
+   "at": "2026-12-13T09:26:18Z",
+   "backend": "sim",
+   "h": "da431306d2452a5996f0db1bd3855f47300f0db976eaa794cde34032271bb7ef",
+   "kind": "agent_step",
+   "ms": 57,
+   "n": 2,
+   "observation": {
+    "checked_files": 10,
+    "net_mib": 155.4,
+    "offline_ok": true,
+    "status": "verified",
+    "tool": "prove_archive"
+   },
+   "seq": 8,
+   "t": 1797153978.738,
+   "tool": "prove_archive",
+   "why": "remote copy would lose the local edit"
+  },
+  {
+   "agent_id": "agent-1797153974467",
+   "at": "2026-12-13T09:26:18Z",
+   "backend": "sim",
+   "h": "614baaf6b1036f78ec14a24aa337759363ecc0feea9d14264fee6a03996a0373",
+   "kind": "agent_step",
+   "ms": 52,
+   "n": 3,
+   "observation": {
+    "status": "asked",
+    "tool": "ask_user"
+   },
+   "seq": 9,
+   "t": 1797153978.792,
+   "tool": "ask_user",
+   "why": "proof passed; the person must approve removal"
+  },
+  {
+   "agent_id": "agent-1797153974467",
+   "at": "2026-12-13T09:26:18Z",
+   "h": "721576ed77c2347df4dffb61e4a7042f146568eead33579cfdf84f377a71aa5b",
+   "kind": "agent_done",
+   "outcome": "approval",
+   "question": "Remove the original folder and keep the archive?",
+   "seq": 10,
+   "t": 1797153978.793
+  },
+  {
+   "at": "2026-12-13T09:26:18Z",
+   "consent_id": "consent-5996a284a5",
+   "h": "53524e0854aa80563d4c0a79bcb7da115b48e515fba3578c7174daab546b8699",
+   "kind": "consent_created",
+   "run_id": "run-626a0eb945",
+   "seq": 11,
+   "t": 1797153978.795,
+   "ttl_s": 300
+  },
+  {
+   "at": "2026-12-13T09:26:18Z",
+   "consent_id": "consent-5996a284a5",
+   "h": "c6ac03af2276dab71e5bd75a3b38ba9b61d13835e9a9bcf69883fe226fddbb3a",
+   "kind": "execute_start",
+   "run_id": "run-626a0eb945",
+   "seq": 12,
+   "t": 1797153978.861
+  },
+  {
+   "at": "2026-12-13T09:26:19Z",
+   "h": "e0e86842968af41d51f1bc57be4ea57396de91ca512e55314c647490e1e58cd6",
+   "kind": "staging",
+   "run_id": "run-626a0eb945",
+   "seq": 13,
+   "t": 1797153979.097
+  },
+  {
+   "at": "2026-12-13T09:26:19Z",
+   "consent_id": "consent-5996a284a5",
+   "free_after": 246796141,
+   "h": "49d321a6a90e39c8097283132c16ff28d79c6cb89b8313f7d64c2840a2b352d9",
+   "kind": "removed",
+   "net_bytes": 162918056,
+   "run_id": "run-626a0eb945",
+   "seq": 14,
+   "t": 1797153979.31,
+   "used_after": 88748179
+  },
+  {
+   "at": "2026-12-13T09:26:19Z",
+   "cache_bytes": 100663296,
+   "cache_released": true,
+   "frames": 64,
+   "h": "922c8640e3aa9d7aef38c3523631eb922218034b589d74e7b3a0c14d4d1864f0",
+   "kind": "render_done",
+   "ms": 591,
+   "preview_bytes": 192294,
+   "render_id": "render-947284437d",
+   "seq": 15,
+   "t": 1797153979.902
+  },
+  {
+   "at": "2026-12-13T09:26:19Z",
+   "h": "fa1c8de1de140512c870419f2ee630dfd9d91124b7193c59ec72529011f04b1e",
+   "kind": "restore_start",
+   "run_id": "run-626a0eb945",
+   "seq": 16,
+   "t": 1797153979.92,
+   "target": "projects/shop-app"
+  },
+  {
+   "at": "2026-12-13T09:26:20Z",
+   "files": 10,
+   "free_after": 45276358,
+   "h": "9ef9843ae202171a4b719d9b92c3a7aefbd6f115c9ac5c3d1f6b6d2a3f0b25de",
+   "kind": "restored",
+   "location_id": "loc-0d6ed6a27a",
+   "ms": 1056,
+   "run_id": "run-626a0eb945",
+   "seq": 17,
+   "sign": "KIWI 7",
+   "sign_matches": true,
+   "t": 1797153980.974,
+   "target": "projects/shop-app",
+   "used_after": 290267962
+  },
+  {
+   "at": "2026-12-13T09:26:20Z",
+   "h": "5a473e0e9764210d05c0555734620ad069e36b643e479e46d989d63143722125",
+   "kind": "restore_network",
+   "remote_connects": 0,
+   "scope": "this Python process (audit hook)",
+   "seq": 18,
+   "t": 1797153980.975
+  }
+ ],
+ "label": "Recorded",
+ "made": {
+  "at": "2026-12-13T09:26:20Z",
+  "made_by": "demo/evidence.py",
+  "os": "Linux",
+  "python": "3.13.18",
+  "what": "one recorded 60-second run"
+ },
+ "note": "Recorded from a real local run. Synthetic data only.",
+ "summary": {
+  "agent_steps": 3,
+  "failures": 0,
+  "files_checked": 10,
+  "local_sign": "KIWI 7",
+  "net_saved_mib": 155.4,
+  "preview_bytes": 192294,
+  "refused_remote": true,
+  "remote_sign": "OPEN",
+  "removed_runs": 1,
+  "render_cache_released": true,
+  "restore_ms": 1056,
+  "restore_remote_connects": 0,
+  "restored_sign": "KIWI 7",
+  "sign_matches": true,
+  "stale_refusals": 0
+ }
+}

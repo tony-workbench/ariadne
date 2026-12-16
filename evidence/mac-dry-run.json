@@ -1,0 +1,191 @@
+{
+ "made_by": "tests/mac_dry_run.py",
+ "python_full_run": "Python 3.15.0b4",
+ "python_oldest": "Python 3.9.25",
+ "stubbed": "(cannot be checked in the cloud, only on the Mac): Chrome's own drawing (the layout comes from WeasyPrint, which runs no JavaScript and has other fonts), Chrome's DOM beyond what tests/mini_dom.js models (no CSS display rules, no layout sizes, the page's own fetch scripts do not run: the data is filled in by Python), Chrome's real viewport inset and screenshot size on macOS (screens.py measures both on the Mac), macOS fonts, APFS habits other than letter case and folder identity, macOS df/awk/mktemp output beyond what the script parses, Gatekeeper prompts, the Mac's real disk speed.",
+ "cases": [
+  {
+   "case": "full run, Python Python 3.15.0b4, APFS-like disk, Chrome page 87 px short",
+   "exit": 0,
+   "expected_exit": 0,
+   "ok": true,
+   "seconds": 184.5,
+   "missing_text": [],
+   "tail": [
+    "PASS  3/4 Screens (p.3): type sizes, one main action, no CJK, nothing loaded from the internet",
+    "PASS  4/4 The 60-second flow end to end through the stage (3 rounds, random words)",
+    "== All checks passed.",
+    "PASS verify.sh",
+    "== 3/3 real browser screens",
+    "PASS screens: 26 frames at 1440 x 900 and 813",
+    "PASS readme images: evidence/mac-run/readme-img (copy to docs/img/ to use them)",
+    "== done: all passed"
+   ]
+  },
+  {
+   "case": "screens found the window for 900 and 813 and every PNG is 1440 x 900",
+   "ok": true,
+   "window_heights": {
+    "900": 987,
+    "813": 900
+   },
+   "png_sizes": [
+    [
+     1440,
+     900
+    ]
+   ]
+  },
+  {
+   "case": "verify.sh ran every step and printed a summary",
+   "ok": true
+  },
+  {
+   "case": "verify.sh on Python Python 3.9.25, APFS-like disk",
+   "exit": 0,
+   "expected_exit": 0,
+   "ok": true,
+   "seconds": 215.8,
+   "missing_text": [],
+   "tail": [
+    ".<home>/.local/share/uv/python/cpython-3.9-linux-x86_64-gnu/lib/python3.9/unittest/suite.py:84: ResourceWarning: unclosed <socket.socket fd=6, family=AddressFamily.AF_INET, type=SocketKind.SOCK_STREAM, proto=0, laddr=('127.0.0.1', 45461)>",
+    "  return self.run(*args, **kwds)",
+    "ResourceWarning: Enable tracemalloc to get the object allocation traceback",
+    "",
+    "----------------------------------------------------------------------",
+    "Ran 6 tests in 39.602s",
+    "",
+    "OK"
+   ]
+  },
+  {
+   "case": "Chrome with no inset, page-only screenshots",
+   "exit": 0,
+   "expected_exit": 0,
+   "ok": true,
+   "seconds": 44.2,
+   "missing_text": [],
+   "tail": [
+    "PASS live route_failed",
+    "PASS live verified",
+    "PASS live rendered",
+    "PASS live reopened",
+    "PASS page still",
+    "PASS page replay",
+    "PASS page compare",
+    "23 frames checked, 0 failed"
+   ]
+  },
+  {
+   "case": "Chrome missing",
+   "exit": 2,
+   "expected_exit": 2,
+   "ok": true,
+   "seconds": 0.0,
+   "missing_text": [],
+   "tail": [
+    "== Ariadne Mac run 2026-12-13T20:56:28Z on Darwin 24.1.0",
+    "== 1/3 preflight",
+    "PASS python: Python 3.15.0b4",
+    "FAIL chrome: not found at <dry-run temp>/nope (set CHROME=...)"
+   ]
+  },
+  {
+   "case": "Chrome crashes",
+   "exit": 1,
+   "expected_exit": 1,
+   "ok": true,
+   "seconds": 4.5,
+   "missing_text": [],
+   "tail": [
+    "STOPPED: could not read what the browser drew for http://127.0.0.1:41017/?fixture=start",
+    "0 frames checked, 0 failed (not all checks passed)"
+   ]
+  },
+  {
+   "case": "Chrome returns no result",
+   "exit": 1,
+   "expected_exit": 1,
+   "ok": true,
+   "seconds": 4.5,
+   "missing_text": [],
+   "tail": [
+    "STOPPED: could not read what the browser drew for http://127.0.0.1:38091/?fixture=start",
+    "0 frames checked, 0 failed (not all checks passed)"
+   ]
+  },
+  {
+   "case": "model times out in the live run",
+   "exit": 1,
+   "expected_exit": 1,
+   "ok": true,
+   "seconds": 42.0,
+   "missing_text": [],
+   "tail": [
+    "PASS saved",
+    "PASS stale",
+    "PASS start",
+    "PASS thinking",
+    "PASS verified",
+    "PASS live saved",
+    "STOPPED: live run stopped at 'agent_stopped' (timeout)",
+    "19 frames checked, 0 failed (not all checks passed)"
+   ]
+  },
+  {
+   "case": "canary: old case-collision test fails on the APFS-like disk",
+   "exit": 1,
+   "expected_exit": "not 0",
+   "ok": true,
+   "seconds": 5.2,
+   "missing_text": [],
+   "tail": [
+    "    with self.assertRaises(AriadneError) as cm:",
+    "         ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^",
+    "AssertionError: AriadneError not raised",
+    "",
+    "----------------------------------------------------------------------",
+    "Ran 11 tests in 5.083s",
+    "",
+    "FAILED (failures=1)"
+   ]
+  },
+  {
+   "case": "canary: comparison without refreshing the folder identity fails (root_changed)",
+   "exit": 1,
+   "expected_exit": "not 0",
+   "ok": true,
+   "seconds": 0.6,
+   "missing_text": [],
+   "tail": [
+    "  File \"<dry-run temp>/canary/ariadne/scan.py\", line 140, in scan_project",
+    "    raise AriadneError(\"root_changed\", \"The project folder is not the one that was registered.\")",
+    "ariadne.common.AriadneError: The project folder is not the one that was registered.",
+    "",
+    "----------------------------------------------------------------------",
+    "Ran 1 test in 0.507s",
+    "",
+    "FAILED (errors=1)"
+   ]
+  },
+  {
+   "case": "canary: old layout faults are caught by screens.py",
+   "exit": 1,
+   "expected_exit": 1,
+   "ok": true,
+   "seconds": 55.9,
+   "missing_text": [],
+   "tail": [
+    "PASS live route_failed",
+    "PASS live verified",
+    "FAIL live rendered  text cut: text cut: seg archive '36.6 MiB'; space-short box shown when not short; at 813 px: text cut: text cut: seg archive '36.6 MiB'; at 813 px: space-short box shown when not short",
+    "FAIL live reopened  text cut: text cut: seg archive '36.6 MiB'; space-short box shown when not short; at 813 px: outside the window: runs past the 813 px window: bar, bar-wrap, body, ghost, html, quota, seg archive, seg fixed, seg preview, seg project, stage",
+    "FAIL page still  the page did not load its data",
+    "FAIL page replay  the page did not load its data; title or numbers end at 935.0 px, below the first screen",
+    "FAIL page compare  page is 1764 px tall, more than one 900 px screen",
+    "23 frames checked, 18 failed (not all checks passed)"
+   ]
+  }
+ ],
+ "ok": true
+}

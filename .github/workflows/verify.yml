@@ -1,0 +1,27 @@
+name: README commands
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  readme-commands:
+    runs-on: ubuntu-latest
+    # the official Python images: runners no longer ship 3.9, which Ariadne still supports
+    container: python:${{ matrix.python }}
+    strategy:
+      matrix:
+        python: ["3.9", "3.13"]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4   # the page script checks need node
+        with:
+          node-version: 22
+      - name: Commands from the README, as written
+        run: |
+          git config --global --add safe.directory "$GITHUB_WORKSPACE"
+          python3 -m ariadne rehearse
+          python3 -m ariadne verify evidence/replay.json
+          ./verify.sh

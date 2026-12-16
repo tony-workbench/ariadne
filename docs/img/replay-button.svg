@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="260" height="56" viewBox="0 0 260 56" role="img" aria-label="Replay this run">
+  <rect x="1" y="1" width="258" height="54" rx="14" fill="#17201b"/>
+  <path d="M30 17 L48 28 L30 39 Z" fill="#ffffff"/>
+  <text x="62" y="36" font-family="-apple-system, Segoe UI, Helvetica, Arial, sans-serif" font-size="22" font-weight="700" fill="#ffffff">Replay this run</text>
+</svg>

@@ -1,0 +1,34 @@
+commit d299193c270407237012ad80f117cfae620045bc
+Refuse an approval when the files changed after the trial restore
+
+Entire-Checkpoint: 01M9RPKDQBN4QHA5RGN0NEJSTW
+
+
+diff --git a/executor.py b/executor.py
+index 06de739..18c6236 100644
+--- a/executor.py
++++ b/executor.py
+@@ -1,3 +1,9 @@
+ def approve(receipt, current_digest):
+-    """Return True when the removal may go ahead."""
++    """Return True when the removal may go ahead.
++
++    An approval only covers the version that was verified, so a receipt whose
++    manifest_digest differs from current_digest is refused.
++    """
++    if receipt["manifest_digest"] != current_digest:
++        return False
+     return receipt["state"] == "verified"
+diff --git a/test_executor.py b/test_executor.py
+index e95d81b..2735df0 100644
+--- a/test_executor.py
++++ b/test_executor.py
+@@ -3,3 +3,8 @@ from executor import approve
+ 
+ def test_verified_receipt_is_approved():
+     assert approve({"state": "verified", "manifest_digest": "a1"}, "a1") is True
++
++
++def test_old_approval_is_refused_after_files_changed():
++    receipt = {"state": "verified", "manifest_digest": "a1"}
++    assert approve(receipt, "b2") is False

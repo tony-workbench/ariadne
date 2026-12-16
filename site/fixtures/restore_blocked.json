@@ -1,0 +1,202 @@
+{
+ "agent": {
+  "agent_id": "agent-1797157681494",
+  "backend": "sim",
+  "goal": {
+   "keep_edits": true,
+   "need_mib": 16.0,
+   "offline_restore": true
+  },
+  "label": "Simulated model (local stand-in, no API key)",
+  "outcome": "approval",
+  "question": "Remove the original folder and keep the archive?",
+  "receipt": {
+   "archive_digest": "90d274bae77cb4671cd9fc5f56e4827aec05ad21a748f79a89c880928179daa7",
+   "archive_location": "archives/shop-app-run-5f98a2f675.zip",
+   "before_bytes": 201326593,
+   "checked_files": 10,
+   "consent_id": null,
+   "failure_reason": null,
+   "file_count": 10,
+   "item_id": "P1",
+   "launch_check": {
+    "ms": 52,
+    "ok": true,
+    "port": 34295,
+    "sign_matches": true
+   },
+   "manifest_digest": "9ba2951c839f7f7d2b5918810e1c5348a8a980d6f8a0937bae86d813bcb1715c",
+   "net_bytes": 162918057,
+   "offline_restore": true,
+   "prove_ms": 2935,
+   "restore_location_id": null,
+   "retained_bytes": 38408536,
+   "run_id": "run-5f98a2f675",
+   "sign_at_verify": "TAKEN",
+   "state": "verified",
+   "trial_cleared": true,
+   "verified_at": "2026-12-13T10:28:05Z"
+  },
+  "run_id": "run-5f98a2f675",
+  "running": false,
+  "steps": [
+   {
+    "ms": 52,
+    "n": 1,
+    "observation": {
+     "changed_files": 1,
+     "status": "mismatch",
+     "tool": "compare_base"
+    },
+    "request_fields": [
+     "allowed",
+     "goal",
+     "item",
+     "observations"
+    ],
+    "tool": "compare_base",
+    "why": "check if the remote copy has every edit"
+   },
+   {
+    "ms": 52,
+    "n": 2,
+    "observation": {
+     "checked_files": 10,
+     "net_mib": 155.4,
+     "offline_ok": true,
+     "status": "verified",
+     "tool": "prove_archive"
+    },
+    "request_fields": [
+     "allowed",
+     "goal",
+     "item",
+     "observations"
+    ],
+    "tool": "prove_archive",
+    "why": "remote copy would lose the local edit"
+   },
+   {
+    "ms": 52,
+    "n": 3,
+    "observation": {
+     "status": "asked",
+     "tool": "ask_user"
+    },
+    "request_fields": [
+     "allowed",
+     "goal",
+     "item",
+     "observations"
+    ],
+    "tool": "ask_user",
+    "why": "proof passed; the person must approve removal"
+   }
+  ]
+ },
+ "backend": "sim",
+ "backend_label": "Simulated model (local stand-in, no API key)",
+ "base_sign": "OPEN",
+ "consent": null,
+ "error": null,
+ "fault_next": null,
+ "frame": "restore_blocked",
+ "goal": {
+  "keep_edits": true,
+  "need_mib": null,
+  "offline_restore": true
+ },
+ "job": null,
+ "local_sign": null,
+ "observed": {
+  "connects_local": 245,
+  "connects_remote": 0,
+  "installed": true,
+  "opens": {},
+  "phase_remote": {
+   "restore": 0
+  },
+  "remote_targets": [],
+  "scope": "this Python process only (audit hooks); other processes not measured",
+  "watched": [
+   "protected",
+   "not_scanned"
+  ]
+ },
+ "original_exists": true,
+ "original_rel": "projects/shop-app",
+ "phase": "removed",
+ "project": {
+  "exists": true,
+  "name": "shop-app",
+  "rel": "projects/shop-app"
+ },
+ "quota": {
+  "archive": 36.6,
+  "fixed": 48.0,
+  "free": 235.2,
+  "index": 0.0,
+  "preview": 0.2,
+  "project": 0.0,
+  "quota": 320.0,
+  "receipts": 0.0,
+  "render_cache": 0.0,
+  "staging": 0.0,
+  "used": 84.8
+ },
+ "receipt": {
+  "archive_digest": "90d274bae77cb4671cd9fc5f56e4827aec05ad21a748f79a89c880928179daa7",
+  "archive_location": "archives/shop-app-run-5f98a2f675.zip",
+  "before_bytes": 201326593,
+  "before_mib": 192.0,
+  "checked_files": 10,
+  "consent_id": "consent-c790939c6a",
+  "failure_reason": null,
+  "file_count": 10,
+  "item_id": "P1",
+  "launch_check": {
+   "ms": 52,
+   "ok": true,
+   "port": 34295,
+   "sign_matches": true
+  },
+  "manifest_digest": "9ba2951c839f7f7d2b5918810e1c5348a8a980d6f8a0937bae86d813bcb1715c",
+  "net_bytes": 162918057,
+  "net_mib": 155.4,
+  "prove_ms": 2935,
+  "removed_at": "2026-12-13T10:28:06Z",
+  "restore_location_id": null,
+  "retained_bytes": 38408536,
+  "retained_mib": 36.6,
+  "run_id": "run-5f98a2f675",
+  "sign_at_verify": "TAKEN",
+  "state": "removed",
+  "verified_at": "2026-12-13T10:28:05Z"
+ },
+ "recorded_from_real_run": true,
+ "remote_sign": "OPEN",
+ "render": {
+  "cache_bytes": 100663296,
+  "cache_released": true,
+  "frames": 64,
+  "ms": 482,
+  "preview": "preview/render-c886c31561.png",
+  "preview_bytes": 192294,
+  "render_id": "render-c886c31561",
+  "running": false,
+  "source": "fixed/media-library/shop-clip.avi"
+ },
+ "render_need_mib": 96.0,
+ "restore": {
+  "error": {
+   "code": "target_exists",
+   "message": "A folder with that name exists. It is not overwritten.",
+   "suggested": "projects/shop-app-restored-2"
+  }
+ },
+ "server_time": 1797157686.8273404,
+ "shop_port": null,
+ "shop_url": null,
+ "short_mib": 0,
+ "skip_render": false
+}

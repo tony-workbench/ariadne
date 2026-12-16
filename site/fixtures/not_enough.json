@@ -1,0 +1,183 @@
+{
+ "agent": {
+  "agent_id": "agent-1797157672450",
+  "backend": "sim",
+  "goal": {
+   "keep_edits": true,
+   "need_mib": 200.0,
+   "offline_restore": true
+  },
+  "label": "Simulated model (local stand-in, no API key)",
+  "outcome": "not_enough",
+  "question": "Not enough saved this time. Widen the scope?",
+  "receipt": {
+   "archive_digest": "8e46041b7870e02370590aedaa5335fe0bc30b5a372b4be3ed5f75a7b0b8f1e3",
+   "archive_location": "archives/shop-app-run-06b634575e.zip",
+   "before_bytes": 201326592,
+   "checked_files": 10,
+   "consent_id": null,
+   "failure_reason": null,
+   "file_count": 10,
+   "item_id": "P1",
+   "launch_check": {
+    "ms": 52,
+    "ok": true,
+    "port": 46189,
+    "sign_matches": true
+   },
+   "manifest_digest": "9a67f0feb122616c3e4368b8b7f1821d6ab6b193567196928bd91133b0b2c993",
+   "net_bytes": 162918056,
+   "offline_restore": true,
+   "prove_ms": 3111,
+   "restore_location_id": null,
+   "retained_bytes": 38408536,
+   "run_id": "run-06b634575e",
+   "sign_at_verify": "WIDE",
+   "state": "not_enough",
+   "trial_cleared": true,
+   "verified_at": "2026-12-13T10:27:56Z"
+  },
+  "run_id": "run-06b634575e",
+  "running": false,
+  "steps": [
+   {
+    "ms": 52,
+    "n": 1,
+    "observation": {
+     "changed_files": 1,
+     "status": "mismatch",
+     "tool": "compare_base"
+    },
+    "request_fields": [
+     "allowed",
+     "goal",
+     "item",
+     "observations"
+    ],
+    "tool": "compare_base",
+    "why": "check if the remote copy has every edit"
+   },
+   {
+    "ms": 52,
+    "n": 2,
+    "observation": {
+     "checked_files": 10,
+     "net_mib": 155.4,
+     "offline_ok": true,
+     "status": "not_enough",
+     "tool": "prove_archive"
+    },
+    "request_fields": [
+     "allowed",
+     "goal",
+     "item",
+     "observations"
+    ],
+    "tool": "prove_archive",
+    "why": "remote copy would lose the local edit"
+   },
+   {
+    "ms": 51,
+    "n": 3,
+    "observation": {
+     "status": "asked",
+     "tool": "ask_user"
+    },
+    "request_fields": [
+     "allowed",
+     "goal",
+     "item",
+     "observations"
+    ],
+    "tool": "ask_user",
+    "why": "saves less than the goal; ask to widen scope"
+   }
+  ]
+ },
+ "backend": "sim",
+ "backend_label": "Simulated model (local stand-in, no API key)",
+ "base_sign": "OPEN",
+ "consent": null,
+ "error": null,
+ "fault_next": null,
+ "frame": "not_enough",
+ "goal": {
+  "keep_edits": true,
+  "need_mib": 200.0,
+  "offline_restore": true
+ },
+ "job": null,
+ "local_sign": "WIDE",
+ "observed": {
+  "connects_local": 210,
+  "connects_remote": 0,
+  "installed": true,
+  "opens": {},
+  "phase_remote": {},
+  "remote_targets": [],
+  "scope": "this Python process only (audit hooks); other processes not measured",
+  "watched": [
+   "protected",
+   "not_scanned"
+  ]
+ },
+ "original_exists": true,
+ "original_rel": "projects/shop-app",
+ "phase": "not_enough",
+ "project": {
+  "exists": true,
+  "name": "shop-app",
+  "rel": "projects/shop-app"
+ },
+ "quota": {
+  "archive": 36.6,
+  "fixed": 48.0,
+  "free": 43.4,
+  "index": 0.0,
+  "preview": 0.0,
+  "project": 192.0,
+  "quota": 320.0,
+  "receipts": 0.0,
+  "render_cache": 0.0,
+  "staging": 0.0,
+  "used": 276.6
+ },
+ "receipt": {
+  "archive_digest": "8e46041b7870e02370590aedaa5335fe0bc30b5a372b4be3ed5f75a7b0b8f1e3",
+  "archive_location": "archives/shop-app-run-06b634575e.zip",
+  "before_bytes": 201326592,
+  "before_mib": 192.0,
+  "checked_files": 10,
+  "consent_id": null,
+  "failure_reason": null,
+  "file_count": 10,
+  "item_id": "P1",
+  "launch_check": {
+   "ms": 52,
+   "ok": true,
+   "port": 46189,
+   "sign_matches": true
+  },
+  "manifest_digest": "9a67f0feb122616c3e4368b8b7f1821d6ab6b193567196928bd91133b0b2c993",
+  "net_bytes": 162918056,
+  "net_mib": 155.4,
+  "prove_ms": 3111,
+  "restore_location_id": null,
+  "retained_bytes": 38408536,
+  "retained_mib": 36.6,
+  "run_id": "run-06b634575e",
+  "sign_at_verify": "WIDE",
+  "state": "not_enough",
+  "verified_at": "2026-12-13T10:27:56Z"
+ },
+ "recorded_from_real_run": true,
+ "remote_sign": "OPEN",
+ "render": null,
+ "render_need_mib": 96.0,
+ "restore": null,
+ "server_time": 1797157676.9393773,
+ "shop_port": null,
+ "shop_url": null,
+ "short_mib": 52.6,
+ "skip_render": false
+}

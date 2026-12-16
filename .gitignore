@@ -1,0 +1,7 @@
+demo-workspace/
+__pycache__/
+*.pyc
+.cache/
+evidence/mac-run/
+.DS_Store
+_site/

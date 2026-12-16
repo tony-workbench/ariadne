@@ -1,0 +1,226 @@
+{
+ "label": "Simulated model (local stand-in, no API key)",
+ "made": {
+  "at": "2026-12-13T09:26:35Z",
+  "made_by": "demo/evidence.py",
+  "os": "Linux",
+  "python": "3.13.18",
+  "what": "plan p.6 rounds with the simulated model"
+ },
+ "note": "The simulated model answers with the same fixed policy as Rules mode. These rounds show the tool loop and the logged fields, not a real model's judgement.",
+ "rounds": [
+  {
+   "decisions": [
+    {
+     "ms": 3,
+     "result": "mismatch",
+     "tool": "compare_base",
+     "why": "check if the remote copy has every edit"
+    },
+    {
+     "ms": 5,
+     "result": "verified",
+     "tool": "prove_archive",
+     "why": "remote copy would lose the local edit"
+    },
+    {
+     "ms": 2,
+     "result": "asked",
+     "tool": "ask_user",
+     "why": "proof passed; the person must approve removal"
+    }
+   ],
+   "input_fields": [
+    "allowed",
+    "goal",
+    "item",
+    "observations"
+   ],
+   "item_sent": {
+    "base": true,
+    "id": "P1",
+    "kind": "project",
+    "size_mib": 192
+   },
+   "net_saved_mib": 155.4,
+   "original_kept": true,
+   "outcome": "approval",
+   "question": "Remove the original folder and keep the archive?",
+   "request_bytes": [
+    510,
+    581,
+    693
+   ],
+   "round": "goal 16 MiB, local edit, offline goal"
+  },
+  {
+   "decisions": [
+    {
+     "ms": 1,
+     "result": "match",
+     "tool": "compare_base",
+     "why": "check if the remote copy has every edit"
+    },
+    {
+     "ms": 2,
+     "result": "verified",
+     "tool": "prove_archive",
+     "why": "offline restore needs a local copy"
+    },
+    {
+     "ms": 1,
+     "result": "asked",
+     "tool": "ask_user",
+     "why": "proof passed; the person must approve removal"
+    }
+   ],
+   "input_fields": [
+    "allowed",
+    "goal",
+    "item",
+    "observations"
+   ],
+   "item_sent": {
+    "base": true,
+    "id": "P1",
+    "kind": "project",
+    "size_mib": 192
+   },
+   "net_saved_mib": 155.4,
+   "original_kept": true,
+   "outcome": "approval",
+   "question": "Remove the original folder and keep the archive?",
+   "request_bytes": [
+    510,
+    578,
+    690
+   ],
+   "round": "goal 16 MiB, no local edit, offline goal"
+  },
+  {
+   "decisions": [
+    {
+     "ms": 1,
+     "result": "match",
+     "tool": "compare_base",
+     "why": "check if the remote copy has every edit"
+    },
+    {
+     "ms": 1,
+     "result": "asked",
+     "tool": "ask_user",
+     "why": "remote copy matches; ask before relying on it"
+    }
+   ],
+   "input_fields": [
+    "allowed",
+    "goal",
+    "item",
+    "observations"
+   ],
+   "item_sent": {
+    "base": true,
+    "id": "P1",
+    "kind": "project",
+    "size_mib": 192
+   },
+   "net_saved_mib": null,
+   "original_kept": true,
+   "outcome": "ask_remote",
+   "question": "The remote copy matches. Rely on it?",
+   "request_bytes": [
+    511,
+    579
+   ],
+   "round": "goal 16 MiB, no local edit, no offline goal"
+  },
+  {
+   "decisions": [
+    {
+     "ms": 1,
+     "result": "mismatch",
+     "tool": "compare_base",
+     "why": "check if the remote copy has every edit"
+    },
+    {
+     "ms": 1,
+     "result": "verified",
+     "tool": "prove_archive",
+     "why": "remote copy would lose the local edit"
+    },
+    {
+     "ms": 1,
+     "result": "asked",
+     "tool": "ask_user",
+     "why": "proof passed; the person must approve removal"
+    }
+   ],
+   "input_fields": [
+    "allowed",
+    "goal",
+    "item",
+    "observations"
+   ],
+   "item_sent": {
+    "base": true,
+    "id": "P1",
+    "kind": "project",
+    "size_mib": 192
+   },
+   "net_saved_mib": 155.4,
+   "original_kept": true,
+   "outcome": "approval",
+   "question": "Remove the original folder and keep the archive?",
+   "request_bytes": [
+    511,
+    582,
+    694
+   ],
+   "round": "goal 120 MiB, local edit, offline goal"
+  },
+  {
+   "decisions": [
+    {
+     "ms": 1,
+     "result": "mismatch",
+     "tool": "compare_base",
+     "why": "check if the remote copy has every edit"
+    },
+    {
+     "ms": 1,
+     "result": "not_enough",
+     "tool": "prove_archive",
+     "why": "remote copy would lose the local edit"
+    },
+    {
+     "ms": 2,
+     "result": "asked",
+     "tool": "ask_user",
+     "why": "saves less than the goal; ask to widen scope"
+    }
+   ],
+   "input_fields": [
+    "allowed",
+    "goal",
+    "item",
+    "observations"
+   ],
+   "item_sent": {
+    "base": true,
+    "id": "P1",
+    "kind": "project",
+    "size_mib": 192
+   },
+   "net_saved_mib": 155.4,
+   "original_kept": true,
+   "outcome": "not_enough",
+   "question": "Not enough saved this time. Widen the scope?",
+   "request_bytes": [
+    511,
+    582,
+    696
+   ],
+   "round": "goal 200 MiB, local edit, offline goal (viewer changes the goal)"
+  }
+ ]
+}

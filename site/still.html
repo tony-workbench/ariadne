@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ariadne - The word is still there</title>
+<link rel="stylesheet" href="/site/stage.css">
+<style>
+  .still { width: 1440px; height: 900px; margin: 0 auto; padding: 56px 64px 40px; display: flex;
+           flex-direction: column; justify-content: space-between; }
+  .still .top { display: flex; justify-content: space-between; align-items: center; }
+  .still .tag { font: 700 24px var(--sans); padding: 4px 16px; border-radius: 999px; border: 2px solid var(--line);
+                color: var(--muted); }
+  .still h1 { font: 700 56px/1.15 var(--sans); margin: 40px 0 0; text-align: center; }
+  .cards { display: grid; grid-template-columns: 1fr 64px 1fr 64px 1fr; align-items: center; margin: 24px 0; }
+  .card { background: var(--card); border: 2px solid var(--line); border-radius: 18px; padding: 28px 24px;
+          text-align: center; min-height: 320px; display: flex; flex-direction: column; justify-content: space-between; }
+  .card .step { font: 700 26px var(--sans); }
+  .card .word { font: 700 84px/1.1 var(--mono); margin: 20px 0; overflow-wrap: anywhere; }
+  .card .word.gone { color: var(--muted); }
+  .card .note { font-size: 26px; color: var(--muted); }
+  .card.ok { border-color: var(--ok); }
+  .arrow { font: 700 48px var(--sans); text-align: center; color: var(--muted); }
+  .foot { display: flex; justify-content: space-between; font-size: 24px; color: var(--muted); }
+</style>
+<link rel="stylesheet" href="/site/phone.css" media="(max-width: 1439px)">
+</head>
+<body>
+<div class="still" data-testid="still">
+  <div class="top">
+    <div class="project">SHOP-APP <span class="slash">/</span> LOCAL CHANGES</div>
+    <span class="tag" id="tag">Recorded</span>
+  </div>
+  <h1 class="title" id="title">Offline. The word you just wrote is still there.</h1>
+  <div class="cards">
+    <div class="card"><div class="step">1. Sign changed locally</div>
+      <div class="word" id="w1" data-testid="word-before">-</div><div class="note">Not on GitHub yet</div></div>
+    <div class="arrow">&rarr;</div>
+    <div class="card"><div class="step">2. Original folder removed</div>
+      <div class="word gone">&mdash;</div><div class="note">Archive kept on this laptop</div></div>
+    <div class="arrow">&rarr;</div>
+    <div class="card" id="c3"><div class="step">3. Reopened offline</div>
+      <div class="word" id="w3" data-testid="word-after">-</div><div class="note" id="n3">Every file matches</div></div>
+  </div>
+  <div class="foot">
+    <span>Same shop, same word, visible throughout</span>
+    <span id="space">Space from the current state</span>
+  </div>
+</div>
+<script>
+(function () {
+  'use strict';
+  var $ = function (id) { return document.getElementById(id); };
+  function show(d) {
+    var s = d.summary || {};
+    var check = d.check || {};
+    $('tag').textContent = 'Recorded run' + (check.ok === false ? ' - not verified' : '');
+    $('w1').textContent = s.local_sign || '-';
+    $('w3').textContent = s.restored_sign || '-';
+    if (s.sign_matches && s.files_checked) {
+      $('n3').textContent = 'All ' + s.files_checked + ' files match';
+      $('c3').className = 'card ok';
+    } else {
+      $('n3').textContent = 'Not verified';
+    }
+    $('space').textContent = s.net_saved_mib != null ?
+      'Space freed this run: ' + Number(s.net_saved_mib).toFixed(1) + ' MiB (sample workspace quota)' : 'Space: not verified';
+  }
+  var src = new URLSearchParams(location.search).get('src');
+  fetch('/api/replay' + (src ? '?src=' + encodeURIComponent(src) : ''), {cache: 'no-store'})
+    .then(function (r) { return r.json(); }).then(show)
+    .catch(function () { $('title').textContent = 'No recording found.'; });
+})();
+</script>
+<script src="/site/page-measure.js"></script>
+</body>
+</html>

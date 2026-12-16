@@ -1,0 +1,3 @@
+local.png, remote.png, restored.png: screenshots of a live run in Google Chrome on macOS
+(2026-12-13, demo/screens.py via run_on_mac.sh), simulated model, synthetic demo data,
+1440 x 900 resized to 720 px wide.

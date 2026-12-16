@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ariadne - Comparison experiment</title>
+<link rel="stylesheet" href="/site/stage.css">
+<style>
+  .cmp { width: 1440px; min-height: 900px; margin: 0 auto; padding: 36px 56px 28px; }
+  .cmp .top { display: flex; justify-content: space-between; align-items: center; }
+  .cmp .tag { font: 700 24px var(--sans); padding: 4px 16px; border-radius: 999px; border: 2px solid var(--line);
+              color: var(--muted); }
+  .cmp h1 { font: 700 44px/1.15 var(--sans); margin: 22px 0 6px; }
+  .cmp .sub { font-size: 24px; color: var(--muted); margin: 0 0 16px; }
+  .row { display: grid; grid-template-columns: 280px 1fr 1fr; gap: 20px; align-items: center;
+         padding: 18px 0; border-top: 2px solid var(--line); font-size: 24px; }
+  .row.head { font-weight: 700; border-top: none; color: var(--muted); }
+  .name { font: 700 28px var(--sans); }
+  .bar { height: 30px; border-radius: 8px; background: var(--accent); }
+  .bar.keep { background: var(--ok); }
+  .bar.none { background: var(--bad); }
+  .cell .num { display: block; margin-top: 4px; line-height: 1.25; }
+  .nobar { color: var(--muted); font-size: 24px; grid-column: 2 / span 2; }
+  .foot { margin-top: 14px; font-size: 24px; color: var(--muted); }
+</style>
+<link rel="stylesheet" href="/site/phone.css" media="(max-width: 1439px)">
+</head>
+<body>
+<div class="cmp" data-testid="compare">
+  <div class="top">
+    <div class="project">SHOP-APP <span class="slash">/</span> SAME SNAPSHOT, THREE RUNS EACH</div>
+    <span class="tag">Recorded comparison</span>
+  </div>
+  <h1>Only one way to make room also brings the word back.</h1>
+  <p class="sub" id="sub">Synthetic data. Sample workspace quota.</p>
+  <div class="row head"><div>Method</div><div>Space freed (measured)</div><div>Project files brought back</div></div>
+  <div id="rows"></div>
+  <p class="foot" id="foot"></p>
+</div>
+<script>
+(function () {
+  function el(tag, cls, text) {
+    var e = document.createElement(tag);
+    if (cls) e.className = cls;
+    if (text !== undefined) e.textContent = text;
+    return e;
+  }
+  function spread(list) {
+    var lo = Math.min.apply(null, list), hi = Math.max.apply(null, list);
+    return lo === hi ? String(lo) : lo + " to " + hi;
+  }
+  fetch('/site/compare.json').then(function (r) { return r.json(); }).then(function (d) {
+    document.getElementById('sub').textContent = d.runs_per_method + ' runs per method on the same synthetic project.';
+    var rows = document.getElementById('rows');
+    var maxNet = 0;
+    d.methods.forEach(function (m) { if (m.bar) maxNet = Math.max(maxNet, Math.max.apply(null, m.measured_net_mib)); });
+    d.methods.forEach(function (m) {
+      var row = el('div', 'row');
+      row.appendChild(el('div', 'name', m.label));
+      if (!m.bar) {
+        var cut = m.reason.indexOf('. ');   // "Not run." is the answer; the reason opens under it
+        var why = el('details', 'nobar');
+        why.appendChild(el('summary', '', m.reason.slice(0, cut + 1) + ' Why?'));
+        why.appendChild(el('div', '', m.reason.slice(cut + 2)));
+        row.appendChild(why);
+        rows.appendChild(row);
+        return;
+      }
+      var net = el('div', 'cell');
+      var nb = el('div', 'bar');
+      nb.style.width = (100 * Math.max.apply(null, m.measured_net_mib) / maxNet) + '%';
+      net.appendChild(nb);
+      net.appendChild(el('span', 'num', spread(m.measured_net_mib) + ' MiB' +
+        (spread(m.estimate_net_mib) === spread(m.measured_net_mib) ? ', as estimated' : ' (estimated ' + spread(m.estimate_net_mib) + ')')));
+      row.appendChild(net);
+      var back = el('div', 'cell');
+      var best = Math.min.apply(null, m.files_brought_back);
+      var bb = el('div', best === m.files_in_project ? 'bar keep' : 'bar none');
+      bb.style.width = Math.max(2, 100 * best / m.files_in_project) + '%';
+      back.appendChild(bb);
+      back.appendChild(el('span', 'num', spread(m.files_brought_back) + ' of ' + m.files_in_project +
+        ' files. Word kept in ' + m.word_kept + ' of ' + m.runs + ' runs.'));
+      row.appendChild(back);
+      rows.appendChild(row);
+    });
+    document.getElementById('foot').textContent = 'Made by ' + d.made_by + ', version ' + d.ariadne_version +
+      ', seed ' + d.seed + '. Scope: ' + d.scope + '. The workspace is reset to the same snapshot before every run.';
+  });
+})();
+</script>
+<script src="/site/page-measure.js"></script>
+</body>
+</html>

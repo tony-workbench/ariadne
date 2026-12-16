@@ -1,0 +1,187 @@
+{
+ "agent": {
+  "agent_id": "agent-1797157667750",
+  "backend": "sim",
+  "goal": {
+   "keep_edits": true,
+   "need_mib": 16.0,
+   "offline_restore": true
+  },
+  "label": "Simulated model (local stand-in, no API key)",
+  "outcome": "approval",
+  "question": "Remove the original folder and keep the archive?",
+  "receipt": {
+   "archive_digest": "6a414235d0cbeede42f37f9df1680a906c3e2d2c1804b9b600bb684cccc682b8",
+   "archive_location": "archives/shop-app-run-503389d912.zip",
+   "before_bytes": 201326593,
+   "checked_files": 10,
+   "consent_id": null,
+   "failure_reason": null,
+   "file_count": 10,
+   "item_id": "P1",
+   "launch_check": {
+    "ms": 53,
+    "ok": true,
+    "port": 34393,
+    "sign_matches": true
+   },
+   "manifest_digest": "86f857954a23e2c7694b6267354ff60868eac1eeff8ad2445639edf6230bd5a5",
+   "net_bytes": 162918057,
+   "offline_restore": true,
+   "prove_ms": 2769,
+   "restore_location_id": null,
+   "retained_bytes": 38408536,
+   "run_id": "run-503389d912",
+   "sign_at_verify": "FIRST",
+   "state": "verified",
+   "trial_cleared": true,
+   "verified_at": "2026-12-13T10:27:51Z"
+  },
+  "run_id": "run-503389d912",
+  "running": false,
+  "steps": [
+   {
+    "ms": 53,
+    "n": 1,
+    "observation": {
+     "changed_files": 1,
+     "status": "mismatch",
+     "tool": "compare_base"
+    },
+    "request_fields": [
+     "allowed",
+     "goal",
+     "item",
+     "observations"
+    ],
+    "tool": "compare_base",
+    "why": "check if the remote copy has every edit"
+   },
+   {
+    "ms": 52,
+    "n": 2,
+    "observation": {
+     "checked_files": 10,
+     "net_mib": 155.4,
+     "offline_ok": true,
+     "status": "verified",
+     "tool": "prove_archive"
+    },
+    "request_fields": [
+     "allowed",
+     "goal",
+     "item",
+     "observations"
+    ],
+    "tool": "prove_archive",
+    "why": "remote copy would lose the local edit"
+   },
+   {
+    "ms": 52,
+    "n": 3,
+    "observation": {
+     "status": "asked",
+     "tool": "ask_user"
+    },
+    "request_fields": [
+     "allowed",
+     "goal",
+     "item",
+     "observations"
+    ],
+    "tool": "ask_user",
+    "why": "proof passed; the person must approve removal"
+   }
+  ]
+ },
+ "backend": "sim",
+ "backend_label": "Simulated model (local stand-in, no API key)",
+ "base_sign": "OPEN",
+ "consent": null,
+ "error": {
+  "code": "stale_receipt",
+  "message": "That receipt belonged to the previous version.",
+  "run_id": "run-503389d912"
+ },
+ "fault_next": null,
+ "frame": "stale",
+ "goal": {
+  "keep_edits": true,
+  "need_mib": null,
+  "offline_restore": true
+ },
+ "job": null,
+ "local_sign": "SECOND",
+ "observed": {
+  "connects_local": 211,
+  "connects_remote": 0,
+  "installed": true,
+  "opens": {},
+  "phase_remote": {},
+  "remote_targets": [],
+  "scope": "this Python process only (audit hooks); other processes not measured",
+  "watched": [
+   "protected",
+   "not_scanned"
+  ]
+ },
+ "original_exists": true,
+ "original_rel": "projects/shop-app",
+ "phase": "stale",
+ "project": {
+  "exists": true,
+  "name": "shop-app",
+  "rel": "projects/shop-app"
+ },
+ "quota": {
+  "archive": 36.6,
+  "fixed": 48.0,
+  "free": 43.4,
+  "index": 0.0,
+  "preview": 0.0,
+  "project": 192.0,
+  "quota": 320.0,
+  "receipts": 0.0,
+  "render_cache": 0.0,
+  "staging": 0.0,
+  "used": 276.6
+ },
+ "receipt": {
+  "archive_digest": "6a414235d0cbeede42f37f9df1680a906c3e2d2c1804b9b600bb684cccc682b8",
+  "archive_location": "archives/shop-app-run-503389d912.zip",
+  "before_bytes": 201326593,
+  "before_mib": 192.0,
+  "checked_files": 10,
+  "consent_id": null,
+  "failure_reason": "changed_after_verify",
+  "file_count": 10,
+  "item_id": "P1",
+  "launch_check": {
+   "ms": 53,
+   "ok": true,
+   "port": 34393,
+   "sign_matches": true
+  },
+  "manifest_digest": "86f857954a23e2c7694b6267354ff60868eac1eeff8ad2445639edf6230bd5a5",
+  "net_bytes": 162918057,
+  "net_mib": 155.4,
+  "prove_ms": 2769,
+  "restore_location_id": null,
+  "retained_bytes": 38408536,
+  "retained_mib": 36.6,
+  "run_id": "run-503389d912",
+  "sign_at_verify": "FIRST",
+  "state": "stale",
+  "verified_at": "2026-12-13T10:27:51Z"
+ },
+ "recorded_from_real_run": true,
+ "remote_sign": "OPEN",
+ "render": null,
+ "render_need_mib": 96.0,
+ "restore": null,
+ "server_time": 1797157672.2354188,
+ "shop_port": null,
+ "shop_url": null,
+ "short_mib": 52.6,
+ "skip_render": false
+}

@@ -1,0 +1,142 @@
+/* Ariadne stage. Designed for a 1440 x 900 projector.
+   Plan page 3 rules: title 48-60 px, code word >= 72 px, body >= 24 px,
+   one main action per frame, at most two helper lines. */
+:root {
+  --ink: #17201b;
+  --muted: #4e5b54;
+  --paper: #fbf7ef;
+  --card: #ffffff;
+  --line: #d9d2c3;
+  --ok: #1e7a46;
+  --bad: #b3261e;
+  --accent: #1f4fd1;
+  --amber: #c98a12;
+  --sans: -apple-system, "SF Pro Text", "Segoe UI", Helvetica, Arial, sans-serif;
+  --mono: ui-monospace, "SF Mono", Menlo, Consolas, monospace;
+}
+* { box-sizing: border-box; }
+[hidden] { display: none !important; }
+html, body { margin: 0; height: 100%; background: var(--paper); color: var(--ink); }
+body { font: 24px/1.35 var(--sans); }
+/* Fits any window from 1440 x 760 to 1440 x 900: the middle row may shrink (minmax(0, 1fr))
+   and the shop, preview and boxes scale with it, so the quota bar is never pushed out. */
+.stage { width: 1440px; height: 100vh; max-height: 900px; min-height: 760px; margin: 0 auto;
+         position: relative; display: grid; grid-template-rows: 64px minmax(0, 1fr) 118px;
+         grid-template-columns: minmax(0, 1fr);
+         overflow: hidden; }
+
+.topbar { display: flex; align-items: center; justify-content: space-between;
+          padding: 0 40px; border-bottom: 2px solid var(--line); }
+.project { font: 700 26px var(--sans); letter-spacing: 1px; }
+.project .slash { color: var(--muted); padding: 0 6px; }
+.badges { display: flex; gap: 16px; align-items: center; flex: none; }
+.agent { font-size: 24px; color: var(--muted); white-space: nowrap; }
+.net { font: 700 24px var(--sans); white-space: nowrap; padding: 4px 16px; border-radius: 999px;
+       border: 2px solid var(--line); }
+.net.offline { background: var(--ink); color: #fff; border-color: var(--ink); }
+
+.main { display: flex; flex-direction: column; align-items: center; padding: 14px 40px 0; gap: 10px;
+        min-height: 0; overflow: hidden; }
+.title { font: 700 54px/1.1 var(--sans); margin: 0; text-align: center; }
+.center { flex: 1 1 0; width: 100%; display: flex; align-items: center; justify-content: center;
+          min-height: 0; }
+.helpers { text-align: center; color: var(--muted); font-size: 26px; min-height: 36px; }
+.helpers p { margin: 2px 0; }
+.actions { min-height: 76px; display: flex; gap: 20px; align-items: center; justify-content: center;
+           padding-bottom: 8px; }
+
+button { font: 700 28px var(--sans); cursor: pointer; }
+.primary { background: var(--ink); color: #fff; border: 0; border-radius: 16px; padding: 16px 40px;
+           white-space: nowrap; flex: none; }
+.primary:disabled { opacity: .4; cursor: default; }
+.secondary { background: transparent; color: var(--ink); border: 2px solid var(--ink);
+             border-radius: 14px; padding: 10px 22px; font-size: 24px; }
+.link { background: none; border: 0; color: var(--accent); font: 600 24px var(--sans);
+        text-decoration: underline; padding: 0; }
+.side-note { font-size: 24px; color: var(--muted); }
+.archive-tag { font: 700 24px var(--sans); white-space: nowrap; flex: none; color: var(--ink); background: #efe6d2;
+               border-radius: 10px; padding: 8px 14px; }
+
+/* shop window (the real shop page in an iframe). The slot fills the middle row exactly, so the
+   iframe's height: 100% has a fixed height to take (an iframe alone defaults to 150 px). */
+.center { position: relative; }
+#shop-slot { position: absolute; inset: 0; display: flex; align-items: center; justify-content: center; }
+.shop-frame { width: 980px; height: 100%; max-height: 430px; border: 3px solid var(--ink); border-radius: 18px;
+              background: #fff; }
+.shop-mock { width: 980px; height: 100%; max-height: 430px; border: 3px solid var(--ink); border-radius: 18px;
+             background: #fff8ec; display: flex; flex-direction: column; align-items: center;
+             justify-content: center; gap: 12px; position: relative; overflow: hidden; padding-top: 34px; }
+.shop-mock::before { content: ""; position: absolute; top: 0; left: 0; right: 0; height: 34px;
+                     background: repeating-linear-gradient(90deg, #d9534f 0 48px, #fff8ec 48px 96px); }
+.shop-mock .mock-sign { font: 700 120px/1 var(--mono); border: 6px solid var(--ink);
+                        border-radius: 18px; padding: 10px 36px; background: #fffdf7; }
+.shop-mock .mock-note { font-size: 24px; color: var(--muted); }
+.shop-gone { width: 980px; height: 100%; max-height: 430px; border: 3px dashed var(--line); border-radius: 18px;
+             display: flex; align-items: center; justify-content: center; font: 600 30px var(--mono);
+             color: var(--muted); }
+
+/* the two signs */
+.pair { display: flex; align-items: center; gap: 48px; }
+.signcard { background: var(--card); border: 3px solid var(--ink); border-radius: 20px;
+            padding: 16px 40px; text-align: center; min-width: 420px; position: relative; }
+.signcard .word { font: 700 96px/1.05 var(--mono); letter-spacing: 3px; }
+.signcard .cap { font-size: 26px; color: var(--muted); margin-top: 10px; }
+.signcard .who { font: 700 26px var(--sans); margin-bottom: 8px; }
+.signcard.crossed { border-color: var(--bad); }
+.signcard.crossed::after { content: ""; position: absolute; left: -12px; right: -12px; top: 50%;
+                           border-top: 8px solid var(--bad); transform: rotate(-8deg); }
+.neq { font: 700 96px var(--sans); color: var(--bad); }
+/* one box around each run of changed letters; inline-block so the line grows to hold it
+   and the box never covers the labels above and below */
+.diff { display: inline-block; border: 5px solid var(--bad); border-radius: 8px; padding: 0 4px;
+        margin: 0 2px; line-height: 1.05; }
+
+/* verified loop */
+.loop { display: flex; align-items: center; gap: 36px; }
+.box { background: var(--card); border: 3px solid var(--ink); border-radius: 20px; padding: 26px 34px;
+       text-align: center; min-width: 320px; }
+.box .big { font: 700 44px var(--sans); }
+.box .small { font-size: 24px; color: var(--muted); }
+.box.gone { border-style: dashed; color: var(--muted); }
+.arrow { font: 700 64px var(--sans); color: var(--ok); }
+.mark-ok { color: var(--ok); }
+.mark-bad { color: var(--bad); }
+.result { font: 700 30px var(--sans); margin-top: 14px; }
+
+.preview { height: 100%; max-height: 384px; width: auto; aspect-ratio: 2 / 1; border: 3px solid var(--ink); border-radius: 14px;
+           image-rendering: auto; background: #000; }
+.bigword { font: 700 120px/1 var(--mono); }
+
+/* quota bar */
+.quota { padding: 10px 40px 12px; border-top: 2px solid var(--line); }
+.quota-head { display: flex; gap: 24px; align-items: baseline; white-space: nowrap; }
+.quota-label { font: 700 24px var(--sans); flex: none; }
+.quota-text { font-size: 24px; color: var(--muted); flex: 1 1 auto; min-width: 0; overflow: hidden; }
+.quota-head .link { flex: none; }
+.bar-wrap { display: flex; gap: 14px; align-items: center; margin-top: 8px; }
+.bar { flex: 1; min-width: 0; height: 48px; border: 3px solid var(--ink); border-radius: 12px; display: flex;
+       overflow: hidden; background: #fff; }
+.seg { height: 100%; display: flex; align-items: center; justify-content: center; padding: 0 8px;
+       font: 700 24px var(--sans); color: #fff; white-space: nowrap; overflow: hidden;
+       transition: width .6s ease; }
+.seg.project { background: var(--accent); }
+.seg.fixed { background: #8a948e; }
+.seg.archive { background: var(--amber); }
+.seg.preview { background: var(--ok); }
+.seg.other { background: #b7aea0; }
+.seg.cache { background: #6b4fc9; }
+.ghost { height: 48px; border: 3px dashed #6b4fc9; border-radius: 12px; color: #6b4fc9;
+         font: 700 24px var(--sans); display: flex; align-items: center; padding: 0 16px; white-space: nowrap; }
+
+/* drawer */
+.drawer { position: absolute; top: 64px; right: 0; bottom: 0; width: 560px; background: #fff;
+          border-left: 3px solid var(--ink); padding: 24px 28px; overflow: auto; }
+.drawer-head { display: flex; justify-content: space-between; align-items: center; }
+.drawer h2 { font: 700 32px var(--sans); margin: 0; }
+.drawer dl { display: grid; grid-template-columns: 200px 1fr; gap: 8px 14px; margin: 18px 0; }
+.drawer dt { color: var(--muted); }
+.drawer dd { margin: 0; word-break: break-word; }
+.drawer-tools { display: flex; flex-wrap: wrap; gap: 12px; align-items: center; border-top: 2px solid var(--line);
+                padding-top: 16px; }
+.drawer-tools input { font: 24px var(--sans); width: 110px; padding: 6px 10px; }
+.fixture-note { position: absolute; left: 40px; bottom: 140px; font-size: 24px; color: var(--muted); }

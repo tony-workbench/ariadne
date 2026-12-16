@@ -1,0 +1,37 @@
+● Checkpoint 01M9RPKDQBN4QHA5RGN0NEJSTW
+  session  a6a33b75-1542-4b2a-8544-b7e0d8ae3254
+  created  2026-12-13 21:58:03
+  author   tony-workbench <tony-workbench@users.noreply.github.com>
+  tokens   152.9k
+  redacted 1 replacement in this session so far · matches: entropy 1
+  commits  d299193 Refuse an approval when the files changed after the trial restore
+────────────────────────────────────────────────────────────
+## Intent
+
+In executor.py, approve(receipt, current_digest) returns True for any verifie...
+
+## Summary
+
+*Not generated yet. Run ‘entire checkpoint explain --generate 01M9RPKDQBN4QHA5RGN0NEJSTW‘ to create an AI summary.*
+
+## Files (2)
+
+- `executor.py`
+- `test_executor.py`
+
+── Transcript (full session) ───────────────────────────────
+[User] In executor.py, approve(receipt, current_digest) returns True for any verified receipt. Add a refusal rule: an approval only covers the version that was verified, so return False when receipt['manifest_digest'] differs from current_digest. Add a test in test_executor.py showing an old approval is refused after the files changed. Edit only these two files. Reply in one short English sentence.
+
+[Tool] Bash: echo "Entire-Session-Intent: Harden executor approval so receipts only cover the verified manifest version"
+
+[Tool] Bash: find . -name "executor.py" -o -name "test_executor.py" | grep -v .git/ | xargs -I{} sh -c 'echo "=== {}"; cat {}'
+
+[Tool] Bash: git ls-files | grep -E "executor" ; cat executor.py test_executor.py
+
+[Tool] Write: demo-repo/executor.py
+
+[Tool] Write: demo-repo/test_executor.py
+
+[Tool] Bash: python3 -m pytest -q test_executor.py 2>&1 | tail -5
+
+[Assistant] `approve` in `executor.py` now returns False when `receipt['manifest_digest']` differs from `current_digest`, and `test_executor.py` has a new test showing an old approval is refused after the files changed. I couldn't run the tests because the pytest command needed approval that I didn't get, so the change is untested.

@@ -1,0 +1,89 @@
+{
+ "agent": {
+  "goal": {
+   "keep_edits": true,
+   "need_mib": 16.0,
+   "offline_restore": true
+  },
+  "label": "Simulated model (local stand-in, no API key)",
+  "running": true,
+  "steps": [
+   {
+    "ms": 53,
+    "n": 1,
+    "observation": {
+     "changed_files": 1,
+     "status": "mismatch",
+     "tool": "compare_base"
+    },
+    "request_fields": [
+     "allowed",
+     "goal",
+     "item",
+     "observations"
+    ],
+    "tool": "compare_base",
+    "why": "check if the remote copy has every edit"
+   }
+  ]
+ },
+ "backend": "sim",
+ "backend_label": "Simulated model (local stand-in, no API key)",
+ "base_sign": "OPEN",
+ "consent": null,
+ "error": null,
+ "fault_next": null,
+ "frame": "route_failed",
+ "goal": {
+  "keep_edits": true,
+  "need_mib": null,
+  "offline_restore": true
+ },
+ "job": "make_room",
+ "local_sign": "KIWI 7",
+ "observed": {
+  "connects_local": 19,
+  "connects_remote": 0,
+  "installed": true,
+  "opens": {},
+  "phase_remote": {},
+  "remote_targets": [],
+  "scope": "this Python process only (audit hooks); other processes not measured",
+  "watched": [
+   "protected",
+   "not_scanned"
+  ]
+ },
+ "original_exists": true,
+ "original_rel": "projects/shop-app",
+ "phase": "idle",
+ "project": {
+  "exists": true,
+  "name": "shop-app",
+  "rel": "projects/shop-app"
+ },
+ "quota": {
+  "archive": 0.0,
+  "fixed": 48.0,
+  "free": 80.0,
+  "index": 0.0,
+  "preview": 0.0,
+  "project": 192.0,
+  "quota": 320.0,
+  "receipts": 0.0,
+  "render_cache": 0.0,
+  "staging": 0.0,
+  "used": 240.0
+ },
+ "receipt": null,
+ "recorded_from_real_run": true,
+ "remote_sign": "OPEN",
+ "render": null,
+ "render_need_mib": 96.0,
+ "restore": null,
+ "server_time": 1797157656.0502217,
+ "shop_port": null,
+ "shop_url": null,
+ "short_mib": 16.0,
+ "skip_render": false
+}

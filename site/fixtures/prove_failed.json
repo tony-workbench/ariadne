@@ -1,0 +1,153 @@
+{
+ "agent": {
+  "agent_id": "agent-1797157677112",
+  "backend": "sim",
+  "goal": {
+   "keep_edits": true,
+   "need_mib": 16.0,
+   "offline_restore": true
+  },
+  "label": "Simulated model (local stand-in, no API key)",
+  "outcome": "kept",
+  "question": null,
+  "receipt": {
+   "archive_location": null,
+   "consent_id": null,
+   "failure_message": "The archive is damaged and cannot be opened.",
+   "failure_reason": "archive_bad",
+   "item_id": "P1",
+   "launch_check": null,
+   "restore_location_id": null,
+   "run_id": "run-2f06b3cf40",
+   "state": "failed",
+   "verified_at": null
+  },
+  "run_id": "run-2f06b3cf40",
+  "running": false,
+  "steps": [
+   {
+    "ms": 52,
+    "n": 1,
+    "observation": {
+     "changed_files": 1,
+     "status": "mismatch",
+     "tool": "compare_base"
+    },
+    "request_fields": [
+     "allowed",
+     "goal",
+     "item",
+     "observations"
+    ],
+    "tool": "compare_base",
+    "why": "check if the remote copy has every edit"
+   },
+   {
+    "ms": 51,
+    "n": 2,
+    "observation": {
+     "checked_files": 0,
+     "net_mib": 0.0,
+     "offline_ok": false,
+     "reason": "archive_bad",
+     "status": "failed",
+     "tool": "prove_archive"
+    },
+    "request_fields": [
+     "allowed",
+     "goal",
+     "item",
+     "observations"
+    ],
+    "tool": "prove_archive",
+    "why": "remote copy would lose the local edit"
+   },
+   {
+    "ms": 52,
+    "n": 3,
+    "observation": {
+     "status": "kept",
+     "tool": "keep"
+    },
+    "request_fields": [
+     "allowed",
+     "goal",
+     "item",
+     "observations"
+    ],
+    "tool": "keep",
+    "why": "proof failed, so keep the original"
+   }
+  ]
+ },
+ "backend": "sim",
+ "backend_label": "Simulated model (local stand-in, no API key)",
+ "base_sign": "OPEN",
+ "consent": null,
+ "error": null,
+ "fault_next": null,
+ "frame": "prove_failed",
+ "goal": {
+  "keep_edits": true,
+  "need_mib": null,
+  "offline_restore": true
+ },
+ "job": null,
+ "local_sign": "CRACK",
+ "observed": {
+  "connects_local": 147,
+  "connects_remote": 0,
+  "installed": true,
+  "opens": {},
+  "phase_remote": {},
+  "remote_targets": [],
+  "scope": "this Python process only (audit hooks); other processes not measured",
+  "watched": [
+   "protected",
+   "not_scanned"
+  ]
+ },
+ "original_exists": true,
+ "original_rel": "projects/shop-app",
+ "phase": "failed",
+ "project": {
+  "exists": true,
+  "name": "shop-app",
+  "rel": "projects/shop-app"
+ },
+ "quota": {
+  "archive": 0.0,
+  "fixed": 48.0,
+  "free": 80.0,
+  "index": 0.0,
+  "preview": 0.0,
+  "project": 192.0,
+  "quota": 320.0,
+  "receipts": 0.0,
+  "render_cache": 0.0,
+  "staging": 0.0,
+  "used": 240.0
+ },
+ "receipt": {
+  "archive_location": null,
+  "consent_id": null,
+  "failure_message": "The archive is damaged and cannot be opened.",
+  "failure_reason": "archive_bad",
+  "item_id": "P1",
+  "launch_check": null,
+  "restore_location_id": null,
+  "run_id": "run-2f06b3cf40",
+  "state": "failed",
+  "verified_at": null
+ },
+ "recorded_from_real_run": true,
+ "remote_sign": "OPEN",
+ "render": null,
+ "render_need_mib": 96.0,
+ "restore": null,
+ "server_time": 1797157680.2106025,
+ "shop_port": null,
+ "shop_url": null,
+ "short_mib": 16.0,
+ "skip_render": false
+}

@@ -1,0 +1,444 @@
+{
+ "made_by": "tests/layout_check.py",
+ "engine": "WeasyPrint 70.0",
+ "heights": [
+  900,
+  813
+ ],
+ "checked": 72,
+ "failed": 0,
+ "results": [
+  {
+   "mode": "fixture",
+   "frame": "agent_stopped",
+   "height": 900,
+   "problems": []
+  },
+  {
+   "mode": "fixture",
+   "frame": "agent_stopped",
+   "height": 813,
+   "problems": []
+  },
+  {
+   "mode": "fixture",
+   "frame": "isolated",
+   "height": 900,
+   "problems": []
+  },
+  {
+   "mode": "fixture",
+   "frame": "isolated",
+   "height": 813,
+   "problems": []
+  },
+  {
+   "mode": "fixture",
+   "frame": "not_enough",
+   "height": 900,
+   "problems": []
+  },
+  {
+   "mode": "fixture",
+   "frame": "not_enough",
+   "height": 813,
+   "problems": []
+  },
+  {
+   "mode": "fixture",
+   "frame": "prove_failed",
+   "height": 900,
+   "problems": []
+  },
+  {
+   "mode": "fixture",
+   "frame": "prove_failed",
+   "height": 813,
+   "problems": []
+  },
+  {
+   "mode": "fixture",
+   "frame": "put_back",
+   "height": 900,
+   "problems": []
+  },
+  {
+   "mode": "fixture",
+   "frame": "put_back",
+   "height": 813,
+   "problems": []
+  },
+  {
+   "mode": "fixture",
+   "frame": "remote_matches",
+   "height": 900,
+   "problems": []
+  },
+  {
+   "mode": "fixture",
+   "frame": "remote_matches",
+   "height": 813,
+   "problems": []
+  },
+  {
+   "mode": "fixture",
+   "frame": "removed",
+   "height": 900,
+   "problems": []
+  },
+  {
+   "mode": "fixture",
+   "frame": "removed",
+   "height": 813,
+   "problems": []
+  },
+  {
+   "mode": "fixture",
+   "frame": "rendered",
+   "height": 900,
+   "problems": []
+  },
+  {
+   "mode": "fixture",
+   "frame": "rendered",
+   "height": 813,
+   "problems": []
+  },
+  {
+   "mode": "fixture",
+   "frame": "rendering",
+   "height": 900,
+   "problems": []
+  },
+  {
+   "mode": "fixture",
+   "frame": "rendering",
+   "height": 813,
+   "problems": []
+  },
+  {
+   "mode": "fixture",
+   "frame": "reopened",
+   "height": 900,
+   "problems": []
+  },
+  {
+   "mode": "fixture",
+   "frame": "reopened",
+   "height": 813,
+   "problems": []
+  },
+  {
+   "mode": "fixture",
+   "frame": "restore_blocked",
+   "height": 900,
+   "problems": []
+  },
+  {
+   "mode": "fixture",
+   "frame": "restore_blocked",
+   "height": 813,
+   "problems": []
+  },
+  {
+   "mode": "fixture",
+   "frame": "restore_blocked_no_space",
+   "height": 900,
+   "problems": []
+  },
+  {
+   "mode": "fixture",
+   "frame": "restore_blocked_no_space",
+   "height": 813,
+   "problems": []
+  },
+  {
+   "mode": "fixture",
+   "frame": "route_failed",
+   "height": 900,
+   "problems": []
+  },
+  {
+   "mode": "fixture",
+   "frame": "route_failed",
+   "height": 813,
+   "problems": []
+  },
+  {
+   "mode": "fixture",
+   "frame": "saved",
+   "height": 900,
+   "problems": []
+  },
+  {
+   "mode": "fixture",
+   "frame": "saved",
+   "height": 813,
+   "problems": []
+  },
+  {
+   "mode": "fixture",
+   "frame": "stale",
+   "height": 900,
+   "problems": []
+  },
+  {
+   "mode": "fixture",
+   "frame": "stale",
+   "height": 813,
+   "problems": []
+  },
+  {
+   "mode": "fixture",
+   "frame": "start",
+   "height": 900,
+   "problems": []
+  },
+  {
+   "mode": "fixture",
+   "frame": "start",
+   "height": 813,
+   "problems": []
+  },
+  {
+   "mode": "fixture",
+   "frame": "thinking",
+   "height": 900,
+   "problems": []
+  },
+  {
+   "mode": "fixture",
+   "frame": "thinking",
+   "height": 813,
+   "problems": []
+  },
+  {
+   "mode": "fixture",
+   "frame": "verified",
+   "height": 900,
+   "problems": []
+  },
+  {
+   "mode": "fixture",
+   "frame": "verified",
+   "height": 813,
+   "problems": []
+  },
+  {
+   "mode": "live",
+   "frame": "agent_stopped",
+   "height": 900,
+   "problems": []
+  },
+  {
+   "mode": "live",
+   "frame": "agent_stopped",
+   "height": 813,
+   "problems": []
+  },
+  {
+   "mode": "live",
+   "frame": "isolated",
+   "height": 900,
+   "problems": []
+  },
+  {
+   "mode": "live",
+   "frame": "isolated",
+   "height": 813,
+   "problems": []
+  },
+  {
+   "mode": "live",
+   "frame": "not_enough",
+   "height": 900,
+   "problems": []
+  },
+  {
+   "mode": "live",
+   "frame": "not_enough",
+   "height": 813,
+   "problems": []
+  },
+  {
+   "mode": "live",
+   "frame": "prove_failed",
+   "height": 900,
+   "problems": []
+  },
+  {
+   "mode": "live",
+   "frame": "prove_failed",
+   "height": 813,
+   "problems": []
+  },
+  {
+   "mode": "live",
+   "frame": "put_back",
+   "height": 900,
+   "problems": []
+  },
+  {
+   "mode": "live",
+   "frame": "put_back",
+   "height": 813,
+   "problems": []
+  },
+  {
+   "mode": "live",
+   "frame": "remote_matches",
+   "height": 900,
+   "problems": []
+  },
+  {
+   "mode": "live",
+   "frame": "remote_matches",
+   "height": 813,
+   "problems": []
+  },
+  {
+   "mode": "live",
+   "frame": "removed",
+   "height": 900,
+   "problems": []
+  },
+  {
+   "mode": "live",
+   "frame": "removed",
+   "height": 813,
+   "problems": []
+  },
+  {
+   "mode": "live",
+   "frame": "rendered",
+   "height": 900,
+   "problems": []
+  },
+  {
+   "mode": "live",
+   "frame": "rendered",
+   "height": 813,
+   "problems": []
+  },
+  {
+   "mode": "live",
+   "frame": "rendering",
+   "height": 900,
+   "problems": []
+  },
+  {
+   "mode": "live",
+   "frame": "rendering",
+   "height": 813,
+   "problems": []
+  },
+  {
+   "mode": "live",
+   "frame": "reopened",
+   "height": 900,
+   "problems": []
+  },
+  {
+   "mode": "live",
+   "frame": "reopened",
+   "height": 813,
+   "problems": []
+  },
+  {
+   "mode": "live",
+   "frame": "restore_blocked",
+   "height": 900,
+   "problems": []
+  },
+  {
+   "mode": "live",
+   "frame": "restore_blocked",
+   "height": 813,
+   "problems": []
+  },
+  {
+   "mode": "live",
+   "frame": "restore_blocked_no_space",
+   "height": 900,
+   "problems": []
+  },
+  {
+   "mode": "live",
+   "frame": "restore_blocked_no_space",
+   "height": 813,
+   "problems": []
+  },
+  {
+   "mode": "live",
+   "frame": "route_failed",
+   "height": 900,
+   "problems": []
+  },
+  {
+   "mode": "live",
+   "frame": "route_failed",
+   "height": 813,
+   "problems": []
+  },
+  {
+   "mode": "live",
+   "frame": "saved",
+   "height": 900,
+   "problems": []
+  },
+  {
+   "mode": "live",
+   "frame": "saved",
+   "height": 813,
+   "problems": []
+  },
+  {
+   "mode": "live",
+   "frame": "stale",
+   "height": 900,
+   "problems": []
+  },
+  {
+   "mode": "live",
+   "frame": "stale",
+   "height": 813,
+   "problems": []
+  },
+  {
+   "mode": "live",
+   "frame": "start",
+   "height": 900,
+   "problems": []
+  },
+  {
+   "mode": "live",
+   "frame": "start",
+   "height": 813,
+   "problems": []
+  },
+  {
+   "mode": "live",
+   "frame": "thinking",
+   "height": 900,
+   "problems": []
+  },
+  {
+   "mode": "live",
+   "frame": "thinking",
+   "height": 813,
+   "problems": []
+  },
+  {
+   "mode": "live",
+   "frame": "verified",
+   "height": 900,
+   "problems": []
+  },
+  {
+   "mode": "live",
+   "frame": "verified",
+   "height": 813,
+   "problems": []
+  }
+ ]
+}

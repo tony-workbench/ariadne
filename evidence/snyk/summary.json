@@ -1,0 +1,261 @@
+{
+ "label": "Real Snyk Code scans (snyk code test, SnykCode 1.1309.1) of what ships: ariadne/ and site/. demo/ and tests/ are excluded in .snyk.",
+ "made": {
+  "at": "2026-12-13T21:55:10Z",
+  "how": "snyk code test . --sarif-file-output, before and after the fixes"
+ },
+ "before": {
+  "counts": {
+   "medium": 12,
+   "low": 12
+  },
+  "findings": [
+   {
+    "rule": "javascript/DOMXSS",
+    "level": "medium",
+    "file": "site/stage.js",
+    "line": 56
+   },
+   {
+    "rule": "javascript/DOMXSS",
+    "level": "medium",
+    "file": "site/stage.js",
+    "line": 100
+   },
+   {
+    "rule": "javascript/DOMXSS",
+    "level": "medium",
+    "file": "site/stage.js",
+    "line": 116
+   },
+   {
+    "rule": "javascript/DOMXSS",
+    "level": "medium",
+    "file": "site/stage.js",
+    "line": 117
+   },
+   {
+    "rule": "javascript/DOMXSS",
+    "level": "medium",
+    "file": "site/stage.js",
+    "line": 118
+   },
+   {
+    "rule": "javascript/InsufficientPostmessageValidation",
+    "level": "low",
+    "file": "site/stage.js",
+    "line": 233
+   },
+   {
+    "rule": "python/PT",
+    "level": "medium",
+    "file": "ariadne/app.py",
+    "line": 139
+   },
+   {
+    "rule": "python/PT",
+    "level": "medium",
+    "file": "ariadne/app.py",
+    "line": 162
+   },
+   {
+    "rule": "python/PT",
+    "level": "medium",
+    "file": "ariadne/flow.py",
+    "line": 56
+   },
+   {
+    "rule": "python/PT",
+    "level": "medium",
+    "file": "ariadne/flow.py",
+    "line": 222
+   },
+   {
+    "rule": "javascript/TooPermissiveCorsPostMessage",
+    "level": "medium",
+    "file": "site/stage.js",
+    "line": 46
+   },
+   {
+    "rule": "javascript/TooPermissiveCorsPostMessage",
+    "level": "medium",
+    "file": "site/stage.js",
+    "line": 47
+   },
+   {
+    "rule": "javascript/TooPermissiveCorsPostMessage",
+    "level": "medium",
+    "file": "site/stage.js",
+    "line": 217
+   },
+   {
+    "rule": "python/PT",
+    "level": "low",
+    "file": "ariadne/__main__.py",
+    "line": 57
+   },
+   {
+    "rule": "python/PT",
+    "level": "low",
+    "file": "ariadne/__main__.py",
+    "line": 58
+   },
+   {
+    "rule": "python/PT",
+    "level": "low",
+    "file": "ariadne/__main__.py",
+    "line": 65
+   },
+   {
+    "rule": "python/PT",
+    "level": "low",
+    "file": "ariadne/__main__.py",
+    "line": 70
+   },
+   {
+    "rule": "python/PT",
+    "level": "low",
+    "file": "ariadne/__main__.py",
+    "line": 73
+   },
+   {
+    "rule": "python/PT",
+    "level": "low",
+    "file": "ariadne/__main__.py",
+    "line": 95
+   },
+   {
+    "rule": "python/PT",
+    "level": "low",
+    "file": "ariadne/__main__.py",
+    "line": 153
+   },
+   {
+    "rule": "python/PT",
+    "level": "low",
+    "file": "ariadne/__main__.py",
+    "line": 157
+   },
+   {
+    "rule": "python/PT",
+    "level": "low",
+    "file": "ariadne/__main__.py",
+    "line": 96
+   },
+   {
+    "rule": "python/PT",
+    "level": "low",
+    "file": "ariadne/__main__.py",
+    "line": 110
+   },
+   {
+    "rule": "python/PT",
+    "level": "low",
+    "file": "ariadne/__main__.py",
+    "line": 163
+   }
+  ]
+ },
+ "after": {
+  "counts": {
+   "medium": 5,
+   "low": 9
+  },
+  "findings": [
+   {
+    "rule": "javascript/DOMXSS",
+    "level": "medium",
+    "file": "site/stage.js",
+    "line": 58
+   },
+   {
+    "rule": "javascript/DOMXSS",
+    "level": "medium",
+    "file": "site/stage.js",
+    "line": 102
+   },
+   {
+    "rule": "javascript/DOMXSS",
+    "level": "medium",
+    "file": "site/stage.js",
+    "line": 118
+   },
+   {
+    "rule": "javascript/DOMXSS",
+    "level": "medium",
+    "file": "site/stage.js",
+    "line": 119
+   },
+   {
+    "rule": "javascript/DOMXSS",
+    "level": "medium",
+    "file": "site/stage.js",
+    "line": 120
+   },
+   {
+    "rule": "javascript/InsufficientPostmessageValidation",
+    "level": "low",
+    "file": "site/stage.js",
+    "line": 235
+   },
+   {
+    "rule": "python/PT",
+    "level": "low",
+    "file": "ariadne/__main__.py",
+    "line": 57
+   },
+   {
+    "rule": "python/PT",
+    "level": "low",
+    "file": "ariadne/__main__.py",
+    "line": 58
+   },
+   {
+    "rule": "python/PT",
+    "level": "low",
+    "file": "ariadne/__main__.py",
+    "line": 65
+   },
+   {
+    "rule": "python/PT",
+    "level": "low",
+    "file": "ariadne/__main__.py",
+    "line": 70
+   },
+   {
+    "rule": "python/PT",
+    "level": "low",
+    "file": "ariadne/__main__.py",
+    "line": 73
+   },
+   {
+    "rule": "python/PT",
+    "level": "low",
+    "file": "ariadne/__main__.py",
+    "line": 96
+   },
+   {
+    "rule": "python/PT",
+    "level": "low",
+    "file": "ariadne/__main__.py",
+    "line": 110
+   },
+   {
+    "rule": "python/PT",
+    "level": "low",
+    "file": "ariadne/__main__.py",
+    "line": 163
+   }
+  ]
+ },
+ "fixed": [
+  "python/PT medium x4 (ariadne/flow.py receipt and manifest paths, ariadne/app.py consent): run ids must match run-<id> and stay in receipts/ (flow._run_file); the stage passes only the base name",
+  "javascript/TooPermissiveCorsPostMessage medium x3 (site/stage.js): messages to the shop go to its exact origin, and the shop and stage accept messages only from each other (demo/shop_template/index.html)",
+  "python/PT low x3 (ariadne/__main__.py lines 95, 153, 157, which read receipts by run id): cleared by the same run-id check in flow._run_file"
+ ],
+ "reviewed_not_changed": {
+  "javascript/DOMXSS medium x5 (site/stage.js innerHTML)": "Every server value in that HTML is escaped by AriadneFrames.esc in site/frames.js, or is a number from mib(); Snyk does not follow the escape across files. tests/test_static.py (Escaping) fails if a receipt, error or state field reaches HTML unescaped.",
+  "javascript/InsufficientPostmessageValidation low x1": "The listener returns unless ev.origin is the shop's own origin.",
+  "python/PT low (ariadne/__main__.py)": "Paths come from the command line of the person running the tool (--base, verify FILE)."
+ }
+}

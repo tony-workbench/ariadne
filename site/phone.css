@@ -1,0 +1,92 @@
+/* Windows narrower than the 1440 px projector: the stage takes the window's own width, and on a phone
+   everything stacks. The projector layout in stage.css is not touched. Loaded after the page's own styles. */
+.stage { width: 100%; }
+.shop-frame, .shop-mock, .shop-gone { width: min(980px, 100%); }
+.cmp, .still { width: 100% !important; }
+img.preview { max-width: 100%; object-fit: contain; }
+
+@media (max-width: 900px) {
+  html, body { height: auto; }
+  body { font-size: 17px; }
+  .stage { height: auto !important; min-height: calc(100vh - 48px); max-height: none; overflow: visible;
+           grid-template-rows: auto minmax(0, 1fr) auto; }
+  .topbar { padding: 10px 16px; gap: 10px; }
+  .project { font-size: 15px; letter-spacing: .5px; }
+  .project .slash { padding: 0 2px; }
+  .badges { gap: 8px; }
+  .agent { display: none; }
+  .net { font-size: 14px; padding: 2px 12px; }
+  .main { padding: 24px 16px 20px; gap: 18px; overflow: visible; }
+  .title { font-size: 32px; text-wrap: balance; }
+  .center { flex: none; }
+  .center:has(#shop-slot) { height: 280px; }
+  .shop-mock, .shop-gone { height: 280px; }
+  .shop-gone { font-size: 18px; padding: 16px; text-align: center; }
+  .shop-mock .mock-sign { font-size: 56px; padding: 8px 20px; border-width: 4px; }
+  .shop-mock .mock-note { font-size: 15px; text-align: center; padding: 0 12px; }
+  .helpers { font-size: 17px; }
+  .actions { flex-wrap: wrap; gap: 12px; padding: 0; min-height: 52px; }
+  .primary { font-size: 18px; padding: 14px 22px; white-space: normal; }
+  .secondary, .link, .archive-tag, .side-note { font-size: 16px; }
+  .link { padding: 8px 0; }
+  .archive-tag { white-space: normal; }
+  .pair, .loop { flex-direction: column; gap: 12px; width: 100%; }
+  .signcard { min-width: 0; width: 100%; padding: 14px 12px; }
+  .signcard .word { font-size: 54px; letter-spacing: 1px; }
+  .signcard .cap, .signcard .who { font-size: 16px; }
+  .neq { font-size: 48px; line-height: 1; }
+  .box { min-width: 0; width: 100%; padding: 18px 16px; }
+  .box .big { font-size: 28px; }
+  .box .small, .result { font-size: 17px; }
+  .loop > .arrow { font-size: 36px; line-height: 1; transform: rotate(90deg); }
+  .bigword { font-size: 64px; }
+  .preview { height: auto; width: 100%; }
+  .quota { padding: 12px 16px 16px; }
+  .quota-head { flex-wrap: wrap; gap: 2px 12px; white-space: normal; }
+  .quota-label { font-size: 16px; }
+  .quota-text { font-size: 15px; flex-basis: 100%; order: 3; }
+  .quota-head .link { margin-left: auto; }
+  .quota-head .link ~ .link { margin-left: 0; }
+  .bar-wrap { flex-direction: column; align-items: stretch; gap: 8px; }
+  .bar { flex: none; height: 36px; }
+  .seg { font-size: 14px; padding: 0 4px; }
+  .ghost { height: auto; min-height: 36px; font-size: 14px; white-space: normal; }
+  .drawer { position: fixed; top: 0; width: 100%; border-left: 0; padding: 18px 16px; z-index: 5; }
+  .drawer h2 { font-size: 24px; }
+  .drawer dl { grid-template-columns: 110px minmax(0, 1fr); }
+  .drawer-tools input { font-size: 17px; }
+  .fixture-note { display: none; }
+
+  .cmp, .still { padding: 20px 16px 28px !important; min-height: 0 !important; height: auto !important; }
+  .cmp .tag { display: none; }
+  .still .top { gap: 10px; }
+  .still .tag { white-space: nowrap; }
+  .cmp .tag, .still .tag { font-size: 14px !important; padding: 2px 12px !important; }
+  .cmp h1, .still h1 { font-size: 30px !important; margin: 22px 0 8px !important; text-wrap: balance; }
+  .cmp .sub, .cmp .foot, .still .foot { font-size: 15px !important; }
+  .row { grid-template-columns: minmax(0, 1fr) !important; gap: 10px !important; padding: 16px 0 !important; font-size: 16px !important; }
+  .row.head { display: none !important; }
+  .row .name { font-size: 20px; }
+  .row .bar { height: 22px; }
+  .row .nobar { grid-column: 1; font-size: 16px; }
+  .cards { grid-template-columns: minmax(0, 1fr) !important; gap: 8px; }
+  .cards .card { min-height: 0; padding: 18px 16px; }
+  .cards .card .step { font-size: 17px; }
+  .cards .card .word { font-size: 52px; margin: 8px 0; }
+  .cards .card .note { font-size: 16px; }
+  .cards .arrow { font-size: 30px; line-height: 1; transform: rotate(90deg); }
+  .still .foot { flex-direction: column; gap: 4px; }
+
+  .replay { padding: 20px 16px !important; }
+  .replay h1 { font-size: 32px !important; }
+  .replay .tag { font-size: 14px !important; }
+  .replay .note { font-size: 16px !important; }
+  .nums { grid-template-columns: repeat(2, minmax(0, 1fr)) !important; gap: 10px !important; }
+  .nums .num { padding: 12px 14px !important; }
+  .num.lead { grid-column: 1 / -1 !important; }
+  .num.lead .v { font-size: 44px !important; }
+  .num .k { font-size: 14px !important; }
+  .num .v { font-size: 22px !important; }
+  .nums .s { font-size: 13px !important; }
+  .check, ol.events, .replay summary { font-size: 14px !important; }
+}

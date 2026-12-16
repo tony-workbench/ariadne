@@ -1,0 +1,7 @@
+# Snyk Code: scan what ships (ariadne/, site/). demo/ and tests/ are development scripts
+# that build fixtures and run checks on synthetic data; they are not part of the tool.
+version: v1.25.0
+exclude:
+  global:
+    - demo/**
+    - tests/**

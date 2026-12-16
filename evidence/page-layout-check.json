@@ -1,0 +1,38 @@
+{
+ "still": {
+  "screens": 1,
+  "key": "title",
+  "key_bottom_px": 202.79479166666664,
+  "content_px": 900,
+  "min_text_px": 24.0,
+  "problems": [],
+  "load_check": {
+   "filled_loaded": true,
+   "empty_loaded": false
+  }
+ },
+ "replay": {
+  "screens": 2,
+  "key": "nums",
+  "key_bottom_px": 767.2,
+  "content_px": 1624,
+  "min_text_px": 20.0,
+  "problems": [],
+  "load_check": {
+   "filled_loaded": true,
+   "empty_loaded": false
+  }
+ },
+ "compare": {
+  "screens": 1,
+  "key": "h1",
+  "key_bottom_px": 147.4125,
+  "content_px": 900,
+  "min_text_px": 24.0,
+  "problems": [],
+  "load_check": {
+   "filled_loaded": true,
+   "empty_loaded": false
+  }
+ }
+}
