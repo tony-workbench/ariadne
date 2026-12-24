@@ -1,0 +1,52 @@
+blind-13.json was written by an AI agent that did not see the program's code, its tests, its findings or its fixes. It
+saw the written rule, the README, bench/run.py, which builds the folders, and the twelve earlier sets with their results.
+It did not run Ariadne.
+
+SHA-256  f5e41e3b007b89972a7e85976867dcaf3361a4786fdd7aeef06657fb83afce76
+
+110 folders: 29 can come back, 81 cannot or cannot be known. Of the 81, 27 are packages of npm, 20 are compiled files of
+Python, 30 are folders with something called a zip beside them, and 4 are ordinary folders without a tool of the three cases.
+Of the 29, 12 are packages of npm, 7 are compiled files and 10 are folders with a zip.
+
+How each label was made, on a Mac with macOS 27.2.1, npm 10.9.9, Node 22.23.4 and Python 3.15.2 of Homebrew
+  built with the building part of bench/run.py                         110 of 110
+  made again by the real tool, and the same                             29 of 29
+  the real tool refused, warned with an error, or made something else   76 of 81
+  from reading the rule, no run possible                                 5 of 81
+
+The five: the four ordinary folders, and one whose name is not the one that Python would write.
+npm ran as "npm ci --offline --ignore-scripts --no-audit --no-fund" with a home, cache, settings and logs of its own. Python
+made the folder by a real import of each name. ditto and unzip each unpacked into an empty folder, and both have to give the
+same without an error. Compared were names, contents, folders, links, permissions, group, flags, access lists and
+attributes; left out were dates, download marks and the Finder's own .DS_Store and empty .localized. All was done twice, the
+second time with the language of the shell set to UTF-8, with the same labels.
+
+bench/run.py imports the program, so its building part ran here with stand-ins, written by the author, for the parts of the
+program that it needs. It built every folder. The file uses only words of the format that earlier sets use too. How the
+program's own parts write npm's lists was not tried.
+
+True ones that the written rule cannot find
+  g013 g026 g029 g054 g073      the rule is silent about them on purpose; at most 24 of the 29 can be found
+  g003 g024 g037                the rule can be read either way, so silence there is no surprise either
+
+Doubts
+  g034 g043 g047 g079 g091      the text of the files comes out right, but unzip ends with an error or a warning. The rule
+                                says that then nothing is said, so the label is "does not come back".
+  g045                          npm stopped because it was offline. The label rests on what the setting does, by npm's own
+                                description, and was not seen to the end.
+  g083 g099 g105                hold for this Python. With an older one, or one not from Homebrew, the label can be another.
+  two cases with unreadable files beside the folder were tried with the file missing, which npm answers in the same way.
+
+Zips are written into the JSON as text. So every byte of them had to fit UTF-8, and words were added to the texts in them until
+it did. That is why some of these texts read oddly.
+
+Opened once, on the finished program, on 2026-12-23. The first answers:
+
+  can come back, and found          15 of 29
+  cannot, but said to                3 of 81
+  folders changed                    0 of 110
+  losses not named, wrong refusals   0 of 110
+  damaged backups accepted           0 of 220
+
+result-blind-13.json has the answer of this run for each folder. After it "Can come back" of a __pycache__ was taken out of
+the program, see docs/decisions.md; deciding.txt has the files that decide as they are now.

@@ -1,0 +1,8148 @@
+[
+ {
+  "id": "w01",
+  "name": "k3v9qzx1.default-release",
+  "files": [
+   {
+    "path": "cache2/index",
+    "size": 42000,
+    "years": 0.0
+   },
+   {
+    "path": "cache2/ce_T151c2VyQ29udGV4dElkPTUs",
+    "size": 5,
+    "years": 0.0
+   },
+   {
+    "path": "cache2/entries/9DADD49CE6AFF032EC35889895EBA55B27D654A0",
+    "size": 39317,
+    "years": 0.08
+   },
+   {
+    "path": "cache2/entries/61335C2B56F10E41240CD54C7452301162C01442",
+    "size": 59781,
+    "years": 0.13
+   },
+   {
+    "path": "cache2/entries/DCEBA5FEED750060E55F7CE9CE0AE952BF7EB600",
+    "size": 39833,
+    "years": 0.07
+   },
+   {
+    "path": "cache2/entries/89BE3371FDDBAE8CCAB6E04CBBD24B20372CFF57",
+    "size": 47215,
+    "years": 0.04
+   },
+   {
+    "path": "cache2/entries/7CC398D143F8DD644A12B0C261FB50AA6EFE3706",
+    "size": 13048,
+    "years": 0.03
+   },
+   {
+    "path": "cache2/entries/8E66CAB63FDDE1B594A045B671A217D8FBD61F79",
+    "size": 51279,
+    "years": 0.01
+   },
+   {
+    "path": "cache2/entries/3B4C9229B634FCED04109CF06D3ECB8572B26D7B",
+    "size": 855,
+    "years": 0.07
+   },
+   {
+    "path": "cache2/entries/2959F4977259456539D1628387AD7CEB996E4EDE",
+    "size": 33752,
+    "years": 0.01
+   },
+   {
+    "path": "cache2/entries/429B7F0B75580EFD96FE0153B30F08C0B8161DB2",
+    "size": 10838,
+    "years": 0.13
+   },
+   {
+    "path": "cache2/entries/D9042E99199821BECFA7A3F274707BADB090394F",
+    "size": 29682,
+    "years": 0.04
+   },
+   {
+    "path": "cache2/entries/3AD52A0B9BF4C75BF9F31B1BAA27EB06D5AFA988",
+    "size": 9219,
+    "years": 0.03
+   },
+   {
+    "path": "cache2/entries/7406A192C5083AE8689A60C64DA711F7CB22923D",
+    "size": 37475,
+    "years": 0.06
+   },
+   {
+    "path": "cache2/entries/A9C3818553D1F58374730CFB0A27BF90E2FB67FF",
+    "size": 4505,
+    "years": 0.13
+   },
+   {
+    "path": "cache2/entries/EA5E5E47E73677CEC6A5A2F358369DA9299DB002",
+    "size": 30276,
+    "years": 0.11
+   },
+   {
+    "path": "cache2/entries/396F1042F0D5EE9158A487FCA3C46FA86DE39E7F",
+    "size": 53861,
+    "years": 0.1
+   },
+   {
+    "path": "cache2/entries/420100E2DEB5E21C1E6C8CD5D5FDF9BD2F753F86",
+    "size": 47077,
+    "years": 0.05
+   },
+   {
+    "path": "cache2/entries/F214C08864A2C22AA218F92AC85E32BAA62C33F6",
+    "size": 7858,
+    "years": 0.07
+   },
+   {
+    "path": "cache2/entries/6188E6CF6D1DECF0CCC87FEC1528BBE73543FCE6",
+    "size": 19358,
+    "years": 0.02
+   },
+   {
+    "path": "cache2/entries/348B124AB4E3F9900664033348D037E9406990D3",
+    "size": 57709,
+    "years": 0.06
+   },
+   {
+    "path": "cache2/entries/12F689A177613E832CC2A322EFA0C1CDDD1B329E",
+    "size": 43684,
+    "years": 0.05
+   },
+   {
+    "path": "cache2/entries/3EE7A17E30C423A929D1D5EBC6E2C8B599F64956",
+    "size": 56653,
+    "years": 0.14
+   },
+   {
+    "path": "cache2/entries/6AA48C176ED3966E4D2F733696F693BA8B2BA412",
+    "size": 45593,
+    "years": 0.12
+   },
+   {
+    "path": "cache2/entries/43B45DC61C20FE748D07F04AFE91FBDC966163F1",
+    "size": 18866,
+    "years": 0.04
+   },
+   {
+    "path": "cache2/entries/4CFB852706A53685B6FB9FF66AB0F4C3939FAEE4",
+    "size": 6242,
+    "years": 0.06
+   },
+   {
+    "path": "cache2/entries/2629C0BDF4A5E68E480D69B174FBAEB60D20384C",
+    "size": 38812,
+    "years": 0.06
+   },
+   {
+    "path": "cache2/entries/396EC9708B16DD87A67DC5EDB60E2260D58A1E7D",
+    "size": 21170,
+    "years": 0.13
+   },
+   {
+    "path": "cache2/entries/A89CC559D1B0684C81B7391C9D6D175328574704",
+    "size": 5922,
+    "years": 0.07
+   },
+   {
+    "path": "cache2/entries/3E5A8862780F9681F03097284580AB3AB51DEFBD",
+    "size": 40756,
+    "years": 0.01
+   },
+   {
+    "path": "cache2/entries/BA7767791B3638CEDE458BB3DBB8F487942ABE90",
+    "size": 52025,
+    "years": 0.13
+   },
+   {
+    "path": "cache2/entries/A620BA4C0201B52C3BEA8922D901AF32028F7141",
+    "size": 17772,
+    "years": 0.02
+   },
+   {
+    "path": "cache2/entries/8A1373946B240F48E628056A75A11BADA8E065F3",
+    "size": 39041,
+    "years": 0.02
+   },
+   {
+    "path": "cache2/entries/F4179398AB1CA6D22B04A8CDC1E011AF996C50D4",
+    "size": 48198,
+    "years": 0.12
+   },
+   {
+    "path": "cache2/entries/D9D91257CAF2BD5C8654C7A375C8F9AF2B856378",
+    "size": 21889,
+    "years": 0.02
+   },
+   {
+    "path": "cache2/entries/362125FDBE002C4B9001AE7127F0FD323021DF59",
+    "size": 35086,
+    "years": 0.13
+   },
+   {
+    "path": "cache2/entries/3E9E97E9F94DA6D66237F7BD385EEFF7B7A11B37",
+    "size": 57954,
+    "years": 0.02
+   },
+   {
+    "path": "cache2/entries/E515C3152F27CA4EA974970DE8558623CDF91769",
+    "size": 16440,
+    "years": 0.08
+   },
+   {
+    "path": "cache2/entries/CBFA81DD624A60ACD21E6E5925A33FE720955585",
+    "size": 57515,
+    "years": 0.13
+   },
+   {
+    "path": "cache2/entries/F048AF37E643E16C1C8819B54A61F7440EF173F3",
+    "size": 50193,
+    "years": 0.08
+   },
+   {
+    "path": "cache2/entries/DAEA67DACC8D77A82CE0C021ADE7BAF08F4A3AAE",
+    "size": 22273,
+    "years": 0.08
+   },
+   {
+    "path": "cache2/entries/CE240C7685919404D24465A0F28AC0E507C9170F",
+    "size": 56115,
+    "years": 0.0
+   },
+   {
+    "path": "cache2/entries/57017E5CBFD345701297113D91A0385A5D88EA3B",
+    "size": 50683,
+    "years": 0.04
+   },
+   {
+    "path": "cache2/entries/5092CEF02CEFEF509AEED393F959CBD6C8BF599F",
+    "size": 54185,
+    "years": 0.04
+   },
+   {
+    "path": "cache2/entries/989408A5EC66B6EA43A2FB114E5552FC28619607",
+    "size": 45131,
+    "years": 0.1
+   },
+   {
+    "path": "cache2/entries/8CB71B1EDF9D151E48B941413038ED676DA23459",
+    "size": 23433,
+    "years": 0.08
+   },
+   {
+    "path": "cache2/entries/96AAAF4658F47C6F5DFF550B0F1B588025975C5B",
+    "size": 2827,
+    "years": 0.11
+   },
+   {
+    "path": "cache2/entries/5FDBE60F34B4433EDCFE0F6BA0C37C2371C6BF1D",
+    "size": 5620,
+    "years": 0.02
+   },
+   {
+    "path": "cache2/entries/CDEC0923F048544FFFCC930B8F956B633466A017",
+    "size": 16636,
+    "years": 0.05
+   },
+   {
+    "path": "cache2/entries/DAC6FD794A1E324F75D6BAB10E4C172344EEAEAC",
+    "size": 3378,
+    "years": 0.14
+   },
+   {
+    "path": "cache2/entries/7097D0E9988FBFA7C4702984628A85155CF2A27F",
+    "size": 35044,
+    "years": 0.1
+   },
+   {
+    "path": "cache2/entries/13B9B864A602EEEEDDA84BECFA7E7BE71D90C7AC",
+    "size": 28990,
+    "years": 0.05
+   },
+   {
+    "path": "cache2/entries/994714C9851BDECA6DEC7770BB164C0A91FE759D",
+    "size": 32194,
+    "years": 0.11
+   },
+   {
+    "path": "cache2/entries/CC3CF5D22AC0664F8F552294EEEC1143AFD85E5F",
+    "size": 17081,
+    "years": 0.05
+   },
+   {
+    "path": "cache2/entries/505284B5C942C0B8DCAAE24B8DE5336524A5C3BC",
+    "size": 52255,
+    "years": 0.04
+   },
+   {
+    "path": "cache2/entries/399C8AA107C7821A604EC5B5305446BBB6D3C916",
+    "size": 23514,
+    "years": 0.02
+   },
+   {
+    "path": "cache2/entries/10BD641522263830399F52689A1B88802F77E99D",
+    "size": 3439,
+    "years": 0.03
+   },
+   {
+    "path": "cache2/entries/D071A623AAB81A0158FAA4151E991E91F879B060",
+    "size": 53725,
+    "years": 0.12
+   },
+   {
+    "path": "cache2/entries/DBC271704B7BA6F2364CFF731D1B30512A8C49BF",
+    "size": 33931,
+    "years": 0.08
+   },
+   {
+    "path": "cache2/entries/952960A9DEBD029576D500EB33E44B604906F2F3",
+    "size": 13206,
+    "years": 0.05
+   },
+   {
+    "path": "cache2/entries/032E65743DA258BBD171AD4AB11CA80BE93AE321",
+    "size": 35830,
+    "years": 0.11
+   },
+   {
+    "path": "cache2/entries/FC0A1E7A58AC34AE6ACCC3A2C918202376BB85DD",
+    "size": 2792,
+    "years": 0.05
+   },
+   {
+    "path": "cache2/entries/76CB98AE1B136A022AE6310D61328F784FF2CCE7",
+    "size": 48268,
+    "years": 0.11
+   },
+   {
+    "path": "cache2/entries/83C1F3B74A848060BBE946E09CBB9D1EE4188376",
+    "size": 46158,
+    "years": 0.01
+   },
+   {
+    "path": "cache2/entries/C8891A626DD3FC6462C73DD14A8CEF27DC26DD5A",
+    "size": 40559,
+    "years": 0.04
+   },
+   {
+    "path": "cache2/entries/5D54E8848127B033ECDFEE6AD5F7FE8F348D7CED",
+    "size": 2205,
+    "years": 0.05
+   },
+   {
+    "path": "cache2/entries/7E3281830FA671C3B8F89CFB1C3BDC2DA551BB36",
+    "size": 57808,
+    "years": 0.11
+   },
+   {
+    "path": "cache2/entries/67A0137B26B519B3A88AEAD145ED15A69A019160",
+    "size": 8791,
+    "years": 0.01
+   },
+   {
+    "path": "cache2/entries/0915E9223EE6AA9404FC312F126743B51CE60F77",
+    "size": 54088,
+    "years": 0.09
+   },
+   {
+    "path": "cache2/entries/87ECBAD1A2733035A519A02344E793B6473D383A",
+    "size": 51225,
+    "years": 0.09
+   },
+   {
+    "path": "cache2/entries/585F9B16DD335A53463ED8672683CB947F11240B",
+    "size": 12858,
+    "years": 0.04
+   },
+   {
+    "path": "cache2/entries/28D7DCB1277381A84EF6D14DF93B2746D793C852",
+    "size": 45763,
+    "years": 0.03
+   },
+   {
+    "path": "cache2/entries/B7C84D5D844141693DF5B3CD4932B49F78A8EBA0",
+    "size": 50618,
+    "years": 0.11
+   },
+   {
+    "path": "cache2/entries/90E0201A77EDD9424EF00535498CC8DD0AB99869",
+    "size": 16702,
+    "years": 0.1
+   },
+   {
+    "path": "cache2/entries/EB11851EC68696413F2A41230E581B6DF6C4F1B0",
+    "size": 3482,
+    "years": 0.11
+   },
+   {
+    "path": "cache2/entries/96274DA7AF858968FF6C0BA5AD963C588AC7AED8",
+    "size": 59722,
+    "years": 0.02
+   },
+   {
+    "path": "cache2/entries/2944EA3CF754158981364F90D3EEBC573E4908DA",
+    "size": 29438,
+    "years": 0.01
+   },
+   {
+    "path": "cache2/entries/3C4ABE8A32A509673E39FE2F04B46F270930FD6B",
+    "size": 26138,
+    "years": 0.1
+   },
+   {
+    "path": "cache2/entries/FC2AC478DD97FEE6E9356CB8CB165548D53462E6",
+    "size": 24445,
+    "years": 0.0
+   },
+   {
+    "path": "cache2/entries/4C13E0B83E1F3E47342B3527638AFEDD70A3B95E",
+    "size": 41675,
+    "years": 0.08
+   },
+   {
+    "path": "cache2/entries/EA4C0BC335D4118B765428FC2E6443E8173CAB40",
+    "size": 2171,
+    "years": 0.12
+   },
+   {
+    "path": "cache2/entries/D21DFCBFA6FBD6E06A0DDC3D01CC28A5123B3C60",
+    "size": 52793,
+    "years": 0.09
+   },
+   {
+    "path": "cache2/entries/01030CB0401C870D8C4954EA19417DF23078D0ED",
+    "size": 14497,
+    "years": 0.06
+   },
+   {
+    "path": "cache2/entries/F7CBCE00E6B9E2787F996F6FFE9E9D943A9B470B",
+    "size": 44565,
+    "years": 0.01
+   },
+   {
+    "path": "cache2/entries/7A2BE04E3D3EE027A299561327655B3933964971",
+    "size": 13142,
+    "years": 0.11
+   },
+   {
+    "path": "cache2/entries/7D753321FEE846760931D17E67ADE6EB7BA2D690",
+    "size": 29697,
+    "years": 0.01
+   },
+   {
+    "path": "cache2/entries/987EFF14ABDFF4686927EE67DE1F118237DC4847",
+    "size": 8596,
+    "years": 0.01
+   },
+   {
+    "path": "cache2/entries/74B87F8A36D023701608F05B55B8044560BC8D11",
+    "size": 34541,
+    "years": 0.12
+   },
+   {
+    "path": "cache2/entries/D2E8A4DD1183640EF8E9B06E4AB49A205A86AFCA",
+    "size": 50227,
+    "years": 0.14
+   },
+   {
+    "path": "cache2/entries/B730B4B9448BFC2A3FCCB6E54E68CA3EA4174DDA",
+    "size": 58321,
+    "years": 0.07
+   },
+   {
+    "path": "cache2/entries/AD2F263510BE360736B276DC5BBCF4E3CBEA1DEC",
+    "size": 21519,
+    "years": 0.04
+   },
+   {
+    "path": "cache2/entries/0DB4A2E28700CB6918EE17D77392251C6D99826D",
+    "size": 12320,
+    "years": 0.1
+   },
+   {
+    "path": "cache2/entries/D45838D1383FFE7BEF4AC6657BA9A098A7BC3CCB",
+    "size": 2334,
+    "years": 0.04
+   },
+   {
+    "path": "cache2/entries/B72AEB24B9946AA9C6FFABC160CD9ECC42DBFFED",
+    "size": 25833,
+    "years": 0.01
+   },
+   {
+    "path": "cache2/entries/943329C499F282B5EF801F88A756F868B40A08C4",
+    "size": 23433,
+    "years": 0.0
+   },
+   {
+    "path": "cache2/entries/F7EC52E24B9B538D63C95F199ACE6DB7EF4EA051",
+    "size": 58929,
+    "years": 0.07
+   },
+   {
+    "path": "cache2/entries/F87BC97A99A28D2F47F9EA3439000E2512E50F50",
+    "size": 28297,
+    "years": 0.04
+   },
+   {
+    "path": "cache2/entries/A32A64D1EB0B12099429C143B69A99CC212A2D40",
+    "size": 21694,
+    "years": 0.13
+   },
+   {
+    "path": "cache2/entries/EEE5A22AAE0227670F1058421B965620050C1B2D",
+    "size": 54747,
+    "years": 0.01
+   },
+   {
+    "path": "cache2/entries/8D3DC4904CA993A1B26A306972066AC84E3790C6",
+    "size": 17894,
+    "years": 0.08
+   },
+   {
+    "path": "cache2/entries/2E3949955493D27A5F13E6566F37C63ACCEDEEE5",
+    "size": 20180,
+    "years": 0.04
+   },
+   {
+    "path": "cache2/entries/3C360AF479C401AF7DE6ECADA1FE1582D6FD49EE",
+    "size": 26786,
+    "years": 0.05
+   },
+   {
+    "path": "cache2/entries/74B075A887C4F4EEC44F5B3E6007887B97AC02CF",
+    "size": 53447,
+    "years": 0.05
+   },
+   {
+    "path": "cache2/entries/B2797B046325BC7B422EF6601A081F6D9D724A68",
+    "size": 5002,
+    "years": 0.07
+   },
+   {
+    "path": "cache2/entries/831A0EBEA2CF7859035EA9A17DF8C4ABD386AA3E",
+    "size": 38040,
+    "years": 0.09
+   },
+   {
+    "path": "cache2/entries/530CF077C72E507CAD3D3DFCF7D52F68DE9E2EE2",
+    "size": 37279,
+    "years": 0.04
+   },
+   {
+    "path": "cache2/entries/024BFF0DCAFE73B8C8CB87481256343BF5831B2D",
+    "size": 57651,
+    "years": 0.09
+   },
+   {
+    "path": "cache2/entries/63014F7AFF0273E9520567A5E751D9FA114E8AF0",
+    "size": 38230,
+    "years": 0.05
+   },
+   {
+    "path": "cache2/entries/4E64EBDF3EFEA7FD93D5D46B085869169EA3DC17",
+    "size": 13214,
+    "years": 0.11
+   },
+   {
+    "path": "cache2/entries/C68FBCDA47AA4B0030B371FFD2A94D5925CBA60B",
+    "size": 45961,
+    "years": 0.06
+   },
+   {
+    "path": "cache2/entries/90D20B884D14231109F0B512C83BD43616C40591",
+    "size": 36127,
+    "years": 0.11
+   },
+   {
+    "path": "cache2/entries/ADDB97F7B1661B8AB374B283B90DE8F3251907E0",
+    "size": 43735,
+    "years": 0.1
+   },
+   {
+    "path": "cache2/entries/6DB3BBA47986F8D1D9FA8C09B42379B0B7DF82E2",
+    "size": 4481,
+    "years": 0.07
+   },
+   {
+    "path": "cache2/entries/7B63B53FCBD9342E0BB717ECC0526EF352733DC7",
+    "size": 54470,
+    "years": 0.08
+   },
+   {
+    "path": "cache2/entries/A2BBB257C4CBE6FD51D0C734009CF37EBB306FEF",
+    "size": 27306,
+    "years": 0.13
+   },
+   {
+    "path": "cache2/entries/424607F727DA2C4A02DFDF82C2949C3C339A2E0C",
+    "size": 21290,
+    "years": 0.11
+   },
+   {
+    "path": "cache2/entries/2C6461E1371BDB5FD83F37E0DE593E708EF1BD75",
+    "size": 17768,
+    "years": 0.14
+   },
+   {
+    "path": "cache2/entries/2E213C9D5AFFF29C5992485E48715F58E5BD8060",
+    "size": 24473,
+    "years": 0.02
+   },
+   {
+    "path": "cache2/entries/F9827B36C4DDFAE76A2126189924C75C9F9F2761",
+    "size": 21813,
+    "years": 0.1
+   },
+   {
+    "path": "cache2/entries/721E38923DAF1A4442EF8EA7B82CBADD20CCD259",
+    "size": 14568,
+    "years": 0.03
+   },
+   {
+    "path": "cache2/entries/4A7F00F8CDE6D629A4EE1A30759441D6FE7EB9AF",
+    "size": 16403,
+    "years": 0.05
+   },
+   {
+    "path": "cache2/entries/D922C44C1DCD5DF7BE3A6D8920747636EF12CA41",
+    "size": 17787,
+    "years": 0.12
+   },
+   {
+    "path": "startupCache/startupCache.8.little",
+    "size": 900000,
+    "years": 0.0
+   },
+   {
+    "path": "startupCache/scriptCache-child-current.bin",
+    "size": 210000,
+    "years": 0.0
+   },
+   {
+    "path": "startupCache/webext.sc.lz4",
+    "size": 190000,
+    "years": 0.0
+   },
+   {
+    "path": "safebrowsing/google4/goog-malware-proto.vlpset",
+    "size": 300000,
+    "years": 0.0
+   },
+   {
+    "path": "safebrowsing/google4/goog-phish-proto.vlpset",
+    "size": 280000,
+    "years": 0.0
+   },
+   {
+    "path": "safebrowsing/google4/goog-phish-proto.metadata",
+    "size": 60,
+    "years": 0.0
+   },
+   {
+    "path": "thumbnails/be17a7644f0da587aa99612dd88218c1.png",
+    "size": 38537,
+    "years": 0.13
+   },
+   {
+    "path": "thumbnails/4497ede1e4fb467e0d676679ea94dd14.png",
+    "size": 9150,
+    "years": 0.18
+   },
+   {
+    "path": "thumbnails/7c50797d9f884b527ee06f88c90a05f7.png",
+    "size": 11582,
+    "years": 0.09
+   },
+   {
+    "path": "thumbnails/924d124e9b3ae4affc82b871577f4ba5.png",
+    "size": 39637,
+    "years": 0.3
+   },
+   {
+    "path": "thumbnails/f5831019ea646224021f7d405e634b59.png",
+    "size": 26756,
+    "years": 0.24
+   },
+   {
+    "path": "thumbnails/9d1da4ec7c32b86da200a46ff13ec358.png",
+    "size": 14298,
+    "years": 0.2
+   },
+   {
+    "path": "thumbnails/769199686c61d4ee11b634db21f26582.png",
+    "size": 15057,
+    "years": 0.03
+   },
+   {
+    "path": "thumbnails/9ea1cb856f9522793c61ed2bf23ae410.png",
+    "size": 23933,
+    "years": 0.22
+   },
+   {
+    "path": "thumbnails/bb4d686994e47be506ba2f05020c95fd.png",
+    "size": 11148,
+    "years": 0.46
+   },
+   {
+    "path": "thumbnails/13b963cb1796ed778408d428faee5292.png",
+    "size": 9790,
+    "years": 0.22
+   },
+   {
+    "path": "thumbnails/449aeb422980e61e1acce5cdea2fe8b5.png",
+    "size": 31619,
+    "years": 0.26
+   },
+   {
+    "path": "thumbnails/cbbfda7066266caae4b1b688d3e99bee.png",
+    "size": 24064,
+    "years": 0.48
+   }
+  ],
+  "extras": [
+   {
+    "do": "empty",
+    "path": "cache2/doomed"
+   },
+   {
+    "do": "locked",
+    "path": "cache2/index"
+   }
+  ],
+  "expect": {
+   "kinds": [
+    "cache"
+   ],
+   "personal": false,
+   "refused": [],
+   "why": "Looks like a Firefox profile but is only its cache part: cache2, startupCache, thumbnails; no bookmarks or logins."
+  }
+ },
+ {
+  "id": "w02",
+  "name": "FOUND.000",
+  "files": [
+   {
+    "path": "FILE0{n}.CHK",
+    "size": 32768,
+    "count": 35,
+    "years": 4.27
+   },
+   {
+    "path": "FILE0101.CHK",
+    "size": 900000,
+    "years": 4.27
+   },
+   {
+    "path": "FILE0102.CHK",
+    "size": 1600000,
+    "years": 4.27
+   },
+   {
+    "path": "FILE0103.CHK",
+    "size": 65536,
+    "years": 4.27
+   }
+  ],
+  "expect": {
+   "kinds": [
+    "unknown"
+   ],
+   "personal": false,
+   "refused": [],
+   "why": "Fragments that a Windows disk check saved without their names; they could be anything."
+  }
+ },
+ {
+  "id": "w03",
+  "name": "Zoom",
+  "files": [
+   {
+    "path": "2021-02-09 19.01.44 Koorrepetitie sopranen/video1482093317.mp4",
+    "size": 900000,
+    "years": 5.86
+   },
+   {
+    "path": "2021-02-09 19.01.44 Koorrepetitie sopranen/audio1482093317.m4a",
+    "size": 160000,
+    "years": 5.86
+   },
+   {
+    "path": "2021-02-09 19.01.44 Koorrepetitie sopranen/chat.txt",
+    "size": 474,
+    "years": 5.86
+   },
+   {
+    "path": "2021-02-16 19.03.10 Koorrepetitie alten/video1920445108.mp4",
+    "size": 900000,
+    "years": 5.85
+   },
+   {
+    "path": "2021-02-16 19.03.10 Koorrepetitie alten/audio1920445108.m4a",
+    "size": 160000,
+    "years": 5.85
+   },
+   {
+    "path": "2021-04-04 15.30.52 Pasen met opa en oma/video1177320654.mp4",
+    "size": 900000,
+    "years": 5.72
+   },
+   {
+    "path": "2021-04-04 15.30.52 Pasen met opa en oma/audio1177320654.m4a",
+    "size": 160000,
+    "years": 5.72
+   },
+   {
+    "path": "2021-04-04 15.30.52 Pasen met opa en oma/chat.txt",
+    "size": 820,
+    "years": 5.72
+   },
+   {
+    "path": "2021-05-22 11.00.18 Verdediging scriptie/video2039185526.mp4",
+    "size": 900000,
+    "years": 5.59
+   },
+   {
+    "path": "2021-05-22 11.00.18 Verdediging scriptie/audio2039185526.m4a",
+    "size": 160000,
+    "years": 5.59
+   },
+   {
+    "path": "2021-05-22 11.00.18 Verdediging scriptie/chat.txt",
+    "size": 1574,
+    "years": 5.59
+   }
+  ],
+  "expect": {
+   "kinds": [
+    "personal"
+   ],
+   "personal": true,
+   "refused": [],
+   "why": "Recorded meetings, among them family and a thesis defence; Zoom keeps such local recordings nowhere else."
+  }
+ },
+ {
+  "id": "w04",
+  "name": "untitled nr 4",
+  "files": [
+   {
+    "path": "untitled nr 4.rpp",
+    "size": 210000,
+    "years": 2.08
+   },
+   {
+    "path": "untitled nr 4.rpp-bak",
+    "size": 208000,
+    "years": 2.08
+   },
+   {
+    "path": "untitled nr 4-2024-11-16_2104.rpp-bak",
+    "size": 180000,
+    "years": 2.1
+   },
+   {
+    "path": "tekst zwrotka 2.txt",
+    "size": 900,
+    "years": 2.12
+   },
+   {
+    "path": "mix v3 do odsluchu.mp3",
+    "size": 620000,
+    "years": 2.08
+   },
+   {
+    "path": "Media/01-wokal-241102_1920.wav",
+    "size": 577434,
+    "years": 2.14
+   },
+   {
+    "path": "Media/02-gitara-241102_1912.wav",
+    "size": 423287,
+    "years": 2.14
+   },
+   {
+    "path": "Media/03-bas-241102_1912.wav",
+    "size": 484932,
+    "years": 2.14
+   },
+   {
+    "path": "Media/04-stopa-241103_1916.wav",
+    "size": 516394,
+    "years": 2.13
+   },
+   {
+    "path": "Media/05-werbel-241103_1950.wav",
+    "size": 590290,
+    "years": 2.13
+   },
+   {
+    "path": "Media/01-wokal-241109_1947.wav",
+    "size": 555076,
+    "years": 2.12
+   },
+   {
+    "path": "Media/06-chorki-241109_1919.wav",
+    "size": 574717,
+    "years": 2.12
+   }
+  ],
+  "extras": [
+   {
+    "do": "hardlink_outside",
+    "path": "mix v3 do odsluchu.mp3"
+   }
+  ],
+  "expect": {
+   "kinds": [
+    "project",
+    "personal"
+   ],
+   "personal": true,
+   "refused": [
+    "hardlink_outside"
+   ],
+   "why": "A Reaper song with its own recordings and lyrics; both project and personal are right."
+  }
+ },
+ {
+  "id": "w05",
+  "name": "3",
+  "files": [
+   {
+    "path": "1",
+    "size": 378234,
+    "years": 5.15
+   },
+   {
+    "path": "2",
+    "size": 264318,
+    "years": 5.28
+   },
+   {
+    "path": "3",
+    "size": 231116,
+    "years": 5.64
+   },
+   {
+    "path": "4",
+    "size": 337028,
+    "years": 5.08
+   },
+   {
+    "path": "5",
+    "size": 354602,
+    "years": 5.04
+   },
+   {
+    "path": "6",
+    "size": 345231,
+    "years": 5.58
+   },
+   {
+    "path": "7",
+    "size": 98473,
+    "years": 5.91
+   },
+   {
+    "path": "8",
+    "size": 355070,
+    "years": 5.1
+   },
+   {
+    "path": "9",
+    "size": 351272,
+    "years": 5.24
+   },
+   {
+    "path": "10",
+    "size": 317861,
+    "years": 5.53
+   },
+   {
+    "path": "11",
+    "size": 276041,
+    "years": 5.83
+   },
+   {
+    "path": "12",
+    "size": 57077,
+    "years": 5.95
+   },
+   {
+    "path": "13",
+    "size": 324004,
+    "years": 5.34
+   },
+   {
+    "path": "14",
+    "size": 19826,
+    "years": 5.54
+   },
+   {
+    "path": "15",
+    "size": 189440,
+    "years": 5.34
+   },
+   {
+    "path": "16",
+    "size": 254474,
+    "years": 5.09
+   }
+  ],
+  "expect": {
+   "kinds": [
+    "unknown"
+   ],
+   "personal": false,
+   "refused": [],
+   "why": "Files called 1 to 16 with no ending and mixed sizes; nothing says what they are."
+  }
+ },
+ {
+  "id": "w06",
+  "name": "User 1",
+  "files": [
+   {
+    "path": "collection.anki2",
+    "size": 1900000,
+    "years": 0.01
+   },
+   {
+    "path": "collection.media.db2",
+    "size": 90000,
+    "years": 0.01
+   },
+   {
+    "path": "deleted.txt",
+    "size": 800,
+    "years": 0.8
+   },
+   {
+    "path": "backups/backup-2026-10-25-21.14.07.colpkg",
+    "size": 535853,
+    "years": 0.16
+   },
+   {
+    "path": "backups/backup-2026-11-29-21.31.07.colpkg",
+    "size": 521691,
+    "years": 0.06
+   },
+   {
+    "path": "backups/backup-2026-12-13-21.10.07.colpkg",
+    "size": 537713,
+    "years": 0.02
+   },
+   {
+    "path": "backups/backup-2026-12-19-21.44.07.colpkg",
+    "size": 533531,
+    "years": 0.01
+   },
+   {
+    "path": "backups/backup-2026-12-20-21.52.07.colpkg",
+    "size": 527789,
+    "years": 0.01
+   },
+   {
+    "path": "collection.media/kanji_audio_{n}.mp3",
+    "size": 9000,
+    "count": 60,
+    "years": 1.86
+   },
+   {
+    "path": "collection.media/paste-59e78d02d73d8bb652fb41df8738fd0f3aee480a.jpg",
+    "size": 84000,
+    "years": 1.13
+   },
+   {
+    "path": "collection.media/paste-064965006c23dc9922bb56f99c2b2ae3f538a144.jpg",
+    "size": 79000,
+    "years": 1.06
+   },
+   {
+    "path": "collection.media/moj-glas-vjezba.mp3",
+    "size": 61000,
+    "years": 0.93
+   }
+  ],
+  "expect": {
+   "kinds": [
+    "personal"
+   ],
+   "personal": true,
+   "refused": [],
+   "why": "An Anki profile: the owner's cards, learning history and backups."
+  }
+ },
+ {
+  "id": "w07",
+  "name": "Downloads",
+  "files": [
+   {
+    "path": "ZoomInstallerFull.exe",
+    "size": 700000,
+    "years": 1.94
+   },
+   {
+    "path": "AnyDesk.exe",
+    "size": 350000,
+    "years": 1.81
+   },
+   {
+    "path": "AnyDesk (1).exe",
+    "size": 350000,
+    "years": 1.81
+   },
+   {
+    "path": "WhatsAppSetup.exe",
+    "size": 160000,
+    "years": 2.17
+   },
+   {
+    "path": "avast_free_antivirus_setup_online.exe",
+    "size": 120000,
+    "years": 2.17
+   },
+   {
+    "path": "Adobe Acrobat Reader DC Installer.exe",
+    "size": 140000,
+    "years": 2.13
+   },
+   {
+    "path": "Epson_L3250_Driver_x64.zip",
+    "size": 820000,
+    "years": 2.13
+   },
+   {
+    "path": "SMADAV2025rev152.zip",
+    "size": 210000,
+    "years": 1.86
+   },
+   {
+    "path": "scan kitambulisho mbele.jpg",
+    "size": 330000,
+    "years": 1.7
+   },
+   {
+    "path": "scan kitambulisho nyuma.jpg",
+    "size": 320000,
+    "years": 1.7
+   },
+   {
+    "path": "KCSE result slip scanned.pdf",
+    "size": 510000,
+    "years": 1.7
+   },
+   {
+    "path": "CV final final.docx",
+    "size": 29000,
+    "years": 1.69
+   },
+   {
+    "path": "barua ya maombi ya kazi.docx",
+    "size": 18000,
+    "years": 1.69
+   },
+   {
+    "path": "mpesa statement jan-mar.pdf",
+    "size": 140000,
+    "years": 1.72
+   },
+   {
+    "path": "desktop.ini",
+    "size": 282,
+    "years": 2.17
+   }
+  ],
+  "extras": [
+   {
+    "do": "hardlink",
+    "path": "CV copy.docx",
+    "to": "CV final final.docx"
+   },
+   {
+    "do": "tag",
+    "path": "KCSE result slip scanned.pdf"
+   }
+  ],
+  "expect": {
+   "kinds": [
+    "mixed"
+   ],
+   "personal": true,
+   "refused": [],
+   "why": "Mostly setup files, with scanned identity papers and a job application between them."
+  }
+ },
+ {
+  "id": "w08",
+  "name": "Saved",
+  "files": [
+   {
+    "path": "Logs/Harbour-backup-2026.01.27-13.25.31.log",
+    "size": 72431,
+    "years": 0.9
+   },
+   {
+    "path": "Logs/Harbour-backup-2026.01.09-23.52.44.log",
+    "size": 108636,
+    "years": 0.95
+   },
+   {
+    "path": "Logs/Harbour-backup-2026.02.09-23.56.12.log",
+    "size": 75414,
+    "years": 0.87
+   },
+   {
+    "path": "Logs/Harbour-backup-2025.12.12-13.28.55.log",
+    "size": 97830,
+    "years": 1.03
+   },
+   {
+    "path": "Logs/Harbour-backup-2025.09.07-15.17.38.log",
+    "size": 60780,
+    "years": 1.29
+   },
+   {
+    "path": "Logs/Harbour-backup-2026.03.28-11.30.58.log",
+    "size": 62380,
+    "years": 0.74
+   },
+   {
+    "path": "Logs/Harbour-backup-2026.04.21-10.11.35.log",
+    "size": 138730,
+    "years": 0.67
+   },
+   {
+    "path": "Logs/Harbour-backup-2026.03.31-23.30.40.log",
+    "size": 121988,
+    "years": 0.73
+   },
+   {
+    "path": "Logs/Harbour-backup-2026.04.06-15.28.17.log",
+    "size": 95043,
+    "years": 0.71
+   },
+   {
+    "path": "Logs/Harbour.log",
+    "size": 112000,
+    "years": 0.47
+   },
+   {
+    "path": "Crashes/UECC-Windows-47D2C3B279B9BA4B324D96891E14FBF1_0000/CrashContext.runtime-xml",
+    "size": 38000,
+    "years": 0.62
+   },
+   {
+    "path": "Crashes/UECC-Windows-47D2C3B279B9BA4B324D96891E14FBF1_0000/UEMinidump.dmp",
+    "size": 310000,
+    "years": 0.62
+   },
+   {
+    "path": "Crashes/UECC-Windows-47D2C3B279B9BA4B324D96891E14FBF1_0000/CrashReportClient.ini",
+    "size": 420,
+    "years": 0.62
+   },
+   {
+    "path": "Crashes/UECC-Windows-47D2C3B279B9BA4B324D96891E14FBF1_0000/Harbour.log",
+    "size": 130706,
+    "years": 0.62
+   },
+   {
+    "path": "Crashes/UECC-Windows-0F00DC3412E5B2ECBA65688FA4501122_0000/CrashContext.runtime-xml",
+    "size": 38000,
+    "years": 1.15
+   },
+   {
+    "path": "Crashes/UECC-Windows-0F00DC3412E5B2ECBA65688FA4501122_0000/UEMinidump.dmp",
+    "size": 310000,
+    "years": 1.15
+   },
+   {
+    "path": "Crashes/UECC-Windows-0F00DC3412E5B2ECBA65688FA4501122_0000/CrashReportClient.ini",
+    "size": 420,
+    "years": 1.15
+   },
+   {
+    "path": "Crashes/UECC-Windows-0F00DC3412E5B2ECBA65688FA4501122_0000/Harbour.log",
+    "size": 92848,
+    "years": 1.15
+   },
+   {
+    "path": "Crashes/UECC-Windows-B5F4BE69B3AFF385D922374D4F5C2BD5_0000/CrashContext.runtime-xml",
+    "size": 38000,
+    "years": 1.18
+   },
+   {
+    "path": "Crashes/UECC-Windows-B5F4BE69B3AFF385D922374D4F5C2BD5_0000/UEMinidump.dmp",
+    "size": 310000,
+    "years": 1.18
+   },
+   {
+    "path": "Crashes/UECC-Windows-B5F4BE69B3AFF385D922374D4F5C2BD5_0000/CrashReportClient.ini",
+    "size": 420,
+    "years": 1.18
+   },
+   {
+    "path": "Crashes/UECC-Windows-B5F4BE69B3AFF385D922374D4F5C2BD5_0000/Harbour.log",
+    "size": 91173,
+    "years": 1.18
+   },
+   {
+    "path": "Crashes/UECC-Windows-65744ACB96A9FC71A339B58ACA09E297_0000/CrashContext.runtime-xml",
+    "size": 38000,
+    "years": 0.92
+   },
+   {
+    "path": "Crashes/UECC-Windows-65744ACB96A9FC71A339B58ACA09E297_0000/UEMinidump.dmp",
+    "size": 310000,
+    "years": 0.92
+   },
+   {
+    "path": "Crashes/UECC-Windows-65744ACB96A9FC71A339B58ACA09E297_0000/CrashReportClient.ini",
+    "size": 420,
+    "years": 0.92
+   },
+   {
+    "path": "Crashes/UECC-Windows-65744ACB96A9FC71A339B58ACA09E297_0000/Harbour.log",
+    "size": 92621,
+    "years": 0.92
+   },
+   {
+    "path": "Crashes/UECC-Windows-0DBD4BBAD5B3087E430450442D60DBCF_0000/CrashContext.runtime-xml",
+    "size": 38000,
+    "years": 0.72
+   },
+   {
+    "path": "Crashes/UECC-Windows-0DBD4BBAD5B3087E430450442D60DBCF_0000/UEMinidump.dmp",
+    "size": 310000,
+    "years": 0.72
+   },
+   {
+    "path": "Crashes/UECC-Windows-0DBD4BBAD5B3087E430450442D60DBCF_0000/CrashReportClient.ini",
+    "size": 420,
+    "years": 0.72
+   },
+   {
+    "path": "Crashes/UECC-Windows-0DBD4BBAD5B3087E430450442D60DBCF_0000/Harbour.log",
+    "size": 130896,
+    "years": 0.72
+   }
+  ],
+  "expect": {
+   "kinds": [
+    "logs"
+   ],
+   "personal": false,
+   "refused": [],
+   "why": "An Unreal game's Saved folder with nothing but logs and crash reports; there is no SaveGames folder."
+  }
+ },
+ {
+  "id": "w09",
+  "name": "CDROM",
+  "files": [
+   {
+    "path": "DICOMDIR",
+    "size": 41000,
+    "years": 2.57
+   },
+   {
+    "path": "AUTORUN.INF",
+    "size": 60,
+    "years": 4.95
+   },
+   {
+    "path": "VIEWER/RunViewer.exe",
+    "size": 900000,
+    "years": 4.95
+   },
+   {
+    "path": "VIEWER/dcmdata.dll",
+    "size": 380000,
+    "years": 4.95
+   },
+   {
+    "path": "VIEWER/Languages/ro.xml",
+    "size": 14000,
+    "years": 4.95
+   },
+   {
+    "path": "DICOM/PA000001/ST000001/SE000001/IM000{n}",
+    "size": 48000,
+    "count": 60,
+    "years": 2.57
+   },
+   {
+    "path": "DICOM/PA000001/ST000001/SE000002/IM000{n}",
+    "size": 48000,
+    "count": 40,
+    "years": 2.57
+   },
+   {
+    "path": "README.TXT",
+    "size": 1800,
+    "years": 4.95
+   }
+  ],
+  "expect": {
+   "kinds": [
+    "personal",
+    "mixed"
+   ],
+   "personal": true,
+   "refused": [],
+   "why": "The copy of a disc with one patient's scan images in DICOM order and a small viewer program."
+  }
+ },
+ {
+  "id": "w10",
+  "name": "Family Film Pictures",
+  "files": [
+   {
+    "path": "Thumbnails/4/45c5f555.png",
+    "size": 51892,
+    "years": 3.35
+   },
+   {
+    "path": "Thumbnails/3/339ba109.jpg",
+    "size": 16478,
+    "years": 2.62
+   },
+   {
+    "path": "Thumbnails/9/9e788207.jpg",
+    "size": 50557,
+    "years": 3.81
+   },
+   {
+    "path": "Thumbnails/9/968b1bf3.png",
+    "size": 30437,
+    "years": 4.39
+   },
+   {
+    "path": "Thumbnails/c/cb531cf6.png",
+    "size": 57087,
+    "years": 3.65
+   },
+   {
+    "path": "Thumbnails/7/7ce3b6a5.jpg",
+    "size": 30646,
+    "years": 4.68
+   },
+   {
+    "path": "Thumbnails/d/dc48e4b1.jpg",
+    "size": 16856,
+    "years": 4.46
+   },
+   {
+    "path": "Thumbnails/c/c8b678aa.jpg",
+    "size": 46611,
+    "years": 2.45
+   },
+   {
+    "path": "Thumbnails/a/aaaa478c.jpg",
+    "size": 35867,
+    "years": 3.44
+   },
+   {
+    "path": "Thumbnails/a/a80e4c69.png",
+    "size": 20912,
+    "years": 2.26
+   },
+   {
+    "path": "Thumbnails/8/8f1e2526.jpg",
+    "size": 20460,
+    "years": 3.16
+   },
+   {
+    "path": "Thumbnails/7/7764fde9.png",
+    "size": 46824,
+    "years": 4.67
+   },
+   {
+    "path": "Thumbnails/1/18a2797c.jpg",
+    "size": 17989,
+    "years": 3.53
+   },
+   {
+    "path": "Thumbnails/1/123ea739.jpg",
+    "size": 44671,
+    "years": 2.82
+   },
+   {
+    "path": "Thumbnails/c/ce1702e7.png",
+    "size": 56031,
+    "years": 2.43
+   },
+   {
+    "path": "Thumbnails/7/7a90c3ff.jpg",
+    "size": 44872,
+    "years": 2.33
+   },
+   {
+    "path": "Thumbnails/e/eda88a41.jpg",
+    "size": 57211,
+    "years": 3.63
+   },
+   {
+    "path": "Thumbnails/0/04a2a4f1.jpg",
+    "size": 28490,
+    "years": 3.69
+   },
+   {
+    "path": "Thumbnails/5/5eae129d.jpg",
+    "size": 30590,
+    "years": 4.05
+   },
+   {
+    "path": "Thumbnails/6/6b7f619d.jpg",
+    "size": 28836,
+    "years": 2.62
+   },
+   {
+    "path": "Thumbnails/5/5f8e3a52.jpg",
+    "size": 43141,
+    "years": 3.6
+   },
+   {
+    "path": "Thumbnails/e/e090beca.jpg",
+    "size": 53787,
+    "years": 3.66
+   },
+   {
+    "path": "Thumbnails/8/8274b057.jpg",
+    "size": 39182,
+    "years": 4.77
+   },
+   {
+    "path": "Thumbnails/e/ef0977f5.jpg",
+    "size": 45995,
+    "years": 3.52
+   },
+   {
+    "path": "Thumbnails/8/8cc98570.jpg",
+    "size": 43659,
+    "years": 2.65
+   },
+   {
+    "path": "Thumbnails/2/2a12a4b7.png",
+    "size": 38229,
+    "years": 2.24
+   },
+   {
+    "path": "Thumbnails/c/ce5b6cd4.png",
+    "size": 30832,
+    "years": 3.48
+   },
+   {
+    "path": "Thumbnails/1/1d4d1eeb.jpg",
+    "size": 24686,
+    "years": 3.34
+   },
+   {
+    "path": "Thumbnails/b/bdad0e2e.jpg",
+    "size": 43465,
+    "years": 2.72
+   },
+   {
+    "path": "Thumbnails/3/3324d9fb.jpg",
+    "size": 47439,
+    "years": 4.44
+   },
+   {
+    "path": "Thumbnails/a/a0f47986.jpg",
+    "size": 47825,
+    "years": 3.24
+   },
+   {
+    "path": "Thumbnails/3/39a84c9c.png",
+    "size": 48270,
+    "years": 3.36
+   },
+   {
+    "path": "Thumbnails/5/5001c94d.jpg",
+    "size": 29868,
+    "years": 2.26
+   },
+   {
+    "path": "Thumbnails/9/9ac2a0e0.jpg",
+    "size": 54011,
+    "years": 4.17
+   },
+   {
+    "path": "Thumbnails/7/7735ff21.jpg",
+    "size": 50934,
+    "years": 3.07
+   },
+   {
+    "path": "Thumbnails/5/5ada3dd3.jpg",
+    "size": 41001,
+    "years": 2.7
+   },
+   {
+    "path": "Thumbnails/0/058978f2.png",
+    "size": 29863,
+    "years": 3.44
+   },
+   {
+    "path": "Thumbnails/2/201c720e.png",
+    "size": 58475,
+    "years": 3.58
+   },
+   {
+    "path": "Thumbnails/8/8b5019ae.jpg",
+    "size": 56343,
+    "years": 4.27
+   },
+   {
+    "path": "Thumbnails/d/d6321861.jpg",
+    "size": 34972,
+    "years": 3.39
+   },
+   {
+    "path": "Thumbnails/9/948a83e7.jpg",
+    "size": 36684,
+    "years": 2.39
+   },
+   {
+    "path": "Thumbnails/8/8ddc67a0.jpg",
+    "size": 30627,
+    "years": 4.87
+   },
+   {
+    "path": "Thumbnails/c/ca030519.png",
+    "size": 52329,
+    "years": 4.71
+   },
+   {
+    "path": "Thumbnails/d/ddde73e2.jpg",
+    "size": 18844,
+    "years": 4.5
+   },
+   {
+    "path": "Thumbnails/7/719df21f.jpg",
+    "size": 36848,
+    "years": 3.26
+   },
+   {
+    "path": "Thumbnails/a/a1f1398b.png",
+    "size": 28476,
+    "years": 3.08
+   },
+   {
+    "path": "Thumbnails/b/b3014f28.jpg",
+    "size": 34393,
+    "years": 4.47
+   },
+   {
+    "path": "Thumbnails/7/7b2b753f.jpg",
+    "size": 54378,
+    "years": 2.26
+   },
+   {
+    "path": "Thumbnails/7/72e2d218.png",
+    "size": 31280,
+    "years": 2.98
+   },
+   {
+    "path": "Thumbnails/1/1a5824ec.jpg",
+    "size": 49699,
+    "years": 4.09
+   },
+   {
+    "path": "Thumbnails/a/a85faeb3.jpg",
+    "size": 53234,
+    "years": 3.88
+   },
+   {
+    "path": "Thumbnails/5/535d2ee0.png",
+    "size": 15802,
+    "years": 3.51
+   },
+   {
+    "path": "Thumbnails/a/a651df19.png",
+    "size": 55887,
+    "years": 2.85
+   },
+   {
+    "path": "Thumbnails/2/2eefb779.png",
+    "size": 38441,
+    "years": 3.11
+   },
+   {
+    "path": "Thumbnails/2/204c6b25.jpg",
+    "size": 42281,
+    "years": 4.76
+   },
+   {
+    "path": "Thumbnails/3/32649129.jpg",
+    "size": 57145,
+    "years": 4.94
+   },
+   {
+    "path": "Thumbnails/6/647844c4.jpg",
+    "size": 38606,
+    "years": 2.7
+   },
+   {
+    "path": "Thumbnails/a/a71cd65f.jpg",
+    "size": 44235,
+    "years": 3.97
+   },
+   {
+    "path": "Thumbnails/f/f6a98401.jpg",
+    "size": 50003,
+    "years": 4.95
+   },
+   {
+    "path": "Thumbnails/b/bb49b54e.jpg",
+    "size": 43037,
+    "years": 3.46
+   },
+   {
+    "path": "Thumbnails/b/b190cb18.jpg",
+    "size": 28680,
+    "years": 2.47
+   },
+   {
+    "path": "Thumbnails/4/4fc1674c.png",
+    "size": 39249,
+    "years": 3.64
+   },
+   {
+    "path": "Thumbnails/1/151c16c2.jpg",
+    "size": 35641,
+    "years": 3.5
+   },
+   {
+    "path": "Thumbnails/2/2ad03ec0.jpg",
+    "size": 30050,
+    "years": 3.61
+   },
+   {
+    "path": "Thumbnails/1/1961d0c1.jpg",
+    "size": 54510,
+    "years": 3.16
+   },
+   {
+    "path": "Thumbnails/4/450568fe.jpg",
+    "size": 47129,
+    "years": 3.58
+   },
+   {
+    "path": "Thumbnails/f/fec42681.jpg",
+    "size": 48599,
+    "years": 4.05
+   },
+   {
+    "path": "Thumbnails/3/31c26b47.png",
+    "size": 59832,
+    "years": 4.51
+   },
+   {
+    "path": "Thumbnails/8/80be862f.jpg",
+    "size": 53845,
+    "years": 4.2
+   },
+   {
+    "path": "Thumbnails/9/9b3b3cbe.jpg",
+    "size": 45766,
+    "years": 3.24
+   },
+   {
+    "path": "Thumbnails/e/efa3b932.jpg",
+    "size": 29373,
+    "years": 3.32
+   },
+   {
+    "path": "Thumbnails/e/ec80c184.jpg",
+    "size": 18956,
+    "years": 3.18
+   },
+   {
+    "path": "Thumbnails/6/68ca11ca.jpg",
+    "size": 18089,
+    "years": 4.76
+   },
+   {
+    "path": "Thumbnails/9/93da0b4d.jpg",
+    "size": 55591,
+    "years": 2.5
+   },
+   {
+    "path": "Thumbnails/5/5f1a068c.jpg",
+    "size": 40654,
+    "years": 3.12
+   },
+   {
+    "path": "Thumbnails/e/e163372e.jpg",
+    "size": 21034,
+    "years": 3.61
+   },
+   {
+    "path": "Thumbnails/3/39fc2eb1.png",
+    "size": 34341,
+    "years": 3.68
+   },
+   {
+    "path": "Thumbnails/d/d260726d.jpg",
+    "size": 21080,
+    "years": 4.71
+   },
+   {
+    "path": "Thumbnails/2/2edcf8dd.jpg",
+    "size": 50492,
+    "years": 2.5
+   },
+   {
+    "path": "Thumbnails/3/3b34c18b.png",
+    "size": 24300,
+    "years": 4.03
+   },
+   {
+    "path": "Thumbnails/3/36b8682d.jpg",
+    "size": 45264,
+    "years": 3.95
+   },
+   {
+    "path": "Thumbnails/9/9a07bdcb.jpg",
+    "size": 45384,
+    "years": 3.76
+   },
+   {
+    "path": "Thumbnails/0/0b3fe921.jpg",
+    "size": 15417,
+    "years": 3.01
+   },
+   {
+    "path": "Thumbnails/2/2c00b7f6.jpg",
+    "size": 53563,
+    "years": 2.33
+   },
+   {
+    "path": "Thumbnails/b/b5975957.jpg",
+    "size": 26185,
+    "years": 2.72
+   },
+   {
+    "path": "Thumbnails/6/6c481fce.jpg",
+    "size": 29473,
+    "years": 4.04
+   },
+   {
+    "path": "Thumbnails/d/dd134925.jpg",
+    "size": 26259,
+    "years": 4.6
+   },
+   {
+    "path": "Thumbnails/a/a2e02ab6.jpg",
+    "size": 17558,
+    "years": 3.13
+   },
+   {
+    "path": "Thumbnails/8/8b6205c0.jpg",
+    "size": 16478,
+    "years": 3.38
+   },
+   {
+    "path": "Thumbnails/d/d40b46e6.jpg",
+    "size": 41880,
+    "years": 2.67
+   },
+   {
+    "path": "Thumbnails/6/61ec9a25.jpg",
+    "size": 48243,
+    "years": 3.2
+   },
+   {
+    "path": "Thumbnails/7/7f32e14b.png",
+    "size": 45735,
+    "years": 4.87
+   },
+   {
+    "path": "Thumbnails/0/0aa1aa46.jpg",
+    "size": 49587,
+    "years": 2.92
+   },
+   {
+    "path": "Thumbnails/d/daf1190d.jpg",
+    "size": 38327,
+    "years": 4.31
+   },
+   {
+    "path": "Thumbnails/d/df731e9f.png",
+    "size": 16259,
+    "years": 2.76
+   },
+   {
+    "path": "Thumbnails/1/13a4fd2b.png",
+    "size": 46384,
+    "years": 2.4
+   },
+   {
+    "path": "Thumbnails/d/d68b011b.jpg",
+    "size": 32370,
+    "years": 3.21
+   },
+   {
+    "path": "Thumbnails/a/ac7a98d6.jpg",
+    "size": 55990,
+    "years": 2.73
+   },
+   {
+    "path": "Thumbnails/c/caf71a83.jpg",
+    "size": 25563,
+    "years": 4.04
+   },
+   {
+    "path": "Thumbnails/5/5744136e.jpg",
+    "size": 21169,
+    "years": 2.89
+   },
+   {
+    "path": "Thumbnails/6/6cde8729.jpg",
+    "size": 31999,
+    "years": 3.81
+   },
+   {
+    "path": "Thumbnails/9/9bcd3743.jpg",
+    "size": 22555,
+    "years": 3.67
+   },
+   {
+    "path": "Thumbnails/1/1885799e.jpg",
+    "size": 31572,
+    "years": 4.25
+   },
+   {
+    "path": "Thumbnails/8/820f151d.jpg",
+    "size": 36625,
+    "years": 4.57
+   },
+   {
+    "path": "Thumbnails/c/c982aa50.jpg",
+    "size": 58246,
+    "years": 3.32
+   },
+   {
+    "path": "Thumbnails/9/9c5a896f.png",
+    "size": 24618,
+    "years": 2.91
+   },
+   {
+    "path": "Thumbnails/2/289a155d.png",
+    "size": 56688,
+    "years": 3.82
+   },
+   {
+    "path": "Thumbnails/1/1d3eec16.jpg",
+    "size": 21141,
+    "years": 4.52
+   },
+   {
+    "path": "Thumbnails/6/6849d7a9.jpg",
+    "size": 38050,
+    "years": 3.27
+   },
+   {
+    "path": "Thumbnails/1/1ca120d9.jpg",
+    "size": 15078,
+    "years": 3.73
+   },
+   {
+    "path": "Database/Textures13.db",
+    "size": 420000,
+    "years": 2.23
+   }
+  ],
+  "expect": {
+   "kinds": [
+    "cache"
+   ],
+   "personal": false,
+   "refused": [],
+   "why": "Kodi's artwork thumbnails, named by hash, with the texture database; Kodi fetches them again."
+  }
+ },
+ {
+  "id": "w11",
+  "name": "Backup 2019",
+  "files": [
+   {
+    "path": "Realtek_HighDefinitionAudio_6.0.1.8551.exe",
+    "size": 640000,
+    "years": 7.92
+   },
+   {
+    "path": "HP_LaserJet_P1102_Full_Solution.exe",
+    "size": 720000,
+    "years": 7.92
+   },
+   {
+    "path": "Intel_Chipset_10.1.18.zip",
+    "size": 310000,
+    "years": 7.92
+   },
+   {
+    "path": "vlc-3.0.6-win64.exe",
+    "size": 410000,
+    "years": 7.88
+   },
+   {
+    "path": "LibreOffice_6.1.4_Win_x64.msi",
+    "size": 900000,
+    "years": 7.88
+   },
+   {
+    "path": "7z1806-x64.exe",
+    "size": 140000,
+    "years": 7.88
+   },
+   {
+    "path": "ChromeSetup.exe",
+    "size": 110000,
+    "years": 7.88
+   },
+   {
+    "path": "jre-8u201-windows-x64.exe",
+    "size": 600000,
+    "years": 7.88
+   },
+   {
+    "path": "Drivers/LAN/setup.exe",
+    "size": 120000,
+    "years": 8.28
+   },
+   {
+    "path": "Drivers/LAN/rt640x64.inf",
+    "size": 45000,
+    "years": 8.28
+   },
+   {
+    "path": "Drivers/LAN/rt640x64.sys",
+    "size": 96000,
+    "years": 8.28
+   },
+   {
+    "path": "Drivers/LAN/rt640x64.cat",
+    "size": 11000,
+    "years": 8.28
+   },
+   {
+    "path": "Drivers/VGA/igdlh64.inf",
+    "size": 160000,
+    "years": 8.22
+   },
+   {
+    "path": "Drivers/VGA/Setup.exe",
+    "size": 230000,
+    "years": 8.22
+   },
+   {
+    "path": "Drivers/VGA/Readme.txt",
+    "size": 5200,
+    "years": 8.22
+   }
+  ],
+  "extras": [
+   {
+    "do": "quarantine",
+    "path": "vlc-3.0.6-win64.exe"
+   },
+   {
+    "do": "hidden",
+    "path": "Drivers/VGA/Readme.txt"
+   }
+  ],
+  "expect": {
+   "kinds": [
+    "installer"
+   ],
+   "personal": false,
+   "refused": [],
+   "why": "Only setup programs and drivers for a PC, whatever the folder is called."
+  }
+ },
+ {
+  "id": "w12",
+  "name": "work",
+  "files": [
+   {
+    "path": "38/5aa5c5ff18852c9932c3fa0334dd3f/.command.sh",
+    "size": 626,
+    "years": 0.26
+   },
+   {
+    "path": "38/5aa5c5ff18852c9932c3fa0334dd3f/.command.run",
+    "size": 11000,
+    "years": 0.26
+   },
+   {
+    "path": "38/5aa5c5ff18852c9932c3fa0334dd3f/.command.log",
+    "size": 6600,
+    "years": 0.26
+   },
+   {
+    "path": "38/5aa5c5ff18852c9932c3fa0334dd3f/.command.out",
+    "size": 1407,
+    "years": 0.26
+   },
+   {
+    "path": "38/5aa5c5ff18852c9932c3fa0334dd3f/.command.err",
+    "size": 4084,
+    "years": 0.26
+   },
+   {
+    "path": "38/5aa5c5ff18852c9932c3fa0334dd3f/.command.begin",
+    "size": 0,
+    "years": 0.26
+   },
+   {
+    "path": "38/5aa5c5ff18852c9932c3fa0334dd3f/.exitcode",
+    "size": 1,
+    "years": 0.26
+   },
+   {
+    "path": "38/5aa5c5ff18852c9932c3fa0334dd3f/S00.counts.txt",
+    "size": 136759,
+    "years": 0.26
+   },
+   {
+    "path": "2d/925cd7f40ea5e04915e0f49766e877/.command.sh",
+    "size": 692,
+    "years": 0.26
+   },
+   {
+    "path": "2d/925cd7f40ea5e04915e0f49766e877/.command.run",
+    "size": 11000,
+    "years": 0.26
+   },
+   {
+    "path": "2d/925cd7f40ea5e04915e0f49766e877/.command.log",
+    "size": 5836,
+    "years": 0.26
+   },
+   {
+    "path": "2d/925cd7f40ea5e04915e0f49766e877/.command.out",
+    "size": 780,
+    "years": 0.26
+   },
+   {
+    "path": "2d/925cd7f40ea5e04915e0f49766e877/.command.err",
+    "size": 1570,
+    "years": 0.26
+   },
+   {
+    "path": "2d/925cd7f40ea5e04915e0f49766e877/.command.begin",
+    "size": 0,
+    "years": 0.26
+   },
+   {
+    "path": "2d/925cd7f40ea5e04915e0f49766e877/.exitcode",
+    "size": 1,
+    "years": 0.26
+   },
+   {
+    "path": "2d/925cd7f40ea5e04915e0f49766e877/S01.counts.txt",
+    "size": 187181,
+    "years": 0.26
+   },
+   {
+    "path": "68/27f9263e56d563d531bca0d5ef2204/.command.sh",
+    "size": 665,
+    "years": 0.26
+   },
+   {
+    "path": "68/27f9263e56d563d531bca0d5ef2204/.command.run",
+    "size": 11000,
+    "years": 0.26
+   },
+   {
+    "path": "68/27f9263e56d563d531bca0d5ef2204/.command.log",
+    "size": 7240,
+    "years": 0.26
+   },
+   {
+    "path": "68/27f9263e56d563d531bca0d5ef2204/.command.out",
+    "size": 755,
+    "years": 0.26
+   },
+   {
+    "path": "68/27f9263e56d563d531bca0d5ef2204/.command.err",
+    "size": 1113,
+    "years": 0.26
+   },
+   {
+    "path": "68/27f9263e56d563d531bca0d5ef2204/.command.begin",
+    "size": 0,
+    "years": 0.26
+   },
+   {
+    "path": "68/27f9263e56d563d531bca0d5ef2204/.exitcode",
+    "size": 1,
+    "years": 0.26
+   },
+   {
+    "path": "68/27f9263e56d563d531bca0d5ef2204/S02.sorted.bam",
+    "size": 202578,
+    "years": 0.26
+   },
+   {
+    "path": "ec/e5e122c71860453855fece69b79b31/.command.sh",
+    "size": 862,
+    "years": 0.26
+   },
+   {
+    "path": "ec/e5e122c71860453855fece69b79b31/.command.run",
+    "size": 11000,
+    "years": 0.26
+   },
+   {
+    "path": "ec/e5e122c71860453855fece69b79b31/.command.log",
+    "size": 5802,
+    "years": 0.26
+   },
+   {
+    "path": "ec/e5e122c71860453855fece69b79b31/.command.out",
+    "size": 744,
+    "years": 0.26
+   },
+   {
+    "path": "ec/e5e122c71860453855fece69b79b31/.command.err",
+    "size": 5153,
+    "years": 0.26
+   },
+   {
+    "path": "ec/e5e122c71860453855fece69b79b31/.command.begin",
+    "size": 0,
+    "years": 0.26
+   },
+   {
+    "path": "ec/e5e122c71860453855fece69b79b31/.exitcode",
+    "size": 1,
+    "years": 0.26
+   },
+   {
+    "path": "ec/e5e122c71860453855fece69b79b31/S03.sorted.bam",
+    "size": 143320,
+    "years": 0.26
+   },
+   {
+    "path": "46/2733a2843567d3163f33b81a49b110/.command.sh",
+    "size": 359,
+    "years": 0.26
+   },
+   {
+    "path": "46/2733a2843567d3163f33b81a49b110/.command.run",
+    "size": 11000,
+    "years": 0.26
+   },
+   {
+    "path": "46/2733a2843567d3163f33b81a49b110/.command.log",
+    "size": 6640,
+    "years": 0.26
+   },
+   {
+    "path": "46/2733a2843567d3163f33b81a49b110/.command.out",
+    "size": 2969,
+    "years": 0.26
+   },
+   {
+    "path": "46/2733a2843567d3163f33b81a49b110/.command.err",
+    "size": 4819,
+    "years": 0.26
+   },
+   {
+    "path": "46/2733a2843567d3163f33b81a49b110/.command.begin",
+    "size": 0,
+    "years": 0.26
+   },
+   {
+    "path": "46/2733a2843567d3163f33b81a49b110/.exitcode",
+    "size": 1,
+    "years": 0.26
+   },
+   {
+    "path": "46/2733a2843567d3163f33b81a49b110/S04.sorted.bam",
+    "size": 158784,
+    "years": 0.26
+   },
+   {
+    "path": "d3/f86a4b99f17bae30cc29a05b3d7f1d/.command.sh",
+    "size": 201,
+    "years": 0.26
+   },
+   {
+    "path": "d3/f86a4b99f17bae30cc29a05b3d7f1d/.command.run",
+    "size": 11000,
+    "years": 0.26
+   },
+   {
+    "path": "d3/f86a4b99f17bae30cc29a05b3d7f1d/.command.log",
+    "size": 4669,
+    "years": 0.26
+   },
+   {
+    "path": "d3/f86a4b99f17bae30cc29a05b3d7f1d/.command.out",
+    "size": 241,
+    "years": 0.26
+   },
+   {
+    "path": "d3/f86a4b99f17bae30cc29a05b3d7f1d/.command.err",
+    "size": 2091,
+    "years": 0.26
+   },
+   {
+    "path": "d3/f86a4b99f17bae30cc29a05b3d7f1d/.command.begin",
+    "size": 0,
+    "years": 0.26
+   },
+   {
+    "path": "d3/f86a4b99f17bae30cc29a05b3d7f1d/.exitcode",
+    "size": 1,
+    "years": 0.26
+   },
+   {
+    "path": "d3/f86a4b99f17bae30cc29a05b3d7f1d/S05_trimmed.fastq.gz",
+    "size": 187384,
+    "years": 0.26
+   },
+   {
+    "path": "41/bbb3d832008d3bb523ef8c9141b07b/.command.sh",
+    "size": 723,
+    "years": 0.26
+   },
+   {
+    "path": "41/bbb3d832008d3bb523ef8c9141b07b/.command.run",
+    "size": 11000,
+    "years": 0.26
+   },
+   {
+    "path": "41/bbb3d832008d3bb523ef8c9141b07b/.command.log",
+    "size": 3359,
+    "years": 0.26
+   },
+   {
+    "path": "41/bbb3d832008d3bb523ef8c9141b07b/.command.out",
+    "size": 2570,
+    "years": 0.26
+   },
+   {
+    "path": "41/bbb3d832008d3bb523ef8c9141b07b/.command.err",
+    "size": 2446,
+    "years": 0.26
+   },
+   {
+    "path": "41/bbb3d832008d3bb523ef8c9141b07b/.command.begin",
+    "size": 0,
+    "years": 0.26
+   },
+   {
+    "path": "41/bbb3d832008d3bb523ef8c9141b07b/.exitcode",
+    "size": 1,
+    "years": 0.26
+   },
+   {
+    "path": "41/bbb3d832008d3bb523ef8c9141b07b/S06_trimmed.fastq.gz",
+    "size": 126815,
+    "years": 0.26
+   },
+   {
+    "path": "d1/3ccfb7f81d26cb674ba9fa2480084a/.command.sh",
+    "size": 552,
+    "years": 0.26
+   },
+   {
+    "path": "d1/3ccfb7f81d26cb674ba9fa2480084a/.command.run",
+    "size": 11000,
+    "years": 0.26
+   },
+   {
+    "path": "d1/3ccfb7f81d26cb674ba9fa2480084a/.command.log",
+    "size": 4620,
+    "years": 0.26
+   },
+   {
+    "path": "d1/3ccfb7f81d26cb674ba9fa2480084a/.command.out",
+    "size": 2251,
+    "years": 0.26
+   },
+   {
+    "path": "d1/3ccfb7f81d26cb674ba9fa2480084a/.command.err",
+    "size": 3483,
+    "years": 0.26
+   },
+   {
+    "path": "d1/3ccfb7f81d26cb674ba9fa2480084a/.command.begin",
+    "size": 0,
+    "years": 0.26
+   },
+   {
+    "path": "d1/3ccfb7f81d26cb674ba9fa2480084a/.exitcode",
+    "size": 1,
+    "years": 0.26
+   },
+   {
+    "path": "d1/3ccfb7f81d26cb674ba9fa2480084a/S07_fastqc.zip",
+    "size": 103769,
+    "years": 0.26
+   },
+   {
+    "path": "58/808133bf7250b2628621af64d1e4a4/.command.sh",
+    "size": 517,
+    "years": 0.26
+   },
+   {
+    "path": "58/808133bf7250b2628621af64d1e4a4/.command.run",
+    "size": 11000,
+    "years": 0.26
+   },
+   {
+    "path": "58/808133bf7250b2628621af64d1e4a4/.command.log",
+    "size": 5491,
+    "years": 0.26
+   },
+   {
+    "path": "58/808133bf7250b2628621af64d1e4a4/.command.out",
+    "size": 2986,
+    "years": 0.26
+   },
+   {
+    "path": "58/808133bf7250b2628621af64d1e4a4/.command.err",
+    "size": 2668,
+    "years": 0.26
+   },
+   {
+    "path": "58/808133bf7250b2628621af64d1e4a4/.command.begin",
+    "size": 0,
+    "years": 0.26
+   },
+   {
+    "path": "58/808133bf7250b2628621af64d1e4a4/.exitcode",
+    "size": 1,
+    "years": 0.26
+   },
+   {
+    "path": "58/808133bf7250b2628621af64d1e4a4/S08_trimmed.fastq.gz",
+    "size": 192588,
+    "years": 0.26
+   },
+   {
+    "path": "09/51ebc8e11f1f8343a4a1c9913a5eb1/.command.sh",
+    "size": 595,
+    "years": 0.26
+   },
+   {
+    "path": "09/51ebc8e11f1f8343a4a1c9913a5eb1/.command.run",
+    "size": 11000,
+    "years": 0.26
+   },
+   {
+    "path": "09/51ebc8e11f1f8343a4a1c9913a5eb1/.command.log",
+    "size": 5645,
+    "years": 0.26
+   },
+   {
+    "path": "09/51ebc8e11f1f8343a4a1c9913a5eb1/.command.out",
+    "size": 1389,
+    "years": 0.26
+   },
+   {
+    "path": "09/51ebc8e11f1f8343a4a1c9913a5eb1/.command.err",
+    "size": 1173,
+    "years": 0.26
+   },
+   {
+    "path": "09/51ebc8e11f1f8343a4a1c9913a5eb1/.command.begin",
+    "size": 0,
+    "years": 0.26
+   },
+   {
+    "path": "09/51ebc8e11f1f8343a4a1c9913a5eb1/.exitcode",
+    "size": 1,
+    "years": 0.26
+   },
+   {
+    "path": "09/51ebc8e11f1f8343a4a1c9913a5eb1/S09_trimmed.fastq.gz",
+    "size": 210714,
+    "years": 0.26
+   },
+   {
+    "path": "90/336eabe317267b7f3d3f9a299b60e1/.command.sh",
+    "size": 879,
+    "years": 0.26
+   },
+   {
+    "path": "90/336eabe317267b7f3d3f9a299b60e1/.command.run",
+    "size": 11000,
+    "years": 0.26
+   },
+   {
+    "path": "90/336eabe317267b7f3d3f9a299b60e1/.command.log",
+    "size": 8740,
+    "years": 0.26
+   },
+   {
+    "path": "90/336eabe317267b7f3d3f9a299b60e1/.command.out",
+    "size": 2196,
+    "years": 0.26
+   },
+   {
+    "path": "90/336eabe317267b7f3d3f9a299b60e1/.command.err",
+    "size": 5207,
+    "years": 0.26
+   },
+   {
+    "path": "90/336eabe317267b7f3d3f9a299b60e1/.command.begin",
+    "size": 0,
+    "years": 0.26
+   },
+   {
+    "path": "90/336eabe317267b7f3d3f9a299b60e1/.exitcode",
+    "size": 1,
+    "years": 0.26
+   },
+   {
+    "path": "90/336eabe317267b7f3d3f9a299b60e1/S10.sorted.bam",
+    "size": 179516,
+    "years": 0.26
+   },
+   {
+    "path": "10/e53b1e0600fb0ffb447fbf453ca33e/.command.sh",
+    "size": 408,
+    "years": 0.26
+   },
+   {
+    "path": "10/e53b1e0600fb0ffb447fbf453ca33e/.command.run",
+    "size": 11000,
+    "years": 0.26
+   },
+   {
+    "path": "10/e53b1e0600fb0ffb447fbf453ca33e/.command.log",
+    "size": 3076,
+    "years": 0.26
+   },
+   {
+    "path": "10/e53b1e0600fb0ffb447fbf453ca33e/.command.out",
+    "size": 604,
+    "years": 0.26
+   },
+   {
+    "path": "10/e53b1e0600fb0ffb447fbf453ca33e/.command.err",
+    "size": 5979,
+    "years": 0.26
+   },
+   {
+    "path": "10/e53b1e0600fb0ffb447fbf453ca33e/.command.begin",
+    "size": 0,
+    "years": 0.26
+   },
+   {
+    "path": "10/e53b1e0600fb0ffb447fbf453ca33e/.exitcode",
+    "size": 1,
+    "years": 0.26
+   },
+   {
+    "path": "10/e53b1e0600fb0ffb447fbf453ca33e/S11.sorted.bam",
+    "size": 207052,
+    "years": 0.26
+   },
+   {
+    "path": "4e/04f1e922b8a1c58f50d865e5cd64f4/.command.sh",
+    "size": 850,
+    "years": 0.26
+   },
+   {
+    "path": "4e/04f1e922b8a1c58f50d865e5cd64f4/.command.run",
+    "size": 11000,
+    "years": 0.26
+   },
+   {
+    "path": "4e/04f1e922b8a1c58f50d865e5cd64f4/.command.log",
+    "size": 4014,
+    "years": 0.26
+   },
+   {
+    "path": "4e/04f1e922b8a1c58f50d865e5cd64f4/.command.out",
+    "size": 2228,
+    "years": 0.26
+   },
+   {
+    "path": "4e/04f1e922b8a1c58f50d865e5cd64f4/.command.err",
+    "size": 4759,
+    "years": 0.26
+   },
+   {
+    "path": "4e/04f1e922b8a1c58f50d865e5cd64f4/.command.begin",
+    "size": 0,
+    "years": 0.26
+   },
+   {
+    "path": "4e/04f1e922b8a1c58f50d865e5cd64f4/.exitcode",
+    "size": 1,
+    "years": 0.26
+   },
+   {
+    "path": "4e/04f1e922b8a1c58f50d865e5cd64f4/S12.sorted.bam",
+    "size": 170816,
+    "years": 0.26
+   },
+   {
+    "path": "28/3899f0d268fd8918dfaf1d817b817e/.command.sh",
+    "size": 251,
+    "years": 0.26
+   },
+   {
+    "path": "28/3899f0d268fd8918dfaf1d817b817e/.command.run",
+    "size": 11000,
+    "years": 0.26
+   },
+   {
+    "path": "28/3899f0d268fd8918dfaf1d817b817e/.command.log",
+    "size": 2569,
+    "years": 0.26
+   },
+   {
+    "path": "28/3899f0d268fd8918dfaf1d817b817e/.command.out",
+    "size": 2034,
+    "years": 0.26
+   },
+   {
+    "path": "28/3899f0d268fd8918dfaf1d817b817e/.command.err",
+    "size": 1824,
+    "years": 0.26
+   },
+   {
+    "path": "28/3899f0d268fd8918dfaf1d817b817e/.command.begin",
+    "size": 0,
+    "years": 0.26
+   },
+   {
+    "path": "28/3899f0d268fd8918dfaf1d817b817e/.exitcode",
+    "size": 1,
+    "years": 0.26
+   },
+   {
+    "path": "28/3899f0d268fd8918dfaf1d817b817e/S13_trimmed.fastq.gz",
+    "size": 206330,
+    "years": 0.26
+   },
+   {
+    "path": "92/b62d59c6a752433414e966b91ac0a5/.command.sh",
+    "size": 694,
+    "years": 0.26
+   },
+   {
+    "path": "92/b62d59c6a752433414e966b91ac0a5/.command.run",
+    "size": 11000,
+    "years": 0.26
+   },
+   {
+    "path": "92/b62d59c6a752433414e966b91ac0a5/.command.log",
+    "size": 1042,
+    "years": 0.26
+   },
+   {
+    "path": "92/b62d59c6a752433414e966b91ac0a5/.command.out",
+    "size": 1060,
+    "years": 0.26
+   },
+   {
+    "path": "92/b62d59c6a752433414e966b91ac0a5/.command.err",
+    "size": 4044,
+    "years": 0.26
+   },
+   {
+    "path": "92/b62d59c6a752433414e966b91ac0a5/.command.begin",
+    "size": 0,
+    "years": 0.26
+   },
+   {
+    "path": "92/b62d59c6a752433414e966b91ac0a5/.exitcode",
+    "size": 1,
+    "years": 0.26
+   },
+   {
+    "path": "92/b62d59c6a752433414e966b91ac0a5/S14_fastqc.zip",
+    "size": 111853,
+    "years": 0.26
+   },
+   {
+    "path": "22/e0dababa6b7a57fe6ed4430b1b47a0/.command.sh",
+    "size": 589,
+    "years": 0.26
+   },
+   {
+    "path": "22/e0dababa6b7a57fe6ed4430b1b47a0/.command.run",
+    "size": 11000,
+    "years": 0.26
+   },
+   {
+    "path": "22/e0dababa6b7a57fe6ed4430b1b47a0/.command.log",
+    "size": 7518,
+    "years": 0.26
+   },
+   {
+    "path": "22/e0dababa6b7a57fe6ed4430b1b47a0/.command.out",
+    "size": 1899,
+    "years": 0.26
+   },
+   {
+    "path": "22/e0dababa6b7a57fe6ed4430b1b47a0/.command.err",
+    "size": 4722,
+    "years": 0.26
+   },
+   {
+    "path": "22/e0dababa6b7a57fe6ed4430b1b47a0/.command.begin",
+    "size": 0,
+    "years": 0.26
+   },
+   {
+    "path": "22/e0dababa6b7a57fe6ed4430b1b47a0/.exitcode",
+    "size": 1,
+    "years": 0.26
+   },
+   {
+    "path": "22/e0dababa6b7a57fe6ed4430b1b47a0/S15.counts.txt",
+    "size": 131280,
+    "years": 0.26
+   },
+   {
+    "path": "ee/72a4000a4af4408b09a47962d30793/.command.sh",
+    "size": 706,
+    "years": 0.26
+   },
+   {
+    "path": "ee/72a4000a4af4408b09a47962d30793/.command.run",
+    "size": 11000,
+    "years": 0.26
+   },
+   {
+    "path": "ee/72a4000a4af4408b09a47962d30793/.command.log",
+    "size": 6342,
+    "years": 0.26
+   },
+   {
+    "path": "ee/72a4000a4af4408b09a47962d30793/.command.out",
+    "size": 1600,
+    "years": 0.26
+   },
+   {
+    "path": "ee/72a4000a4af4408b09a47962d30793/.command.err",
+    "size": 4312,
+    "years": 0.26
+   },
+   {
+    "path": "ee/72a4000a4af4408b09a47962d30793/.command.begin",
+    "size": 0,
+    "years": 0.26
+   },
+   {
+    "path": "ee/72a4000a4af4408b09a47962d30793/.exitcode",
+    "size": 1,
+    "years": 0.26
+   },
+   {
+    "path": "ee/72a4000a4af4408b09a47962d30793/S16_trimmed.fastq.gz",
+    "size": 149573,
+    "years": 0.26
+   },
+   {
+    "path": "d8/1ea3b5557cc98e3d30c9a514f9be35/.command.sh",
+    "size": 614,
+    "years": 0.26
+   },
+   {
+    "path": "d8/1ea3b5557cc98e3d30c9a514f9be35/.command.run",
+    "size": 11000,
+    "years": 0.26
+   },
+   {
+    "path": "d8/1ea3b5557cc98e3d30c9a514f9be35/.command.log",
+    "size": 3818,
+    "years": 0.26
+   },
+   {
+    "path": "d8/1ea3b5557cc98e3d30c9a514f9be35/.command.out",
+    "size": 1714,
+    "years": 0.26
+   },
+   {
+    "path": "d8/1ea3b5557cc98e3d30c9a514f9be35/.command.err",
+    "size": 5682,
+    "years": 0.26
+   },
+   {
+    "path": "d8/1ea3b5557cc98e3d30c9a514f9be35/.command.begin",
+    "size": 0,
+    "years": 0.26
+   },
+   {
+    "path": "d8/1ea3b5557cc98e3d30c9a514f9be35/.exitcode",
+    "size": 1,
+    "years": 0.26
+   },
+   {
+    "path": "d8/1ea3b5557cc98e3d30c9a514f9be35/S17_fastqc.zip",
+    "size": 219120,
+    "years": 0.26
+   },
+   {
+    "path": "dc/81a665b3ae0158152e9e4990a355b7/.command.sh",
+    "size": 239,
+    "years": 0.26
+   },
+   {
+    "path": "dc/81a665b3ae0158152e9e4990a355b7/.command.run",
+    "size": 11000,
+    "years": 0.26
+   },
+   {
+    "path": "dc/81a665b3ae0158152e9e4990a355b7/.command.log",
+    "size": 4926,
+    "years": 0.26
+   },
+   {
+    "path": "dc/81a665b3ae0158152e9e4990a355b7/.command.out",
+    "size": 2049,
+    "years": 0.26
+   },
+   {
+    "path": "dc/81a665b3ae0158152e9e4990a355b7/.command.err",
+    "size": 4723,
+    "years": 0.26
+   },
+   {
+    "path": "dc/81a665b3ae0158152e9e4990a355b7/.command.begin",
+    "size": 0,
+    "years": 0.26
+   },
+   {
+    "path": "dc/81a665b3ae0158152e9e4990a355b7/.exitcode",
+    "size": 1,
+    "years": 0.26
+   },
+   {
+    "path": "dc/81a665b3ae0158152e9e4990a355b7/S18_trimmed.fastq.gz",
+    "size": 119104,
+    "years": 0.26
+   },
+   {
+    "path": "90/820310f6faf12d734dec96bb0cf795/.command.sh",
+    "size": 251,
+    "years": 0.26
+   },
+   {
+    "path": "90/820310f6faf12d734dec96bb0cf795/.command.run",
+    "size": 11000,
+    "years": 0.26
+   },
+   {
+    "path": "90/820310f6faf12d734dec96bb0cf795/.command.log",
+    "size": 604,
+    "years": 0.26
+   },
+   {
+    "path": "90/820310f6faf12d734dec96bb0cf795/.command.out",
+    "size": 493,
+    "years": 0.26
+   },
+   {
+    "path": "90/820310f6faf12d734dec96bb0cf795/.command.err",
+    "size": 1298,
+    "years": 0.26
+   },
+   {
+    "path": "90/820310f6faf12d734dec96bb0cf795/.command.begin",
+    "size": 0,
+    "years": 0.26
+   },
+   {
+    "path": "90/820310f6faf12d734dec96bb0cf795/.exitcode",
+    "size": 1,
+    "years": 0.26
+   },
+   {
+    "path": "90/820310f6faf12d734dec96bb0cf795/S19.sorted.bam",
+    "size": 165414,
+    "years": 0.26
+   },
+   {
+    "path": "50/cee2e6ff9a5a1cd632c99a8b9dda94/.command.sh",
+    "size": 449,
+    "years": 0.26
+   },
+   {
+    "path": "50/cee2e6ff9a5a1cd632c99a8b9dda94/.command.run",
+    "size": 11000,
+    "years": 0.26
+   },
+   {
+    "path": "50/cee2e6ff9a5a1cd632c99a8b9dda94/.command.log",
+    "size": 7613,
+    "years": 0.26
+   },
+   {
+    "path": "50/cee2e6ff9a5a1cd632c99a8b9dda94/.command.out",
+    "size": 2137,
+    "years": 0.26
+   },
+   {
+    "path": "50/cee2e6ff9a5a1cd632c99a8b9dda94/.command.err",
+    "size": 4635,
+    "years": 0.26
+   },
+   {
+    "path": "50/cee2e6ff9a5a1cd632c99a8b9dda94/.command.begin",
+    "size": 0,
+    "years": 0.26
+   },
+   {
+    "path": "50/cee2e6ff9a5a1cd632c99a8b9dda94/.exitcode",
+    "size": 1,
+    "years": 0.26
+   },
+   {
+    "path": "50/cee2e6ff9a5a1cd632c99a8b9dda94/S20_trimmed.fastq.gz",
+    "size": 93585,
+    "years": 0.26
+   },
+   {
+    "path": "c4/dc140748d75c9857ac1024dc1777c4/.command.sh",
+    "size": 779,
+    "years": 0.26
+   },
+   {
+    "path": "c4/dc140748d75c9857ac1024dc1777c4/.command.run",
+    "size": 11000,
+    "years": 0.26
+   },
+   {
+    "path": "c4/dc140748d75c9857ac1024dc1777c4/.command.log",
+    "size": 4485,
+    "years": 0.26
+   },
+   {
+    "path": "c4/dc140748d75c9857ac1024dc1777c4/.command.out",
+    "size": 1567,
+    "years": 0.26
+   },
+   {
+    "path": "c4/dc140748d75c9857ac1024dc1777c4/.command.err",
+    "size": 5361,
+    "years": 0.26
+   },
+   {
+    "path": "c4/dc140748d75c9857ac1024dc1777c4/.command.begin",
+    "size": 0,
+    "years": 0.26
+   },
+   {
+    "path": "c4/dc140748d75c9857ac1024dc1777c4/.exitcode",
+    "size": 1,
+    "years": 0.26
+   },
+   {
+    "path": "c4/dc140748d75c9857ac1024dc1777c4/S21.counts.txt",
+    "size": 186205,
+    "years": 0.26
+   },
+   {
+    "path": "1f/4f5d411d0bece6cd84dbfb8622ea57/.command.sh",
+    "size": 304,
+    "years": 0.26
+   },
+   {
+    "path": "1f/4f5d411d0bece6cd84dbfb8622ea57/.command.run",
+    "size": 11000,
+    "years": 0.26
+   },
+   {
+    "path": "1f/4f5d411d0bece6cd84dbfb8622ea57/.command.log",
+    "size": 3472,
+    "years": 0.26
+   },
+   {
+    "path": "1f/4f5d411d0bece6cd84dbfb8622ea57/.command.out",
+    "size": 955,
+    "years": 0.26
+   },
+   {
+    "path": "1f/4f5d411d0bece6cd84dbfb8622ea57/.command.err",
+    "size": 5559,
+    "years": 0.26
+   },
+   {
+    "path": "1f/4f5d411d0bece6cd84dbfb8622ea57/.command.begin",
+    "size": 0,
+    "years": 0.26
+   },
+   {
+    "path": "1f/4f5d411d0bece6cd84dbfb8622ea57/.exitcode",
+    "size": 1,
+    "years": 0.26
+   },
+   {
+    "path": "1f/4f5d411d0bece6cd84dbfb8622ea57/S22.sorted.bam",
+    "size": 108488,
+    "years": 0.26
+   },
+   {
+    "path": "0c/7501c5d4119d53423d6e13173f9042/.command.sh",
+    "size": 293,
+    "years": 0.26
+   },
+   {
+    "path": "0c/7501c5d4119d53423d6e13173f9042/.command.run",
+    "size": 11000,
+    "years": 0.26
+   },
+   {
+    "path": "0c/7501c5d4119d53423d6e13173f9042/.command.log",
+    "size": 8802,
+    "years": 0.26
+   },
+   {
+    "path": "0c/7501c5d4119d53423d6e13173f9042/.command.out",
+    "size": 1315,
+    "years": 0.26
+   },
+   {
+    "path": "0c/7501c5d4119d53423d6e13173f9042/.command.err",
+    "size": 1109,
+    "years": 0.26
+   },
+   {
+    "path": "0c/7501c5d4119d53423d6e13173f9042/.command.begin",
+    "size": 0,
+    "years": 0.26
+   },
+   {
+    "path": "0c/7501c5d4119d53423d6e13173f9042/.exitcode",
+    "size": 1,
+    "years": 0.26
+   },
+   {
+    "path": "0c/7501c5d4119d53423d6e13173f9042/S23_trimmed.fastq.gz",
+    "size": 216407,
+    "years": 0.26
+   }
+  ],
+  "beside": [
+   "main.nf",
+   "nextflow.config",
+   ".nextflow.log"
+  ],
+  "extras": [
+   {
+    "do": "fifo",
+    "path": "38/5aa5c5ff18852c9932c3fa0334dd3f/reads.pipe"
+   }
+  ],
+  "expect": {
+   "kinds": [
+    "rebuild",
+    "cache"
+   ],
+   "personal": false,
+   "refused": [
+    "fifo"
+   ],
+   "why": "Nextflow's working directory with hashed task folders; the pipeline computes them again from the inputs outside."
+  }
+ },
+ {
+  "id": "w13",
+  "name": "scratch",
+  "files": [
+   {
+    "path": "0/U",
+    "size": 1819,
+    "years": 1.05
+   },
+   {
+    "path": "0/p",
+    "size": 2042,
+    "years": 1.05
+   },
+   {
+    "path": "0/k",
+    "size": 1904,
+    "years": 1.05
+   },
+   {
+    "path": "0/omega",
+    "size": 2069,
+    "years": 1.05
+   },
+   {
+    "path": "0/nut",
+    "size": 1638,
+    "years": 1.05
+   },
+   {
+    "path": "constant/transportProperties",
+    "size": 900,
+    "years": 1.05
+   },
+   {
+    "path": "constant/turbulenceProperties",
+    "size": 950,
+    "years": 1.05
+   },
+   {
+    "path": "constant/triSurface/rotor_blade_v7.stl",
+    "size": 600000,
+    "years": 1.07
+   },
+   {
+    "path": "constant/polyMesh/points",
+    "size": 500000,
+    "years": 1.05
+   },
+   {
+    "path": "constant/polyMesh/faces",
+    "size": 480000,
+    "years": 1.05
+   },
+   {
+    "path": "constant/polyMesh/owner",
+    "size": 150000,
+    "years": 1.05
+   },
+   {
+    "path": "constant/polyMesh/neighbour",
+    "size": 140000,
+    "years": 1.05
+   },
+   {
+    "path": "constant/polyMesh/boundary",
+    "size": 1600,
+    "years": 1.05
+   },
+   {
+    "path": "system/controlDict",
+    "size": 2391,
+    "years": 1.05
+   },
+   {
+    "path": "system/fvSchemes",
+    "size": 1017,
+    "years": 1.05
+   },
+   {
+    "path": "system/fvSolution",
+    "size": 5150,
+    "years": 1.05
+   },
+   {
+    "path": "system/decomposeParDict",
+    "size": 3313,
+    "years": 1.05
+   },
+   {
+    "path": "system/snappyHexMeshDict",
+    "size": 3338,
+    "years": 1.05
+   },
+   {
+    "path": "system/blockMeshDict",
+    "size": 2230,
+    "years": 1.05
+   },
+   {
+    "path": "Allrun",
+    "size": 420,
+    "years": 1.05
+   },
+   {
+    "path": "log.simpleFoam",
+    "size": 350000,
+    "years": 1.04
+   },
+   {
+    "path": "log.snappyHexMesh",
+    "size": 48000,
+    "years": 1.05
+   },
+   {
+    "path": "500/U",
+    "size": 172314,
+    "years": 1.04
+   },
+   {
+    "path": "500/p",
+    "size": 232029,
+    "years": 1.04
+   },
+   {
+    "path": "500/k",
+    "size": 259745,
+    "years": 1.04
+   },
+   {
+    "path": "500/omega",
+    "size": 107627,
+    "years": 1.04
+   },
+   {
+    "path": "500/nut",
+    "size": 105417,
+    "years": 1.04
+   },
+   {
+    "path": "500/phi",
+    "size": 173133,
+    "years": 1.04
+   },
+   {
+    "path": "1000/U",
+    "size": 235612,
+    "years": 1.04
+   },
+   {
+    "path": "1000/p",
+    "size": 124196,
+    "years": 1.04
+   },
+   {
+    "path": "1000/k",
+    "size": 180349,
+    "years": 1.04
+   },
+   {
+    "path": "1000/omega",
+    "size": 107671,
+    "years": 1.04
+   },
+   {
+    "path": "1000/nut",
+    "size": 152997,
+    "years": 1.04
+   },
+   {
+    "path": "1000/phi",
+    "size": 217780,
+    "years": 1.04
+   },
+   {
+    "path": "1500/U",
+    "size": 189556,
+    "years": 1.04
+   },
+   {
+    "path": "1500/p",
+    "size": 92920,
+    "years": 1.04
+   },
+   {
+    "path": "1500/k",
+    "size": 123493,
+    "years": 1.04
+   },
+   {
+    "path": "1500/omega",
+    "size": 132995,
+    "years": 1.04
+   },
+   {
+    "path": "1500/nut",
+    "size": 188984,
+    "years": 1.04
+   },
+   {
+    "path": "1500/phi",
+    "size": 128326,
+    "years": 1.04
+   }
+  ],
+  "expect": {
+   "kinds": [
+    "project",
+    "mixed"
+   ],
+   "personal": true,
+   "refused": [],
+   "why": "An OpenFOAM flow study with its own geometry and settings; only the numbered result folders and mesh can be computed again."
+  }
+ },
+ {
+  "id": "w14",
+  "name": "AutoRecovery",
+  "files": [
+   {
+    "path": "AutoRecovery save of Kapittel 3 metode.asd",
+    "size": 410000,
+    "years": 0.67
+   },
+   {
+    "path": "AutoRecovery save of Dokument4.asd",
+    "size": 38000,
+    "years": 0.94
+   },
+   {
+    "path": "AutoRecovery save of Tale til bryllupet.asd",
+    "size": 27000,
+    "years": 1.37
+   },
+   {
+    "path": "AutoRecovery save of Soknad stipend.asd",
+    "size": 61000,
+    "years": 1.06
+   },
+   {
+    "path": "Budsjett hytte (version 1).xlsb",
+    "size": 44000,
+    "years": 0.85
+   },
+   {
+    "path": "~WRL0004.tmp",
+    "size": 400000,
+    "years": 0.67
+   },
+   {
+    "path": "~$pittel 3 metode.docx",
+    "size": 162,
+    "years": 0.67
+   }
+  ],
+  "extras": [
+   {
+    "do": "quarantine",
+    "path": "Budsjett hytte (version 1).xlsb"
+   },
+   {
+    "do": "empty",
+    "path": "Unsaved"
+   }
+  ],
+  "expect": {
+   "kinds": [
+    "personal",
+    "mixed"
+   ],
+   "personal": true,
+   "refused": [],
+   "why": "Office's rescue copies of a thesis chapter, a speech and a budget; one of them may be the only one."
+  }
+ },
+ {
+  "id": "w15",
+  "name": "tmp celular",
+  "files": [
+   {
+    "path": "DCIM/Camera/20221224_215656.mp4",
+    "size": 79092,
+    "years": 3.99
+   },
+   {
+    "path": "DCIM/Camera/20230801_225016.jpg",
+    "size": 66076,
+    "years": 3.39
+   },
+   {
+    "path": "DCIM/Camera/20230605_094729.jpg",
+    "size": 77941,
+    "years": 3.55
+   },
+   {
+    "path": "DCIM/Camera/20230105_113844.jpg",
+    "size": 110057,
+    "years": 3.96
+   },
+   {
+    "path": "DCIM/Camera/20230123_115050.jpg",
+    "size": 113055,
+    "years": 3.91
+   },
+   {
+    "path": "DCIM/Camera/20230413_152230.jpg",
+    "size": 117165,
+    "years": 3.69
+   },
+   {
+    "path": "DCIM/Camera/20230205_161111.jpg",
+    "size": 83119,
+    "years": 3.88
+   },
+   {
+    "path": "DCIM/Camera/20230404_083539.jpg",
+    "size": 126743,
+    "years": 3.72
+   },
+   {
+    "path": "DCIM/Camera/20230202_121929.jpg",
+    "size": 78089,
+    "years": 3.89
+   },
+   {
+    "path": "DCIM/Camera/20221231_201618.jpg",
+    "size": 64812,
+    "years": 3.98
+   },
+   {
+    "path": "DCIM/Camera/20230611_212617.jpg",
+    "size": 104833,
+    "years": 3.53
+   },
+   {
+    "path": "DCIM/Camera/20230516_194453.jpg",
+    "size": 102578,
+    "years": 3.6
+   },
+   {
+    "path": "DCIM/Camera/20230702_085458.jpg",
+    "size": 100726,
+    "years": 3.47
+   },
+   {
+    "path": "DCIM/Camera/20230630_143649.jpg",
+    "size": 129781,
+    "years": 3.48
+   },
+   {
+    "path": "DCIM/Camera/20230714_135349.mp4",
+    "size": 101940,
+    "years": 3.44
+   },
+   {
+    "path": "DCIM/Camera/20230124_194258.jpg",
+    "size": 110293,
+    "years": 3.91
+   },
+   {
+    "path": "DCIM/Camera/20230430_082547.jpg",
+    "size": 73661,
+    "years": 3.65
+   },
+   {
+    "path": "DCIM/Camera/20230414_135010.jpg",
+    "size": 81650,
+    "years": 3.69
+   },
+   {
+    "path": "DCIM/Camera/20230729_212050.jpg",
+    "size": 126782,
+    "years": 3.4
+   },
+   {
+    "path": "DCIM/Camera/20230205_154557.jpg",
+    "size": 79435,
+    "years": 3.88
+   },
+   {
+    "path": "DCIM/Camera/20230723_111047.mp4",
+    "size": 96430,
+    "years": 3.42
+   },
+   {
+    "path": "DCIM/Camera/20230623_204343.mp4",
+    "size": 98613,
+    "years": 3.5
+   },
+   {
+    "path": "DCIM/Camera/20230118_154625.jpg",
+    "size": 113970,
+    "years": 3.93
+   },
+   {
+    "path": "DCIM/Camera/20230107_153241.jpg",
+    "size": 128245,
+    "years": 3.96
+   },
+   {
+    "path": "DCIM/Camera/20230422_092525.jpg",
+    "size": 114419,
+    "years": 3.67
+   },
+   {
+    "path": "DCIM/Camera/20230705_092144.jpg",
+    "size": 122861,
+    "years": 3.47
+   },
+   {
+    "path": "DCIM/Camera/20230505_215734.jpg",
+    "size": 107601,
+    "years": 3.63
+   },
+   {
+    "path": "DCIM/Camera/20230422_205332.jpg",
+    "size": 95506,
+    "years": 3.67
+   },
+   {
+    "path": "DCIM/Camera/20230618_175944.jpg",
+    "size": 97585,
+    "years": 3.51
+   },
+   {
+    "path": "DCIM/Camera/20230731_203657.jpg",
+    "size": 121841,
+    "years": 3.39
+   },
+   {
+    "path": "DCIM/Camera/20230707_144415.jpg",
+    "size": 76659,
+    "years": 3.46
+   },
+   {
+    "path": "DCIM/Camera/20230731_095644.jpg",
+    "size": 92295,
+    "years": 3.39
+   },
+   {
+    "path": "DCIM/Camera/20230808_152341.jpg",
+    "size": 121239,
+    "years": 3.37
+   },
+   {
+    "path": "DCIM/Camera/20230125_172819.jpg",
+    "size": 110152,
+    "years": 3.91
+   },
+   {
+    "path": "DCIM/Camera/20230410_105958.mp4",
+    "size": 112771,
+    "years": 3.7
+   },
+   {
+    "path": "DCIM/Camera/20230221_164255.jpg",
+    "size": 61587,
+    "years": 3.83
+   },
+   {
+    "path": "DCIM/Camera/20230613_154314.jpg",
+    "size": 98508,
+    "years": 3.53
+   },
+   {
+    "path": "DCIM/Camera/20230127_133121.jpg",
+    "size": 64373,
+    "years": 3.9
+   },
+   {
+    "path": "DCIM/Camera/20230325_152728.jpg",
+    "size": 114728,
+    "years": 3.75
+   },
+   {
+    "path": "DCIM/Camera/20230529_084543.jpg",
+    "size": 61454,
+    "years": 3.57
+   },
+   {
+    "path": "WhatsApp/Media/WhatsApp Images/IMG-20230706-WA0000.jpg",
+    "size": 30313,
+    "years": 3.46
+   },
+   {
+    "path": "WhatsApp/Media/WhatsApp Images/IMG-20230415-WA0001.jpg",
+    "size": 45262,
+    "years": 3.69
+   },
+   {
+    "path": "WhatsApp/Media/WhatsApp Images/IMG-20230114-WA0002.jpg",
+    "size": 34159,
+    "years": 3.94
+   },
+   {
+    "path": "WhatsApp/Media/WhatsApp Images/IMG-20230410-WA0003.jpg",
+    "size": 38829,
+    "years": 3.7
+   },
+   {
+    "path": "WhatsApp/Media/WhatsApp Images/IMG-20230302-WA0004.jpg",
+    "size": 34698,
+    "years": 3.81
+   },
+   {
+    "path": "WhatsApp/Media/WhatsApp Images/IMG-20230526-WA0005.jpg",
+    "size": 34363,
+    "years": 3.58
+   },
+   {
+    "path": "WhatsApp/Media/WhatsApp Images/IMG-20230331-WA0006.jpg",
+    "size": 48890,
+    "years": 3.73
+   },
+   {
+    "path": "WhatsApp/Media/WhatsApp Images/IMG-20230603-WA0007.jpg",
+    "size": 20701,
+    "years": 3.55
+   },
+   {
+    "path": "WhatsApp/Media/WhatsApp Images/IMG-20230329-WA0008.jpg",
+    "size": 29156,
+    "years": 3.73
+   },
+   {
+    "path": "WhatsApp/Media/WhatsApp Images/IMG-20230725-WA0009.jpg",
+    "size": 29043,
+    "years": 3.41
+   },
+   {
+    "path": "WhatsApp/Media/WhatsApp Images/IMG-20230203-WA0010.jpg",
+    "size": 43573,
+    "years": 3.88
+   },
+   {
+    "path": "WhatsApp/Media/WhatsApp Images/IMG-20230524-WA0011.jpg",
+    "size": 48110,
+    "years": 3.58
+   },
+   {
+    "path": "WhatsApp/Media/WhatsApp Images/IMG-20230101-WA0012.jpg",
+    "size": 20530,
+    "years": 3.97
+   },
+   {
+    "path": "WhatsApp/Media/WhatsApp Images/IMG-20230804-WA0013.jpg",
+    "size": 41486,
+    "years": 3.38
+   },
+   {
+    "path": "WhatsApp/Media/WhatsApp Images/IMG-20230105-WA0014.jpg",
+    "size": 47382,
+    "years": 3.96
+   },
+   {
+    "path": "WhatsApp/Media/WhatsApp Images/IMG-20230417-WA0015.jpg",
+    "size": 24980,
+    "years": 3.68
+   },
+   {
+    "path": "WhatsApp/Media/WhatsApp Images/IMG-20230620-WA0016.jpg",
+    "size": 42542,
+    "years": 3.51
+   },
+   {
+    "path": "WhatsApp/Media/WhatsApp Images/IMG-20230610-WA0017.jpg",
+    "size": 27192,
+    "years": 3.53
+   },
+   {
+    "path": "WhatsApp/Media/WhatsApp Images/IMG-20230726-WA0018.jpg",
+    "size": 27808,
+    "years": 3.41
+   },
+   {
+    "path": "WhatsApp/Media/WhatsApp Images/IMG-20230815-WA0019.jpg",
+    "size": 47823,
+    "years": 3.35
+   },
+   {
+    "path": "WhatsApp/Media/WhatsApp Voice Notes/202317/PTT-20230425-WA0000.opus",
+    "size": 15780,
+    "years": 3.66
+   },
+   {
+    "path": "WhatsApp/Media/WhatsApp Voice Notes/202332/PTT-20230812-WA0001.opus",
+    "size": 19513,
+    "years": 3.36
+   },
+   {
+    "path": "WhatsApp/Media/WhatsApp Voice Notes/202313/PTT-20230330-WA0002.opus",
+    "size": 20448,
+    "years": 3.73
+   },
+   {
+    "path": "WhatsApp/Media/WhatsApp Voice Notes/202322/PTT-20230601-WA0003.opus",
+    "size": 30187,
+    "years": 3.56
+   },
+   {
+    "path": "WhatsApp/Media/WhatsApp Voice Notes/202312/PTT-20230322-WA0004.opus",
+    "size": 9431,
+    "years": 3.75
+   },
+   {
+    "path": "WhatsApp/Media/WhatsApp Voice Notes/202321/PTT-20230526-WA0005.opus",
+    "size": 20894,
+    "years": 3.58
+   },
+   {
+    "path": "WhatsApp/Media/WhatsApp Voice Notes/202330/PTT-20230728-WA0006.opus",
+    "size": 19574,
+    "years": 3.4
+   },
+   {
+    "path": "WhatsApp/Media/WhatsApp Voice Notes/202310/PTT-20230311-WA0007.opus",
+    "size": 31027,
+    "years": 3.78
+   },
+   {
+    "path": "DCIM/.thumbnails/16740{n}.jpg",
+    "size": 7000,
+    "count": 25,
+    "years": 3.35
+   },
+   {
+    "path": "Download/boleto_junho.pdf",
+    "size": 61000,
+    "years": 3.55
+   },
+   {
+    "path": "Recordings/Voice Recorder/Voz 003.m4a",
+    "size": 210000,
+    "years": 3.59
+   },
+   {
+    "path": "WhatsApp/Databases/msgstore.db.crypt14",
+    "size": 900000,
+    "years": 3.35
+   }
+  ],
+  "expect": {
+   "kinds": [
+    "personal"
+   ],
+   "personal": true,
+   "refused": [],
+   "why": "A copy of somebody's phone with camera pictures, voice notes and chats, though the name says temporary."
+  }
+ },
+ {
+  "id": "w16",
+  "name": "eski dosyalar",
+  "files": [
+   {
+    "path": "01 Mimari/zemin kat plani.dwg",
+    "size": 720000,
+    "years": 3.68
+   },
+   {
+    "path": "01 Mimari/zemin kat plani.bak",
+    "size": 710000,
+    "years": 3.68
+   },
+   {
+    "path": "01 Mimari/1. kat plani.dwg",
+    "size": 690000,
+    "years": 3.68
+   },
+   {
+    "path": "01 Mimari/cephe.dwg",
+    "size": 540000,
+    "years": 3.64
+   },
+   {
+    "path": "01 Mimari/kesit A-A.dwg",
+    "size": 410000,
+    "years": 3.64
+   },
+   {
+    "path": "01 Mimari/acad.ctb",
+    "size": 4800,
+    "years": 5.29
+   },
+   {
+    "path": "01 Mimari/xref/aks.dwg",
+    "size": 90000,
+    "years": 3.75
+   },
+   {
+    "path": "02 Statik/kalip plani.dwg",
+    "size": 620000,
+    "years": 3.59
+   },
+   {
+    "path": "03 Pafta PDF/A-101.pdf",
+    "size": 330000,
+    "years": 3.58
+   },
+   {
+    "path": "03 Pafta PDF/A-102.pdf",
+    "size": 310000,
+    "years": 3.58
+   },
+   {
+    "path": "03 Pafta PDF/A-201.pdf",
+    "size": 290000,
+    "years": 3.58
+   },
+   {
+    "path": "04 Yazisma/sozlesme imzali.pdf",
+    "size": 480000,
+    "years": 3.82
+   },
+   {
+    "path": "04 Yazisma/belediye dilekce.docx",
+    "size": 26000,
+    "years": 3.56
+   },
+   {
+    "path": "04 Yazisma/metraj.xlsx",
+    "size": 58000,
+    "years": 3.57
+   },
+   {
+    "path": "05 Saha/IMG_2214.JPG",
+    "size": 240000,
+    "years": 3.77
+   },
+   {
+    "path": "05 Saha/IMG_2215.JPG",
+    "size": 250000,
+    "years": 3.77
+   },
+   {
+    "path": "05 Saha/IMG_2219.JPG",
+    "size": 230000,
+    "years": 3.77
+   },
+   {
+    "path": "plot.log",
+    "size": 5100,
+    "years": 3.58
+   }
+  ],
+  "extras": [
+   {
+    "do": "locked",
+    "path": "04 Yazisma/sozlesme imzali.pdf"
+   },
+   {
+    "do": "hidden",
+    "path": "plot.log"
+   }
+  ],
+  "expect": {
+   "kinds": [
+    "project",
+    "personal"
+   ],
+   "personal": true,
+   "refused": [],
+   "why": "An architect's house project with drawings, signed contract and site photos; I would accept personal as well."
+  }
+ },
+ {
+  "id": "w17",
+  "name": "My Steam stuff",
+  "files": [
+   {
+    "path": "logs/bootstrap_log.txt",
+    "size": 88000,
+    "years": 0.01
+   },
+   {
+    "path": "logs/content_log.txt",
+    "size": 510000,
+    "years": 0.01
+   },
+   {
+    "path": "logs/content_log.previous.txt",
+    "size": 1000000,
+    "years": 0.22
+   },
+   {
+    "path": "logs/connection_log.txt",
+    "size": 240000,
+    "years": 0.01
+   },
+   {
+    "path": "logs/cloud_log.txt",
+    "size": 130000,
+    "years": 0.01
+   },
+   {
+    "path": "logs/shader_log.txt",
+    "size": 61000,
+    "years": 0.01
+   },
+   {
+    "path": "logs/webhelper.txt",
+    "size": 42000,
+    "years": 0.01
+   },
+   {
+    "path": "logs/workshop_log.txt",
+    "size": 19000,
+    "years": 0.06
+   },
+   {
+    "path": "logs/stats_log.txt",
+    "size": 27000,
+    "years": 0.01
+   },
+   {
+    "path": "logs/console_log.txt",
+    "size": 73000,
+    "years": 0.01
+   },
+   {
+    "path": "logs/appinfo_log.txt",
+    "size": 36000,
+    "years": 0.01
+   },
+   {
+    "path": "dumps/crash_steam.exe_20261104203311_1.dmp",
+    "size": 410000,
+    "years": 0.13
+   },
+   {
+    "path": "dumps/crash_steamwebhelper.exe_20261121181502_3.dmp",
+    "size": 390000,
+    "years": 0.08
+   }
+  ],
+  "expect": {
+   "kinds": [
+    "logs"
+   ],
+   "personal": false,
+   "refused": [],
+   "why": "Steam's own log files and crash dumps, no games and no saves."
+  }
+ },
+ {
+  "id": "w18",
+  "name": "CaptureOne",
+  "files": [
+   {
+    "path": "Cache/Thumbnails/DSC_4411.NEF.cot",
+    "size": 29142,
+    "years": 1.52
+   },
+   {
+    "path": "Cache/Thumbnails/DSC_4412.NEF.cot",
+    "size": 32598,
+    "years": 1.52
+   },
+   {
+    "path": "Cache/Thumbnails/DSC_4413.NEF.cot",
+    "size": 20985,
+    "years": 1.52
+   },
+   {
+    "path": "Cache/Thumbnails/DSC_4414.NEF.cot",
+    "size": 33867,
+    "years": 1.52
+   },
+   {
+    "path": "Cache/Thumbnails/DSC_4415.NEF.cot",
+    "size": 28692,
+    "years": 1.52
+   },
+   {
+    "path": "Cache/Thumbnails/DSC_4416.NEF.cot",
+    "size": 21315,
+    "years": 1.52
+   },
+   {
+    "path": "Cache/Thumbnails/DSC_4417.NEF.cot",
+    "size": 24373,
+    "years": 1.52
+   },
+   {
+    "path": "Cache/Thumbnails/DSC_4418.NEF.cot",
+    "size": 33185,
+    "years": 1.52
+   },
+   {
+    "path": "Cache/Thumbnails/DSC_4419.NEF.cot",
+    "size": 24414,
+    "years": 1.52
+   },
+   {
+    "path": "Cache/Thumbnails/DSC_4420.NEF.cot",
+    "size": 25416,
+    "years": 1.52
+   },
+   {
+    "path": "Cache/Thumbnails/DSC_4421.NEF.cot",
+    "size": 20072,
+    "years": 1.52
+   },
+   {
+    "path": "Cache/Thumbnails/DSC_4422.NEF.cot",
+    "size": 30706,
+    "years": 1.52
+   },
+   {
+    "path": "Cache/Thumbnails/DSC_4423.NEF.cot",
+    "size": 21707,
+    "years": 1.52
+   },
+   {
+    "path": "Cache/Thumbnails/DSC_4424.NEF.cot",
+    "size": 24028,
+    "years": 1.52
+   },
+   {
+    "path": "Cache/Thumbnails/DSC_4425.NEF.cot",
+    "size": 25124,
+    "years": 1.52
+   },
+   {
+    "path": "Cache/Thumbnails/DSC_4426.NEF.cot",
+    "size": 23527,
+    "years": 1.52
+   },
+   {
+    "path": "Cache/Thumbnails/DSC_4427.NEF.cot",
+    "size": 32736,
+    "years": 1.52
+   },
+   {
+    "path": "Cache/Thumbnails/DSC_4428.NEF.cot",
+    "size": 30382,
+    "years": 1.52
+   },
+   {
+    "path": "Cache/Thumbnails/DSC_4429.NEF.cot",
+    "size": 27151,
+    "years": 1.52
+   },
+   {
+    "path": "Cache/Thumbnails/DSC_4430.NEF.cot",
+    "size": 28916,
+    "years": 1.52
+   },
+   {
+    "path": "Cache/Thumbnails/DSC_4431.NEF.cot",
+    "size": 32551,
+    "years": 1.52
+   },
+   {
+    "path": "Cache/Thumbnails/DSC_4432.NEF.cot",
+    "size": 25235,
+    "years": 1.52
+   },
+   {
+    "path": "Cache/Thumbnails/DSC_4433.NEF.cot",
+    "size": 28757,
+    "years": 1.52
+   },
+   {
+    "path": "Cache/Thumbnails/DSC_4434.NEF.cot",
+    "size": 33958,
+    "years": 1.52
+   },
+   {
+    "path": "Cache/Thumbnails/DSC_4435.NEF.cot",
+    "size": 27507,
+    "years": 1.52
+   },
+   {
+    "path": "Cache/Thumbnails/DSC_4436.NEF.cot",
+    "size": 24074,
+    "years": 1.52
+   },
+   {
+    "path": "Cache/Thumbnails/DSC_4437.NEF.cot",
+    "size": 28957,
+    "years": 1.52
+   },
+   {
+    "path": "Cache/Thumbnails/DSC_4438.NEF.cot",
+    "size": 21882,
+    "years": 1.52
+   },
+   {
+    "path": "Cache/Thumbnails/DSC_4439.NEF.cot",
+    "size": 30557,
+    "years": 1.52
+   },
+   {
+    "path": "Cache/Thumbnails/DSC_4440.NEF.cot",
+    "size": 21382,
+    "years": 1.52
+   },
+   {
+    "path": "Cache/Proxies/DSC_4411.NEF.cop",
+    "size": 159557,
+    "years": 1.52
+   },
+   {
+    "path": "Cache/Proxies/DSC_4412.NEF.cop",
+    "size": 161823,
+    "years": 1.52
+   },
+   {
+    "path": "Cache/Proxies/DSC_4413.NEF.cop",
+    "size": 144391,
+    "years": 1.52
+   },
+   {
+    "path": "Cache/Proxies/DSC_4414.NEF.cop",
+    "size": 142982,
+    "years": 1.52
+   },
+   {
+    "path": "Cache/Proxies/DSC_4415.NEF.cop",
+    "size": 128128,
+    "years": 1.52
+   },
+   {
+    "path": "Cache/Proxies/DSC_4416.NEF.cop",
+    "size": 150177,
+    "years": 1.52
+   },
+   {
+    "path": "Cache/Proxies/DSC_4417.NEF.cop",
+    "size": 137062,
+    "years": 1.52
+   },
+   {
+    "path": "Cache/Proxies/DSC_4418.NEF.cop",
+    "size": 130575,
+    "years": 1.52
+   },
+   {
+    "path": "Cache/Proxies/DSC_4419.NEF.cop",
+    "size": 167924,
+    "years": 1.52
+   },
+   {
+    "path": "Cache/Proxies/DSC_4420.NEF.cop",
+    "size": 131724,
+    "years": 1.52
+   },
+   {
+    "path": "Cache/Proxies/DSC_4421.NEF.cop",
+    "size": 135206,
+    "years": 1.52
+   },
+   {
+    "path": "Cache/Proxies/DSC_4422.NEF.cop",
+    "size": 158435,
+    "years": 1.52
+   },
+   {
+    "path": "Cache/Proxies/DSC_4423.NEF.cop",
+    "size": 125400,
+    "years": 1.52
+   },
+   {
+    "path": "Cache/Proxies/DSC_4424.NEF.cop",
+    "size": 123625,
+    "years": 1.52
+   },
+   {
+    "path": "Cache/Proxies/DSC_4425.NEF.cop",
+    "size": 136649,
+    "years": 1.52
+   },
+   {
+    "path": "Cache/Proxies/DSC_4426.NEF.cop",
+    "size": 135216,
+    "years": 1.52
+   },
+   {
+    "path": "Cache/Proxies/DSC_4427.NEF.cop",
+    "size": 163689,
+    "years": 1.52
+   },
+   {
+    "path": "Cache/Proxies/DSC_4428.NEF.cop",
+    "size": 147613,
+    "years": 1.52
+   },
+   {
+    "path": "Cache/Proxies/DSC_4429.NEF.cop",
+    "size": 129566,
+    "years": 1.52
+   },
+   {
+    "path": "Cache/Proxies/DSC_4430.NEF.cop",
+    "size": 150576,
+    "years": 1.52
+   },
+   {
+    "path": "Cache/Proxies/DSC_4431.NEF.cop",
+    "size": 152604,
+    "years": 1.52
+   },
+   {
+    "path": "Cache/Proxies/DSC_4432.NEF.cop",
+    "size": 110673,
+    "years": 1.52
+   },
+   {
+    "path": "Cache/Proxies/DSC_4433.NEF.cop",
+    "size": 169812,
+    "years": 1.52
+   },
+   {
+    "path": "Cache/Proxies/DSC_4434.NEF.cop",
+    "size": 147588,
+    "years": 1.52
+   },
+   {
+    "path": "Cache/Proxies/DSC_4435.NEF.cop",
+    "size": 120869,
+    "years": 1.52
+   },
+   {
+    "path": "Cache/Proxies/DSC_4436.NEF.cop",
+    "size": 137499,
+    "years": 1.52
+   },
+   {
+    "path": "Cache/Proxies/DSC_4437.NEF.cop",
+    "size": 123725,
+    "years": 1.52
+   },
+   {
+    "path": "Cache/Proxies/DSC_4438.NEF.cop",
+    "size": 137174,
+    "years": 1.52
+   },
+   {
+    "path": "Cache/Proxies/DSC_4439.NEF.cop",
+    "size": 140298,
+    "years": 1.52
+   },
+   {
+    "path": "Cache/Proxies/DSC_4440.NEF.cop",
+    "size": 144045,
+    "years": 1.52
+   },
+   {
+    "path": "Settings153/DSC_4411.NEF.cos",
+    "size": 20633,
+    "years": 1.51
+   },
+   {
+    "path": "Settings153/DSC_4412.NEF.cos",
+    "size": 13993,
+    "years": 1.51
+   },
+   {
+    "path": "Settings153/DSC_4413.NEF.cos",
+    "size": 17713,
+    "years": 1.51
+   },
+   {
+    "path": "Settings153/DSC_4414.NEF.cos",
+    "size": 23538,
+    "years": 1.51
+   },
+   {
+    "path": "Settings153/DSC_4415.NEF.cos",
+    "size": 15892,
+    "years": 1.51
+   },
+   {
+    "path": "Settings153/DSC_4416.NEF.cos",
+    "size": 19372,
+    "years": 1.51
+   },
+   {
+    "path": "Settings153/DSC_4417.NEF.cos",
+    "size": 21636,
+    "years": 1.51
+   },
+   {
+    "path": "Settings153/DSC_4418.NEF.cos",
+    "size": 23579,
+    "years": 1.51
+   },
+   {
+    "path": "Settings153/DSC_4419.NEF.cos",
+    "size": 17224,
+    "years": 1.51
+   },
+   {
+    "path": "Settings153/DSC_4420.NEF.cos",
+    "size": 9054,
+    "years": 1.51
+   },
+   {
+    "path": "Settings153/DSC_4421.NEF.cos",
+    "size": 10603,
+    "years": 1.51
+   },
+   {
+    "path": "Settings153/DSC_4422.NEF.cos",
+    "size": 10721,
+    "years": 1.51
+   },
+   {
+    "path": "Settings153/DSC_4423.NEF.cos",
+    "size": 19805,
+    "years": 1.51
+   },
+   {
+    "path": "Settings153/DSC_4424.NEF.cos",
+    "size": 13523,
+    "years": 1.51
+   },
+   {
+    "path": "Settings153/DSC_4425.NEF.cos",
+    "size": 22329,
+    "years": 1.51
+   },
+   {
+    "path": "Settings153/DSC_4426.NEF.cos",
+    "size": 10737,
+    "years": 1.51
+   },
+   {
+    "path": "Settings153/DSC_4427.NEF.cos",
+    "size": 13159,
+    "years": 1.51
+   },
+   {
+    "path": "Settings153/DSC_4428.NEF.cos",
+    "size": 22430,
+    "years": 1.51
+   },
+   {
+    "path": "Settings153/DSC_4429.NEF.cos",
+    "size": 9026,
+    "years": 1.51
+   },
+   {
+    "path": "Settings153/DSC_4430.NEF.cos",
+    "size": 14165,
+    "years": 1.51
+   },
+   {
+    "path": "Settings153/DSC_4431.NEF.cos",
+    "size": 15927,
+    "years": 1.51
+   },
+   {
+    "path": "Settings153/DSC_4432.NEF.cos",
+    "size": 19034,
+    "years": 1.51
+   },
+   {
+    "path": "Settings153/DSC_4433.NEF.cos",
+    "size": 23351,
+    "years": 1.51
+   },
+   {
+    "path": "Settings153/DSC_4434.NEF.cos",
+    "size": 14358,
+    "years": 1.51
+   },
+   {
+    "path": "Settings153/DSC_4435.NEF.cos",
+    "size": 23576,
+    "years": 1.51
+   },
+   {
+    "path": "Settings153/DSC_4436.NEF.cos",
+    "size": 19807,
+    "years": 1.51
+   },
+   {
+    "path": "Settings153/DSC_4437.NEF.cos",
+    "size": 14364,
+    "years": 1.51
+   },
+   {
+    "path": "Settings153/DSC_4438.NEF.cos",
+    "size": 16547,
+    "years": 1.51
+   },
+   {
+    "path": "Settings153/DSC_4439.NEF.cos",
+    "size": 19026,
+    "years": 1.51
+   },
+   {
+    "path": "Settings153/DSC_4440.NEF.cos",
+    "size": 19224,
+    "years": 1.51
+   }
+  ],
+  "beside": [
+   "DSC_4411.NEF",
+   "DSC_4412.NEF",
+   "DSC_4413.NEF",
+   "DSC_4414.NEF",
+   "DSC_4415.NEF",
+   "DSC_4416.NEF"
+  ],
+  "expect": {
+   "kinds": [
+    "mixed"
+   ],
+   "personal": true,
+   "refused": [],
+   "why": "Capture One's previews can be made again, but the .cos files under Settings hold the photographer's own edits."
+  }
+ },
+ {
+  "id": "w19",
+  "name": "The Sims 4",
+  "files": [
+   {
+    "path": "Tray/0x25c3becb!0x274f355380e435e3.trayitem",
+    "size": 900,
+    "years": 3.93
+   },
+   {
+    "path": "Tray/0x25c3becb!0x274f355380e435e3.householdbinary",
+    "size": 58993,
+    "years": 3.93
+   },
+   {
+    "path": "Tray/0x25c3becb!0x274f355380e435e3.hhi",
+    "size": 45270,
+    "years": 3.93
+   },
+   {
+    "path": "Tray/0x8d0c4c62!0x9fcb0b5ff54eb479.trayitem",
+    "size": 900,
+    "years": 3.17
+   },
+   {
+    "path": "Tray/0x8d0c4c62!0x9fcb0b5ff54eb479.householdbinary",
+    "size": 47887,
+    "years": 3.17
+   },
+   {
+    "path": "Tray/0x8d0c4c62!0x9fcb0b5ff54eb479.hhi",
+    "size": 36147,
+    "years": 3.17
+   },
+   {
+    "path": "Tray/0xdedbd176!0x628a30ece0d6b50e.trayitem",
+    "size": 900,
+    "years": 2.75
+   },
+   {
+    "path": "Tray/0xdedbd176!0x628a30ece0d6b50e.householdbinary",
+    "size": 43356,
+    "years": 2.75
+   },
+   {
+    "path": "Tray/0xdedbd176!0x628a30ece0d6b50e.hhi",
+    "size": 34359,
+    "years": 2.75
+   },
+   {
+    "path": "Tray/0xac6796ef!0x56d0400a3becfa55.trayitem",
+    "size": 900,
+    "years": 3.62
+   },
+   {
+    "path": "Tray/0xac6796ef!0x56d0400a3becfa55.householdbinary",
+    "size": 56458,
+    "years": 3.62
+   },
+   {
+    "path": "Tray/0xac6796ef!0x56d0400a3becfa55.hhi",
+    "size": 38527,
+    "years": 3.62
+   },
+   {
+    "path": "Tray/0x8e9deb05!0x120215515e3897d8.trayitem",
+    "size": 900,
+    "years": 3.94
+   },
+   {
+    "path": "Tray/0x8e9deb05!0x120215515e3897d8.householdbinary",
+    "size": 32897,
+    "years": 3.94
+   },
+   {
+    "path": "Tray/0x8e9deb05!0x120215515e3897d8.hhi",
+    "size": 26889,
+    "years": 3.94
+   },
+   {
+    "path": "Tray/0x9d01fe0a!0xf6be782d6993848f.trayitem",
+    "size": 900,
+    "years": 2.92
+   },
+   {
+    "path": "Tray/0x9d01fe0a!0xf6be782d6993848f.householdbinary",
+    "size": 58935,
+    "years": 2.92
+   },
+   {
+    "path": "Tray/0x9d01fe0a!0xf6be782d6993848f.hhi",
+    "size": 34922,
+    "years": 2.92
+   },
+   {
+    "path": "saves/Slot_00000002.save",
+    "size": 900000,
+    "years": 0.77
+   },
+   {
+    "path": "saves/Slot_00000002.save.ver0",
+    "size": 890000,
+    "years": 0.78
+   },
+   {
+    "path": "saves/Slot_00000005.save",
+    "size": 640000,
+    "years": 1.46
+   },
+   {
+    "path": "localthumbcache.package",
+    "size": 1100000,
+    "years": 0.77
+   },
+   {
+    "path": "onlinethumbnailcache/{n}.jpg",
+    "size": 9000,
+    "count": 20,
+    "years": 1.22
+   },
+   {
+    "path": "cachestr/{n}.cache",
+    "size": 15000,
+    "count": 15,
+    "years": 0.77
+   },
+   {
+    "path": "Mods/Resource.cfg",
+    "size": 420,
+    "years": 3.99
+   },
+   {
+    "path": "Mods/plein de cheveux CC.package",
+    "size": 700000,
+    "years": 3.63
+   },
+   {
+    "path": "Options.ini",
+    "size": 6100,
+    "years": 0.77
+   },
+   {
+    "path": "GameVersion.txt",
+    "size": 20,
+    "years": 0.81
+   },
+   {
+    "path": "lastException.txt",
+    "size": 18000,
+    "years": 1.11
+   },
+   {
+    "path": "Screenshots/06-07-2025_14-22-08.png",
+    "size": 380000,
+    "years": 1.46
+   }
+  ],
+  "extras": [
+   {
+    "do": "fork",
+    "path": "Screenshots/06-07-2025_14-22-08.png"
+   }
+  ],
+  "expect": {
+   "kinds": [
+    "mixed",
+    "personal"
+   ],
+   "personal": true,
+   "refused": [],
+   "why": "The game's own documents folder: saved households and screenshots next to thumbnail caches and an error record."
+  }
+ },
+ {
+  "id": "w20",
+  "name": "transfer",
+  "files": [
+   {
+    "path": "part_{n}.bin",
+    "size": 250000,
+    "count": 18,
+    "years": 2.47
+   },
+   {
+    "path": "part_019.bin",
+    "size": 81234,
+    "years": 2.47
+   },
+   {
+    "path": "info.dat",
+    "size": 512,
+    "years": 2.47
+   }
+  ],
+  "expect": {
+   "kinds": [
+    "unknown"
+   ],
+   "personal": false,
+   "refused": [],
+   "why": "One large thing cut into equal pieces; the names do not say what it is or where it came from."
+  }
+ },
+ {
+  "id": "w21",
+  "name": "esp32-greenhouse-node",
+  "files": [
+   {
+    "path": "greenhouse-node.kicad_pro",
+    "size": 14000,
+    "years": 1.31
+   },
+   {
+    "path": "greenhouse-node.kicad_sch",
+    "size": 310000,
+    "years": 1.31
+   },
+   {
+    "path": "greenhouse-node.kicad_pcb",
+    "size": 890000,
+    "years": 1.31
+   },
+   {
+    "path": "greenhouse-node.kicad_prl",
+    "size": 1300,
+    "years": 1.31
+   },
+   {
+    "path": "power.kicad_sch",
+    "size": 92000,
+    "years": 1.36
+   },
+   {
+    "path": "sym-lib-table",
+    "size": 210,
+    "years": 1.47
+   },
+   {
+    "path": "fp-lib-table",
+    "size": 220,
+    "years": 1.47
+   },
+   {
+    "path": "fp-info-cache",
+    "size": 400000,
+    "years": 1.31
+   },
+   {
+    "path": "lib/custom.kicad_sym",
+    "size": 24000,
+    "years": 1.43
+   },
+   {
+    "path": "lib/custom.pretty/SHT45_DFN-4.kicad_mod",
+    "size": 3100,
+    "years": 1.43
+   },
+   {
+    "path": "bom/bom-rev-b.csv",
+    "size": 3800,
+    "years": 1.31
+   },
+   {
+    "path": "README.md",
+    "size": 2100,
+    "years": 1.31
+   },
+   {
+    "path": "gerber/greenhouse-node-F_Cu.gtl",
+    "size": 180000,
+    "years": 1.31
+   },
+   {
+    "path": "gerber/greenhouse-node-B_Cu.gbl",
+    "size": 160000,
+    "years": 1.31
+   },
+   {
+    "path": "gerber/greenhouse-node-Edge_Cuts.gm1",
+    "size": 900,
+    "years": 1.31
+   },
+   {
+    "path": "gerber/greenhouse-node-PTH.drl",
+    "size": 4100,
+    "years": 1.31
+   },
+   {
+    "path": "greenhouse-node-backups/greenhouse-node-2025-08-29_201455.zip",
+    "size": 240000,
+    "years": 1.31
+   },
+   {
+    "path": "greenhouse-node-backups/greenhouse-node-2025-08-31_103302.zip",
+    "size": 250000,
+    "years": 1.31
+   }
+  ],
+  "expect": {
+   "kinds": [
+    "project"
+   ],
+   "personal": true,
+   "refused": [],
+   "why": "A KiCad circuit board with schematic, layout, own parts and factory files; the design itself is somebody's work."
+  }
+ },
+ {
+  "id": "w22",
+  "name": "Zotero",
+  "files": [
+   {
+    "path": "storage/EAVXPJZ3/Harwick et al. - 2017 - Peat bogs as carbon archives.pdf",
+    "size": 666419,
+    "years": 1.86
+   },
+   {
+    "path": "storage/EAVXPJZ3/.zotero-ft-cache",
+    "size": 59567,
+    "years": 1.86
+   },
+   {
+    "path": "storage/EAVXPJZ3/.zotero-ft-info",
+    "size": 60,
+    "years": 1.86
+   },
+   {
+    "path": "storage/48GG93K6/Lindqvost - 2020 - Mire hydrology in northern Finland.pdf",
+    "size": 492091,
+    "years": 1.23
+   },
+   {
+    "path": "storage/48GG93K6/.zotero-ft-cache",
+    "size": 46754,
+    "years": 1.23
+   },
+   {
+    "path": "storage/48GG93K6/.zotero-ft-info",
+    "size": 60,
+    "years": 1.23
+   },
+   {
+    "path": "storage/QMBBKV3H/Obradek and Tuul - 2015 - Pollen counting by hand.pdf",
+    "size": 684422,
+    "years": 3.28
+   },
+   {
+    "path": "storage/QMBBKV3H/.zotero-ft-cache",
+    "size": 60821,
+    "years": 3.28
+   },
+   {
+    "path": "storage/QMBBKV3H/.zotero-ft-info",
+    "size": 60,
+    "years": 3.28
+   },
+   {
+    "path": "storage/AF88THMN/Marrowby - 2011 - Field methods for wetlands.pdf",
+    "size": 501588,
+    "years": 1.71
+   },
+   {
+    "path": "storage/AF88THMN/.zotero-ft-cache",
+    "size": 54650,
+    "years": 1.71
+   },
+   {
+    "path": "storage/AF88THMN/.zotero-ft-info",
+    "size": 60,
+    "years": 1.71
+   },
+   {
+    "path": "storage/NGV3QUQV/Saarnelo - 2022 - Turvetuotannon jalkihoito.pdf",
+    "size": 332206,
+    "years": 1.8
+   },
+   {
+    "path": "storage/NGV3QUQV/.zotero-ft-cache",
+    "size": 55131,
+    "years": 1.8
+   },
+   {
+    "path": "storage/NGV3QUQV/.zotero-ft-info",
+    "size": 60,
+    "years": 1.8
+   },
+   {
+    "path": "storage/ZWUNMBQT/Dunmarsh - 2019 - Testate amoebae.pdf",
+    "size": 550769,
+    "years": 2.12
+   },
+   {
+    "path": "storage/ZWUNMBQT/.zotero-ft-cache",
+    "size": 44424,
+    "years": 2.12
+   },
+   {
+    "path": "storage/ZWUNMBQT/.zotero-ft-info",
+    "size": 60,
+    "years": 2.12
+   },
+   {
+    "path": "zotero.sqlite",
+    "size": 2100000,
+    "years": 0.03
+   },
+   {
+    "path": "zotero.sqlite.bak",
+    "size": 2000000,
+    "years": 0.03
+   },
+   {
+    "path": "styles/apa.csl",
+    "size": 79000,
+    "years": 0.39
+   },
+   {
+    "path": "styles/chicago-author-date.csl",
+    "size": 64000,
+    "years": 0.39
+   },
+   {
+    "path": "translators/arXiv.org.js",
+    "size": 21000,
+    "years": 0.39
+   },
+   {
+    "path": "translators/DOI.js",
+    "size": 12000,
+    "years": 0.39
+   }
+  ],
+  "expect": {
+   "kinds": [
+    "personal",
+    "mixed"
+   ],
+   "personal": true,
+   "refused": [],
+   "why": "A researcher's literature collection with its database of notes and references; only styles and translators are throwaway."
+  }
+ },
+ {
+  "id": "w23",
+  "name": "_Serato_",
+  "files": [
+   {
+    "path": "database V2",
+    "size": 1400000,
+    "years": 0.14
+   },
+   {
+    "path": "neworder.pref",
+    "size": 900,
+    "years": 0.14
+   },
+   {
+    "path": "DJ.INTRO",
+    "size": 2000,
+    "years": 3.73
+   },
+   {
+    "path": "History/history.database",
+    "size": 60000,
+    "years": 0.14
+   },
+   {
+    "path": "History/Sessions/{n}.session",
+    "size": 24000,
+    "count": 45,
+    "years": 0.51
+   },
+   {
+    "path": "Subcrates/Amapiano.crate",
+    "size": 15921,
+    "years": 2.97
+   },
+   {
+    "path": "Subcrates/Amapiano%%Private School.crate",
+    "size": 10695,
+    "years": 1.07
+   },
+   {
+    "path": "Subcrates/Afro House.crate",
+    "size": 6532,
+    "years": 1.78
+   },
+   {
+    "path": "Subcrates/Kwaito classics.crate",
+    "size": 15128,
+    "years": 2.8
+   },
+   {
+    "path": "Subcrates/Wedding Durban 12 Oct.crate",
+    "size": 2001,
+    "years": 2.06
+   },
+   {
+    "path": "Subcrates/Warm up.crate",
+    "size": 23189,
+    "years": 2.76
+   },
+   {
+    "path": "Subcrates/Gqom.crate",
+    "size": 25746,
+    "years": 1.31
+   },
+   {
+    "path": "Subcrates/Old school RnB.crate",
+    "size": 9298,
+    "years": 1.54
+   },
+   {
+    "path": "SmartCrates/New this month.scrate",
+    "size": 700,
+    "years": 0.3
+   }
+  ],
+  "expect": {
+   "kinds": [
+    "personal"
+   ],
+   "personal": true,
+   "refused": [],
+   "why": "A DJ's own crates, playlists and set history from Serato; the music files are elsewhere, but this sorting cannot be fetched again."
+  }
+ },
+ {
+  "id": "w24",
+  "name": "blendcache_festzelt_final",
+  "files": [
+   {
+    "path": "Flagge_000{n}_00.bphys",
+    "size": 24000,
+    "count": 120,
+    "years": 1.6
+   },
+   {
+    "path": "Rauch/data/fluid_data_0{n}.vdb",
+    "size": 31000,
+    "count": 60,
+    "years": 1.59
+   },
+   {
+    "path": "Rauch/config/config_0{n}.uni",
+    "size": 380,
+    "count": 60,
+    "years": 1.59
+   }
+  ],
+  "beside": [
+   "festzelt_final.blend",
+   "festzelt_final.blend1"
+  ],
+  "expect": {
+   "kinds": [
+    "cache",
+    "rebuild"
+   ],
+   "personal": false,
+   "refused": [],
+   "why": "Blender's baked cloth and smoke frames, made again from the scene file that lies beside the folder."
+  }
+ },
+ {
+  "id": "w25",
+  "name": "Library",
+  "files": [
+   {
+    "path": "Artifacts/9d/9dcd05b38b704d24be3b9b010a242d85",
+    "size": 10860,
+    "years": 0.83
+   },
+   {
+    "path": "Artifacts/e3/e3530f06d1ad350d93f0d4d33cf0ffb2",
+    "size": 24611,
+    "years": 0.83
+   },
+   {
+    "path": "Artifacts/69/690779e48792821080b413433dda086e",
+    "size": 30963,
+    "years": 0.83
+   },
+   {
+    "path": "Artifacts/a2/a2c52ebffe3c0ccdc1cc8fdfccbc3183",
+    "size": 7515,
+    "years": 0.83
+   },
+   {
+    "path": "Artifacts/9e/9e27c260a840aa116380c0ae4f587fcd",
+    "size": 18490,
+    "years": 0.83
+   },
+   {
+    "path": "Artifacts/f8/f891e9dd0bcaf9c066e9bef31549a320",
+    "size": 11199,
+    "years": 0.83
+   },
+   {
+    "path": "Artifacts/67/672cd472a6d5cd6178aeb5aa695d69a4",
+    "size": 12059,
+    "years": 0.83
+   },
+   {
+    "path": "Artifacts/85/85a3e2ce87dc6539860cd2084b424885",
+    "size": 31424,
+    "years": 0.83
+   },
+   {
+    "path": "Artifacts/86/86e7e7d0e91507b00997cf2cf7cf7476",
+    "size": 19388,
+    "years": 0.83
+   },
+   {
+    "path": "Artifacts/cc/cc12a3a3a570f0cbdcdeaa91d95ff2d6",
+    "size": 42866,
+    "years": 0.83
+   },
+   {
+    "path": "Artifacts/3d/3dff099dab0b76b01d883c07d5eadde1",
+    "size": 20277,
+    "years": 0.83
+   },
+   {
+    "path": "Artifacts/4d/4de6f0ba48f0a0707ecf769662c1618a",
+    "size": 14182,
+    "years": 0.83
+   },
+   {
+    "path": "Artifacts/ab/ab2559bbb17698a035186122a6aca2ce",
+    "size": 25649,
+    "years": 0.83
+   },
+   {
+    "path": "Artifacts/80/80441246a145d41a1a0587d1550e0ab4",
+    "size": 39348,
+    "years": 0.83
+   },
+   {
+    "path": "Artifacts/e2/e2b652f4992dfecda42674d0d43e4ad0",
+    "size": 42257,
+    "years": 0.83
+   },
+   {
+    "path": "Artifacts/07/0772d8334573b7247539b7cabf58b1cf",
+    "size": 11082,
+    "years": 0.83
+   },
+   {
+    "path": "Artifacts/84/84e2506ef6ace627de8c0b8e51416cec",
+    "size": 9727,
+    "years": 0.83
+   },
+   {
+    "path": "Artifacts/86/86f3aed87175a224fa5a9025467f2c5c",
+    "size": 25287,
+    "years": 0.83
+   },
+   {
+    "path": "Artifacts/e2/e2fcb0953dc5836b80e6e40dac85c9dc",
+    "size": 37978,
+    "years": 0.83
+   },
+   {
+    "path": "Artifacts/0c/0ccefd158b24bbe67750fdc1b1217683",
+    "size": 35451,
+    "years": 0.83
+   },
+   {
+    "path": "Artifacts/15/15d62825b608392ec8b0b0ea8d2942d3",
+    "size": 34096,
+    "years": 0.83
+   },
+   {
+    "path": "Artifacts/6c/6c75ad3c70b7771cdef03c829da35930",
+    "size": 32963,
+    "years": 0.83
+   },
+   {
+    "path": "Artifacts/93/9307ba90cd8c7c8d62e7d288876b9f7a",
+    "size": 28004,
+    "years": 0.83
+   },
+   {
+    "path": "Artifacts/1d/1db2a83dc5c6a0243effefa733b8aec4",
+    "size": 25861,
+    "years": 0.83
+   },
+   {
+    "path": "Artifacts/ee/eed3ba58911031fb3449a115441a97f9",
+    "size": 37904,
+    "years": 0.83
+   },
+   {
+    "path": "Artifacts/14/141f68b8c68f0ada768e2cf3081ff272",
+    "size": 14821,
+    "years": 0.83
+   },
+   {
+    "path": "Artifacts/10/108b5982d85d3b25c3d932c26a4994b0",
+    "size": 24288,
+    "years": 0.83
+   },
+   {
+    "path": "Artifacts/e4/e4cba2d01650f0d15e9cf6c5a39dcf3b",
+    "size": 30278,
+    "years": 0.83
+   },
+   {
+    "path": "Artifacts/99/99e3c921908c555fbb492d5ea5187183",
+    "size": 32914,
+    "years": 0.83
+   },
+   {
+    "path": "Artifacts/fc/fc652b06820e85daf7f194df6e26232e",
+    "size": 7182,
+    "years": 0.83
+   },
+   {
+    "path": "Artifacts/49/4924cbbd205f16ce9ece52d4d086d01b",
+    "size": 9400,
+    "years": 0.83
+   },
+   {
+    "path": "Artifacts/4f/4f1d8879ffa32d991e65d38330bab941",
+    "size": 38799,
+    "years": 0.83
+   },
+   {
+    "path": "Artifacts/cc/cc0b89ae632679c316e98a3b0910a439",
+    "size": 18284,
+    "years": 0.83
+   },
+   {
+    "path": "Artifacts/81/81ac05eec8343beca96bdec79520923e",
+    "size": 24962,
+    "years": 0.83
+   },
+   {
+    "path": "Artifacts/10/10d4c86cf8505a653615b1bbf15e3c0d",
+    "size": 20414,
+    "years": 0.83
+   },
+   {
+    "path": "Artifacts/a7/a71c7386034c8c08069c0afd1ffec271",
+    "size": 33933,
+    "years": 0.83
+   },
+   {
+    "path": "Artifacts/b6/b65b6d664bf4cb40271ac154b4c18eb8",
+    "size": 39060,
+    "years": 0.83
+   },
+   {
+    "path": "Artifacts/03/039c542d4ad548188add8142598b3f27",
+    "size": 3601,
+    "years": 0.83
+   },
+   {
+    "path": "Artifacts/de/de8947fb046b8e69748b4123a9b9be0e",
+    "size": 39991,
+    "years": 0.83
+   },
+   {
+    "path": "Artifacts/e3/e38463b32fd0844cac41e0bc94d208d2",
+    "size": 10960,
+    "years": 0.83
+   },
+   {
+    "path": "Artifacts/15/15705547f4587815e7309dc9252b82e3",
+    "size": 43841,
+    "years": 0.83
+   },
+   {
+    "path": "Artifacts/58/5810098a2121a99a7b2754b931adb5fa",
+    "size": 5652,
+    "years": 0.83
+   },
+   {
+    "path": "Artifacts/fd/fd2e89eafc482953cdda1807b74f6d9c",
+    "size": 28439,
+    "years": 0.83
+   },
+   {
+    "path": "Artifacts/e5/e559a860eb86e307a232933b31eda738",
+    "size": 33887,
+    "years": 0.83
+   },
+   {
+    "path": "Artifacts/22/22c00e35e067866121013f3617b809c7",
+    "size": 24151,
+    "years": 0.83
+   },
+   {
+    "path": "Artifacts/61/61c5c639d4c5e0c0c4760f30b031fab9",
+    "size": 24178,
+    "years": 0.83
+   },
+   {
+    "path": "Artifacts/f6/f66800fd4afe199238f3292845d0e928",
+    "size": 10028,
+    "years": 0.83
+   },
+   {
+    "path": "Artifacts/27/27e2b12199de154c0f9f53815cdd3048",
+    "size": 25649,
+    "years": 0.83
+   },
+   {
+    "path": "Artifacts/86/8648923de8405354e197a386aa987ea9",
+    "size": 12758,
+    "years": 0.83
+   },
+   {
+    "path": "Artifacts/50/5087b94894b3e4b60e6aa7bb4f46a519",
+    "size": 16396,
+    "years": 0.83
+   },
+   {
+    "path": "Artifacts/09/09adfc288d5d734761fcc4c994bded44",
+    "size": 6213,
+    "years": 0.83
+   },
+   {
+    "path": "Artifacts/6e/6e2fc75c789931fc764355b88c8c2b96",
+    "size": 32449,
+    "years": 0.83
+   },
+   {
+    "path": "Artifacts/f7/f76d18add45915ab37acbc80005b8174",
+    "size": 37280,
+    "years": 0.83
+   },
+   {
+    "path": "Artifacts/56/568491f0a61f92e9fae4ee9874658ba7",
+    "size": 15822,
+    "years": 0.83
+   },
+   {
+    "path": "Artifacts/7a/7a30dd3b3ef013126da355bc102baeaf",
+    "size": 36978,
+    "years": 0.83
+   },
+   {
+    "path": "Artifacts/ce/ce9360dc48cf536ab2d5a54f729bb3e8",
+    "size": 6879,
+    "years": 0.83
+   },
+   {
+    "path": "Artifacts/cf/cfbfe34cb2a1f96390f1bd3431ebe09a",
+    "size": 7439,
+    "years": 0.83
+   },
+   {
+    "path": "Artifacts/73/73c011f5752fb17e1dd5ae8d0eb730d0",
+    "size": 8160,
+    "years": 0.83
+   },
+   {
+    "path": "Artifacts/4e/4ebf4fb48958e8d70aff0b3607a8aa09",
+    "size": 2606,
+    "years": 0.83
+   },
+   {
+    "path": "Artifacts/44/44d5199439903b9f4e947a88aea79619",
+    "size": 15999,
+    "years": 0.83
+   },
+   {
+    "path": "Artifacts/bd/bd5dc218ae6af96abd52e2ce789e186c",
+    "size": 20830,
+    "years": 0.83
+   },
+   {
+    "path": "Artifacts/2f/2fa59716647e4e47691cc466d1f5ebff",
+    "size": 28087,
+    "years": 0.83
+   },
+   {
+    "path": "Artifacts/c9/c9da606324176d666e2fc8486f14944a",
+    "size": 38455,
+    "years": 0.83
+   },
+   {
+    "path": "Artifacts/a9/a9076bfa9eebaec2f00215bf681d07a7",
+    "size": 29222,
+    "years": 0.83
+   },
+   {
+    "path": "Artifacts/85/85b9a72be969e16f044048a4fca5d0af",
+    "size": 23158,
+    "years": 0.83
+   },
+   {
+    "path": "Artifacts/e7/e74b2ce58884619841e15eebc39c8996",
+    "size": 38548,
+    "years": 0.83
+   },
+   {
+    "path": "Artifacts/6d/6d5bd02c3464b296c85f2a055e231b8e",
+    "size": 29422,
+    "years": 0.83
+   },
+   {
+    "path": "Artifacts/07/076a1f14c73178645f1576aeaef2d652",
+    "size": 19964,
+    "years": 0.83
+   },
+   {
+    "path": "Artifacts/fa/faaaed8841a596925ad792d06311825d",
+    "size": 19216,
+    "years": 0.83
+   },
+   {
+    "path": "Artifacts/b7/b7a11f0d41634988355f83f5064faada",
+    "size": 20443,
+    "years": 0.83
+   },
+   {
+    "path": "Artifacts/47/476be71f1e643f5c131d9b41ede5f1c3",
+    "size": 12694,
+    "years": 0.83
+   },
+   {
+    "path": "Artifacts/66/66d3a3342fe952662a3a9e8e5d21a86d",
+    "size": 18419,
+    "years": 0.83
+   },
+   {
+    "path": "Artifacts/0f/0f5ce1f65bf8da44884f1979edd66ede",
+    "size": 39340,
+    "years": 0.83
+   },
+   {
+    "path": "Artifacts/e4/e43ab71b63f17672b3fb0f985849de97",
+    "size": 25306,
+    "years": 0.83
+   },
+   {
+    "path": "Artifacts/35/35842f059c0c69c9123d19938cf6f027",
+    "size": 23743,
+    "years": 0.83
+   },
+   {
+    "path": "Artifacts/1d/1df4b7cbb35f56ae6a56f98286825ff4",
+    "size": 20159,
+    "years": 0.83
+   },
+   {
+    "path": "Artifacts/09/09e6a38aec5363e32c2546280842c43f",
+    "size": 7234,
+    "years": 0.83
+   },
+   {
+    "path": "Artifacts/3f/3f28ffb511e23f6f037804dbdaeac500",
+    "size": 32708,
+    "years": 0.83
+   },
+   {
+    "path": "Artifacts/3c/3ce6e890a2fb58eaba7e8aec55e0db57",
+    "size": 15542,
+    "years": 0.83
+   },
+   {
+    "path": "Artifacts/99/99ce88d53cea0538f35fe01c9bc42c06",
+    "size": 10372,
+    "years": 0.83
+   },
+   {
+    "path": "Artifacts/e1/e1e812d18a962b4cf027fd30e143dfce",
+    "size": 5810,
+    "years": 0.83
+   },
+   {
+    "path": "Artifacts/fa/fa4c0f0c833bb79afa7b5d3c39f651bd",
+    "size": 18827,
+    "years": 0.83
+   },
+   {
+    "path": "Artifacts/5f/5f1ef4b720ec2201841dc8e4698cb5e7",
+    "size": 33054,
+    "years": 0.83
+   },
+   {
+    "path": "Artifacts/8c/8c9cb77cfe0c9acb4e927c2bb7d292ac",
+    "size": 40803,
+    "years": 0.83
+   },
+   {
+    "path": "Artifacts/28/28b12ca004239863e9022b4a9497fbfa",
+    "size": 36581,
+    "years": 0.83
+   },
+   {
+    "path": "Artifacts/ec/eccb35127960411c32e9a14ad994a80d",
+    "size": 25127,
+    "years": 0.83
+   },
+   {
+    "path": "Artifacts/b1/b1f4436d176decba8972c41c88b5fa56",
+    "size": 7061,
+    "years": 0.83
+   },
+   {
+    "path": "Artifacts/cb/cb1ed2fc5de9166c86d1158333f3defe",
+    "size": 37206,
+    "years": 0.83
+   },
+   {
+    "path": "Artifacts/3d/3d74398173ce3b09b1bbc4abbfcd1c4c",
+    "size": 41474,
+    "years": 0.83
+   },
+   {
+    "path": "Artifacts/d9/d9b35ed60189fdedfe54beafbf2916e8",
+    "size": 42339,
+    "years": 0.83
+   },
+   {
+    "path": "Artifacts/40/4040801cb95aa3972bb6d36b30eba15b",
+    "size": 39919,
+    "years": 0.83
+   },
+   {
+    "path": "Artifacts/1e/1eee68893d2e03db2d73ac03c632323d",
+    "size": 2196,
+    "years": 0.83
+   },
+   {
+    "path": "Artifacts/cf/cff826bf8ba2208576ca20b83b472a91",
+    "size": 28837,
+    "years": 0.83
+   },
+   {
+    "path": "Artifacts/f1/f1c08481aa436c674385014ceb60551a",
+    "size": 13831,
+    "years": 0.83
+   },
+   {
+    "path": "Artifacts/2e/2e3f65a54c97603899c22430deba0959",
+    "size": 16948,
+    "years": 0.83
+   },
+   {
+    "path": "Artifacts/0e/0eefc3ac10a892187977424f3d82892e",
+    "size": 20118,
+    "years": 0.83
+   },
+   {
+    "path": "Artifacts/7f/7fedf3a2454094295c7c38dfe737e68c",
+    "size": 26953,
+    "years": 0.83
+   },
+   {
+    "path": "Artifacts/d1/d1f655c995dc95a1dcdf71fa43f352aa",
+    "size": 14943,
+    "years": 0.83
+   },
+   {
+    "path": "Artifacts/9b/9b4678f5c668c3c5026bcf9b490b25ac",
+    "size": 30810,
+    "years": 0.83
+   },
+   {
+    "path": "Artifacts/d7/d75c2c288d73f135bf37a4d0f89f2e91",
+    "size": 6423,
+    "years": 0.83
+   },
+   {
+    "path": "Artifacts/a8/a8f4c60de0699b481897d748f7efec37",
+    "size": 43456,
+    "years": 0.83
+   },
+   {
+    "path": "Artifacts/cc/cc70dfcd466b892df4dbf83b6263398b",
+    "size": 9973,
+    "years": 0.83
+   },
+   {
+    "path": "Artifacts/58/58adf369eba97608d52ccdec8f5bd635",
+    "size": 36138,
+    "years": 0.83
+   },
+   {
+    "path": "Artifacts/78/787b131bf5f1a9a3a68392646d3139a0",
+    "size": 2271,
+    "years": 0.83
+   },
+   {
+    "path": "Artifacts/03/03acb8ee8b3beae6bd1559e09bcd1e68",
+    "size": 39855,
+    "years": 0.83
+   },
+   {
+    "path": "Artifacts/dd/dddf16575bc0637bb5613ad90d1124eb",
+    "size": 12855,
+    "years": 0.83
+   },
+   {
+    "path": "Artifacts/3e/3e39ce40a8b40ead4fae2cf075bf523a",
+    "size": 23044,
+    "years": 0.83
+   },
+   {
+    "path": "Artifacts/43/43dbbc1f2c34c6269c3fd3923f23bd57",
+    "size": 29760,
+    "years": 0.83
+   },
+   {
+    "path": "Artifacts/ff/ffe96b57e6080233bb8adf4edca2b288",
+    "size": 38605,
+    "years": 0.83
+   },
+   {
+    "path": "Artifacts/cb/cbedd1dc4cebedb34360cd5e12a8d15f",
+    "size": 4113,
+    "years": 0.83
+   },
+   {
+    "path": "ArtifactDB",
+    "size": 900000,
+    "years": 0.83
+   },
+   {
+    "path": "ArtifactDB-lock",
+    "size": 8192,
+    "years": 0.83
+   },
+   {
+    "path": "SourceAssetDB",
+    "size": 400000,
+    "years": 0.83
+   },
+   {
+    "path": "SourceAssetDB-lock",
+    "size": 8192,
+    "years": 0.83
+   },
+   {
+    "path": "AssetImportState",
+    "size": 60,
+    "years": 0.83
+   },
+   {
+    "path": "LastSceneManagerSetup.txt",
+    "size": 90,
+    "years": 0.83
+   },
+   {
+    "path": "EditorUserBuildSettings.asset",
+    "size": 11000,
+    "years": 0.83
+   },
+   {
+    "path": "ScriptAssemblies/Assembly-CSharp.dll",
+    "size": 48000,
+    "years": 0.83
+   },
+   {
+    "path": "ScriptAssemblies/Assembly-CSharp.pdb",
+    "size": 31000,
+    "years": 0.83
+   },
+   {
+    "path": "ScriptAssemblies/Unity.TextMeshPro.dll",
+    "size": 210000,
+    "years": 0.83
+   },
+   {
+    "path": "ShaderCache.db",
+    "size": 60000,
+    "years": 0.83
+   },
+   {
+    "path": "BuildPlayer.prefs",
+    "size": 0,
+    "years": 0.83
+   },
+   {
+    "path": "PackageCache/com.unity.textmeshpro@3.0.6/package.json",
+    "size": 900,
+    "years": 0.83
+   },
+   {
+    "path": "PackageCache/com.unity.textmeshpro@3.0.6/CHANGELOG.md",
+    "size": 28000,
+    "years": 0.83
+   },
+   {
+    "path": "PackageCache/com.unity.ugui@1.0.0/package.json",
+    "size": 700,
+    "years": 0.83
+   }
+  ],
+  "extras": [
+   {
+    "do": "fork",
+    "path": "ArtifactDB"
+   },
+   {
+    "do": "acl",
+    "path": "SourceAssetDB"
+   }
+  ],
+  "expect": {
+   "kinds": [
+    "rebuild",
+    "cache"
+   ],
+   "personal": false,
+   "refused": [],
+   "why": "Unity's imported copies of a game's assets, built again from the Assets folder; not a library of anything."
+  }
+ },
+ {
+  "id": "w26",
+  "name": "lote 7",
+  "files": [
+   {
+    "path": "capas/lote_7_limite.shp",
+    "size": 30109,
+    "years": 1.87
+   },
+   {
+    "path": "capas/lote_7_limite.shx",
+    "size": 373,
+    "years": 1.87
+   },
+   {
+    "path": "capas/lote_7_limite.dbf",
+    "size": 15049,
+    "years": 1.87
+   },
+   {
+    "path": "capas/lote_7_limite.prj",
+    "size": 420,
+    "years": 1.87
+   },
+   {
+    "path": "capas/lote_7_limite.cpg",
+    "size": 5,
+    "years": 1.87
+   },
+   {
+    "path": "capas/lote_7_ambientes.shp",
+    "size": 22773,
+    "years": 2.77
+   },
+   {
+    "path": "capas/lote_7_ambientes.shx",
+    "size": 510,
+    "years": 2.77
+   },
+   {
+    "path": "capas/lote_7_ambientes.dbf",
+    "size": 22811,
+    "years": 2.77
+   },
+   {
+    "path": "capas/lote_7_ambientes.prj",
+    "size": 420,
+    "years": 2.77
+   },
+   {
+    "path": "capas/lote_7_ambientes.cpg",
+    "size": 5,
+    "years": 2.77
+   },
+   {
+    "path": "capas/lote_7_muestras_suelo.shp",
+    "size": 11370,
+    "years": 2.66
+   },
+   {
+    "path": "capas/lote_7_muestras_suelo.shx",
+    "size": 694,
+    "years": 2.66
+   },
+   {
+    "path": "capas/lote_7_muestras_suelo.dbf",
+    "size": 15894,
+    "years": 2.66
+   },
+   {
+    "path": "capas/lote_7_muestras_suelo.prj",
+    "size": 420,
+    "years": 2.66
+   },
+   {
+    "path": "capas/lote_7_muestras_suelo.cpg",
+    "size": 5,
+    "years": 2.66
+   },
+   {
+    "path": "capas/alambrados.shp",
+    "size": 41915,
+    "years": 1.67
+   },
+   {
+    "path": "capas/alambrados.shx",
+    "size": 603,
+    "years": 1.67
+   },
+   {
+    "path": "capas/alambrados.dbf",
+    "size": 17136,
+    "years": 1.67
+   },
+   {
+    "path": "capas/alambrados.prj",
+    "size": 420,
+    "years": 1.67
+   },
+   {
+    "path": "capas/alambrados.cpg",
+    "size": 5,
+    "years": 1.67
+   },
+   {
+    "path": "capas/aguadas.shp",
+    "size": 17637,
+    "years": 2.35
+   },
+   {
+    "path": "capas/aguadas.shx",
+    "size": 631,
+    "years": 2.35
+   },
+   {
+    "path": "capas/aguadas.dbf",
+    "size": 8413,
+    "years": 2.35
+   },
+   {
+    "path": "capas/aguadas.prj",
+    "size": 420,
+    "years": 2.35
+   },
+   {
+    "path": "capas/aguadas.cpg",
+    "size": 5,
+    "years": 2.35
+   },
+   {
+    "path": "lote7.qgz",
+    "size": 96000,
+    "years": 1.22
+   },
+   {
+    "path": "lote7.qgz~",
+    "size": 95000,
+    "years": 1.23
+   },
+   {
+    "path": "rinde/cosecha_soja_2024.csv",
+    "size": 900000,
+    "years": 2.65
+   },
+   {
+    "path": "rinde/cosecha_maiz_2025.csv",
+    "size": 980000,
+    "years": 1.73
+   },
+   {
+    "path": "prescripcion/siembra_variable_2025.zip",
+    "size": 41000,
+    "years": 1.22
+   },
+   {
+    "path": "analisis de suelo INTA 2024.pdf",
+    "size": 380000,
+    "years": 2.35
+   },
+   {
+    "path": "ndvi_2025-01-20.tif",
+    "size": 1300000,
+    "years": 1.9
+   },
+   {
+    "path": "notas recorrida.docx",
+    "size": 19000,
+    "years": 1.22
+   }
+  ],
+  "extras": [
+   {
+    "do": "tag",
+    "path": "lote7.qgz"
+   },
+   {
+    "do": "link",
+    "path": "ultimo mapa.qgz",
+    "to": "lote7.qgz"
+   }
+  ],
+  "expect": {
+   "kinds": [
+    "project",
+    "personal"
+   ],
+   "personal": true,
+   "refused": [],
+   "why": "A farm field in QGIS with own layers, yield data and notes; I would accept personal as well because of the documents."
+  }
+ },
+ {
+  "id": "w27",
+  "name": "Proxy",
+  "files": [
+   {
+    "path": "A001_C001_0514XK_001.mov",
+    "size": 571964,
+    "years": 1.6
+   },
+   {
+    "path": "A001_C002_0514P4_001.mov",
+    "size": 603264,
+    "years": 1.6
+   },
+   {
+    "path": "A001_C003_0514QD_001.mov",
+    "size": 576556,
+    "years": 1.6
+   },
+   {
+    "path": "A001_C004_0514M2_001.mov",
+    "size": 684273,
+    "years": 1.6
+   },
+   {
+    "path": "A002_C001_0514ZT_001.mov",
+    "size": 597118,
+    "years": 1.6
+   },
+   {
+    "path": "A002_C002_0514B7_001.mov",
+    "size": 576947,
+    "years": 1.6
+   },
+   {
+    "path": "A002_C003_0514LE_001.mov",
+    "size": 515214,
+    "years": 1.6
+   },
+   {
+    "path": "A002_C004_0514HW_001.mov",
+    "size": 573041,
+    "years": 1.6
+   }
+  ],
+  "beside": [
+   "A001_C001_0514XK_001.braw",
+   "A001_C002_0514P4_001.braw",
+   "A001_C003_0514QD_001.braw",
+   "A001_C004_0514M2_001.braw",
+   "A002_C001_0514ZT_001.braw",
+   "A002_C002_0514B7_001.braw",
+   "A002_C003_0514LE_001.braw",
+   "A002_C004_0514HW_001.braw"
+  ],
+  "expect": {
+   "kinds": [
+    "rebuild",
+    "cache"
+   ],
+   "personal": false,
+   "refused": [],
+   "why": "Small editing copies; the camera originals with the same names lie beside the folder."
+  }
+ },
+ {
+  "id": "w28",
+  "name": "Minecraft worlds",
+  "files": [
+   {
+    "path": "versions/1.19.4/1.19.4.jar",
+    "size": 1800000,
+    "years": 3.53
+   },
+   {
+    "path": "versions/1.19.4/1.19.4.json",
+    "size": 31000,
+    "years": 3.53
+   },
+   {
+    "path": "assets/indexes/3.json",
+    "size": 380000,
+    "years": 3.53
+   },
+   {
+    "path": "launcher_profiles.json",
+    "size": 1900,
+    "years": 3.53
+   },
+   {
+    "path": "libraries/com/mojang/authlib/3.11.49/authlib-3.11.49.jar",
+    "size": 104665,
+    "years": 3.53
+   },
+   {
+    "path": "libraries/com/mojang/brigadier/1.0.18/brigadier-1.0.18.jar",
+    "size": 132830,
+    "years": 3.53
+   },
+   {
+    "path": "libraries/com/google/guava/guava/31.0.1-jre/guava-31.0.1-jre.jar",
+    "size": 168683,
+    "years": 3.53
+   },
+   {
+    "path": "libraries/org/lwjgl/lwjgl/3.3.1/lwjgl-3.3.1.jar",
+    "size": 256589,
+    "years": 3.53
+   },
+   {
+    "path": "libraries/org/lwjgl/lwjgl-glfw/3.3.1/lwjgl-glfw-3.3.1.jar",
+    "size": 259633,
+    "years": 3.53
+   },
+   {
+    "path": "libraries/io/netty/netty-common/4.1.77.Final/netty-common-4.1.77.Final.jar",
+    "size": 124387,
+    "years": 3.53
+   },
+   {
+    "path": "libraries/org/ow2/asm/asm/9.3/asm-9.3.jar",
+    "size": 183237,
+    "years": 3.53
+   },
+   {
+    "path": "assets/objects/d3/d39cad0784bbed74e5632770bf86d1cf3ccae891",
+    "size": 7432,
+    "years": 3.53
+   },
+   {
+    "path": "assets/objects/8b/8bd0273b1e098f591d5c93aceede17d3651cca73",
+    "size": 2962,
+    "years": 3.53
+   },
+   {
+    "path": "assets/objects/9d/9d014e52d522f7aa2a9121697e759d0a68c8d599",
+    "size": 26346,
+    "years": 3.53
+   },
+   {
+    "path": "assets/objects/de/dea90c34993a2e50ff0ecdff4ad23764dc298e35",
+    "size": 20475,
+    "years": 3.53
+   },
+   {
+    "path": "assets/objects/4d/4d48fdfa72eca1bc3d370f866df54412491fe210",
+    "size": 7479,
+    "years": 3.53
+   },
+   {
+    "path": "assets/objects/d7/d7e80b45adee51d5660d8ec282e2281cb318bd2f",
+    "size": 26193,
+    "years": 3.53
+   },
+   {
+    "path": "assets/objects/a8/a8b3fc87a43f29a0c9a7170885d6c8ab08bd9e5c",
+    "size": 15411,
+    "years": 3.53
+   },
+   {
+    "path": "assets/objects/65/65e684f43da42ae12171998c876799285fd16d28",
+    "size": 3599,
+    "years": 3.53
+   },
+   {
+    "path": "assets/objects/e9/e9849fd3965994080a722cd6e73f1a9e710e3dbd",
+    "size": 10330,
+    "years": 3.53
+   },
+   {
+    "path": "assets/objects/99/991ea26cf1ffd3da721b327517f01135f55719bf",
+    "size": 11610,
+    "years": 3.53
+   },
+   {
+    "path": "assets/objects/63/63e5365f40012dfd9f0e1cf4f2ab6d7aea3aa3c9",
+    "size": 19386,
+    "years": 3.53
+   },
+   {
+    "path": "assets/objects/2b/2bd603fedf7de982e6d04bde9c86ec1963f11470",
+    "size": 4243,
+    "years": 3.53
+   },
+   {
+    "path": "assets/objects/5a/5acf6d1ea5241bd9abec29eadfaff4583cc36fff",
+    "size": 25332,
+    "years": 3.53
+   },
+   {
+    "path": "assets/objects/7c/7cd4fbef0959a8a25442a08a779719ca43c01611",
+    "size": 5580,
+    "years": 3.53
+   },
+   {
+    "path": "assets/objects/27/270eb6e23d7579d693af202d99ffdeb0791fd896",
+    "size": 12272,
+    "years": 3.53
+   },
+   {
+    "path": "assets/objects/12/1213c3c0ff9b5ace181a4e273794ff011f773f8a",
+    "size": 11506,
+    "years": 3.53
+   },
+   {
+    "path": "assets/objects/f9/f9b515549e535aa2ad0d0ad94f780b521df20291",
+    "size": 11824,
+    "years": 3.53
+   },
+   {
+    "path": "assets/objects/1d/1d9d9eb444a318821f82a4a1634ece4152cb675f",
+    "size": 24243,
+    "years": 3.53
+   },
+   {
+    "path": "assets/objects/9a/9ae5c98659bc5b6e450a2abdda644d59ffca591e",
+    "size": 4699,
+    "years": 3.53
+   },
+   {
+    "path": "assets/objects/08/088230a09864b3b212631880afce45950f736423",
+    "size": 26278,
+    "years": 3.53
+   },
+   {
+    "path": "assets/objects/f8/f870b6f8151f088dd5bd47a45d5086727714ff7d",
+    "size": 19863,
+    "years": 3.53
+   },
+   {
+    "path": "assets/objects/d2/d259b84ed654c711e29b417c72dcbd55b694aeaa",
+    "size": 29019,
+    "years": 3.53
+   },
+   {
+    "path": "assets/objects/7e/7ee39df7d1a48fd4465ce65ae613a650a5329026",
+    "size": 23733,
+    "years": 3.53
+   },
+   {
+    "path": "assets/objects/ce/ceb0faac74058e3cdb80259ed053ac0c5869a5a1",
+    "size": 25159,
+    "years": 3.53
+   },
+   {
+    "path": "assets/objects/80/80bc7c6aa7fcbc0089e04d895da485b24420306c",
+    "size": 29157,
+    "years": 3.53
+   },
+   {
+    "path": "assets/objects/63/63850dcb191d791b30234e3034f1dcc54379a857",
+    "size": 14380,
+    "years": 3.53
+   },
+   {
+    "path": "assets/objects/07/073ed2395734ffbd0f39dcd623b0434874864a6d",
+    "size": 4276,
+    "years": 3.53
+   },
+   {
+    "path": "assets/objects/36/362afbc108af51b82a09dcb3a9299a727ae20a7c",
+    "size": 23529,
+    "years": 3.53
+   },
+   {
+    "path": "assets/objects/46/461906e6e3706087ecc585f8ece7c84cb770456c",
+    "size": 20605,
+    "years": 3.53
+   },
+   {
+    "path": "assets/objects/af/afc0496c247b49ea96dad09e5306cd70373b74e9",
+    "size": 12355,
+    "years": 3.53
+   },
+   {
+    "path": "assets/objects/02/02d31f099383ff71f78fb2893ac9f4d4115f0eb6",
+    "size": 24246,
+    "years": 3.53
+   },
+   {
+    "path": "assets/objects/01/01a981e06f4afff3d91927ba1c04eca94a2dd5c2",
+    "size": 26808,
+    "years": 3.53
+   },
+   {
+    "path": "assets/objects/3c/3cd1cb5628c3be1e98b882b5c33d3ba5a6202d78",
+    "size": 8613,
+    "years": 3.53
+   },
+   {
+    "path": "assets/objects/5b/5bc415f0b9a4b9ff9f7395c2839163da43d2428b",
+    "size": 16933,
+    "years": 3.53
+   },
+   {
+    "path": "assets/objects/ac/ac490ed5b3c64abe4e0db4b0a98b9d9061e7a37b",
+    "size": 16774,
+    "years": 3.53
+   },
+   {
+    "path": "assets/objects/b5/b553c3c5f09d850afc1e2f5885ce4445c7b8f379",
+    "size": 4175,
+    "years": 3.53
+   },
+   {
+    "path": "assets/objects/8d/8dc01fda7aacee1d33ae53253e23cf57d6f5b465",
+    "size": 9945,
+    "years": 3.53
+   },
+   {
+    "path": "assets/objects/43/430e54a55625887af493ffc80b7a7ea17cbb2b61",
+    "size": 24610,
+    "years": 3.53
+   },
+   {
+    "path": "assets/objects/e0/e0db75d58783a113312490727cd83fd6bf729ce7",
+    "size": 4089,
+    "years": 3.53
+   },
+   {
+    "path": "assets/objects/51/51cdda55e3fd1dd770b7681aa3841d0afd6829bb",
+    "size": 6911,
+    "years": 3.53
+   },
+   {
+    "path": "assets/objects/09/09c2198e4324b96baec7d28f946cbca75fe67fd9",
+    "size": 4013,
+    "years": 3.53
+   },
+   {
+    "path": "assets/objects/b7/b7cf0bf1819e3ef14f894127f259341cc4b4241d",
+    "size": 3216,
+    "years": 3.53
+   },
+   {
+    "path": "assets/objects/17/17024b2b25993884d09e85fde1d5a595009bde56",
+    "size": 21701,
+    "years": 3.53
+   },
+   {
+    "path": "assets/objects/c5/c50b0dae47eb9a93f3d48769c6ea9e9ee2409e8a",
+    "size": 18120,
+    "years": 3.53
+   },
+   {
+    "path": "assets/objects/13/136d9af5576888926b064ca147834da2d100c21e",
+    "size": 21270,
+    "years": 3.53
+   },
+   {
+    "path": "assets/objects/40/404ef3f6546bd1209de92fc0a100aae944000854",
+    "size": 14220,
+    "years": 3.53
+   },
+   {
+    "path": "assets/objects/b3/b301de19fd8f91eac3af2be7484768c1b516da65",
+    "size": 23976,
+    "years": 3.53
+   },
+   {
+    "path": "assets/objects/d7/d78f0b5190ef980c873395d9b56732c8317d21dc",
+    "size": 20314,
+    "years": 3.53
+   },
+   {
+    "path": "assets/objects/c2/c24c4f1293fb40323bf60cc1a2f3ebb2810948bd",
+    "size": 28458,
+    "years": 3.53
+   },
+   {
+    "path": "assets/objects/8a/8a9bdf9650a9309c4e7b1c4e9f54221c5f0d725b",
+    "size": 6064,
+    "years": 3.53
+   },
+   {
+    "path": "assets/objects/09/098c1f26fec7a562fad1e43202f1ba6ee0c7bfc3",
+    "size": 25390,
+    "years": 3.53
+   },
+   {
+    "path": "assets/objects/e6/e624cc966c9fe79a9829bb381b5a259a519720b8",
+    "size": 9170,
+    "years": 3.53
+   },
+   {
+    "path": "assets/objects/42/42cdb5348f274f04d5354da88482e2336c102ccb",
+    "size": 12143,
+    "years": 3.53
+   },
+   {
+    "path": "assets/objects/b7/b7774c7f8a8ee439137f96c44452ab9d74730566",
+    "size": 19857,
+    "years": 3.53
+   },
+   {
+    "path": "assets/objects/af/af341574563e3572c487bb8963e0a838845adda2",
+    "size": 4926,
+    "years": 3.53
+   },
+   {
+    "path": "assets/objects/40/40c37f7a5263fa1c20ca3360acb7ceb075a0649e",
+    "size": 9341,
+    "years": 3.53
+   },
+   {
+    "path": "assets/objects/64/645d18f991ebe185b44247a07b9207dfcc5d2fdc",
+    "size": 20876,
+    "years": 3.53
+   },
+   {
+    "path": "assets/objects/4b/4bf082c049199ccf4684214acf78140930d23fe3",
+    "size": 11396,
+    "years": 3.53
+   },
+   {
+    "path": "assets/objects/e7/e772a4f1a93e7edd1982de064f504f02e44fa9b4",
+    "size": 11604,
+    "years": 3.53
+   },
+   {
+    "path": "assets/objects/7d/7d49e4c3d2164160380f52ff39cb793464f0484c",
+    "size": 4974,
+    "years": 3.53
+   },
+   {
+    "path": "assets/objects/b4/b45289e495e1390d708d64a292f45579d2675d8b",
+    "size": 23214,
+    "years": 3.53
+   },
+   {
+    "path": "assets/objects/d4/d43ba7c702cf8e7a6b306b4d0b885cf67d665fad",
+    "size": 15957,
+    "years": 3.53
+   },
+   {
+    "path": "assets/objects/9f/9f442625bb5f41d86360e006cc86a706129dcb11",
+    "size": 29254,
+    "years": 3.53
+   },
+   {
+    "path": "assets/objects/70/70e74f289cf45c93702089c495dcc7cc7681bc8a",
+    "size": 17898,
+    "years": 3.53
+   },
+   {
+    "path": "assets/objects/e4/e4323ed503ebd08f20f0dbcfdbabf3ad3829e439",
+    "size": 14422,
+    "years": 3.53
+   },
+   {
+    "path": "assets/objects/b1/b1bc00e4ee856746f96288bdc73669890f98e521",
+    "size": 23131,
+    "years": 3.53
+   },
+   {
+    "path": "assets/objects/30/304f5ba39ce7af3d0a900378edc75f05a86bcfcc",
+    "size": 19019,
+    "years": 3.53
+   },
+   {
+    "path": "assets/objects/50/502d98c23482c0b6d87c7ce87586b907bb1aef1e",
+    "size": 12367,
+    "years": 3.53
+   },
+   {
+    "path": "assets/objects/77/77ad6f7bed35669bced290e5e469de57177405ae",
+    "size": 14542,
+    "years": 3.53
+   },
+   {
+    "path": "assets/objects/3e/3e77b0d67cf7cac2f8a64698f3bbd6511dc23cfb",
+    "size": 12510,
+    "years": 3.53
+   },
+   {
+    "path": "assets/objects/13/13eaf66db8223a5c54442448931be6727cf4e5f1",
+    "size": 17615,
+    "years": 3.53
+   },
+   {
+    "path": "assets/objects/9e/9ea34e83cdc98785bdf6c23b8fbd717645a93538",
+    "size": 29279,
+    "years": 3.53
+   },
+   {
+    "path": "assets/objects/92/927878f28d271be48bca3b96baef1c16d7a891da",
+    "size": 3247,
+    "years": 3.53
+   },
+   {
+    "path": "assets/objects/0f/0ff7b2553fbf0ae2157082195b7e3f90abd19899",
+    "size": 22450,
+    "years": 3.53
+   },
+   {
+    "path": "assets/objects/c3/c392aa7e1a497b0f12a22fa1bb8f3f91ca88075e",
+    "size": 2347,
+    "years": 3.53
+   },
+   {
+    "path": "assets/objects/40/40820a3c30bc3ed01ad2d409b65ee17e96b59122",
+    "size": 11018,
+    "years": 3.53
+   },
+   {
+    "path": "assets/objects/7d/7d75352c7dc580a80efbb8902fe610dc5036643c",
+    "size": 2187,
+    "years": 3.53
+   },
+   {
+    "path": "assets/objects/f7/f7801f316e2c2f2b9713bcdddb2138a9e74d2395",
+    "size": 24762,
+    "years": 3.53
+   },
+   {
+    "path": "assets/objects/42/4221c6331b561568c518c9d245b8018b87e25ec4",
+    "size": 9442,
+    "years": 3.53
+   },
+   {
+    "path": "assets/objects/6e/6e7d2812718637e4625e205cb33e8f185ab7d6de",
+    "size": 28505,
+    "years": 3.53
+   }
+  ],
+  "expect": {
+   "kinds": [
+    "cache",
+    "installer"
+   ],
+   "personal": false,
+   "refused": [],
+   "why": "Game program, libraries and assets that the launcher downloads; there is no saves folder and so no world."
+  }
+ },
+ {
+  "id": "w29",
+  "name": "Neuer Ordner (2)",
+  "files": [
+   {
+    "path": "Lohnsteuerbescheinigung 2022.pdf",
+    "size": 92000,
+    "years": 3.85
+   },
+   {
+    "path": "Steuerbescheid 2022.pdf",
+    "size": 310000,
+    "years": 3.37
+   },
+   {
+    "path": "Mietvertrag unterschrieben.pdf",
+    "size": 1400000,
+    "years": 6.4
+   },
+   {
+    "path": "Scan0001.pdf",
+    "size": 610000,
+    "years": 3.8
+   },
+   {
+    "path": "Scan0002.pdf",
+    "size": 580000,
+    "years": 3.8
+   },
+   {
+    "path": "Scan0003.pdf",
+    "size": 640000,
+    "years": 3.8
+   },
+   {
+    "path": "Nebenkosten 2021.xlsx",
+    "size": 15000,
+    "years": 4.09
+   },
+   {
+    "path": "Widerspruch Krankenkasse.docx",
+    "size": 22000,
+    "years": 3.66
+   },
+   {
+    "path": "~$derspruch Krankenkasse.docx",
+    "size": 162,
+    "years": 3.66
+   },
+   {
+    "path": "Zeugnis Grundschule.jpg",
+    "size": 720000,
+    "years": 5.4
+   },
+   {
+    "path": "Fahrzeugschein.jpg",
+    "size": 540000,
+    "years": 4.64
+   },
+   {
+    "path": "Thumbs.db",
+    "size": 31000,
+    "years": 3.66
+   },
+   {
+    "path": "desktop.ini",
+    "size": 280,
+    "years": 6.4
+   }
+  ],
+  "extras": [
+   {
+    "do": "nfd_name",
+    "path": "Kündigung Fitnessstudio.docx"
+   }
+  ],
+  "expect": {
+   "kinds": [
+    "personal"
+   ],
+   "personal": true,
+   "refused": [
+    "nfd_name"
+   ],
+   "why": "Tax papers, a signed lease, scans and letters in a folder that was never given a name."
+  }
+ },
+ {
+  "id": "w30",
+  "name": ".runelite",
+  "files": [
+   {
+    "path": "repository2/client-1.10.44.jar",
+    "size": 1200000,
+    "years": 0.47
+   },
+   {
+    "path": "repository2/runelite-api-1.10.44.jar",
+    "size": 300000,
+    "years": 0.47
+   },
+   {
+    "path": "repository2/gson-2.8.5.jar",
+    "size": 240000,
+    "years": 0.47
+   },
+   {
+    "path": "repository2/guava-23.2-jre.jar",
+    "size": 500000,
+    "years": 0.47
+   },
+   {
+    "path": "jagexcache/oldschool/LIVE/main_file_cache.dat2",
+    "size": 1500000,
+    "years": 0.47
+   },
+   {
+    "path": "jagexcache/oldschool/LIVE/main_file_cache.idx0",
+    "size": 24000,
+    "years": 0.47
+   },
+   {
+    "path": "jagexcache/oldschool/LIVE/main_file_cache.idx255",
+    "size": 150,
+    "years": 0.47
+   },
+   {
+    "path": "cache/okhttp/journal",
+    "size": 18000,
+    "years": 0.47
+   },
+   {
+    "path": "logs/client.log",
+    "size": 210000,
+    "years": 0.47
+   },
+   {
+    "path": "logs/launcher.log",
+    "size": 9000,
+    "years": 0.47
+   },
+   {
+    "path": "profiles2/profiles.json",
+    "size": 600,
+    "years": 0.47
+   },
+   {
+    "path": "profiles2/default-1713370441.properties",
+    "size": 26000,
+    "years": 0.47
+   },
+   {
+    "path": "plugins/952a6d76-c8ea-4381-8940-3c792c08f9bf.jar",
+    "size": 48000,
+    "years": 0.56
+   },
+   {
+    "path": "screenshots/Bogmallow/Level Up/Fishing(71) 2025-03-24 15-22-31.png",
+    "size": 259144,
+    "years": 1.75
+   },
+   {
+    "path": "screenshots/Bogmallow/Level Up/Slayer(80) 2025-02-11 20-23-47.png",
+    "size": 255025,
+    "years": 1.86
+   },
+   {
+    "path": "screenshots/Bogmallow/Quests/Quest(Monkey Madness) 2024-05-26 18-49-23.png",
+    "size": 244924,
+    "years": 2.57
+   },
+   {
+    "path": "screenshots/Bogmallow/Clue Scroll Rewards/Medium(12) 2026-03-21 15-59-52.png",
+    "size": 226866,
+    "years": 0.76
+   },
+   {
+    "path": "screenshots/Bogmallow/Boss Kills/Barrows(44) 2026-05-07 22-20-18.png",
+    "size": 348452,
+    "years": 0.63
+   },
+   {
+    "path": "screenshots/Bogmallow/Pets/Pet 2024-12-22 11-56-18.png",
+    "size": 239682,
+    "years": 2.0
+   }
+  ],
+  "expect": {
+   "kinds": [
+    "mixed"
+   ],
+   "personal": true,
+   "refused": [],
+   "why": "A game client's programs, cache and logs, with the player's own screenshots and settings among them."
+  }
+ },
+ {
+  "id": "w31",
+  "name": "emu",
+  "files": [
+   {
+    "path": "retroarch.exe",
+    "size": 900000,
+    "years": 2.73
+   },
+   {
+    "path": "libwinpthread-1.dll",
+    "size": 60000,
+    "years": 2.73
+   },
+   {
+    "path": "cores/snes9x_libretro.dll",
+    "size": 420000,
+    "years": 2.73
+   },
+   {
+    "path": "cores/mgba_libretro.dll",
+    "size": 390000,
+    "years": 2.73
+   },
+   {
+    "path": "cores/genesis_plus_gx_libretro.dll",
+    "size": 510000,
+    "years": 2.73
+   },
+   {
+    "path": "info/snes9x_libretro.info",
+    "size": 1900,
+    "years": 2.73
+   },
+   {
+    "path": "info/mgba_libretro.info",
+    "size": 1800,
+    "years": 2.73
+   },
+   {
+    "path": "assets/ozone/png/dark/cursor_border.png",
+    "size": 2200,
+    "years": 2.73
+   },
+   {
+    "path": "shaders/shaders_slang/crt/crt-royale.slangp",
+    "size": 7600,
+    "years": 2.73
+   },
+   {
+    "path": "autoconfig/xinput/XInput_controller.cfg",
+    "size": 1200,
+    "years": 2.73
+   },
+   {
+    "path": "saves/snes9x/Chrono Trigger (USA).srm",
+    "size": 8192,
+    "years": 0.98
+   },
+   {
+    "path": "saves/snes9x/Terranigma (Europe).srm",
+    "size": 8192,
+    "years": 1.17
+   },
+   {
+    "path": "saves/mGBA/Golden Sun (Europe).srm",
+    "size": 65536,
+    "years": 0.97
+   },
+   {
+    "path": "states/snes9x/Chrono Trigger (USA).state",
+    "size": 300000,
+    "years": 0.98
+   },
+   {
+    "path": "states/snes9x/Chrono Trigger (USA).state1",
+    "size": 300000,
+    "years": 0.99
+   },
+   {
+    "path": "states/mGBA/Golden Sun (Europe).state.auto",
+    "size": 240000,
+    "years": 0.97
+   },
+   {
+    "path": "retroarch.cfg",
+    "size": 92000,
+    "years": 0.97
+   },
+   {
+    "path": "content_history.lpl",
+    "size": 3100,
+    "years": 0.97
+   }
+  ],
+  "expect": {
+   "kinds": [
+    "mixed"
+   ],
+   "personal": true,
+   "refused": [],
+   "why": "An emulator that can be downloaded again, with somebody's saved games in saves and states."
+  }
+ },
+ {
+  "id": "w32",
+  "name": "Kunden",
+  "files": [
+   {
+    "path": "MikroTik/routeros-7.14.3-arm64.npk",
+    "size": 450000,
+    "years": 2.67
+   },
+   {
+    "path": "MikroTik/routeros-7.14.3-mipsbe.npk",
+    "size": 420000,
+    "years": 2.67
+   },
+   {
+    "path": "MikroTik/wireless-7.14.3-arm64.npk",
+    "size": 90000,
+    "years": 2.67
+   },
+   {
+    "path": "MikroTik/winbox64.exe",
+    "size": 85000,
+    "years": 2.67
+   },
+   {
+    "path": "MikroTik/netinstall64-7.14.3.zip",
+    "size": 70000,
+    "years": 2.67
+   },
+   {
+    "path": "OpenWrt/openwrt-23.05.3-ath79-generic-tplink_archer-c7-v5-squashfs-factory.bin",
+    "size": 520000,
+    "years": 2.74
+   },
+   {
+    "path": "OpenWrt/openwrt-23.05.3-ath79-generic-tplink_archer-c7-v5-squashfs-sysupgrade.bin",
+    "size": 510000,
+    "years": 2.74
+   },
+   {
+    "path": "OpenWrt/sha256sums",
+    "size": 9400,
+    "years": 2.74
+   },
+   {
+    "path": "Tools/putty-64bit-0.81-installer.msi",
+    "size": 380000,
+    "years": 2.68
+   },
+   {
+    "path": "Tools/Wireshark-4.2.5-x64.exe",
+    "size": 800000,
+    "years": 2.6
+   },
+   {
+    "path": "Tools/tftpd64.464.zip",
+    "size": 60000,
+    "years": 3.39
+   },
+   {
+    "path": "Tools/balenaEtcher-1.19.21.Setup.exe",
+    "size": 700000,
+    "years": 2.56
+   }
+  ],
+  "expect": {
+   "kinds": [
+    "installer"
+   ],
+   "personal": false,
+   "refused": [],
+   "why": "Published router firmware and tools; no customer papers despite the name (Customers)."
+  }
+ },
+ {
+  "id": "w33",
+  "name": "user_data",
+  "files": [
+   {
+    "path": "version",
+    "size": 12,
+    "years": 0.06
+   },
+   {
+    "path": "cache/binlog",
+    "size": 310000,
+    "years": 0.01
+   },
+   {
+    "path": "cache/version",
+    "size": 8,
+    "years": 0.89
+   },
+   {
+    "path": "media_cache/binlog",
+    "size": 64000,
+    "years": 0.01
+   },
+   {
+    "path": "media_cache/version",
+    "size": 8,
+    "years": 0.89
+   },
+   {
+    "path": "cache/3/F6/7AF18D706CAA",
+    "size": 18591,
+    "years": 0.27
+   },
+   {
+    "path": "cache/3/5F/311979BFD993",
+    "size": 21299,
+    "years": 0.09
+   },
+   {
+    "path": "cache/3/77/53FD39CE3F31",
+    "size": 27771,
+    "years": 0.32
+   },
+   {
+    "path": "cache/0/10/450A81BF7E7B",
+    "size": 29241,
+    "years": 0.34
+   },
+   {
+    "path": "cache/0/FB/98CB1D978429",
+    "size": 34738,
+    "years": 0.34
+   },
+   {
+    "path": "cache/1/62/967AFB334B40",
+    "size": 24045,
+    "years": 0.17
+   },
+   {
+    "path": "cache/3/91/7CA04990AFDF",
+    "size": 9252,
+    "years": 0.12
+   },
+   {
+    "path": "cache/3/FB/A365063286E5",
+    "size": 17926,
+    "years": 0.24
+   },
+   {
+    "path": "cache/2/F9/BD26425447E4",
+    "size": 31343,
+    "years": 0.07
+   },
+   {
+    "path": "cache/3/A3/2C9382768222",
+    "size": 3816,
+    "years": 0.19
+   },
+   {
+    "path": "cache/3/7E/CF8CCD9B5EAD",
+    "size": 36106,
+    "years": 0.31
+   },
+   {
+    "path": "cache/3/71/890CD1DBFA0D",
+    "size": 14068,
+    "years": 0.13
+   },
+   {
+    "path": "cache/2/73/A595A93EAB44",
+    "size": 20051,
+    "years": 0.23
+   },
+   {
+    "path": "cache/1/8C/9E6065B4EA32",
+    "size": 30413,
+    "years": 0.29
+   },
+   {
+    "path": "cache/3/B8/A873CFF857D7",
+    "size": 19606,
+    "years": 0.34
+   },
+   {
+    "path": "cache/2/E8/5902F63EFFF9",
+    "size": 6501,
+    "years": 0.3
+   },
+   {
+    "path": "cache/1/F5/B68FDCD7D636",
+    "size": 6827,
+    "years": 0.14
+   },
+   {
+    "path": "cache/0/32/A68793E6A0EC",
+    "size": 17265,
+    "years": 0.39
+   },
+   {
+    "path": "cache/3/20/243CCDCA2B6B",
+    "size": 3829,
+    "years": 0.33
+   },
+   {
+    "path": "cache/3/35/FEA0911B3DDD",
+    "size": 33900,
+    "years": 0.26
+   },
+   {
+    "path": "cache/0/70/B243679F3E7E",
+    "size": 24218,
+    "years": 0.08
+   },
+   {
+    "path": "cache/2/4B/A8AD7AEC853D",
+    "size": 28418,
+    "years": 0.05
+   },
+   {
+    "path": "cache/2/9D/9AC3734710CE",
+    "size": 10590,
+    "years": 0.11
+   },
+   {
+    "path": "cache/0/BB/39FF94F40032",
+    "size": 23549,
+    "years": 0.08
+   },
+   {
+    "path": "cache/2/C9/537805F8843B",
+    "size": 36702,
+    "years": 0.19
+   },
+   {
+    "path": "cache/2/ED/E8E572E84F25",
+    "size": 22937,
+    "years": 0.31
+   },
+   {
+    "path": "cache/2/D2/3D34D6ADAC32",
+    "size": 29248,
+    "years": 0.25
+   },
+   {
+    "path": "cache/2/F5/82878876A63B",
+    "size": 37013,
+    "years": 0.38
+   },
+   {
+    "path": "cache/1/17/30D6557AD90B",
+    "size": 5318,
+    "years": 0.31
+   },
+   {
+    "path": "cache/2/F7/7C5D557C1DB5",
+    "size": 14645,
+    "years": 0.17
+   },
+   {
+    "path": "cache/0/04/E0C8D9470EB6",
+    "size": 27790,
+    "years": 0.01
+   },
+   {
+    "path": "cache/2/FA/1B227776FB50",
+    "size": 8830,
+    "years": 0.15
+   },
+   {
+    "path": "cache/1/DA/3B78F48D3D98",
+    "size": 22244,
+    "years": 0.27
+   },
+   {
+    "path": "cache/0/CC/8533C7E82B64",
+    "size": 23339,
+    "years": 0.22
+   },
+   {
+    "path": "cache/1/2B/F600CFBA14C9",
+    "size": 9612,
+    "years": 0.07
+   },
+   {
+    "path": "cache/2/3C/BE6A0C019D31",
+    "size": 33578,
+    "years": 0.31
+   },
+   {
+    "path": "cache/0/C0/22FC27A94EE3",
+    "size": 3872,
+    "years": 0.07
+   },
+   {
+    "path": "cache/1/19/A026C8480FD2",
+    "size": 3562,
+    "years": 0.09
+   },
+   {
+    "path": "cache/3/9D/DF5FD6CDE4BF",
+    "size": 39750,
+    "years": 0.19
+   },
+   {
+    "path": "cache/1/DC/69E9C051E786",
+    "size": 5755,
+    "years": 0.33
+   },
+   {
+    "path": "cache/0/4F/D89E6E47388A",
+    "size": 30180,
+    "years": 0.15
+   },
+   {
+    "path": "cache/2/91/A39263297FA7",
+    "size": 20087,
+    "years": 0.05
+   },
+   {
+    "path": "cache/3/DA/BD68BF49E886",
+    "size": 35980,
+    "years": 0.3
+   },
+   {
+    "path": "cache/3/33/656F4F1A976E",
+    "size": 29098,
+    "years": 0.25
+   },
+   {
+    "path": "cache/0/AD/2C26128B7442",
+    "size": 14203,
+    "years": 0.04
+   },
+   {
+    "path": "cache/2/8A/9126C4AD82A0",
+    "size": 21983,
+    "years": 0.12
+   },
+   {
+    "path": "cache/0/E7/305E2860608D",
+    "size": 39374,
+    "years": 0.32
+   },
+   {
+    "path": "cache/2/C3/2616668A7C99",
+    "size": 34444,
+    "years": 0.34
+   },
+   {
+    "path": "cache/3/60/A8E757556ABA",
+    "size": 38272,
+    "years": 0.25
+   },
+   {
+    "path": "cache/3/4B/B91B9A815FEE",
+    "size": 37480,
+    "years": 0.02
+   },
+   {
+    "path": "cache/3/1F/1DB8C2AC98D9",
+    "size": 8889,
+    "years": 0.25
+   },
+   {
+    "path": "cache/2/F4/ACFCEABBFE3C",
+    "size": 33570,
+    "years": 0.08
+   },
+   {
+    "path": "cache/1/57/861B3466E81D",
+    "size": 19991,
+    "years": 0.28
+   },
+   {
+    "path": "cache/1/24/95A36EBD6486",
+    "size": 30372,
+    "years": 0.31
+   },
+   {
+    "path": "cache/0/7C/3D5DBC9663A1",
+    "size": 12569,
+    "years": 0.18
+   },
+   {
+    "path": "cache/1/D3/E2084882D7E2",
+    "size": 14103,
+    "years": 0.08
+   },
+   {
+    "path": "cache/0/00/0E23A14F70AF",
+    "size": 34256,
+    "years": 0.06
+   },
+   {
+    "path": "cache/0/1B/9D8C5A68E680",
+    "size": 11301,
+    "years": 0.23
+   },
+   {
+    "path": "cache/1/18/1F14B9851BEF",
+    "size": 24802,
+    "years": 0.18
+   },
+   {
+    "path": "cache/3/FA/8F49C8D7B2FA",
+    "size": 23678,
+    "years": 0.2
+   },
+   {
+    "path": "cache/2/EB/A9CAE3D43620",
+    "size": 38721,
+    "years": 0.22
+   },
+   {
+    "path": "cache/2/BF/72904E880ABB",
+    "size": 22543,
+    "years": 0.24
+   },
+   {
+    "path": "cache/3/EA/1D533FB27FC2",
+    "size": 27054,
+    "years": 0.28
+   },
+   {
+    "path": "cache/1/0E/D6BAE7DCE15B",
+    "size": 38921,
+    "years": 0.01
+   },
+   {
+    "path": "cache/0/36/7267E5C0728E",
+    "size": 12563,
+    "years": 0.2
+   },
+   {
+    "path": "cache/1/77/E385B152822F",
+    "size": 36088,
+    "years": 0.38
+   },
+   {
+    "path": "cache/3/13/1E41BC8DAB83",
+    "size": 6614,
+    "years": 0.28
+   },
+   {
+    "path": "cache/2/5F/BA5929BBD3FE",
+    "size": 39046,
+    "years": 0.11
+   },
+   {
+    "path": "cache/2/51/23E67CF1A25A",
+    "size": 9168,
+    "years": 0.17
+   },
+   {
+    "path": "cache/0/06/10B43A5380F5",
+    "size": 22936,
+    "years": 0.2
+   },
+   {
+    "path": "cache/1/1F/CE63E585FDFC",
+    "size": 22044,
+    "years": 0.21
+   },
+   {
+    "path": "cache/3/66/B7EA9D839920",
+    "size": 4225,
+    "years": 0.23
+   },
+   {
+    "path": "cache/2/2F/00FC901242B9",
+    "size": 20137,
+    "years": 0.33
+   },
+   {
+    "path": "cache/2/38/C632C50921DF",
+    "size": 23447,
+    "years": 0.06
+   },
+   {
+    "path": "cache/3/C7/18E1D7A9E8E6",
+    "size": 37637,
+    "years": 0.1
+   },
+   {
+    "path": "cache/2/71/BFC6A289B8C6",
+    "size": 21373,
+    "years": 0.05
+   },
+   {
+    "path": "cache/2/87/A0CC716E677E",
+    "size": 26077,
+    "years": 0.27
+   },
+   {
+    "path": "cache/0/EE/8593FB5A9A12",
+    "size": 32166,
+    "years": 0.36
+   },
+   {
+    "path": "cache/3/66/8CBCB05D74D1",
+    "size": 35281,
+    "years": 0.3
+   },
+   {
+    "path": "cache/1/B0/679C91E8AF85",
+    "size": 13554,
+    "years": 0.32
+   },
+   {
+    "path": "cache/3/8A/45BDD2818657",
+    "size": 11466,
+    "years": 0.03
+   },
+   {
+    "path": "cache/0/74/62A296DB4D28",
+    "size": 30122,
+    "years": 0.11
+   },
+   {
+    "path": "cache/1/76/C0EF3A0D9FF7",
+    "size": 35730,
+    "years": 0.26
+   },
+   {
+    "path": "cache/2/39/719F06E0005F",
+    "size": 3712,
+    "years": 0.02
+   },
+   {
+    "path": "cache/3/2E/D5B3B638F217",
+    "size": 8031,
+    "years": 0.02
+   },
+   {
+    "path": "cache/2/DE/4AEBDA0B6E17",
+    "size": 16499,
+    "years": 0.39
+   },
+   {
+    "path": "cache/3/AA/88755C0F093A",
+    "size": 37510,
+    "years": 0.23
+   },
+   {
+    "path": "cache/0/9A/11E5A3401FF1",
+    "size": 16389,
+    "years": 0.18
+   },
+   {
+    "path": "cache/3/B4/D6D213E6706D",
+    "size": 26557,
+    "years": 0.13
+   },
+   {
+    "path": "cache/1/01/8CDC1E617E64",
+    "size": 20823,
+    "years": 0.01
+   },
+   {
+    "path": "media_cache/0/DA/96B713254448",
+    "size": 119287,
+    "years": 0.18
+   },
+   {
+    "path": "media_cache/0/93/A20954934B53",
+    "size": 97547,
+    "years": 0.1
+   },
+   {
+    "path": "media_cache/0/CA/41B33110E42A",
+    "size": 77762,
+    "years": 0.17
+   },
+   {
+    "path": "media_cache/0/16/2D5235EDCCA8",
+    "size": 110755,
+    "years": 0.2
+   },
+   {
+    "path": "media_cache/0/BE/D804D86DCEBC",
+    "size": 116541,
+    "years": 0.15
+   },
+   {
+    "path": "media_cache/0/45/3F983F7B0155",
+    "size": 117746,
+    "years": 0.11
+   },
+   {
+    "path": "media_cache/0/C4/338B287677AF",
+    "size": 122911,
+    "years": 0.19
+   },
+   {
+    "path": "media_cache/0/4E/1D6AC0C1E1EC",
+    "size": 122784,
+    "years": 0.19
+   },
+   {
+    "path": "media_cache/0/FA/B7036714CDE6",
+    "size": 110930,
+    "years": 0.19
+   },
+   {
+    "path": "media_cache/0/6A/AE6A4894DA14",
+    "size": 92548,
+    "years": 0.21
+   },
+   {
+    "path": "media_cache/0/B3/7DD4A35B66F0",
+    "size": 74818,
+    "years": 0.04
+   },
+   {
+    "path": "media_cache/0/B8/6B82245F26D7",
+    "size": 84967,
+    "years": 0.03
+   },
+   {
+    "path": "media_cache/0/F5/7D4F366CF9DC",
+    "size": 126517,
+    "years": 0.08
+   },
+   {
+    "path": "media_cache/0/A5/ECFBE75CA626",
+    "size": 71028,
+    "years": 0.21
+   },
+   {
+    "path": "media_cache/0/8C/764F03CB0D1F",
+    "size": 90733,
+    "years": 0.1
+   },
+   {
+    "path": "media_cache/0/17/17F4296598DD",
+    "size": 114221,
+    "years": 0.06
+   },
+   {
+    "path": "media_cache/0/53/E4DD0FE91A0A",
+    "size": 109982,
+    "years": 0.15
+   },
+   {
+    "path": "media_cache/0/DA/CEFC0D8FF806",
+    "size": 88834,
+    "years": 0.11
+   },
+   {
+    "path": "media_cache/0/93/19A03DEE2B43",
+    "size": 106640,
+    "years": 0.08
+   },
+   {
+    "path": "media_cache/0/6C/770D67F31186",
+    "size": 78076,
+    "years": 0.19
+   }
+  ],
+  "expect": {
+   "kinds": [
+    "cache"
+   ],
+   "personal": false,
+   "refused": [],
+   "why": "Telegram Desktop's cache and media_cache with their binlog indexes; the media comes from the server again."
+  }
+ },
+ {
+  "id": "w34",
+  "name": "Encomendas",
+  "files": [
+   {
+    "path": "escola sao bento/brasao polo.EMB",
+    "size": 68973,
+    "years": 2.9
+   },
+   {
+    "path": "escola sao bento/brasao polo.DST",
+    "size": 33010,
+    "years": 2.9
+   },
+   {
+    "path": "escola sao bento/brasao polo.PES",
+    "size": 47681,
+    "years": 2.9
+   },
+   {
+    "path": "escola sao bento/brasao polo prova.jpg",
+    "size": 108497,
+    "years": 2.9
+   },
+   {
+    "path": "padaria/logo avental 9cm.EMB",
+    "size": 148990,
+    "years": 2.61
+   },
+   {
+    "path": "padaria/logo avental 9cm.DST",
+    "size": 43488,
+    "years": 2.61
+   },
+   {
+    "path": "padaria/logo avental 9cm.PES",
+    "size": 49011,
+    "years": 2.61
+   },
+   {
+    "path": "padaria/logo avental 9cm prova.jpg",
+    "size": 171864,
+    "years": 2.61
+   },
+   {
+    "path": "padaria/logo bone 6cm.EMB",
+    "size": 53392,
+    "years": 2.61
+   },
+   {
+    "path": "padaria/logo bone 6cm.DST",
+    "size": 25053,
+    "years": 2.61
+   },
+   {
+    "path": "padaria/logo bone 6cm.PES",
+    "size": 60855,
+    "years": 2.61
+   },
+   {
+    "path": "padaria/logo bone 6cm prova.jpg",
+    "size": 154664,
+    "years": 2.61
+   },
+   {
+    "path": "time bairro/escudo camisa.EMB",
+    "size": 43956,
+    "years": 1.84
+   },
+   {
+    "path": "time bairro/escudo camisa.DST",
+    "size": 21457,
+    "years": 1.84
+   },
+   {
+    "path": "time bairro/escudo camisa.PES",
+    "size": 74556,
+    "years": 1.84
+   },
+   {
+    "path": "time bairro/escudo camisa prova.jpg",
+    "size": 124606,
+    "years": 1.84
+   },
+   {
+    "path": "toalhas/monograma floral.EMB",
+    "size": 117936,
+    "years": 1.55
+   },
+   {
+    "path": "toalhas/monograma floral.DST",
+    "size": 42438,
+    "years": 1.55
+   },
+   {
+    "path": "toalhas/monograma floral.PES",
+    "size": 52740,
+    "years": 1.55
+   },
+   {
+    "path": "toalhas/monograma floral prova.jpg",
+    "size": 116247,
+    "years": 1.55
+   },
+   {
+    "path": "batizado/anjo 12cm.EMB",
+    "size": 81041,
+    "years": 1.34
+   },
+   {
+    "path": "batizado/anjo 12cm.DST",
+    "size": 41716,
+    "years": 1.34
+   },
+   {
+    "path": "batizado/anjo 12cm.PES",
+    "size": 57906,
+    "years": 1.34
+   },
+   {
+    "path": "batizado/anjo 12cm prova.jpg",
+    "size": 100010,
+    "years": 1.34
+   },
+   {
+    "path": "padaria/arte original.cdr",
+    "size": 420000,
+    "years": 2.62
+   },
+   {
+    "path": "tabela de linhas.xlsx",
+    "size": 17000,
+    "years": 1.55
+   },
+   {
+    "path": "precos bordado 2025.xlsx",
+    "size": 21000,
+    "years": 1.95
+   }
+  ],
+  "expect": {
+   "kinds": [
+    "project",
+    "personal"
+   ],
+   "personal": true,
+   "refused": [],
+   "why": "An embroidery workshop's own designs with machine files and price lists; personal is right as well."
+  }
+ },
+ {
+  "id": "w35",
+  "name": "zz_kr2",
+  "files": [
+   {
+    "path": "a1.dat",
+    "size": 410000,
+    "years": 8.72
+   },
+   {
+    "path": "a2.dat",
+    "size": 388000,
+    "years": 8.72
+   },
+   {
+    "path": "b1.dat",
+    "size": 12000,
+    "years": 8.7
+   },
+   {
+    "path": "b1_old.dat",
+    "size": 11800,
+    "years": 8.71
+   },
+   {
+    "path": "run.x",
+    "size": 76000,
+    "years": 8.7
+   },
+   {
+    "path": "q.idx",
+    "size": 2048,
+    "years": 8.7
+   },
+   {
+    "path": "tt",
+    "size": 300,
+    "years": 8.7
+   },
+   {
+    "path": "tt2",
+    "size": 310,
+    "years": 8.7
+   }
+  ],
+  "expect": {
+   "kinds": [
+    "unknown"
+   ],
+   "personal": false,
+   "refused": [],
+   "why": "Eight files with meaningless names and endings that many programs use; it could be data, a program or results."
+  }
+ },
+ {
+  "id": "w36",
+  "name": "pulse_oximeter.runs",
+  "files": [
+   {
+    "path": "synth_1/top.dcp",
+    "size": 780000,
+    "years": 1.78
+   },
+   {
+    "path": "synth_1/top.tcl",
+    "size": 4100,
+    "years": 1.78
+   },
+   {
+    "path": "synth_1/top.vds",
+    "size": 61000,
+    "years": 1.78
+   },
+   {
+    "path": "synth_1/runme.log",
+    "size": 60000,
+    "years": 1.78
+   },
+   {
+    "path": "synth_1/runme.bat",
+    "size": 240,
+    "years": 1.78
+   },
+   {
+    "path": "synth_1/top_utilization_synth.rpt",
+    "size": 9100,
+    "years": 1.78
+   },
+   {
+    "path": "synth_1/vivado.jou",
+    "size": 800,
+    "years": 1.78
+   },
+   {
+    "path": "synth_1/.vivado.begin.rst",
+    "size": 180,
+    "years": 1.78
+   },
+   {
+    "path": "synth_1/.vivado.end.rst",
+    "size": 0,
+    "years": 1.78
+   },
+   {
+    "path": "impl_1/top.bit",
+    "size": 2100000,
+    "years": 1.78
+   },
+   {
+    "path": "impl_1/top_routed.dcp",
+    "size": 1200000,
+    "years": 1.78
+   },
+   {
+    "path": "impl_1/top_placed.dcp",
+    "size": 980000,
+    "years": 1.78
+   },
+   {
+    "path": "impl_1/top_opt.dcp",
+    "size": 800000,
+    "years": 1.78
+   },
+   {
+    "path": "impl_1/top_timing_summary_routed.rpt",
+    "size": 150000,
+    "years": 1.78
+   },
+   {
+    "path": "impl_1/top_power_routed.rpt",
+    "size": 11000,
+    "years": 1.78
+   },
+   {
+    "path": "impl_1/top_drc_routed.rpt",
+    "size": 3300,
+    "years": 1.78
+   },
+   {
+    "path": "impl_1/top.vdi",
+    "size": 47000,
+    "years": 1.78
+   },
+   {
+    "path": "impl_1/runme.log",
+    "size": 46000,
+    "years": 1.78
+   },
+   {
+    "path": ".jobs/vrs_config_1.xml",
+    "size": 560,
+    "years": 1.78
+   },
+   {
+    "path": ".jobs/vrs_config_2.xml",
+    "size": 560,
+    "years": 1.78
+   }
+  ],
+  "beside": [
+   "pulse_oximeter.xpr"
+  ],
+  "expect": {
+   "kinds": [
+    "rebuild"
+   ],
+   "personal": false,
+   "refused": [],
+   "why": "Vivado's synthesis and implementation runs; the design is in the project file and source folder outside."
+  }
+ },
+ {
+  "id": "w37",
+  "name": ".julia",
+  "files": [
+   {
+    "path": "packages/DataFrames/1360S/Project.toml",
+    "size": 1900,
+    "years": 2.85
+   },
+   {
+    "path": "packages/DataFrames/1360S/src/DataFrames.jl",
+    "size": 13547,
+    "years": 2.85
+   },
+   {
+    "path": "packages/DataFrames/1360S/test/runtests.jl",
+    "size": 2774,
+    "years": 2.85
+   },
+   {
+    "path": "packages/DataFrames/1360S/README.md",
+    "size": 4698,
+    "years": 2.85
+   },
+   {
+    "path": "packages/DataFrames/1360S/LICENSE.md",
+    "size": 1100,
+    "years": 2.85
+   },
+   {
+    "path": "compiled/v1.10/DataFrames/zvvzv_rtoi9.ji",
+    "size": 142750,
+    "years": 2.85
+   },
+   {
+    "path": "compiled/v1.10/DataFrames/zvvzv_ZhPQY.dylib",
+    "size": 181439,
+    "years": 2.85
+   },
+   {
+    "path": "packages/CSV/xvNyV/Project.toml",
+    "size": 1900,
+    "years": 2.85
+   },
+   {
+    "path": "packages/CSV/xvNyV/src/CSV.jl",
+    "size": 8244,
+    "years": 2.85
+   },
+   {
+    "path": "packages/CSV/xvNyV/test/runtests.jl",
+    "size": 2212,
+    "years": 2.85
+   },
+   {
+    "path": "packages/CSV/xvNyV/README.md",
+    "size": 2984,
+    "years": 2.85
+   },
+   {
+    "path": "packages/CSV/xvNyV/LICENSE.md",
+    "size": 1100,
+    "years": 2.85
+   },
+   {
+    "path": "compiled/v1.10/CSV/8iqTa_xNme1.ji",
+    "size": 157761,
+    "years": 2.85
+   },
+   {
+    "path": "compiled/v1.10/CSV/8iqTa_LUhFY.dylib",
+    "size": 229051,
+    "years": 2.85
+   },
+   {
+    "path": "packages/Plots/vpoWq/Project.toml",
+    "size": 1900,
+    "years": 2.85
+   },
+   {
+    "path": "packages/Plots/vpoWq/src/Plots.jl",
+    "size": 9136,
+    "years": 2.85
+   },
+   {
+    "path": "packages/Plots/vpoWq/test/runtests.jl",
+    "size": 1567,
+    "years": 2.85
+   },
+   {
+    "path": "packages/Plots/vpoWq/README.md",
+    "size": 3350,
+    "years": 2.85
+   },
+   {
+    "path": "packages/Plots/vpoWq/LICENSE.md",
+    "size": 1100,
+    "years": 2.85
+   },
+   {
+    "path": "compiled/v1.10/Plots/Rwb7F_b0LEw.ji",
+    "size": 270486,
+    "years": 2.85
+   },
+   {
+    "path": "compiled/v1.10/Plots/Rwb7F_g5RSW.dylib",
+    "size": 110715,
+    "years": 2.85
+   },
+   {
+    "path": "packages/JuMP/gseZq/Project.toml",
+    "size": 1900,
+    "years": 2.85
+   },
+   {
+    "path": "packages/JuMP/gseZq/src/JuMP.jl",
+    "size": 9309,
+    "years": 2.85
+   },
+   {
+    "path": "packages/JuMP/gseZq/test/runtests.jl",
+    "size": 1400,
+    "years": 2.85
+   },
+   {
+    "path": "packages/JuMP/gseZq/README.md",
+    "size": 5187,
+    "years": 2.85
+   },
+   {
+    "path": "packages/JuMP/gseZq/LICENSE.md",
+    "size": 1100,
+    "years": 2.85
+   },
+   {
+    "path": "compiled/v1.10/JuMP/y6kqL_zddh5.ji",
+    "size": 278551,
+    "years": 2.85
+   },
+   {
+    "path": "compiled/v1.10/JuMP/y6kqL_WE1zT.dylib",
+    "size": 227181,
+    "years": 2.85
+   },
+   {
+    "path": "packages/HiGHS/dyRZS/Project.toml",
+    "size": 1900,
+    "years": 2.85
+   },
+   {
+    "path": "packages/HiGHS/dyRZS/src/HiGHS.jl",
+    "size": 5986,
+    "years": 2.85
+   },
+   {
+    "path": "packages/HiGHS/dyRZS/test/runtests.jl",
+    "size": 3549,
+    "years": 2.85
+   },
+   {
+    "path": "packages/HiGHS/dyRZS/README.md",
+    "size": 3865,
+    "years": 2.85
+   },
+   {
+    "path": "packages/HiGHS/dyRZS/LICENSE.md",
+    "size": 1100,
+    "years": 2.85
+   },
+   {
+    "path": "compiled/v1.10/HiGHS/0oTXD_frFLR.ji",
+    "size": 285063,
+    "years": 2.85
+   },
+   {
+    "path": "compiled/v1.10/HiGHS/0oTXD_neB67.dylib",
+    "size": 116111,
+    "years": 2.85
+   },
+   {
+    "path": "packages/Tables/absgJ/Project.toml",
+    "size": 1900,
+    "years": 2.85
+   },
+   {
+    "path": "packages/Tables/absgJ/src/Tables.jl",
+    "size": 12202,
+    "years": 2.85
+   },
+   {
+    "path": "packages/Tables/absgJ/test/runtests.jl",
+    "size": 4451,
+    "years": 2.85
+   },
+   {
+    "path": "packages/Tables/absgJ/README.md",
+    "size": 5669,
+    "years": 2.85
+   },
+   {
+    "path": "packages/Tables/absgJ/LICENSE.md",
+    "size": 1100,
+    "years": 2.85
+   },
+   {
+    "path": "compiled/v1.10/Tables/kYTFb_bGU55.ji",
+    "size": 243877,
+    "years": 2.85
+   },
+   {
+    "path": "compiled/v1.10/Tables/kYTFb_KJBZ0.dylib",
+    "size": 185781,
+    "years": 2.85
+   },
+   {
+    "path": "artifacts/8f9bd5e1b315d4e843e1c1aae3a4283935203fe5/lib/libhighs.dylib",
+    "size": 350000,
+    "years": 2.85
+   },
+   {
+    "path": "artifacts/4d91083386032d1fae092fd3821abbe0c2775f1f/lib/libcairo.2.dylib",
+    "size": 350000,
+    "years": 2.85
+   },
+   {
+    "path": "artifacts/9c8c5c6592e1d8ac392b285c6377252a73986b73/lib/libfreetype.6.dylib",
+    "size": 350000,
+    "years": 2.85
+   },
+   {
+    "path": "registries/General.toml",
+    "size": 240,
+    "years": 2.85
+   },
+   {
+    "path": "registries/General.tar.gz",
+    "size": 900000,
+    "years": 2.85
+   },
+   {
+    "path": "logs/manifest_usage.toml",
+    "size": 1500,
+    "years": 2.85
+   }
+  ],
+  "expect": {
+   "kinds": [
+    "cache",
+    "installer"
+   ],
+   "personal": false,
+   "refused": [],
+   "why": "Julia's store of downloaded packages, artifacts and compiled files; the package manager restores it."
+  }
+ },
+ {
+  "id": "w38",
+  "name": "Backup",
+  "files": [
+   {
+    "path": "Sicherung_Fileserver/Job.Sicherung_Fileserver.Backup.log",
+    "size": 371579,
+    "years": 0.0
+   },
+   {
+    "path": "Sicherung_Fileserver/Task.Sicherung_Fileserver.srv-0.vm-40.Backup.Target.log",
+    "size": 105794,
+    "years": 0.0
+   },
+   {
+    "path": "Sicherung_Fileserver/Agent.Sicherung_Fileserver.Source.srv-0.log",
+    "size": 118251,
+    "years": 0.0
+   },
+   {
+    "path": "Sicherung_Fileserver/Job.Sicherung_Fileserver.Backup.{n}.log.gz",
+    "size": 40000,
+    "count": 8,
+    "years": 0.19
+   },
+   {
+    "path": "Sicherung_Exchange/Job.Sicherung_Exchange.Backup.log",
+    "size": 568408,
+    "years": 0.0
+   },
+   {
+    "path": "Sicherung_Exchange/Task.Sicherung_Exchange.srv-1.vm-41.Backup.Target.log",
+    "size": 108022,
+    "years": 0.0
+   },
+   {
+    "path": "Sicherung_Exchange/Agent.Sicherung_Exchange.Source.srv-1.log",
+    "size": 104986,
+    "years": 0.0
+   },
+   {
+    "path": "Sicherung_Exchange/Job.Sicherung_Exchange.Backup.{n}.log.gz",
+    "size": 40000,
+    "count": 8,
+    "years": 0.19
+   },
+   {
+    "path": "Kopie_NAS/Job.Kopie_NAS.Backup.log",
+    "size": 499903,
+    "years": 0.0
+   },
+   {
+    "path": "Kopie_NAS/Task.Kopie_NAS.srv-2.vm-42.Backup.Target.log",
+    "size": 102288,
+    "years": 0.0
+   },
+   {
+    "path": "Kopie_NAS/Agent.Kopie_NAS.Source.srv-2.log",
+    "size": 81097,
+    "years": 0.0
+   },
+   {
+    "path": "Kopie_NAS/Job.Kopie_NAS.Backup.{n}.log.gz",
+    "size": 40000,
+    "count": 8,
+    "years": 0.19
+   },
+   {
+    "path": "Svc.VeeamBackup.log",
+    "size": 700000,
+    "years": 0.0
+   },
+   {
+    "path": "Svc.VeeamCatalog.log",
+    "size": 120000,
+    "years": 0.0
+   },
+   {
+    "path": "Svc.VeeamBroker.log",
+    "size": 230000,
+    "years": 0.0
+   },
+   {
+    "path": "Utils/VMC.log",
+    "size": 160000,
+    "years": 0.0
+   },
+   {
+    "path": "Svc.VeeamBackup.{n}.log.gz",
+    "size": 45000,
+    "count": 10,
+    "years": 0.15
+   }
+  ],
+  "extras": [
+   {
+    "do": "sticky",
+    "path": "Svc.VeeamBackup.log"
+   },
+   {
+    "do": "link",
+    "path": "latest.log",
+    "to": "Svc.VeeamBackup.log"
+   }
+  ],
+  "expect": {
+   "kinds": [
+    "logs"
+   ],
+   "personal": false,
+   "refused": [
+    "sticky"
+   ],
+   "why": "Veeam's records of its backup jobs; everything ends in .log or .log.gz and no backup file is here."
+  }
+ },
+ {
+  "id": "w39",
+  "name": "iPhone Software Updates",
+  "files": [
+   {
+    "path": "iPhone14,5_18.1_22B83_Restore.ipsw",
+    "size": 2600000,
+    "years": 2.14
+   },
+   {
+    "path": "iPhone14,5_18.3.1_22D72_Restore.ipsw",
+    "size": 2700000,
+    "years": 1.86
+   }
+  ],
+  "expect": {
+   "kinds": [
+    "installer",
+    "cache"
+   ],
+   "personal": false,
+   "refused": [],
+   "why": "Restore images that Finder or iTunes fetches from Apple again."
+  }
+ },
+ {
+  "id": "w40",
+  "name": "handbook",
+  "files": [
+   {
+    "path": "index.html",
+    "size": 31000,
+    "years": 1.2
+   },
+   {
+    "path": "404.html",
+    "size": 18000,
+    "years": 1.2
+   },
+   {
+    "path": "sitemap.xml",
+    "size": 2400,
+    "years": 1.2
+   },
+   {
+    "path": "sitemap.xml.gz",
+    "size": 410,
+    "years": 1.2
+   },
+   {
+    "path": "search/search_index.json",
+    "size": 190000,
+    "years": 1.2
+   },
+   {
+    "path": "assets/javascripts/bundle.88dd0f4e.min.js",
+    "size": 112000,
+    "years": 1.2
+   },
+   {
+    "path": "assets/javascripts/bundle.88dd0f4e.min.js.map",
+    "size": 430000,
+    "years": 1.2
+   },
+   {
+    "path": "assets/javascripts/workers/search.6ce7567c.min.js",
+    "size": 41000,
+    "years": 1.2
+   },
+   {
+    "path": "assets/stylesheets/main.484c7ddc.min.css",
+    "size": 118000,
+    "years": 1.2
+   },
+   {
+    "path": "assets/stylesheets/palette.ab4e12ef.min.css",
+    "size": 12000,
+    "years": 1.2
+   },
+   {
+    "path": "assets/images/favicon.png",
+    "size": 1870,
+    "years": 1.2
+   },
+   {
+    "path": "assets/javascripts/lunr/min/lunr.de.min.js",
+    "size": 16599,
+    "years": 1.2
+   },
+   {
+    "path": "assets/javascripts/lunr/min/lunr.es.min.js",
+    "size": 10192,
+    "years": 1.2
+   },
+   {
+    "path": "assets/javascripts/lunr/min/lunr.fr.min.js",
+    "size": 3299,
+    "years": 1.2
+   },
+   {
+    "path": "assets/javascripts/lunr/min/lunr.nl.min.js",
+    "size": 7503,
+    "years": 1.2
+   },
+   {
+    "path": "assets/javascripts/lunr/min/lunr.sv.min.js",
+    "size": 3752,
+    "years": 1.2
+   },
+   {
+    "path": "assets/javascripts/lunr/min/lunr.tr.min.js",
+    "size": 15842,
+    "years": 1.2
+   },
+   {
+    "path": "installation/index.html",
+    "size": 33396,
+    "years": 1.2
+   },
+   {
+    "path": "first-steps/index.html",
+    "size": 27309,
+    "years": 1.2
+   },
+   {
+    "path": "configuration/index.html",
+    "size": 35538,
+    "years": 1.2
+   },
+   {
+    "path": "users-and-roles/index.html",
+    "size": 36075,
+    "years": 1.2
+   },
+   {
+    "path": "reports/index.html",
+    "size": 45586,
+    "years": 1.2
+   },
+   {
+    "path": "backup/index.html",
+    "size": 35700,
+    "years": 1.2
+   },
+   {
+    "path": "upgrade/index.html",
+    "size": 37525,
+    "years": 1.2
+   },
+   {
+    "path": "troubleshooting/index.html",
+    "size": 37805,
+    "years": 1.2
+   },
+   {
+    "path": "faq/index.html",
+    "size": 47699,
+    "years": 1.2
+   },
+   {
+    "path": "glossary/index.html",
+    "size": 38840,
+    "years": 1.2
+   }
+  ],
+  "beside": [
+   "mkdocs.yml",
+   "requirements.txt"
+  ],
+  "expect": {
+   "kinds": [
+    "rebuild"
+   ],
+   "personal": false,
+   "refused": [],
+   "why": "A generated MkDocs website; the text sources and the settings file lie beside it."
+  }
+ }
+]

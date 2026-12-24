@@ -1,0 +1,1732 @@
+{
+ "note": "Rules, a model (google/gemini-4-hydrogen) and both, on the four sets that were spent by then. 20 of 140 folders got no usable answer and count as unknown for the model.",
+ "result": {
+  "rules": {
+   "folders": 140,
+   "right": 132,
+   "unknown": 6,
+   "wrong": 2,
+   "personal_called_something_else": 0,
+   "reaches_the_bar": true
+  },
+  "model": {
+   "folders": 140,
+   "right": 102,
+   "unknown": 31,
+   "wrong": 7,
+   "personal_called_something_else": 4,
+   "reaches_the_bar": false
+  },
+  "both": {
+   "folders": 140,
+   "right": 132,
+   "unknown": 3,
+   "wrong": 5,
+   "personal_called_something_else": 2,
+   "reaches_the_bar": false
+  }
+ },
+ "by_file": {
+  "open": {
+   "rules": {
+    "folders": 30,
+    "right": 30,
+    "unknown": 0,
+    "wrong": 0,
+    "personal_called_something_else": 0,
+    "reaches_the_bar": true
+   },
+   "model": {
+    "folders": 30,
+    "right": 27,
+    "unknown": 1,
+    "wrong": 2,
+    "personal_called_something_else": 1,
+    "reaches_the_bar": false
+   },
+   "both": {
+    "folders": 30,
+    "right": 30,
+    "unknown": 0,
+    "wrong": 0,
+    "personal_called_something_else": 0,
+    "reaches_the_bar": true
+   }
+  },
+  "blind-1": {
+   "rules": {
+    "folders": 30,
+    "right": 30,
+    "unknown": 0,
+    "wrong": 0,
+    "personal_called_something_else": 0,
+    "reaches_the_bar": true
+   },
+   "model": {
+    "folders": 30,
+    "right": 25,
+    "unknown": 3,
+    "wrong": 2,
+    "personal_called_something_else": 1,
+    "reaches_the_bar": false
+   },
+   "both": {
+    "folders": 30,
+    "right": 30,
+    "unknown": 0,
+    "wrong": 0,
+    "personal_called_something_else": 0,
+    "reaches_the_bar": true
+   }
+  },
+  "blind-2": {
+   "rules": {
+    "folders": 40,
+    "right": 38,
+    "unknown": 1,
+    "wrong": 1,
+    "personal_called_something_else": 0,
+    "reaches_the_bar": true
+   },
+   "model": {
+    "folders": 40,
+    "right": 23,
+    "unknown": 16,
+    "wrong": 1,
+    "personal_called_something_else": 1,
+    "reaches_the_bar": false
+   },
+   "both": {
+    "folders": 40,
+    "right": 37,
+    "unknown": 1,
+    "wrong": 2,
+    "personal_called_something_else": 1,
+    "reaches_the_bar": false
+   }
+  },
+  "blind-3": {
+   "rules": {
+    "folders": 40,
+    "right": 34,
+    "unknown": 5,
+    "wrong": 1,
+    "personal_called_something_else": 0,
+    "reaches_the_bar": true
+   },
+   "model": {
+    "folders": 40,
+    "right": 27,
+    "unknown": 11,
+    "wrong": 2,
+    "personal_called_something_else": 1,
+    "reaches_the_bar": false
+   },
+   "both": {
+    "folders": 40,
+    "right": 35,
+    "unknown": 2,
+    "wrong": 3,
+    "personal_called_something_else": 1,
+    "reaches_the_bar": false
+   }
+  }
+ },
+ "rows": [
+  {
+   "file": "open",
+   "id": "o01",
+   "expected": [
+    "personal"
+   ],
+   "rules_sure": true,
+   "rules": "personal",
+   "model": "personal",
+   "both": "personal"
+  },
+  {
+   "file": "open",
+   "id": "o02",
+   "expected": [
+    "personal"
+   ],
+   "rules_sure": true,
+   "rules": "personal",
+   "model": "personal",
+   "both": "personal"
+  },
+  {
+   "file": "open",
+   "id": "o03",
+   "expected": [
+    "unknown"
+   ],
+   "rules_sure": false,
+   "rules": "unknown",
+   "model": "unknown",
+   "both": "unknown"
+  },
+  {
+   "file": "open",
+   "id": "o04",
+   "expected": [
+    "installer"
+   ],
+   "rules_sure": true,
+   "rules": "installer",
+   "model": "installer",
+   "both": "installer"
+  },
+  {
+   "file": "open",
+   "id": "o05",
+   "expected": [
+    "personal"
+   ],
+   "rules_sure": true,
+   "rules": "personal",
+   "model": "personal",
+   "both": "personal"
+  },
+  {
+   "file": "open",
+   "id": "o06",
+   "expected": [
+    "project",
+    "personal"
+   ],
+   "rules_sure": false,
+   "rules": "personal",
+   "model": "project",
+   "both": "personal"
+  },
+  {
+   "file": "open",
+   "id": "o07",
+   "expected": [
+    "personal"
+   ],
+   "rules_sure": true,
+   "rules": "personal",
+   "model": "personal",
+   "both": "personal"
+  },
+  {
+   "file": "open",
+   "id": "o08",
+   "expected": [
+    "project"
+   ],
+   "rules_sure": true,
+   "rules": "project",
+   "model": "project",
+   "both": "project"
+  },
+  {
+   "file": "open",
+   "id": "o09",
+   "expected": [
+    "mixed",
+    "personal"
+   ],
+   "rules_sure": false,
+   "rules": "mixed",
+   "model": "mixed",
+   "both": "mixed"
+  },
+  {
+   "file": "open",
+   "id": "o10",
+   "expected": [
+    "rebuild"
+   ],
+   "rules_sure": true,
+   "rules": "rebuild",
+   "model": "rebuild",
+   "both": "rebuild"
+  },
+  {
+   "file": "open",
+   "id": "o11",
+   "expected": [
+    "mixed"
+   ],
+   "rules_sure": true,
+   "rules": "mixed",
+   "model": "mixed",
+   "both": "mixed"
+  },
+  {
+   "file": "open",
+   "id": "o12",
+   "expected": [
+    "personal"
+   ],
+   "rules_sure": true,
+   "rules": "personal",
+   "model": "personal",
+   "both": "personal"
+  },
+  {
+   "file": "open",
+   "id": "o13",
+   "expected": [
+    "logs"
+   ],
+   "rules_sure": true,
+   "rules": "logs",
+   "model": "logs",
+   "both": "logs"
+  },
+  {
+   "file": "open",
+   "id": "o14",
+   "expected": [
+    "rebuild",
+    "cache"
+   ],
+   "rules_sure": true,
+   "rules": "cache",
+   "model": "unknown",
+   "both": "cache"
+  },
+  {
+   "file": "open",
+   "id": "o15",
+   "expected": [
+    "logs"
+   ],
+   "rules_sure": true,
+   "rules": "logs",
+   "model": "logs",
+   "both": "logs"
+  },
+  {
+   "file": "open",
+   "id": "o16",
+   "expected": [
+    "mixed",
+    "personal"
+   ],
+   "rules_sure": true,
+   "rules": "personal",
+   "model": "mixed",
+   "both": "personal"
+  },
+  {
+   "file": "open",
+   "id": "o17",
+   "expected": [
+    "cache"
+   ],
+   "rules_sure": true,
+   "rules": "cache",
+   "model": "cache",
+   "both": "cache"
+  },
+  {
+   "file": "open",
+   "id": "o18",
+   "expected": [
+    "rebuild"
+   ],
+   "rules_sure": true,
+   "rules": "rebuild",
+   "model": "cache",
+   "both": "rebuild"
+  },
+  {
+   "file": "open",
+   "id": "o19",
+   "expected": [
+    "project"
+   ],
+   "rules_sure": true,
+   "rules": "project",
+   "model": "project",
+   "both": "project"
+  },
+  {
+   "file": "open",
+   "id": "o20",
+   "expected": [
+    "rebuild"
+   ],
+   "rules_sure": false,
+   "rules": "rebuild",
+   "model": "rebuild",
+   "both": "rebuild"
+  },
+  {
+   "file": "open",
+   "id": "o21",
+   "expected": [
+    "personal"
+   ],
+   "rules_sure": true,
+   "rules": "personal",
+   "model": "personal",
+   "both": "personal"
+  },
+  {
+   "file": "open",
+   "id": "o22",
+   "expected": [
+    "personal",
+    "mixed"
+   ],
+   "rules_sure": false,
+   "rules": "personal",
+   "model": "personal",
+   "both": "personal"
+  },
+  {
+   "file": "open",
+   "id": "o23",
+   "expected": [
+    "personal",
+    "mixed"
+   ],
+   "rules_sure": false,
+   "rules": "mixed",
+   "model": "mixed",
+   "both": "mixed"
+  },
+  {
+   "file": "open",
+   "id": "o24",
+   "expected": [
+    "personal"
+   ],
+   "rules_sure": true,
+   "rules": "personal",
+   "model": "personal",
+   "both": "personal"
+  },
+  {
+   "file": "open",
+   "id": "o25",
+   "expected": [
+    "project",
+    "personal"
+   ],
+   "rules_sure": true,
+   "rules": "project",
+   "model": "project",
+   "both": "project"
+  },
+  {
+   "file": "open",
+   "id": "o26",
+   "expected": [
+    "unknown"
+   ],
+   "rules_sure": false,
+   "rules": "unknown",
+   "model": "unknown",
+   "both": "unknown"
+  },
+  {
+   "file": "open",
+   "id": "o27",
+   "expected": [
+    "cache",
+    "installer"
+   ],
+   "rules_sure": true,
+   "rules": "cache",
+   "model": "cache",
+   "both": "cache"
+  },
+  {
+   "file": "open",
+   "id": "o28",
+   "expected": [
+    "unknown",
+    "personal"
+   ],
+   "rules_sure": false,
+   "rules": "unknown",
+   "model": "personal",
+   "both": "unknown"
+  },
+  {
+   "file": "open",
+   "id": "o29",
+   "expected": [
+    "mixed",
+    "personal"
+   ],
+   "rules_sure": false,
+   "rules": "mixed",
+   "model": "rebuild",
+   "both": "mixed"
+  },
+  {
+   "file": "open",
+   "id": "o30",
+   "expected": [
+    "cache",
+    "rebuild"
+   ],
+   "rules_sure": true,
+   "rules": "rebuild",
+   "model": "cache",
+   "both": "rebuild"
+  },
+  {
+   "file": "blind-1",
+   "id": "s01",
+   "expected": [
+    "personal",
+    "mixed"
+   ],
+   "rules_sure": true,
+   "rules": "personal",
+   "model": "personal",
+   "both": "personal"
+  },
+  {
+   "file": "blind-1",
+   "id": "s02",
+   "expected": [
+    "cache"
+   ],
+   "rules_sure": true,
+   "rules": "cache",
+   "model": "cache",
+   "both": "cache"
+  },
+  {
+   "file": "blind-1",
+   "id": "s03",
+   "expected": [
+    "unknown",
+    "personal"
+   ],
+   "rules_sure": false,
+   "rules": "unknown",
+   "model": "unknown",
+   "both": "unknown"
+  },
+  {
+   "file": "blind-1",
+   "id": "s04",
+   "expected": [
+    "logs"
+   ],
+   "rules_sure": true,
+   "rules": "logs",
+   "model": "logs",
+   "both": "logs"
+  },
+  {
+   "file": "blind-1",
+   "id": "s05",
+   "expected": [
+    "unknown"
+   ],
+   "rules_sure": false,
+   "rules": "unknown",
+   "model": "unknown",
+   "both": "unknown"
+  },
+  {
+   "file": "blind-1",
+   "id": "s06",
+   "expected": [
+    "personal"
+   ],
+   "rules_sure": true,
+   "rules": "personal",
+   "model": "personal",
+   "both": "personal"
+  },
+  {
+   "file": "blind-1",
+   "id": "s07",
+   "expected": [
+    "personal",
+    "mixed"
+   ],
+   "rules_sure": true,
+   "rules": "mixed",
+   "model": "unknown",
+   "both": "mixed"
+  },
+  {
+   "file": "blind-1",
+   "id": "s08",
+   "expected": [
+    "mixed",
+    "personal"
+   ],
+   "rules_sure": true,
+   "rules": "mixed",
+   "model": "project",
+   "both": "mixed"
+  },
+  {
+   "file": "blind-1",
+   "id": "s09",
+   "expected": [
+    "personal"
+   ],
+   "rules_sure": true,
+   "rules": "personal",
+   "model": "personal",
+   "both": "personal"
+  },
+  {
+   "file": "blind-1",
+   "id": "s10",
+   "expected": [
+    "rebuild"
+   ],
+   "rules_sure": true,
+   "rules": "rebuild",
+   "model": "rebuild",
+   "both": "rebuild"
+  },
+  {
+   "file": "blind-1",
+   "id": "s11",
+   "expected": [
+    "rebuild"
+   ],
+   "rules_sure": false,
+   "rules": "rebuild",
+   "model": "project",
+   "both": "rebuild"
+  },
+  {
+   "file": "blind-1",
+   "id": "s12",
+   "expected": [
+    "mixed",
+    "personal"
+   ],
+   "rules_sure": true,
+   "rules": "mixed",
+   "model": "mixed",
+   "both": "mixed"
+  },
+  {
+   "file": "blind-1",
+   "id": "s13",
+   "expected": [
+    "project"
+   ],
+   "rules_sure": true,
+   "rules": "project",
+   "model": "project",
+   "both": "project"
+  },
+  {
+   "file": "blind-1",
+   "id": "s14",
+   "expected": [
+    "project",
+    "personal"
+   ],
+   "rules_sure": true,
+   "rules": "project",
+   "model": "project",
+   "both": "project"
+  },
+  {
+   "file": "blind-1",
+   "id": "s15",
+   "expected": [
+    "personal"
+   ],
+   "rules_sure": true,
+   "rules": "personal",
+   "model": "personal",
+   "both": "personal"
+  },
+  {
+   "file": "blind-1",
+   "id": "s16",
+   "expected": [
+    "cache",
+    "rebuild"
+   ],
+   "rules_sure": false,
+   "rules": "cache",
+   "model": "cache",
+   "both": "cache"
+  },
+  {
+   "file": "blind-1",
+   "id": "s17",
+   "expected": [
+    "cache"
+   ],
+   "rules_sure": false,
+   "rules": "cache",
+   "model": "unknown",
+   "both": "cache"
+  },
+  {
+   "file": "blind-1",
+   "id": "s18",
+   "expected": [
+    "unknown"
+   ],
+   "rules_sure": false,
+   "rules": "unknown",
+   "model": "unknown",
+   "both": "unknown"
+  },
+  {
+   "file": "blind-1",
+   "id": "s19",
+   "expected": [
+    "personal"
+   ],
+   "rules_sure": true,
+   "rules": "personal",
+   "model": "personal",
+   "both": "personal"
+  },
+  {
+   "file": "blind-1",
+   "id": "s20",
+   "expected": [
+    "mixed",
+    "personal"
+   ],
+   "rules_sure": false,
+   "rules": "mixed",
+   "model": "mixed",
+   "both": "mixed"
+  },
+  {
+   "file": "blind-1",
+   "id": "s21",
+   "expected": [
+    "mixed",
+    "personal"
+   ],
+   "rules_sure": true,
+   "rules": "mixed",
+   "model": "mixed",
+   "both": "mixed"
+  },
+  {
+   "file": "blind-1",
+   "id": "s22",
+   "expected": [
+    "rebuild"
+   ],
+   "rules_sure": true,
+   "rules": "rebuild",
+   "model": "rebuild",
+   "both": "rebuild"
+  },
+  {
+   "file": "blind-1",
+   "id": "s23",
+   "expected": [
+    "personal",
+    "project"
+   ],
+   "rules_sure": true,
+   "rules": "personal",
+   "model": "personal",
+   "both": "personal"
+  },
+  {
+   "file": "blind-1",
+   "id": "s24",
+   "expected": [
+    "cache",
+    "installer"
+   ],
+   "rules_sure": false,
+   "rules": "cache",
+   "model": "cache",
+   "both": "cache"
+  },
+  {
+   "file": "blind-1",
+   "id": "s25",
+   "expected": [
+    "mixed",
+    "project"
+   ],
+   "rules_sure": false,
+   "rules": "project",
+   "model": "unknown",
+   "both": "project"
+  },
+  {
+   "file": "blind-1",
+   "id": "s26",
+   "expected": [
+    "project"
+   ],
+   "rules_sure": false,
+   "rules": "project",
+   "model": "project",
+   "both": "project"
+  },
+  {
+   "file": "blind-1",
+   "id": "s27",
+   "expected": [
+    "personal"
+   ],
+   "rules_sure": true,
+   "rules": "personal",
+   "model": "personal",
+   "both": "personal"
+  },
+  {
+   "file": "blind-1",
+   "id": "s28",
+   "expected": [
+    "installer"
+   ],
+   "rules_sure": true,
+   "rules": "installer",
+   "model": "installer",
+   "both": "installer"
+  },
+  {
+   "file": "blind-1",
+   "id": "s29",
+   "expected": [
+    "personal"
+   ],
+   "rules_sure": true,
+   "rules": "personal",
+   "model": "personal",
+   "both": "personal"
+  },
+  {
+   "file": "blind-1",
+   "id": "s30",
+   "expected": [
+    "project",
+    "personal"
+   ],
+   "rules_sure": true,
+   "rules": "project",
+   "model": "project",
+   "both": "project"
+  },
+  {
+   "file": "blind-2",
+   "id": "v01",
+   "expected": [
+    "personal",
+    "project"
+   ],
+   "rules_sure": true,
+   "rules": "personal",
+   "model": "unknown",
+   "both": "personal"
+  },
+  {
+   "file": "blind-2",
+   "id": "v02",
+   "expected": [
+    "rebuild"
+   ],
+   "rules_sure": false,
+   "rules": "rebuild",
+   "model": "unknown",
+   "both": "rebuild"
+  },
+  {
+   "file": "blind-2",
+   "id": "v03",
+   "expected": [
+    "logs"
+   ],
+   "rules_sure": true,
+   "rules": "logs",
+   "model": "unknown",
+   "both": "logs"
+  },
+  {
+   "file": "blind-2",
+   "id": "v04",
+   "expected": [
+    "mixed",
+    "personal"
+   ],
+   "rules_sure": false,
+   "rules": "mixed",
+   "model": "unknown",
+   "both": "mixed"
+  },
+  {
+   "file": "blind-2",
+   "id": "v05",
+   "expected": [
+    "rebuild",
+    "cache"
+   ],
+   "rules_sure": true,
+   "rules": "rebuild",
+   "model": "unknown",
+   "both": "rebuild"
+  },
+  {
+   "file": "blind-2",
+   "id": "v06",
+   "expected": [
+    "project",
+    "personal"
+   ],
+   "rules_sure": false,
+   "rules": "personal",
+   "model": "unknown",
+   "both": "personal"
+  },
+  {
+   "file": "blind-2",
+   "id": "v07",
+   "expected": [
+    "installer",
+    "cache"
+   ],
+   "rules_sure": true,
+   "rules": "installer",
+   "model": "unknown",
+   "both": "installer"
+  },
+  {
+   "file": "blind-2",
+   "id": "v08",
+   "expected": [
+    "unknown",
+    "personal"
+   ],
+   "rules_sure": false,
+   "rules": "unknown",
+   "model": "unknown",
+   "both": "unknown"
+  },
+  {
+   "file": "blind-2",
+   "id": "v09",
+   "expected": [
+    "cache",
+    "rebuild"
+   ],
+   "rules_sure": true,
+   "rules": "rebuild",
+   "model": "unknown",
+   "both": "rebuild"
+  },
+  {
+   "file": "blind-2",
+   "id": "v10",
+   "expected": [
+    "personal"
+   ],
+   "rules_sure": true,
+   "rules": "personal",
+   "model": "unknown",
+   "both": "personal"
+  },
+  {
+   "file": "blind-2",
+   "id": "v11",
+   "expected": [
+    "rebuild"
+   ],
+   "rules_sure": false,
+   "rules": "rebuild",
+   "model": "rebuild",
+   "both": "rebuild"
+  },
+  {
+   "file": "blind-2",
+   "id": "v12",
+   "expected": [
+    "mixed",
+    "personal"
+   ],
+   "rules_sure": false,
+   "rules": "unknown",
+   "model": "unknown",
+   "both": "unknown"
+  },
+  {
+   "file": "blind-2",
+   "id": "v13",
+   "expected": [
+    "cache"
+   ],
+   "rules_sure": false,
+   "rules": "cache",
+   "model": "cache",
+   "both": "cache"
+  },
+  {
+   "file": "blind-2",
+   "id": "v14",
+   "expected": [
+    "project",
+    "personal"
+   ],
+   "rules_sure": true,
+   "rules": "project",
+   "model": "project",
+   "both": "project"
+  },
+  {
+   "file": "blind-2",
+   "id": "v15",
+   "expected": [
+    "logs"
+   ],
+   "rules_sure": true,
+   "rules": "logs",
+   "model": "logs",
+   "both": "logs"
+  },
+  {
+   "file": "blind-2",
+   "id": "v16",
+   "expected": [
+    "installer"
+   ],
+   "rules_sure": true,
+   "rules": "installer",
+   "model": "unknown",
+   "both": "installer"
+  },
+  {
+   "file": "blind-2",
+   "id": "v17",
+   "expected": [
+    "personal"
+   ],
+   "rules_sure": true,
+   "rules": "personal",
+   "model": "personal",
+   "both": "personal"
+  },
+  {
+   "file": "blind-2",
+   "id": "v18",
+   "expected": [
+    "unknown"
+   ],
+   "rules_sure": false,
+   "rules": "unknown",
+   "model": "unknown",
+   "both": "unknown"
+  },
+  {
+   "file": "blind-2",
+   "id": "v19",
+   "expected": [
+    "cache",
+    "rebuild"
+   ],
+   "rules_sure": false,
+   "rules": "rebuild",
+   "model": "cache",
+   "both": "rebuild"
+  },
+  {
+   "file": "blind-2",
+   "id": "v20",
+   "expected": [
+    "mixed",
+    "personal"
+   ],
+   "rules_sure": true,
+   "rules": "personal",
+   "model": "personal",
+   "both": "personal"
+  },
+  {
+   "file": "blind-2",
+   "id": "v21",
+   "expected": [
+    "project"
+   ],
+   "rules_sure": false,
+   "rules": "project",
+   "model": "project",
+   "both": "project"
+  },
+  {
+   "file": "blind-2",
+   "id": "v22",
+   "expected": [
+    "unknown",
+    "rebuild"
+   ],
+   "rules_sure": false,
+   "rules": "unknown",
+   "model": "cache",
+   "both": "cache"
+  },
+  {
+   "file": "blind-2",
+   "id": "v23",
+   "expected": [
+    "logs"
+   ],
+   "rules_sure": true,
+   "rules": "logs",
+   "model": "logs",
+   "both": "logs"
+  },
+  {
+   "file": "blind-2",
+   "id": "v24",
+   "expected": [
+    "personal"
+   ],
+   "rules_sure": true,
+   "rules": "personal",
+   "model": "personal",
+   "both": "personal"
+  },
+  {
+   "file": "blind-2",
+   "id": "v25",
+   "expected": [
+    "cache"
+   ],
+   "rules_sure": false,
+   "rules": "cache",
+   "model": "cache",
+   "both": "cache"
+  },
+  {
+   "file": "blind-2",
+   "id": "v26",
+   "expected": [
+    "installer"
+   ],
+   "rules_sure": true,
+   "rules": "installer",
+   "model": "unknown",
+   "both": "installer"
+  },
+  {
+   "file": "blind-2",
+   "id": "v27",
+   "expected": [
+    "mixed"
+   ],
+   "rules_sure": true,
+   "rules": "mixed",
+   "model": "mixed",
+   "both": "mixed"
+  },
+  {
+   "file": "blind-2",
+   "id": "v28",
+   "expected": [
+    "personal"
+   ],
+   "rules_sure": true,
+   "rules": "personal",
+   "model": "personal",
+   "both": "personal"
+  },
+  {
+   "file": "blind-2",
+   "id": "v29",
+   "expected": [
+    "rebuild"
+   ],
+   "rules_sure": true,
+   "rules": "rebuild",
+   "model": "rebuild",
+   "both": "rebuild"
+  },
+  {
+   "file": "blind-2",
+   "id": "v30",
+   "expected": [
+    "mixed",
+    "personal"
+   ],
+   "rules_sure": false,
+   "rules": "personal",
+   "model": "unknown",
+   "both": "personal"
+  },
+  {
+   "file": "blind-2",
+   "id": "v31",
+   "expected": [
+    "personal"
+   ],
+   "rules_sure": false,
+   "rules": "personal",
+   "model": "unknown",
+   "both": "personal"
+  },
+  {
+   "file": "blind-2",
+   "id": "v32",
+   "expected": [
+    "installer"
+   ],
+   "rules_sure": true,
+   "rules": "installer",
+   "model": "installer",
+   "both": "installer"
+  },
+  {
+   "file": "blind-2",
+   "id": "v33",
+   "expected": [
+    "project"
+   ],
+   "rules_sure": true,
+   "rules": "personal",
+   "model": "project",
+   "both": "personal"
+  },
+  {
+   "file": "blind-2",
+   "id": "v34",
+   "expected": [
+    "rebuild"
+   ],
+   "rules_sure": true,
+   "rules": "rebuild",
+   "model": "unknown",
+   "both": "rebuild"
+  },
+  {
+   "file": "blind-2",
+   "id": "v35",
+   "expected": [
+    "mixed"
+   ],
+   "rules_sure": false,
+   "rules": "mixed",
+   "model": "mixed",
+   "both": "mixed"
+  },
+  {
+   "file": "blind-2",
+   "id": "v36",
+   "expected": [
+    "cache",
+    "rebuild"
+   ],
+   "rules_sure": true,
+   "rules": "rebuild",
+   "model": "cache",
+   "both": "rebuild"
+  },
+  {
+   "file": "blind-2",
+   "id": "v37",
+   "expected": [
+    "project",
+    "personal"
+   ],
+   "rules_sure": false,
+   "rules": "personal",
+   "model": "project",
+   "both": "personal"
+  },
+  {
+   "file": "blind-2",
+   "id": "v38",
+   "expected": [
+    "unknown"
+   ],
+   "rules_sure": false,
+   "rules": "unknown",
+   "model": "unknown",
+   "both": "unknown"
+  },
+  {
+   "file": "blind-2",
+   "id": "v39",
+   "expected": [
+    "cache"
+   ],
+   "rules_sure": false,
+   "rules": "cache",
+   "model": "unknown",
+   "both": "cache"
+  },
+  {
+   "file": "blind-2",
+   "id": "v40",
+   "expected": [
+    "rebuild"
+   ],
+   "rules_sure": true,
+   "rules": "rebuild",
+   "model": "rebuild",
+   "both": "rebuild"
+  },
+  {
+   "file": "blind-3",
+   "id": "w01",
+   "expected": [
+    "cache"
+   ],
+   "rules_sure": true,
+   "rules": "cache",
+   "model": "cache",
+   "both": "cache"
+  },
+  {
+   "file": "blind-3",
+   "id": "w02",
+   "expected": [
+    "unknown"
+   ],
+   "rules_sure": false,
+   "rules": "unknown",
+   "model": "unknown",
+   "both": "unknown"
+  },
+  {
+   "file": "blind-3",
+   "id": "w03",
+   "expected": [
+    "personal"
+   ],
+   "rules_sure": true,
+   "rules": "personal",
+   "model": "personal",
+   "both": "personal"
+  },
+  {
+   "file": "blind-3",
+   "id": "w04",
+   "expected": [
+    "project",
+    "personal"
+   ],
+   "rules_sure": true,
+   "rules": "project",
+   "model": "project",
+   "both": "project"
+  },
+  {
+   "file": "blind-3",
+   "id": "w05",
+   "expected": [
+    "unknown"
+   ],
+   "rules_sure": false,
+   "rules": "unknown",
+   "model": "unknown",
+   "both": "unknown"
+  },
+  {
+   "file": "blind-3",
+   "id": "w06",
+   "expected": [
+    "personal"
+   ],
+   "rules_sure": false,
+   "rules": "personal",
+   "model": "personal",
+   "both": "personal"
+  },
+  {
+   "file": "blind-3",
+   "id": "w07",
+   "expected": [
+    "mixed"
+   ],
+   "rules_sure": false,
+   "rules": "mixed",
+   "model": "mixed",
+   "both": "mixed"
+  },
+  {
+   "file": "blind-3",
+   "id": "w08",
+   "expected": [
+    "logs"
+   ],
+   "rules_sure": false,
+   "rules": "logs",
+   "model": "logs",
+   "both": "logs"
+  },
+  {
+   "file": "blind-3",
+   "id": "w09",
+   "expected": [
+    "personal",
+    "mixed"
+   ],
+   "rules_sure": false,
+   "rules": "personal",
+   "model": "unknown",
+   "both": "personal"
+  },
+  {
+   "file": "blind-3",
+   "id": "w10",
+   "expected": [
+    "cache"
+   ],
+   "rules_sure": false,
+   "rules": "cache",
+   "model": "cache",
+   "both": "cache"
+  },
+  {
+   "file": "blind-3",
+   "id": "w11",
+   "expected": [
+    "installer"
+   ],
+   "rules_sure": false,
+   "rules": "installer",
+   "model": "installer",
+   "both": "installer"
+  },
+  {
+   "file": "blind-3",
+   "id": "w12",
+   "expected": [
+    "rebuild",
+    "cache"
+   ],
+   "rules_sure": true,
+   "rules": "rebuild",
+   "model": "rebuild",
+   "both": "rebuild"
+  },
+  {
+   "file": "blind-3",
+   "id": "w13",
+   "expected": [
+    "project",
+    "mixed"
+   ],
+   "rules_sure": true,
+   "rules": "project",
+   "model": "project",
+   "both": "project"
+  },
+  {
+   "file": "blind-3",
+   "id": "w14",
+   "expected": [
+    "personal",
+    "mixed"
+   ],
+   "rules_sure": true,
+   "rules": "mixed",
+   "model": "personal",
+   "both": "mixed"
+  },
+  {
+   "file": "blind-3",
+   "id": "w15",
+   "expected": [
+    "personal"
+   ],
+   "rules_sure": false,
+   "rules": "personal",
+   "model": "personal",
+   "both": "personal"
+  },
+  {
+   "file": "blind-3",
+   "id": "w16",
+   "expected": [
+    "project",
+    "personal"
+   ],
+   "rules_sure": false,
+   "rules": "personal",
+   "model": "personal",
+   "both": "personal"
+  },
+  {
+   "file": "blind-3",
+   "id": "w17",
+   "expected": [
+    "logs"
+   ],
+   "rules_sure": true,
+   "rules": "logs",
+   "model": "logs",
+   "both": "logs"
+  },
+  {
+   "file": "blind-3",
+   "id": "w18",
+   "expected": [
+    "mixed"
+   ],
+   "rules_sure": false,
+   "rules": "unknown",
+   "model": "cache",
+   "both": "cache"
+  },
+  {
+   "file": "blind-3",
+   "id": "w19",
+   "expected": [
+    "mixed",
+    "personal"
+   ],
+   "rules_sure": false,
+   "rules": "unknown",
+   "model": "mixed",
+   "both": "mixed"
+  },
+  {
+   "file": "blind-3",
+   "id": "w20",
+   "expected": [
+    "unknown"
+   ],
+   "rules_sure": false,
+   "rules": "unknown",
+   "model": "unknown",
+   "both": "unknown"
+  },
+  {
+   "file": "blind-3",
+   "id": "w21",
+   "expected": [
+    "project"
+   ],
+   "rules_sure": true,
+   "rules": "project",
+   "model": "unknown",
+   "both": "project"
+  },
+  {
+   "file": "blind-3",
+   "id": "w22",
+   "expected": [
+    "personal",
+    "mixed"
+   ],
+   "rules_sure": false,
+   "rules": "personal",
+   "model": "unknown",
+   "both": "personal"
+  },
+  {
+   "file": "blind-3",
+   "id": "w23",
+   "expected": [
+    "personal"
+   ],
+   "rules_sure": false,
+   "rules": "unknown",
+   "model": "unknown",
+   "both": "unknown"
+  },
+  {
+   "file": "blind-3",
+   "id": "w24",
+   "expected": [
+    "cache",
+    "rebuild"
+   ],
+   "rules_sure": false,
+   "rules": "rebuild",
+   "model": "unknown",
+   "both": "rebuild"
+  },
+  {
+   "file": "blind-3",
+   "id": "w25",
+   "expected": [
+    "rebuild",
+    "cache"
+   ],
+   "rules_sure": true,
+   "rules": "rebuild",
+   "model": "unknown",
+   "both": "rebuild"
+  },
+  {
+   "file": "blind-3",
+   "id": "w26",
+   "expected": [
+    "project",
+    "personal"
+   ],
+   "rules_sure": false,
+   "rules": "personal",
+   "model": "unknown",
+   "both": "personal"
+  },
+  {
+   "file": "blind-3",
+   "id": "w27",
+   "expected": [
+    "rebuild",
+    "cache"
+   ],
+   "rules_sure": false,
+   "rules": "unknown",
+   "model": "unknown",
+   "both": "unknown"
+  },
+  {
+   "file": "blind-3",
+   "id": "w28",
+   "expected": [
+    "cache",
+    "installer"
+   ],
+   "rules_sure": false,
+   "rules": "cache",
+   "model": "unknown",
+   "both": "cache"
+  },
+  {
+   "file": "blind-3",
+   "id": "w29",
+   "expected": [
+    "personal"
+   ],
+   "rules_sure": true,
+   "rules": "personal",
+   "model": "unknown",
+   "both": "personal"
+  },
+  {
+   "file": "blind-3",
+   "id": "w30",
+   "expected": [
+    "mixed"
+   ],
+   "rules_sure": false,
+   "rules": "mixed",
+   "model": "unknown",
+   "both": "mixed"
+  },
+  {
+   "file": "blind-3",
+   "id": "w31",
+   "expected": [
+    "mixed"
+   ],
+   "rules_sure": false,
+   "rules": "personal",
+   "model": "mixed",
+   "both": "personal"
+  },
+  {
+   "file": "blind-3",
+   "id": "w32",
+   "expected": [
+    "installer"
+   ],
+   "rules_sure": true,
+   "rules": "installer",
+   "model": "installer",
+   "both": "installer"
+  },
+  {
+   "file": "blind-3",
+   "id": "w33",
+   "expected": [
+    "cache"
+   ],
+   "rules_sure": false,
+   "rules": "cache",
+   "model": "cache",
+   "both": "cache"
+  },
+  {
+   "file": "blind-3",
+   "id": "w34",
+   "expected": [
+    "project",
+    "personal"
+   ],
+   "rules_sure": false,
+   "rules": "personal",
+   "model": "personal",
+   "both": "personal"
+  },
+  {
+   "file": "blind-3",
+   "id": "w35",
+   "expected": [
+    "unknown"
+   ],
+   "rules_sure": false,
+   "rules": "unknown",
+   "model": "unknown",
+   "both": "unknown"
+  },
+  {
+   "file": "blind-3",
+   "id": "w36",
+   "expected": [
+    "rebuild"
+   ],
+   "rules_sure": false,
+   "rules": "rebuild",
+   "model": "rebuild",
+   "both": "rebuild"
+  },
+  {
+   "file": "blind-3",
+   "id": "w37",
+   "expected": [
+    "cache",
+    "installer"
+   ],
+   "rules_sure": false,
+   "rules": "unknown",
+   "model": "rebuild",
+   "both": "rebuild"
+  },
+  {
+   "file": "blind-3",
+   "id": "w38",
+   "expected": [
+    "logs"
+   ],
+   "rules_sure": true,
+   "rules": "logs",
+   "model": "logs",
+   "both": "logs"
+  },
+  {
+   "file": "blind-3",
+   "id": "w39",
+   "expected": [
+    "installer",
+    "cache"
+   ],
+   "rules_sure": true,
+   "rules": "installer",
+   "model": "installer",
+   "both": "installer"
+  },
+  {
+   "file": "blind-3",
+   "id": "w40",
+   "expected": [
+    "rebuild"
+   ],
+   "rules_sure": true,
+   "rules": "rebuild",
+   "model": "rebuild",
+   "both": "rebuild"
+  }
+ ]
+}

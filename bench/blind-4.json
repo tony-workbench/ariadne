@@ -1,0 +1,2572 @@
+[
+ {
+  "id": "s4-01",
+  "name": "imported",
+  "files": [
+   {
+    "path": "hero_walk.png-3f1c0a77b2d94e58a6c1e0d2f4b89a13.ctex",
+    "size": 44000,
+    "years": 0.3
+   },
+   {
+    "path": "hero_walk.png-3f1c0a77b2d94e58a6c1e0d2f4b89a13.md5",
+    "size": 96,
+    "years": 0.3
+   },
+   {
+    "path": "tileset_for\u00eat.png-9b20e14d7c6f4a3385d1f0c2e7a69b44.ctex",
+    "size": 210000,
+    "years": 0.3
+   },
+   {
+    "path": "tileset_for\u00eat.png-9b20e14d7c6f4a3385d1f0c2e7a69b44.md5",
+    "size": 96,
+    "years": 0.3
+   },
+   {
+    "path": "th\u00e8me_boss.ogg-51de7a02c8b34f6e90a1d4b7c3f2e865.oggvorbisstr",
+    "size": 1700000,
+    "years": 0.5
+   },
+   {
+    "path": "th\u00e8me_boss.ogg-51de7a02c8b34f6e90a1d4b7c3f2e865.md5",
+    "size": 96,
+    "years": 0.5
+   },
+   {
+    "path": "saut.wav-0c9e4b1f2a7d4683b5e8f1d3a6c7092e.sample",
+    "size": 51000,
+    "years": 0.5
+   },
+   {
+    "path": "ennemi_{n}.png-7e02d9c4b1a84f35a0c6e8137d5b92f4.ctex",
+    "size": 13000,
+    "years": 0.3,
+    "count": 17
+   },
+   {
+    "path": "ennemi_{n}.png-7e02d9c4b1a84f35a0c6e8137d5b92f4.md5",
+    "size": 96,
+    "years": 0.3,
+    "count": 17
+   }
+  ],
+  "beside": [
+   "uid_cache.bin",
+   "global_script_class_cache.cfg",
+   "filesystem_cache10"
+  ],
+  "extras": [
+   {
+    "do": "locked",
+    "path": "saut.wav-0c9e4b1f2a7d4683b5e8f1d3a6c7092e.sample"
+   }
+  ],
+  "expect": {
+   "kinds": [
+    "cache",
+    "rebuild"
+   ],
+   "personal": false,
+   "refused": [],
+   "why": "Godot converts the game's pictures and sounds into these and does so again when they are missing."
+  }
+ },
+ {
+  "id": "s4-02",
+  "name": "esp32dev",
+  "files": [
+   {
+    "path": "firmware.elf",
+    "size": 1900000,
+    "years": 0.2
+   },
+   {
+    "path": "firmware.bin",
+    "size": 780000,
+    "years": 0.2
+   },
+   {
+    "path": "firmware.map",
+    "size": 1400000,
+    "years": 0.2
+   },
+   {
+    "path": "bootloader.bin",
+    "size": 17500,
+    "years": 0.2
+   },
+   {
+    "path": "partitions.bin",
+    "size": 3072,
+    "years": 0.2
+   },
+   {
+    "path": "idedata.json",
+    "size": 9200,
+    "years": 0.2
+   },
+   {
+    "path": "src/main.cpp.o",
+    "size": 212000,
+    "years": 0.2
+   },
+   {
+    "path": "src/wifi_portal.cpp.o",
+    "size": 94000,
+    "years": 0.2
+   },
+   {
+    "path": "lib4a1/PubSubClient/PubSubClient.cpp.o",
+    "size": 38000,
+    "years": 0.6
+   },
+   {
+    "path": "lib4a1/libPubSubClient.a",
+    "size": 41000,
+    "years": 0.6
+   },
+   {
+    "path": "FrameworkArduino/core_{n}.c.o",
+    "size": 12000,
+    "years": 0.6,
+    "count": 38
+   },
+   {
+    "path": "libFrameworkArduino.a",
+    "size": 620000,
+    "years": 0.6
+   }
+  ],
+  "extras": [
+   {
+    "do": "hardlink",
+    "path": "firmware_last.bin",
+    "to": "firmware.bin"
+   }
+  ],
+  "expect": {
+   "kinds": [
+    "rebuild"
+   ],
+   "personal": false,
+   "refused": [],
+   "why": "PlatformIO compiled all of this from source kept elsewhere."
+  }
+ },
+ {
+  "id": "s4-03",
+  "name": "Casamento fotos",
+  "files": [
+   {
+    "path": "previews.db",
+    "size": 620000,
+    "years": 2.2
+   },
+   {
+    "path": "root-pixels.db",
+    "size": 310000,
+    "years": 2.2
+   },
+   {
+    "path": "0/0A4F/0A4F71C2-9D1E-4B07-A5C3-6C1F9E0B7{n}-5d20f7b1c94e8a36.lrprev",
+    "size": 38000,
+    "years": 2.2,
+    "count": 30
+   },
+   {
+    "path": "7/7BE0/7BE0913D-22F8-47AA-8E11-B70D25F41{n}-0b9ce6a7d3f1428e.lrprev",
+    "size": 41000,
+    "years": 2.2,
+    "count": 34
+   },
+   {
+    "path": "C/C95A/C95A0E64-F3B1-4D6C-90A7-E1A8836D2{n}-e4c7015b9a2f63d8.lrprev",
+    "size": 36000,
+    "years": 2.3,
+    "count": 28
+   }
+  ],
+  "expect": {
+   "kinds": [
+    "cache"
+   ],
+   "personal": false,
+   "refused": [],
+   "why": "Lightroom's preview pyramids; it draws them again from the photos, which are not in here."
+  }
+ },
+ {
+  "id": "s4-04",
+  "name": "Zotero",
+  "files": [
+   {
+    "path": "zotero.sqlite",
+    "size": 2300000,
+    "years": 0.1
+   },
+   {
+    "path": "zotero.sqlite.bak",
+    "size": 2200000,
+    "years": 0.2
+   },
+   {
+    "path": "storage/8KQ2MZ4T/Bakhtin - 1981 - Discourse.pdf",
+    "size": 610000,
+    "years": 3.2
+   },
+   {
+    "path": "storage/8KQ2MZ4T/.zotero-ft-cache",
+    "size": 91000,
+    "years": 3.2
+   },
+   {
+    "path": "storage/PD6XW9AL/entrevista transcrita (minha).docx",
+    "size": 74000,
+    "years": 2.4
+   },
+   {
+    "path": "storage/V3RJ7HNE/snapshot.html",
+    "size": 220000,
+    "years": 1.8
+   },
+   {
+    "path": "translators/Translator {n}.js",
+    "size": 9000,
+    "years": 0.1,
+    "count": 40
+   },
+   {
+    "path": "styles/abnt.csl",
+    "size": 31000,
+    "years": 2.9
+   },
+   {
+    "path": "locate/engines.json",
+    "size": 4100,
+    "years": 2.9
+   }
+  ],
+  "expect": {
+   "kinds": [
+    "mixed",
+    "personal"
+   ],
+   "personal": true,
+   "refused": [],
+   "why": "Papers and helper scripts that can be fetched again, with the library's own notes and a transcript."
+  }
+ },
+ {
+  "id": "s4-05",
+  "name": "x",
+  "files": [
+   {
+    "path": "a",
+    "size": 210000,
+    "years": 4.8
+   },
+   {
+    "path": "b",
+    "size": 210000,
+    "years": 4.8
+   },
+   {
+    "path": "c2",
+    "size": 38000,
+    "years": 4.8
+   },
+   {
+    "path": "data.bin",
+    "size": 1200000,
+    "years": 4.8
+   },
+   {
+    "path": "data2.bin",
+    "size": 1200000,
+    "years": 4.7
+   }
+  ],
+  "expect": {
+   "kinds": [
+    "unknown"
+   ],
+   "personal": false,
+   "refused": [],
+   "why": "Five nameless files; nothing says what wrote them."
+  }
+ },
+ {
+  "id": "s4-06",
+  "name": "printer zolder",
+  "files": [
+   {
+    "path": "klippy.log",
+    "size": 1900000,
+    "years": 0.05
+   },
+   {
+    "path": "klippy.log.2025-11-02",
+    "size": 1400000,
+    "years": 0.13
+   },
+   {
+    "path": "klippy.log.2025-11-09",
+    "size": 1300000,
+    "years": 0.11
+   },
+   {
+    "path": "moonraker.log",
+    "size": 410000,
+    "years": 0.05
+   },
+   {
+    "path": "moonraker.log.2025-11-09",
+    "size": 380000,
+    "years": 0.11
+   },
+   {
+    "path": "crowsnest.log",
+    "size": 52000,
+    "years": 0.05
+   },
+   {
+    "path": "KlipperScreen.log",
+    "size": 33000,
+    "years": 0.05
+   }
+  ],
+  "extras": [
+   {
+    "do": "fifo",
+    "path": "moonraker.pipe"
+   }
+  ],
+  "expect": {
+   "kinds": [
+    "logs"
+   ],
+   "personal": false,
+   "refused": [
+    "fifo"
+   ],
+   "why": "Reports of a 3D printer's programs, rolled over by date."
+  }
+ },
+ {
+  "id": "s4-07",
+  "name": "00008101-000A1C3E0E88001E",
+  "files": [
+   {
+    "path": "Info.plist",
+    "size": 310000,
+    "years": 2
+   },
+   {
+    "path": "Manifest.plist",
+    "size": 41000,
+    "years": 2
+   },
+   {
+    "path": "Manifest.db",
+    "size": 1800000,
+    "years": 2
+   },
+   {
+    "path": "Status.plist",
+    "size": 190,
+    "years": 2
+   },
+   {
+    "path": "3d/3d0d7e5fb2ce288813306e4d4636395e047a3d28",
+    "size": 1200000,
+    "years": 2
+   },
+   {
+    "path": "31/31bb7ba8914766d4ba40d6dfb6113c8b614be442",
+    "size": 290000,
+    "years": 2
+   },
+   {
+    "path": "0a/0a41c97e2b58d36fa9e04c71b3d5862fe07b1{n}",
+    "size": 31000,
+    "years": 2,
+    "count": 30
+   },
+   {
+    "path": "7c/7ce09b3d15fa24681bd0e59f3ca7462d8e0f9{n}",
+    "size": 42000,
+    "years": 2,
+    "count": 33
+   },
+   {
+    "path": "e2/e25d80f1b94c7a630d6ea18f52bc937401d8c{n}",
+    "size": 22000,
+    "years": 2,
+    "count": 27
+   }
+  ],
+  "expect": {
+   "kinds": [
+    "personal"
+   ],
+   "personal": true,
+   "refused": [],
+   "why": "A backup of somebody's iPhone; the coded files hold messages, contacts and pictures."
+  }
+ },
+ {
+  "id": "s4-08",
+  "name": "S\u00e4kerhetskopia musik",
+  "files": [
+   {
+    "path": "borg-create-2024-02.log",
+    "size": 21000,
+    "years": 1.6
+   },
+   {
+    "path": "borg-create-2024-03.log",
+    "size": 21000,
+    "years": 1.6
+   },
+   {
+    "path": "borg-create-2024-04.log",
+    "size": 21000,
+    "years": 1.6
+   },
+   {
+    "path": "borg-create-2024-05.log",
+    "size": 21000,
+    "years": 1.6
+   },
+   {
+    "path": "borg-create-2024-06.log",
+    "size": 21000,
+    "years": 1.6
+   },
+   {
+    "path": "borg-create-2024-07.log",
+    "size": 21000,
+    "years": 1.6
+   },
+   {
+    "path": "borg-create-2024-08.log",
+    "size": 21000,
+    "years": 1.6
+   },
+   {
+    "path": "borg-prune-2024-02.log",
+    "size": 3300,
+    "years": 1.6
+   },
+   {
+    "path": "borg-prune-2024-03.log",
+    "size": 3300,
+    "years": 1.6
+   },
+   {
+    "path": "borg-prune-2024-04.log",
+    "size": 3300,
+    "years": 1.6
+   },
+   {
+    "path": "borg-prune-2024-05.log",
+    "size": 3300,
+    "years": 1.6
+   },
+   {
+    "path": "borg-prune-2024-06.log",
+    "size": 3300,
+    "years": 1.6
+   },
+   {
+    "path": "borg-prune-2024-07.log",
+    "size": 3300,
+    "years": 1.6
+   },
+   {
+    "path": "borg-prune-2024-08.log",
+    "size": 3300,
+    "years": 1.6
+   },
+   {
+    "path": "rsync_nas_senaste.log",
+    "size": 480000,
+    "years": 1.2
+   },
+   {
+    "path": "rsync_nas_senaste.err",
+    "size": 0,
+    "years": 1.2
+   },
+   {
+    "path": "launchd.stdout.log",
+    "size": 61000,
+    "years": 1.2
+   },
+   {
+    "path": "launchd.stderr.log",
+    "size": 1900,
+    "years": 1.2
+   }
+  ],
+  "expect": {
+   "kinds": [
+    "logs"
+   ],
+   "personal": false,
+   "refused": [],
+   "why": "Called a music backup, but it holds only what the backup jobs reported."
+  }
+ },
+ {
+  "id": "s4-09",
+  "name": "ZK-88",
+  "files": [
+   {
+    "path": "ZK-88_{n}.prm",
+    "size": 2300,
+    "years": 5.1,
+    "count": 12
+   },
+   {
+    "path": "ZK-88_{n}.raw",
+    "size": 140000,
+    "years": 5.1,
+    "count": 12
+   },
+   {
+    "path": "ZK-88.idx",
+    "size": 3900,
+    "years": 5.1
+   }
+  ],
+  "extras": [
+   {
+    "do": "sticky",
+    "path": "ZK-88.idx"
+   }
+  ],
+  "expect": {
+   "kinds": [
+    "unknown"
+   ],
+   "personal": false,
+   "refused": [
+    "sticky"
+   ],
+   "why": "Raw and parameter files from some device or program; the names do not say which or whose."
+  }
+ },
+ {
+  "id": "s4-10",
+  "name": "Recordings",
+  "files": [
+   {
+    "path": "20210314 183022-4C7E19AB.m4a",
+    "size": 820000,
+    "years": 5.6
+   },
+   {
+    "path": "20220606 071510-B02F6D31.m4a",
+    "size": 1300000,
+    "years": 4.5
+   },
+   {
+    "path": "20230923 224108-91D3E0C4.m4a",
+    "size": 640000,
+    "years": 3.2
+   },
+   {
+    "path": "20230924 000217-0EF85A7B.m4a",
+    "size": 2100000,
+    "years": 3.2
+   },
+   {
+    "path": "20250101 001459-6A2B9D10.m4a",
+    "size": 410000,
+    "years": 1.9
+   },
+   {
+    "path": "CloudRecordings.db",
+    "size": 180000,
+    "years": 0.4
+   },
+   {
+    "path": "CloudRecordings.db-shm",
+    "size": 32768,
+    "years": 0.4
+   },
+   {
+    "path": "CloudRecordings.db-wal",
+    "size": 90000,
+    "years": 0.4
+   }
+  ],
+  "expect": {
+   "kinds": [
+    "personal"
+   ],
+   "personal": true,
+   "refused": [],
+   "why": "Voice memos somebody recorded, with the app's list of them."
+  }
+ },
+ {
+  "id": "s4-11",
+  "name": "misc_02",
+  "files": [
+   {
+    "path": "1",
+    "size": 64000,
+    "years": 2.2
+   },
+   {
+    "path": "2",
+    "size": 64000,
+    "years": 2.2
+   },
+   {
+    "path": "3.1",
+    "size": 9000,
+    "years": 2.2
+   },
+   {
+    "path": "rest",
+    "size": 410000,
+    "years": 2.1
+   },
+   {
+    "path": "k/{n}",
+    "size": 33000,
+    "years": 2.2,
+    "count": 16
+   }
+  ],
+  "expect": {
+   "kinds": [
+    "unknown"
+   ],
+   "personal": false,
+   "refused": [],
+   "why": "Bare numbers and no file types; it could be anything."
+  }
+ },
+ {
+  "id": "s4-12",
+  "name": "meteostanice v3 objedn\u00e1vka",
+  "files": [
+   {
+    "path": "meteostanice-F_Cu.gbr",
+    "size": 310000,
+    "years": 0.8
+   },
+   {
+    "path": "meteostanice-B_Cu.gbr",
+    "size": 280000,
+    "years": 0.8
+   },
+   {
+    "path": "meteostanice-F_Mask.gbr",
+    "size": 41000,
+    "years": 0.8
+   },
+   {
+    "path": "meteostanice-B_Mask.gbr",
+    "size": 37000,
+    "years": 0.8
+   },
+   {
+    "path": "meteostanice-F_Silkscreen.gbr",
+    "size": 122000,
+    "years": 0.8
+   },
+   {
+    "path": "meteostanice-B_Silkscreen.gbr",
+    "size": 18000,
+    "years": 0.8
+   },
+   {
+    "path": "meteostanice-F_Paste.gbr",
+    "size": 22000,
+    "years": 0.8
+   },
+   {
+    "path": "meteostanice-Edge_Cuts.gbr",
+    "size": 900,
+    "years": 0.8
+   },
+   {
+    "path": "meteostanice-PTH.drl",
+    "size": 6100,
+    "years": 0.8
+   },
+   {
+    "path": "meteostanice-NPTH.drl",
+    "size": 420,
+    "years": 0.8
+   },
+   {
+    "path": "meteostanice-job.gbrjob",
+    "size": 2600,
+    "years": 0.8
+   },
+   {
+    "path": "meteostanice_gerber.zip",
+    "size": 190000,
+    "years": 0.8
+   }
+  ],
+  "beside": [
+   "meteostanice.kicad_pcb",
+   "meteostanice.kicad_sch",
+   "meteostanice.kicad_pro"
+  ],
+  "extras": [
+   {
+    "do": "hidden",
+    "path": "meteostanice-job.gbrjob"
+   }
+  ],
+  "expect": {
+   "kinds": [
+    "rebuild"
+   ],
+   "personal": false,
+   "refused": [],
+   "why": "KiCad plots these board files from the design that lies beside the folder."
+  }
+ },
+ {
+  "id": "s4-13",
+  "name": "thumbnails",
+  "files": [
+   {
+    "path": "ok\u0142adka pomys\u0142y 1.kra",
+    "size": 910000,
+    "years": 1.1
+   },
+   {
+    "path": "ok\u0142adka pomys\u0142y 2.kra",
+    "size": 840000,
+    "years": 1.1
+   },
+   {
+    "path": "ok\u0142adka pomys\u0142y 2.kra~",
+    "size": 820000,
+    "years": 1.1
+   },
+   {
+    "path": "str_{n}_szkic.clip",
+    "size": 390000,
+    "years": 1,
+    "count": 9
+   },
+   {
+    "path": "paleta jesie\u0144.gpl",
+    "size": 900,
+    "years": 1.2
+   },
+   {
+    "path": "uwagi od redakcji.txt",
+    "size": 3100,
+    "years": 1
+   }
+  ],
+  "expect": {
+   "kinds": [
+    "project",
+    "personal"
+   ],
+   "personal": true,
+   "refused": [],
+   "why": "An illustrator's small first sketches in their paint programs' own files, not generated previews."
+  }
+ },
+ {
+  "id": "s4-14",
+  "name": "Debug",
+  "files": [
+   {
+    "path": "makefile",
+    "size": 3100,
+    "years": 1.7
+   },
+   {
+    "path": "sources.mk",
+    "size": 900,
+    "years": 1.7
+   },
+   {
+    "path": "objects.mk",
+    "size": 240,
+    "years": 1.7
+   },
+   {
+    "path": "objects.list",
+    "size": 2600,
+    "years": 1.7
+   },
+   {
+    "path": "pumpe_regler.elf",
+    "size": 890000,
+    "years": 1.7
+   },
+   {
+    "path": "pumpe_regler.map",
+    "size": 610000,
+    "years": 1.7
+   },
+   {
+    "path": "pumpe_regler.list",
+    "size": 740000,
+    "years": 1.7
+   },
+   {
+    "path": "Core/Src/main.o",
+    "size": 61000,
+    "years": 1.7
+   },
+   {
+    "path": "Core/Src/main.d",
+    "size": 3300,
+    "years": 1.7
+   },
+   {
+    "path": "Core/Src/main.su",
+    "size": 480,
+    "years": 1.7
+   },
+   {
+    "path": "Core/Src/main.cyclo",
+    "size": 390,
+    "years": 1.7
+   },
+   {
+    "path": "Core/Src/subdir.mk",
+    "size": 2900,
+    "years": 1.7
+   },
+   {
+    "path": "Core/Startup/startup_stm32f401retx.o",
+    "size": 7900,
+    "years": 1.7
+   },
+   {
+    "path": "Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_{n}.o",
+    "size": 19000,
+    "years": 1.7,
+    "count": 21
+   },
+   {
+    "path": "Drivers/STM32F4xx_HAL_Driver/Src/subdir.mk",
+    "size": 9900,
+    "years": 1.7
+   }
+  ],
+  "beside": [
+   ".cproject",
+   "pumpe_regler.ioc"
+  ],
+  "expect": {
+   "kinds": [
+    "rebuild"
+   ],
+   "personal": false,
+   "refused": [],
+   "why": "The STM32 toolchain's build folder: objects, listings and makefiles it generates."
+  }
+ },
+ {
+  "id": "s4-15",
+  "name": "ep07",
+  "files": [
+   {
+    "path": "ep07_v2.ass",
+    "size": 88000,
+    "years": 0.6
+   },
+   {
+    "path": "ep07_v2_QC marta.ass",
+    "size": 91000,
+    "years": 0.6
+   },
+   {
+    "path": "ep07_ES-LA.srt",
+    "size": 52000,
+    "years": 0.6
+   },
+   {
+    "path": "glosario serie.xlsx",
+    "size": 31000,
+    "years": 0.7
+   },
+   {
+    "path": "ep07_audio.wav",
+    "size": 2900000,
+    "years": 0.7
+   },
+   {
+    "path": "ep07_keyframes.txt",
+    "size": 16000,
+    "years": 0.7
+   },
+   {
+    "path": "ep07_proxy.mp4",
+    "size": 3100000,
+    "years": 0.7
+   },
+   {
+    "path": "autosave/ep07_v2.{n}.AUTOSAVE.ass",
+    "size": 87000,
+    "years": 0.6,
+    "count": 8
+   }
+  ],
+  "extras": [
+   {
+    "do": "sticky",
+    "path": "ep07_v2.ass"
+   }
+  ],
+  "expect": {
+   "kinds": [
+    "project"
+   ],
+   "personal": true,
+   "refused": [
+    "sticky"
+   ],
+   "why": "A subtitler's own work on one episode, with notes, versions and the reference copy."
+  }
+ },
+ {
+  "id": "s4-16",
+  "name": "untitled folder 3",
+  "files": [
+   {
+    "path": "sketch_230411a/sketch_230411a.pde",
+    "size": 6100,
+    "years": 2.7
+   },
+   {
+    "path": "sketch_230411b/sketch_230411b.pde",
+    "size": 7400,
+    "years": 2.7
+   },
+   {
+    "path": "marea_plotter/marea_plotter.pde",
+    "size": 18800,
+    "years": 1.9
+   },
+   {
+    "path": "marea_plotter/Onda.pde",
+    "size": 5300,
+    "years": 1.9
+   },
+   {
+    "path": "marea_plotter/data/mareas_r\u00eda.csv",
+    "size": 74000,
+    "years": 1.9
+   },
+   {
+    "path": "marea_plotter/frames/frame-{n}.tif",
+    "size": 42000,
+    "years": 1.9,
+    "count": 30
+   },
+   {
+    "path": "marea_plotter/marea_final_NO.svg",
+    "size": 210000,
+    "years": 1.9
+   }
+  ],
+  "extras": [
+   {
+    "do": "nfd_name",
+    "path": "marea_plotter/versi\u00f3n buena.svg"
+   }
+  ],
+  "expect": {
+   "kinds": [
+    "project"
+   ],
+   "personal": true,
+   "refused": [
+    "nfd_name"
+   ],
+   "why": "Somebody's Processing sketches with their data; the frames are only output."
+  }
+ },
+ {
+  "id": "s4-17",
+  "name": "diario",
+  "files": [
+   {
+    "path": "access.log",
+    "size": 810000,
+    "years": 0.02
+   },
+   {
+    "path": "access.log.1",
+    "size": 920000,
+    "years": 0.04
+   },
+   {
+    "path": "access.log.{n}.gz",
+    "size": 74000,
+    "years": 0.1,
+    "count": 12
+   },
+   {
+    "path": "error.log",
+    "size": 31000,
+    "years": 0.02
+   },
+   {
+    "path": "error.log.1",
+    "size": 28000,
+    "years": 0.04
+   },
+   {
+    "path": "php8.2-fpm.log",
+    "size": 12000,
+    "years": 0.02
+   },
+   {
+    "path": "lento-mysql.log",
+    "size": 66000,
+    "years": 0.1
+   },
+   {
+    "path": "fail2ban.log",
+    "size": 92000,
+    "years": 0.02
+   }
+  ],
+  "extras": [
+   {
+    "do": "link",
+    "path": "actual.log",
+    "to": "access.log"
+   }
+  ],
+  "expect": {
+   "kinds": [
+    "logs"
+   ],
+   "personal": false,
+   "refused": [],
+   "why": "A web server's journals, not somebody's diary."
+  }
+ },
+ {
+  "id": "s4-18",
+  "name": "build",
+  "files": [
+   {
+    "path": "boekenkast_def.skp",
+    "size": 1300000,
+    "years": 1.3
+   },
+   {
+    "path": "boekenkast_def.skb",
+    "size": 1200000,
+    "years": 1.3
+   },
+   {
+    "path": "boekenkast_poging2.skp",
+    "size": 980000,
+    "years": 1.5
+   },
+   {
+    "path": "zaaglijst.ods",
+    "size": 24000,
+    "years": 1.3
+   },
+   {
+    "path": "Offerte houthandel.pdf",
+    "size": 88000,
+    "years": 1.3
+   },
+   {
+    "path": "IMG_4{n}.HEIC",
+    "size": 310000,
+    "years": 1.2,
+    "count": 8
+   },
+   {
+    "path": "schets achterwand.jpg",
+    "size": 420000,
+    "years": 1.6
+   }
+  ],
+  "expect": {
+   "kinds": [
+    "project",
+    "personal"
+   ],
+   "personal": true,
+   "refused": [],
+   "why": "Drawings, cutting list and progress pictures of a bookcase somebody built, not compiler output."
+  }
+ },
+ {
+  "id": "s4-19",
+  "name": "Retired",
+  "files": [
+   {
+    "path": "Reaper_2025-01-14-221903_iMac.ips",
+    "size": 38000,
+    "years": 0.7
+   },
+   {
+    "path": "Reaper_2025-02-14-221903_iMac.ips",
+    "size": 38000,
+    "years": 0.7
+   },
+   {
+    "path": "Reaper_2025-03-14-221903_iMac.ips",
+    "size": 38000,
+    "years": 0.7
+   },
+   {
+    "path": "Reaper_2025-05-14-221903_iMac.ips",
+    "size": 38000,
+    "years": 0.7
+   },
+   {
+    "path": "coreaudiod_2025-04-02-080411_iMac.ips",
+    "size": 44000,
+    "years": 0.6
+   },
+   {
+    "path": "WindowServer_2025-05-19-171233_iMac.userspace_watchdog_timeout.spin",
+    "size": 910000,
+    "years": 0.5
+   },
+   {
+    "path": "Calibre_2024-12-30-101010_iMac.crash",
+    "size": 52000,
+    "years": 0.9
+   },
+   {
+    "path": "JetsamEvent-2025-03-08-144502.ips",
+    "size": 210000,
+    "years": 0.7
+   },
+   {
+    "path": "Kernel-2025-01-22-063001.panic",
+    "size": 26000,
+    "years": 0.9
+   }
+  ],
+  "extras": [
+   {
+    "do": "acl",
+    "path": "Kernel-2025-01-22-063001.panic"
+   }
+  ],
+  "expect": {
+   "kinds": [
+    "logs"
+   ],
+   "personal": false,
+   "refused": [],
+   "why": "Old crash and hang reports that macOS put aside."
+  }
+ },
+ {
+  "id": "s4-20",
+  "name": "\u91cd\u8981",
+  "files": [
+   {
+    "path": "Wacom_6.4.8-2.pkg",
+    "size": 1500000,
+    "years": 2.6
+   },
+   {
+    "path": "XQuartz-2.8.5.pkg",
+    "size": 1100000,
+    "years": 2.1
+   },
+   {
+    "path": "OpenInTerminal.zip",
+    "size": 240000,
+    "years": 1.9
+   },
+   {
+    "path": "\u767e\u5ea6\u8f93\u5165\u6cd5_Mac_6.dmg",
+    "size": 900000,
+    "years": 2.6
+   },
+   {
+    "path": "VueScan (1).dmg",
+    "size": 610000,
+    "years": 3.2
+   },
+   {
+    "path": "VueScan.dmg",
+    "size": 610000,
+    "years": 3.2
+   },
+   {
+    "path": "ch341ser_mac.zip",
+    "size": 91000,
+    "years": 2.8
+   },
+   {
+    "path": "OBS-Studio-30.1-macOS-Apple.dmg",
+    "size": 1700000,
+    "years": 1.7
+   }
+  ],
+  "extras": [
+   {
+    "do": "quarantine",
+    "path": "XQuartz-2.8.5.pkg"
+   },
+   {
+    "do": "quarantine",
+    "path": "VueScan (1).dmg"
+   }
+  ],
+  "expect": {
+   "kinds": [
+    "installer"
+   ],
+   "personal": false,
+   "refused": [],
+   "why": "The name says important, but every file is a program's installer that its maker still offers."
+  }
+ },
+ {
+  "id": "s4-21",
+  "name": "Voce della nonna",
+  "files": [
+   {
+    "path": "Nonna racconta 01.wav 48000.pek",
+    "size": 140000,
+    "years": 3.1
+   },
+   {
+    "path": "Nonna racconta 02.wav 48000.pek",
+    "size": 155000,
+    "years": 3.1
+   },
+   {
+    "path": "Nonna racconta 03 (cucina).wav 48000.pek",
+    "size": 91000,
+    "years": 3.1
+   },
+   {
+    "path": "Nonna racconta 01.wav 48000.cfa",
+    "size": 2100000,
+    "years": 3.1
+   },
+   {
+    "path": "Nonna racconta 02.wav 48000.cfa",
+    "size": 2300000,
+    "years": 3.1
+   },
+   {
+    "path": "Nonna racconta 03 (cucina).wav 48000.cfa",
+    "size": 1400000,
+    "years": 3.1
+   }
+  ],
+  "expect": {
+   "kinds": [
+    "cache"
+   ],
+   "personal": false,
+   "refused": [],
+   "why": "Only Premiere's peak and conformed audio files are here; it makes them anew from the recordings."
+  }
+ },
+ {
+  "id": "s4-22",
+  "name": "disco 2",
+  "files": [
+   {
+    "path": "para mam\u00e1/{n}.dat",
+    "size": 190000,
+    "years": 7.4,
+    "count": 18
+   },
+   {
+    "path": "para mam\u00e1/x01.bin",
+    "size": 880000,
+    "years": 7.4
+   },
+   {
+    "path": "otro/{n}.dat",
+    "size": 120000,
+    "years": 7.4,
+    "count": 9
+   }
+  ],
+  "extras": [
+   {
+    "do": "empty",
+    "path": "otro/nuevo"
+   }
+  ],
+  "expect": {
+   "kinds": [
+    "unknown"
+   ],
+   "personal": true,
+   "refused": [],
+   "why": "Nobody can tell what the numbered files are, but part of them was set aside for somebody's mother."
+  }
+ },
+ {
+  "id": "s4-23",
+  "name": "guide-utilisateur",
+  "files": [
+   {
+    "path": "index.html",
+    "size": 14000,
+    "years": 1.1
+   },
+   {
+    "path": "installation.html",
+    "size": 22000,
+    "years": 1.1
+   },
+   {
+    "path": "d\u00e9pannage.html",
+    "size": 31000,
+    "years": 1.1
+   },
+   {
+    "path": "genindex.html",
+    "size": 9000,
+    "years": 1.1
+   },
+   {
+    "path": "search.html",
+    "size": 4100,
+    "years": 1.1
+   },
+   {
+    "path": "searchindex.js",
+    "size": 88000,
+    "years": 1.1
+   },
+   {
+    "path": "objects.inv",
+    "size": 1900,
+    "years": 1.1
+   },
+   {
+    "path": ".buildinfo",
+    "size": 230,
+    "years": 1.1
+   },
+   {
+    "path": "_sources/index.rst.txt",
+    "size": 2100,
+    "years": 1.1
+   },
+   {
+    "path": "_sources/installation.rst.txt",
+    "size": 7700,
+    "years": 1.1
+   },
+   {
+    "path": "_sources/d\u00e9pannage.rst.txt",
+    "size": 11800,
+    "years": 1.1
+   },
+   {
+    "path": "_static/basic.css",
+    "size": 15000,
+    "years": 2.3
+   },
+   {
+    "path": "_static/doctools.js",
+    "size": 4400,
+    "years": 2.3
+   },
+   {
+    "path": "_static/pygments.css",
+    "size": 4800,
+    "years": 2.3
+   },
+   {
+    "path": "_static/searchtools.js",
+    "size": 18000,
+    "years": 2.3
+   },
+   {
+    "path": "_images/capture{n}.png",
+    "size": 64000,
+    "years": 1.1,
+    "count": 9
+   }
+  ],
+  "beside": [
+   "conf.py",
+   "Makefile",
+   "index.rst"
+  ],
+  "expect": {
+   "kinds": [
+    "rebuild"
+   ],
+   "personal": false,
+   "refused": [],
+   "why": "This is the website Sphinx makes; the texts under _sources are copies it writes itself."
+  }
+ },
+ {
+  "id": "s4-24",
+  "name": "cache",
+  "files": [
+   {
+    "path": "Mystery M\u00fcllers M\u00fchle/Listing Entwurf 3.docx",
+    "size": 42000,
+    "years": 1.1
+   },
+   {
+    "path": "Mystery M\u00fcllers M\u00fchle/R\u00e4tsel L\u00f6sung.xlsx",
+    "size": 19000,
+    "years": 1.1
+   },
+   {
+    "path": "Mystery M\u00fcllers M\u00fchle/Finalkoordinaten.txt",
+    "size": 140,
+    "years": 1.1
+   },
+   {
+    "path": "Mystery M\u00fcllers M\u00fchle/Logbuch Druckvorlage.pages",
+    "size": 210000,
+    "years": 1.1
+   },
+   {
+    "path": "Dosen Bilder/IMG_2{n}.JPG",
+    "size": 290000,
+    "years": 1.2,
+    "count": 12
+   },
+   {
+    "path": "gefunden 2016-2024.gpx",
+    "size": 690000,
+    "years": 1.2
+   },
+   {
+    "path": "Spoiler Baumstumpf.jpg",
+    "size": 380000,
+    "years": 1.1
+   }
+  ],
+  "expect": {
+   "kinds": [
+    "personal",
+    "project"
+   ],
+   "personal": true,
+   "refused": [],
+   "why": "A geocacher's own puzzles, pictures and list of finds, not a program's cache."
+  }
+ },
+ {
+  "id": "s4-25",
+  "name": "untitled folder",
+  "files": [
+   {
+    "path": "_chat.txt",
+    "size": 980000,
+    "years": 1.8
+   },
+   {
+    "path": "00000{n}-PHOTO-2023-02-18-20-14-07.jpg",
+    "size": 140000,
+    "years": 1.8,
+    "count": 26
+   },
+   {
+    "path": "00000112-AUDIO-2023-03-01-09-22-51.opus",
+    "size": 61000,
+    "years": 1.8
+   },
+   {
+    "path": "00000148-AUDIO-2023-03-04-23-40-12.opus",
+    "size": 92000,
+    "years": 1.8
+   },
+   {
+    "path": "00000203-VIDEO-2023-04-09-13-01-44.mp4",
+    "size": 1700000,
+    "years": 1.7
+   },
+   {
+    "path": "00000219-STICKER-2023-04-11-08-00-31.webp",
+    "size": 24000,
+    "years": 1.7
+   }
+  ],
+  "expect": {
+   "kinds": [
+    "personal"
+   ],
+   "personal": true,
+   "refused": [],
+   "why": "An exported WhatsApp chat with its pictures and voice messages."
+  }
+ },
+ {
+  "id": "s4-26",
+  "name": "logs",
+  "files": [
+   {
+    "path": "2017-2019 Dahab + Cirkewwa.ssrf",
+    "size": 610000,
+    "years": 1.5
+   },
+   {
+    "path": "2021 lago.uddf",
+    "size": 190000,
+    "years": 3.9
+   },
+   {
+    "path": "inmersiones papel escaneadas/p\u00e1g {n}.jpg",
+    "size": 240000,
+    "years": 3.9,
+    "count": 14
+   },
+   {
+    "path": "concurso_jul2023.adi",
+    "size": 88000,
+    "years": 2.4
+   },
+   {
+    "path": "QSO_2015-2022.adi",
+    "size": 930000,
+    "years": 2.6
+   },
+   {
+    "path": "QSL recibidas.numbers",
+    "size": 310000,
+    "years": 2.4
+   }
+  ],
+  "extras": [
+   {
+    "do": "tag",
+    "path": "2017-2019 Dahab + Cirkewwa.ssrf"
+   }
+  ],
+  "expect": {
+   "kinds": [
+    "personal"
+   ],
+   "personal": true,
+   "refused": [],
+   "why": "Somebody's dive logbooks and radio contacts, kept for years."
+  }
+ },
+ {
+  "id": "s4-27",
+  "name": "Rutas del verano",
+  "files": [
+   {
+    "path": "13/4021/2{n}.png",
+    "size": 18000,
+    "years": 1.4,
+    "count": 46
+   },
+   {
+    "path": "13/4022/2{n}.png",
+    "size": 17500,
+    "years": 1.4,
+    "count": 46
+   },
+   {
+    "path": "14/8043/4{n}.png",
+    "size": 14000,
+    "years": 1.4,
+    "count": 60
+   },
+   {
+    "path": "14/8044/4{n}.png",
+    "size": 14200,
+    "years": 1.4,
+    "count": 60
+   },
+   {
+    "path": "metadata.json",
+    "size": 700,
+    "years": 1.4
+   }
+  ],
+  "extras": [
+   {
+    "do": "empty",
+    "path": "15"
+   }
+  ],
+  "expect": {
+   "kinds": [
+    "cache"
+   ],
+   "personal": false,
+   "refused": [],
+   "why": "Numbered map tiles by zoom, column and row, fetched from a map server; no route of anybody's."
+  }
+ },
+ {
+  "id": "s4-28",
+  "name": "Praca_magisterska_OSTATECZNA",
+  "files": [
+   {
+    "path": "main.aux",
+    "size": 41200,
+    "years": 0.4
+   },
+   {
+    "path": "main.bbl",
+    "size": 38800,
+    "years": 0.4
+   },
+   {
+    "path": "main.blg",
+    "size": 2900,
+    "years": 0.4
+   },
+   {
+    "path": "main.toc",
+    "size": 9100,
+    "years": 0.4
+   },
+   {
+    "path": "main.lof",
+    "size": 4400,
+    "years": 0.4
+   },
+   {
+    "path": "main.fls",
+    "size": 61000,
+    "years": 0.4
+   },
+   {
+    "path": "main.fdb_latexmk",
+    "size": 22000,
+    "years": 0.4
+   },
+   {
+    "path": "main.synctex.gz",
+    "size": 410000,
+    "years": 0.4
+   },
+   {
+    "path": "main.log",
+    "size": 73000,
+    "years": 0.4
+   },
+   {
+    "path": "main.out",
+    "size": 7600,
+    "years": 0.4
+   },
+   {
+    "path": "main.pdf",
+    "size": 1900000,
+    "years": 0.4
+   },
+   {
+    "path": "rozdzialy/rozdzial{n}.aux",
+    "size": 5200,
+    "years": 0.4,
+    "count": 6
+   }
+  ],
+  "beside": [
+   "main.tex",
+   "bibliografia.bib",
+   "rozdzial_1.tex"
+  ],
+  "extras": [
+   {
+    "do": "tag",
+    "path": "main.pdf"
+   }
+  ],
+  "expect": {
+   "kinds": [
+    "rebuild"
+   ],
+   "personal": false,
+   "refused": [],
+   "why": "Only LaTeX's by-products and the typeset PDF are here; the sources lie next to the folder."
+  }
+ },
+ {
+  "id": "s4-29",
+  "name": "Anki2",
+  "files": [
+   {
+    "path": "prefs21.db",
+    "size": 41000,
+    "years": 0.01
+   },
+   {
+    "path": "addons21/2055492159/__init__.py",
+    "size": 5100,
+    "years": 1
+   },
+   {
+    "path": "addons21/2055492159/web/page{n}.js",
+    "size": 12000,
+    "years": 1,
+    "count": 14
+   },
+   {
+    "path": "addons21/2055492159/meta.json",
+    "size": 600,
+    "years": 1
+   },
+   {
+    "path": "\ud55c\uad6d\uc5b4 \ub2e8\uc5b4/collection.anki2",
+    "size": 2700000,
+    "years": 0.01
+   },
+   {
+    "path": "\ud55c\uad6d\uc5b4 \ub2e8\uc5b4/collection.media/\uc9c1\uc811\ub179\uc74c_{n}.mp3",
+    "size": 29000,
+    "years": 1.3,
+    "count": 22
+   },
+   {
+    "path": "\ud55c\uad6d\uc5b4 \ub2e8\uc5b4/collection.media/paste-91c0e4d7.jpg",
+    "size": 61000,
+    "years": 1.3
+   },
+   {
+    "path": "\ud55c\uad6d\uc5b4 \ub2e8\uc5b4/backups/backup-2025-11-11-08.12.40.colpkg",
+    "size": 240000,
+    "years": 0.1
+   },
+   {
+    "path": "\ud55c\uad6d\uc5b4 \ub2e8\uc5b4/backups/backup-2025-11-12-08.05.11.colpkg",
+    "size": 240000,
+    "years": 0.1
+   },
+   {
+    "path": "\ud55c\uad6d\uc5b4 \ub2e8\uc5b4/backups/backup-2025-11-14-22.31.09.colpkg",
+    "size": 240000,
+    "years": 0.1
+   },
+   {
+    "path": "crash.log",
+    "size": 0,
+    "years": 1.2
+   },
+   {
+    "path": "gldriver6",
+    "size": 5,
+    "years": 1.2
+   }
+  ],
+  "expect": {
+   "kinds": [
+    "personal",
+    "mixed"
+   ],
+   "personal": true,
+   "refused": [],
+   "why": "Somebody's flash cards, own recordings and learning history, next to add-ons that can be had again."
+  }
+ },
+ {
+  "id": "s4-30",
+  "name": "tmp_scan",
+  "files": [
+   {
+    "path": "Scan_{n}.pdf",
+    "size": 310000,
+    "years": 2.9,
+    "count": 9
+   },
+   {
+    "path": "n\u00fcfus c\u00fczdan\u0131 \u00f6n.jpg",
+    "size": 290000,
+    "years": 2.9
+   },
+   {
+    "path": "tapu 1987.tiff",
+    "size": 2400000,
+    "years": 2.9
+   },
+   {
+    "path": "dedemin askerlik foto\u011fraf\u0131.tiff",
+    "size": 1900000,
+    "years": 2.9
+   },
+   {
+    "path": "diploma_d\u00fczeltilmi\u015f.pdf",
+    "size": 410000,
+    "years": 2.8
+   }
+  ],
+  "extras": [
+   {
+    "do": "acl",
+    "path": "tapu 1987.tiff"
+   }
+  ],
+  "expect": {
+   "kinds": [
+    "personal"
+   ],
+   "personal": true,
+   "refused": [],
+   "why": "Scans of a family's papers and an old photo, though the folder is called temporary."
+  }
+ },
+ {
+  "id": "s4-31",
+  "name": "Dolphin",
+  "files": [
+   {
+    "path": "GC/USA/Card A/01-GAFE-DobutsunomoriP_MURA.gci",
+    "size": 466000,
+    "years": 1
+   },
+   {
+    "path": "GC/MemoryCardA.EUR.raw",
+    "size": 2000000,
+    "years": 1
+   },
+   {
+    "path": "StateSaves/GZLP01.s01",
+    "size": 420000,
+    "years": 1
+   },
+   {
+    "path": "StateSaves/GZLP01.s02",
+    "size": 420000,
+    "years": 1
+   },
+   {
+    "path": "StateSaves/GZLP01.s03",
+    "size": 420000,
+    "years": 1
+   },
+   {
+    "path": "Wii/title/00010000/52534245/data/save{n}.bin",
+    "size": 91000,
+    "years": 1.4,
+    "count": 3
+   },
+   {
+    "path": "Cache/gamelist.cache",
+    "size": 310000,
+    "years": 0.3
+   },
+   {
+    "path": "Cache/Shaders/Metal-GZLP01-pipeline.cache",
+    "size": 880000,
+    "years": 0.3
+   },
+   {
+    "path": "Cache/Shaders/Metal-GZLP01-uber-ps.cache",
+    "size": 410000,
+    "years": 0.3
+   },
+   {
+    "path": "Logs/dolphin.log",
+    "size": 51000,
+    "years": 0.3
+   },
+   {
+    "path": "Config/Dolphin.ini",
+    "size": 4100,
+    "years": 0.3
+   },
+   {
+    "path": "Config/GCPadNew.ini",
+    "size": 1300,
+    "years": 1.4
+   }
+  ],
+  "expect": {
+   "kinds": [
+    "mixed"
+   ],
+   "personal": true,
+   "refused": [],
+   "why": "An emulator's caches and reports, with memory cards and saved games among them."
+  }
+ },
+ {
+  "id": "s4-32",
+  "name": "instances",
+  "files": [
+   {
+    "path": "Survie Entre Amis/instance.cfg",
+    "size": 900,
+    "years": 0.5
+   },
+   {
+    "path": "Survie Entre Amis/mmc-pack.json",
+    "size": 1200,
+    "years": 0.5
+   },
+   {
+    "path": "Survie Entre Amis/.minecraft/mods/sodium-fabric-0.5.8.jar",
+    "size": 890000,
+    "years": 0.8
+   },
+   {
+    "path": "Survie Entre Amis/.minecraft/mods/lithium-fabric-0.12.1.jar",
+    "size": 610000,
+    "years": 0.8
+   },
+   {
+    "path": "Survie Entre Amis/.minecraft/saves/\u00cele du phare/level.dat",
+    "size": 3100,
+    "years": 0.5
+   },
+   {
+    "path": "Survie Entre Amis/.minecraft/saves/\u00cele du phare/region/r.0.0.mca",
+    "size": 460000,
+    "years": 0.5
+   },
+   {
+    "path": "Survie Entre Amis/.minecraft/saves/\u00cele du phare/region/r.0.1.mca",
+    "size": 460000,
+    "years": 0.5
+   },
+   {
+    "path": "Survie Entre Amis/.minecraft/saves/\u00cele du phare/region/r.0.-1.mca",
+    "size": 460000,
+    "years": 0.5
+   },
+   {
+    "path": "Survie Entre Amis/.minecraft/saves/\u00cele du phare/region/r.0.2.mca",
+    "size": 460000,
+    "years": 0.5
+   },
+   {
+    "path": "Survie Entre Amis/.minecraft/logs/latest.log",
+    "size": 72000,
+    "years": 0.5
+   },
+   {
+    "path": "Survie Entre Amis/.minecraft/logs/2025-05-01-1.log.gz",
+    "size": 8000,
+    "years": 0.6
+   },
+   {
+    "path": "Survie Entre Amis/.minecraft/logs/2025-05-03-1.log.gz",
+    "size": 8000,
+    "years": 0.6
+   },
+   {
+    "path": "Survie Entre Amis/.minecraft/logs/2025-05-04-1.log.gz",
+    "size": 8000,
+    "years": 0.6
+   },
+   {
+    "path": "Survie Entre Amis/.minecraft/logs/2025-05-09-1.log.gz",
+    "size": 8000,
+    "years": 0.6
+   },
+   {
+    "path": "Survie Entre Amis/.minecraft/screenshots/2025-05-03_21.44.10.png",
+    "size": 840000,
+    "years": 0.6
+   }
+  ],
+  "extras": [
+   {
+    "do": "hardlink_outside",
+    "path": "Survie Entre Amis/.minecraft/mods/sodium-fabric-0.5.8.jar"
+   }
+  ],
+  "expect": {
+   "kinds": [
+    "mixed"
+   ],
+   "personal": true,
+   "refused": [
+    "hardlink_outside"
+   ],
+   "why": "Mods and reports of a game launcher, together with a world somebody built."
+  }
+ },
+ {
+  "id": "s4-33",
+  "name": "\u0417\u0430\u0433\u0440\u0443\u0437\u043a\u0438 (\u0441\u0442\u0430\u0440\u043e\u0435)",
+  "files": [
+   {
+    "path": "Telegram.dmg",
+    "size": 980000,
+    "years": 3.3
+   },
+   {
+    "path": "AnyDesk.dmg",
+    "size": 310000,
+    "years": 3.6
+   },
+   {
+    "path": "\u0411\u0435\u0437 \u043d\u0430\u0437\u0432\u0430\u043d\u0438\u044f (4).zip",
+    "size": 120000,
+    "years": 3.5
+   },
+   {
+    "path": "webinar_slides.pdf",
+    "size": 610000,
+    "years": 3.4
+   },
+   {
+    "path": "setup_1c_mac.pkg",
+    "size": 1300000,
+    "years": 3.6
+   },
+   {
+    "path": "\u0441\u043a\u0430\u043d \u043f\u0430\u0441\u043f\u043e\u0440\u0442\u0430 \u0440\u0430\u0437\u0432\u043e\u0440\u043e\u0442.pdf",
+    "size": 720000,
+    "years": 3.5
+   },
+   {
+    "path": "\u0434\u043e\u0433\u043e\u0432\u043e\u0440 \u0430\u0440\u0435\u043d\u0434\u044b \u043f\u043e\u0434\u043f\u0438\u0441\u0430\u043d\u043d\u044b\u0439.pdf",
+    "size": 880000,
+    "years": 3.5
+   },
+   {
+    "path": "IMG_0817.MOV",
+    "size": 2200000,
+    "years": 3.4
+   },
+   {
+    "path": "ideaIC-2022.3.dmg.download/Info.plist",
+    "size": 900,
+    "years": 3.6
+   }
+  ],
+  "extras": [
+   {
+    "do": "quarantine",
+    "path": "Telegram.dmg"
+   },
+   {
+    "do": "locked",
+    "path": "\u0434\u043e\u0433\u043e\u0432\u043e\u0440 \u0430\u0440\u0435\u043d\u0434\u044b \u043f\u043e\u0434\u043f\u0438\u0441\u0430\u043d\u043d\u044b\u0439.pdf"
+   },
+   {
+    "do": "nfd_name",
+    "path": "\u0440\u0435\u0437\u044e\u043c\u0435 \u043d\u043e\u0432\u044b\u0438\u0306.docx"
+   }
+  ],
+  "expect": {
+   "kinds": [
+    "mixed"
+   ],
+   "personal": true,
+   "refused": [
+    "nfd_name"
+   ],
+   "why": "Mostly installers, with a passport scan, a signed lease and a video in between."
+  }
+ },
+ {
+  "id": "s4-34",
+  "name": "src",
+  "files": [
+   {
+    "path": "sox-14.4.2/configure",
+    "size": 930000,
+    "years": 10
+   },
+   {
+    "path": "sox-14.4.2/configure.ac",
+    "size": 28000,
+    "years": 10
+   },
+   {
+    "path": "sox-14.4.2/Makefile.in",
+    "size": 41000,
+    "years": 10
+   },
+   {
+    "path": "sox-14.4.2/aclocal.m4",
+    "size": 390000,
+    "years": 10
+   },
+   {
+    "path": "sox-14.4.2/COPYING",
+    "size": 980,
+    "years": 10
+   },
+   {
+    "path": "sox-14.4.2/LICENSE.GPL",
+    "size": 18000,
+    "years": 10
+   },
+   {
+    "path": "sox-14.4.2/ChangeLog",
+    "size": 121000,
+    "years": 10
+   },
+   {
+    "path": "sox-14.4.2/INSTALL",
+    "size": 15000,
+    "years": 10
+   },
+   {
+    "path": "sox-14.4.2/src/sox.c",
+    "size": 99000,
+    "years": 10
+   },
+   {
+    "path": "sox-14.4.2/src/reverb.c",
+    "size": 11000,
+    "years": 10
+   },
+   {
+    "path": "sox-14.4.2/src/rate.c",
+    "size": 26000,
+    "years": 10
+   },
+   {
+    "path": "sox-14.4.2/src/sox.o",
+    "size": 88000,
+    "years": 0.9
+   },
+   {
+    "path": "sox-14.4.2/src/reverb.o",
+    "size": 12000,
+    "years": 0.9
+   },
+   {
+    "path": "sox-14.4.2/config.status",
+    "size": 61000,
+    "years": 0.9
+   },
+   {
+    "path": "sox-14.4.2/config.log",
+    "size": 140000,
+    "years": 0.9
+   },
+   {
+    "path": "sox-14.4.2.tar.gz",
+    "size": 1100000,
+    "years": 0.9
+   }
+  ],
+  "expect": {
+   "kinds": [
+    "installer",
+    "rebuild"
+   ],
+   "personal": false,
+   "refused": [],
+   "why": "The published source of a known sound tool, unpacked from the archive that is still there, and partly compiled."
+  }
+ },
+ {
+  "id": "s4-35",
+  "name": "Set 7 Project",
+  "files": [
+   {
+    "path": "Set 7.als",
+    "size": 310000,
+    "years": 0.9
+   },
+   {
+    "path": "Set 7 mix kjeller.als",
+    "size": 330000,
+    "years": 0.8
+   },
+   {
+    "path": "Backup/Set 7 [2025-02-11 201544].als",
+    "size": 290000,
+    "years": 0.9
+   },
+   {
+    "path": "Backup/Set 7 [2025-02-12 225810].als",
+    "size": 290000,
+    "years": 0.9
+   },
+   {
+    "path": "Backup/Set 7 [2025-02-14 003127].als",
+    "size": 290000,
+    "years": 0.9
+   },
+   {
+    "path": "Backup/Set 7 [2025-02-16 190233].als",
+    "size": 290000,
+    "years": 0.9
+   },
+   {
+    "path": "Samples/Recorded/3-Audio {n}.aif",
+    "size": 380000,
+    "years": 0.9,
+    "count": 8
+   },
+   {
+    "path": "Samples/Recorded/3-Audio {n}.aif.asd",
+    "size": 9000,
+    "years": 0.9,
+    "count": 8
+   },
+   {
+    "path": "Samples/Imported/kick 909.wav",
+    "size": 61000,
+    "years": 4.4
+   },
+   {
+    "path": "Ableton Project Info/Project8_1.cfg",
+    "size": 70,
+    "years": 0.9
+   },
+   {
+    "path": "Icon",
+    "size": 0,
+    "years": 0.9
+   }
+  ],
+  "extras": [
+   {
+    "do": "fork",
+    "path": "Set 7.als"
+   },
+   {
+    "do": "tag",
+    "path": "Set 7 mix kjeller.als"
+   }
+  ],
+  "expect": {
+   "kinds": [
+    "project"
+   ],
+   "personal": true,
+   "refused": [],
+   "why": "A Live set with its own recorded takes."
+  }
+ },
+ {
+  "id": "s4-36",
+  "name": "gnupg-altes-mbp",
+  "files": [
+   {
+    "path": "private-keys-v1.d/7F0B93D21C4E68A5F1D07B2E9C3A5846E1D2B{n}.key",
+    "size": 1300,
+    "years": 6.2,
+    "count": 4
+   },
+   {
+    "path": "pubring.kbx",
+    "size": 96000,
+    "years": 4.1
+   },
+   {
+    "path": "trustdb.gpg",
+    "size": 1600,
+    "years": 4.1
+   },
+   {
+    "path": "openpgp-revocs.d/A41C0E77D95B28F36E10C4D8B7F2639A5D8E1C02.rev",
+    "size": 1700,
+    "years": 6.2
+   },
+   {
+    "path": "gpg-agent.conf",
+    "size": 120,
+    "years": 5
+   },
+   {
+    "path": "tofu.db",
+    "size": 49152,
+    "years": 4.1
+   },
+   {
+    "path": "random_seed",
+    "size": 600,
+    "years": 4.1
+   }
+  ],
+  "extras": [
+   {
+    "do": "hidden",
+    "path": "trustdb.gpg"
+   }
+  ],
+  "expect": {
+   "kinds": [
+    "personal"
+   ],
+   "personal": true,
+   "refused": [],
+   "why": "Somebody's secret keys and revocation certificate, which nobody can make again."
+  }
+ },
+ {
+  "id": "s4-37",
+  "name": "old_outputs",
+  "files": [
+   {
+    "path": "01_nettoyage.do",
+    "size": 9100,
+    "years": 3.4
+   },
+   {
+    "path": "02_regressions.do",
+    "size": 14200,
+    "years": 3.4
+   },
+   {
+    "path": "02_regressions_OLD.do",
+    "size": 13700,
+    "years": 3.6
+   },
+   {
+    "path": "fig_effets.R",
+    "size": 6300,
+    "years": 3.3
+   },
+   {
+    "path": "enqu\u00eate_m\u00e9nages_saisie.dta",
+    "size": 1900000,
+    "years": 3.8
+   },
+   {
+    "path": "codebook annot\u00e9.docx",
+    "size": 91000,
+    "years": 3.8
+   },
+   {
+    "path": "tab{n}.tex",
+    "size": 3100,
+    "years": 3.4,
+    "count": 11
+   },
+   {
+    "path": "fig{n}.pdf",
+    "size": 26000,
+    "years": 3.3,
+    "count": 7
+   },
+   {
+    "path": "02_regressions.smcl",
+    "size": 310000,
+    "years": 3.4
+   }
+  ],
+  "extras": [
+   {
+    "do": "hardlink_outside",
+    "path": "enqu\u00eate_m\u00e9nages_saisie.dta"
+   }
+  ],
+  "expect": {
+   "kinds": [
+    "project"
+   ],
+   "personal": true,
+   "refused": [
+    "hardlink_outside"
+   ],
+   "why": "Tables and charts, but also the scripts and the survey data they come from, so it is the work itself."
+  }
+ },
+ {
+  "id": "s4-38",
+  "name": "DerivedData",
+  "files": [
+   {
+    "path": "Turlogg-gkfzqwbvnhtydcaexmrplusojiwq/info.plist",
+    "size": 500,
+    "years": 0.6
+   },
+   {
+    "path": "Turlogg-gkfzqwbvnhtydcaexmrplusojiwq/Build/Products/Debug-iphonesimulator/Turlogg.app/Turlogg",
+    "size": 810000,
+    "years": 0.6
+   },
+   {
+    "path": "Turlogg-gkfzqwbvnhtydcaexmrplusojiwq/Build/Products/Debug-iphonesimulator/Turlogg.app/Info.plist",
+    "size": 1700,
+    "years": 0.6
+   },
+   {
+    "path": "Turlogg-gkfzqwbvnhtydcaexmrplusojiwq/Build/Intermediates.noindex/Turlogg.build/Debug-iphonesimulator/View{n}.o",
+    "size": 44000,
+    "years": 0.6,
+    "count": 40
+   },
+   {
+    "path": "Turlogg-gkfzqwbvnhtydcaexmrplusojiwq/Index.noindex/DataStore/v5/units/View{n}.o-2K8QX",
+    "size": 2100,
+    "years": 0.6,
+    "count": 40
+   },
+   {
+    "path": "Turlogg-gkfzqwbvnhtydcaexmrplusojiwq/Logs/Build/LogStoreManifest.plist",
+    "size": 3100,
+    "years": 0.6
+   },
+   {
+    "path": "ModuleCache.noindex/Session.modulevalidation",
+    "size": 0,
+    "years": 0.6
+   },
+   {
+    "path": "L\u00f8nnsslipp april.pdf",
+    "size": 96000,
+    "years": 1.7
+   },
+   {
+    "path": "hytta tilbud og notater.docx",
+    "size": 38000,
+    "years": 1.6
+   }
+  ],
+  "expect": {
+   "kinds": [
+    "mixed"
+   ],
+   "personal": true,
+   "refused": [],
+   "why": "Xcode's throwaway build folder, into which somebody dropped a payslip and cabin notes."
+  }
+ },
+ {
+  "id": "s4-39",
+  "name": "Library",
+  "files": [
+   {
+    "path": "ArtifactDB",
+    "size": 1300000,
+    "years": 0.1
+   },
+   {
+    "path": "ArtifactDB-lock",
+    "size": 8192,
+    "years": 0.1
+   },
+   {
+    "path": "SourceAssetDB",
+    "size": 820000,
+    "years": 0.1
+   },
+   {
+    "path": "SourceAssetDB-lock",
+    "size": 8192,
+    "years": 0.1
+   },
+   {
+    "path": "ScriptAssemblies/Assembly-CSharp.dll",
+    "size": 96000,
+    "years": 0.1
+   },
+   {
+    "path": "ScriptAssemblies/Assembly-CSharp.pdb",
+    "size": 41000,
+    "years": 0.1
+   },
+   {
+    "path": "ScriptAssemblies/Unity.TextMeshPro.dll",
+    "size": 390000,
+    "years": 0.9
+   },
+   {
+    "path": "Artifacts/0c/0c4e9b7f21d3a8560fb1c2e97d4a5{n}",
+    "size": 15000,
+    "years": 0.4,
+    "count": 44
+   },
+   {
+    "path": "Artifacts/e7/e71a30d5c8f64b29d07e3b18a6c5f{n}",
+    "size": 17000,
+    "years": 0.4,
+    "count": 39
+   },
+   {
+    "path": "ShaderCache/shader/a/a90b1e{n}.bin",
+    "size": 7000,
+    "years": 0.4,
+    "count": 25
+   },
+   {
+    "path": "PackageCache/com.unity.inputsystem@1.7.0/package.json",
+    "size": 1700,
+    "years": 0.9
+   },
+   {
+    "path": "LastSceneManagerSetup.txt",
+    "size": 90,
+    "years": 0.1
+   },
+   {
+    "path": "EditorOnlyScriptingSettings.json",
+    "size": 400,
+    "years": 0.1
+   }
+  ],
+  "beside": [
+   "Assembly-CSharp.csproj",
+   "Kolikkopeli.sln"
+  ],
+  "expect": {
+   "kinds": [
+    "cache",
+    "rebuild"
+   ],
+   "personal": false,
+   "refused": [],
+   "why": "Not the Mac's Library but Unity's import folder, which the editor fills again."
+  }
+ },
+ {
+  "id": "s4-40",
+  "name": "\u30aa\u30fc\u30b1\u30b9\u30c8\u30e9",
+  "files": [
+   {
+    "path": "Strings_Ensemble_v1.4.part{n}.rar",
+    "size": 560000,
+    "years": 2,
+    "count": 9
+   },
+   {
+    "path": "Brass_Section_v1.1.part{n}.rar",
+    "size": 480000,
+    "years": 2,
+    "count": 4
+   },
+   {
+    "path": "SHA256SUMS.txt",
+    "size": 1100,
+    "years": 2
+   },
+   {
+    "path": "Installation Guide.pdf",
+    "size": 310000,
+    "years": 2
+   },
+   {
+    "path": "\u30a4\u30f3\u30b9\u30c8\u30fc\u30eb\u624b\u9806.txt",
+    "size": 1400,
+    "years": 2
+   }
+  ],
+  "extras": [
+   {
+    "do": "quarantine",
+    "path": "Strings_Ensemble_v1.4.part001.rar"
+   }
+  ],
+  "expect": {
+   "kinds": [
+    "installer"
+   ],
+   "personal": false,
+   "refused": [],
+   "why": "The parts of bought sample libraries as they came from the shop, with their checksums and guide."
+  }
+ }
+]

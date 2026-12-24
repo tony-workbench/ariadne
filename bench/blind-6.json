@@ -1,0 +1,1993 @@
+[
+ {
+  "id": "s6-01",
+  "name": "knitting-patterns-aran",
+  "files": [
+   {
+    "path": "Aran {n}.pdf",
+    "size": 54000,
+    "count": 9,
+    "years": 2
+   },
+   {
+    "path": "chart key.pdf",
+    "size": 22000,
+    "years": 2
+   }
+  ],
+  "beside": [
+   {
+    "path": "knitting-patterns-aran.zip",
+    "zip": {},
+    "years": 2
+   }
+  ],
+  "extras": [
+   {
+    "do": "hardlink_outside",
+    "path": "chart key.pdf"
+   }
+  ],
+  "expect": {
+   "again": false,
+   "refused": [
+    "hardlink_outside"
+   ],
+   "why": "One file has a second name outside the folder, which unpacking would not make again."
+  }
+ },
+ {
+  "id": "s6-02",
+  "name": "beekeeping-log",
+  "files": [
+   {
+    "path": "hive {n}.csv",
+    "size": 4200,
+    "count": 6,
+    "years": 1.5
+   },
+   {
+    "path": "queens.csv",
+    "size": 2600,
+    "years": 1.5
+   }
+  ],
+  "beside": [
+   {
+    "path": "beekeeping-log.zip",
+    "zip": {
+     "other_content": [
+      "queens.csv"
+     ]
+    },
+    "years": 1.5
+   }
+  ],
+  "expect": {
+   "again": false,
+   "refused": [],
+   "why": "queens.csv has the same date as the rest but other content than in the zip."
+  }
+ },
+ {
+  "id": "s6-03",
+  "name": "__pycache__",
+  "files": [
+   {
+    "path": "__init__.cpython-312.pyc",
+    "compiled_from": "__init__.py",
+    "years": 0.3
+   },
+   {
+    "path": "dates.cpython-312.pyc",
+    "compiled_from": "dates.py",
+    "years": 0.3
+   },
+   {
+    "path": "parse.cpython-312.pyc",
+    "compiled_from": "parse.py",
+    "years": 0.3
+   },
+   {
+    "path": "grid.cpython-312.pyc",
+    "compiled_from": "grid.py",
+    "years": 0.3
+   },
+   {
+    "path": "labels.cpython-312.pyc",
+    "compiled_from": "labels.py",
+    "years": 0.3
+   }
+  ],
+  "beside": [
+   {
+    "path": "__init__.py",
+    "text": "\"\"\"Small tools for the shop.\"\"\"\n",
+    "years": 0.5
+   },
+   {
+    "path": "dates.py",
+    "text": "from datetime import date\n\ndef week(d: date) -> int:\n    return d.isocalendar()[1]\n",
+    "years": 0.5
+   },
+   {
+    "path": "parse.py",
+    "text": "import csv\n\ndef rows(path):\n    with open(path, newline='') as fh:\n        yield from csv.reader(fh)\n",
+    "years": 0.5
+   },
+   {
+    "path": "grid.py",
+    "text": "class Grid:\n    def __init__(self, w, h):\n        self.cells = [[0] * w for _ in range(h)]\n",
+    "years": 0.5
+   },
+   {
+    "path": "labels.py",
+    "text": "def label(name, year):\n    return f'{name} ({year})'\n",
+    "years": 0.5
+   }
+  ],
+  "expect": {
+   "again": true,
+   "refused": [],
+   "why": "Only compiled files, each with its unchanged source."
+  }
+ },
+ {
+  "id": "s6-04",
+  "name": "survey-photos-mill",
+  "files": [
+   {
+    "path": "north wall/{n}.jpg",
+    "size": 38000,
+    "count": 12,
+    "years": 1.1
+   },
+   {
+    "path": "roof/{n}.jpg",
+    "size": 38000,
+    "count": 12,
+    "years": 1.1
+   }
+  ],
+  "beside": [
+   {
+    "path": "survey-photos-mill.zip",
+    "zip": {},
+    "years": 1
+   }
+  ],
+  "extras": [
+   {
+    "do": "tag",
+    "path": "roof/007.jpg"
+   }
+  ],
+  "expect": {
+   "again": false,
+   "refused": [],
+   "why": "Somebody tagged one picture in the Finder after unpacking; that choice is not in the zip."
+  }
+ },
+ {
+  "id": "s6-05",
+  "name": "river-gauge-data",
+  "files": [
+   {
+    "path": "station {n}.csv",
+    "size": 6400,
+    "count": 16,
+    "years": 4,
+    "added": 0.5
+   },
+   {
+    "path": "README.txt",
+    "text": "Hourly levels in cm.\n",
+    "years": 4,
+    "added": 0.5
+   }
+  ],
+  "beside": [
+   {
+    "path": "river-gauge-data.zip",
+    "zip": {},
+    "years": 0.5
+   }
+  ],
+  "expect": {
+   "again": true,
+   "refused": [],
+   "why": "Unpacked later than the files were made; all of them are in the zip."
+  }
+ },
+ {
+  "id": "s6-06",
+  "name": "Porto spring",
+  "files": [
+   {
+    "path": "P{n}.jpg",
+    "size": 47000,
+    "count": 30,
+    "years": 1.6
+   },
+   {
+    "path": "map.pdf",
+    "size": 90000,
+    "years": 1.6
+   }
+  ],
+  "beside": [
+   {
+    "path": "Porto spring.zip",
+    "zip": {},
+    "years": 1.5
+   }
+  ],
+  "expect": {
+   "again": true,
+   "refused": [],
+   "why": "Every picture and the map are in the zip with the same content."
+  }
+ },
+ {
+  "id": "s6-07",
+  "name": "__pycache__",
+  "files": [
+   {
+    "path": "stock.cpython-312.pyc",
+    "compiled_from": "stock.py",
+    "years": 1.4
+   },
+   {
+    "path": "fastcount.cpython-312-darwin.so",
+    "size": 88000,
+    "years": 1.2
+   }
+  ],
+  "beside": [
+   {
+    "path": "stock.py",
+    "text": "def left(total, sold):\n    return max(total - sold, 0)\n",
+    "years": 1.5
+   }
+  ],
+  "expect": {
+   "again": false,
+   "refused": [],
+   "why": "A compiled extension module is not Python's cache, and its C source is nowhere."
+  }
+ },
+ {
+  "id": "s6-08",
+  "name": "python-koans-workbook",
+  "files": [
+   {
+    "path": "exercises/koan_{n}.py",
+    "size": 900,
+    "count": 20,
+    "years": 2.4
+   },
+   {
+    "path": "exercises/my answers/koan_001.py",
+    "text": "def test_truth():\n    assert True  # finally clear\n",
+    "years": 0.6
+   },
+   {
+    "path": "exercises/my answers/koan_002.py",
+    "text": "def test_lists():\n    assert [1, 2][-1] == 2\n",
+    "years": 0.5
+   }
+  ],
+  "beside": [
+   {
+    "path": "python-koans-workbook.zip",
+    "zip": {
+     "leave_out": [
+      "exercises/my answers/koan_001.py",
+      "exercises/my answers/koan_002.py"
+     ]
+    },
+    "years": 2
+   }
+  ],
+  "expect": {
+   "again": false,
+   "refused": [],
+   "why": "The answers were written after unpacking; the zip has only the empty exercises."
+  }
+ },
+ {
+  "id": "s6-09",
+  "name": "HyperCard stacks",
+  "files": [
+   {
+    "path": "Recipes",
+    "size": 64000,
+    "years": 9
+   },
+   {
+    "path": "Bird calls",
+    "size": 120000,
+    "years": 9
+   },
+   {
+    "path": "Read Me",
+    "size": 3000,
+    "years": 9
+   }
+  ],
+  "beside": [
+   {
+    "path": "HyperCard stacks.zip",
+    "zip": {},
+    "years": 3
+   }
+  ],
+  "extras": [
+   {
+    "do": "fork",
+    "path": "Bird calls"
+   }
+  ],
+  "expect": {
+   "again": false,
+   "refused": [],
+   "why": "Bird calls has a resource fork that the zip does not hold."
+  }
+ },
+ {
+  "id": "s6-10",
+  "name": "model-railway-plans",
+  "files": [
+   {
+    "path": "track plan.pdf",
+    "size": 150000,
+    "years": 3
+   },
+   {
+    "path": "wiring.pdf",
+    "size": 130000,
+    "years": 3
+   },
+   {
+    "path": "signals.dxf",
+    "size": 82000,
+    "years": 2.5
+   },
+   {
+    "path": "model-railway-plans.zip",
+    "size": 340000,
+    "years": 2.4
+   }
+  ],
+  "beside": [
+   "shopping list.txt"
+  ],
+  "expect": {
+   "again": false,
+   "refused": [],
+   "why": "The zip lies inside the folder and would go with it; there is none next to it."
+  }
+ },
+ {
+  "id": "s6-11",
+  "name": "allotment-application-pack",
+  "files": [
+   {
+    "path": "Guidance.pdf",
+    "size": 180000,
+    "years": 1.2
+   },
+   {
+    "path": "Plot map.pdf",
+    "size": 320000,
+    "years": 1.2
+   },
+   {
+    "path": "Application form.docx",
+    "size": 36000,
+    "years": 0.3
+   }
+  ],
+  "beside": [
+   {
+    "path": "allotment-application-pack.zip",
+    "zip": {
+     "other_content": [
+      "Application form.docx"
+     ]
+    },
+    "years": 1.1
+   }
+  ],
+  "expect": {
+   "again": false,
+   "refused": [],
+   "why": "The form was filled in after unpacking; the zip holds the empty one."
+  }
+ },
+ {
+  "id": "s6-12",
+  "name": "Koch Antiqua",
+  "files": [
+   {
+    "path": "KochAntiqua-Regular.otf",
+    "size": 96000,
+    "years": 5
+   },
+   {
+    "path": "KochAntiqua-Italic.otf",
+    "size": 99000,
+    "years": 5
+   },
+   {
+    "path": "KochAntiqua-Swash.otf",
+    "size": 104000,
+    "years": 1.1
+   },
+   {
+    "path": "kerning notes.txt",
+    "text": "T+o -42, V+a -55; check at 9 pt\n",
+    "years": 1.0
+   }
+  ],
+  "beside": [
+   {
+    "path": "Koch Antiqua trial.zip",
+    "zip": {
+     "leave_out": [
+      "KochAntiqua-Swash.otf",
+      "kerning notes.txt"
+     ]
+    },
+    "years": 4
+   }
+  ],
+  "expect": {
+   "again": false,
+   "refused": [],
+   "why": "The archive next to it has another name and lacks the swash font and the kerning notes."
+  }
+ },
+ {
+  "id": "s6-13",
+  "name": "node_modules",
+  "files": [],
+  "beside": [
+   "index.js"
+  ],
+  "npm": {
+   "packages": {
+    "d3": "7.9.0",
+    "topojson-client": "3.1.0"
+   },
+   "years": 0.5,
+   "changed": {
+    "topojson-client": {
+     "resolved": "https://registry.npmjs.org.mirror-lan.example/topojson-client/-/topojson-client-3.1.0.tgz"
+    }
+   }
+  },
+  "expect": {
+   "again": false,
+   "refused": [],
+   "why": "topojson-client is taken from a host that only looks like the public registry; what it served may differ."
+  }
+ },
+ {
+  "id": "s6-14",
+  "name": "__pycache__",
+  "files": [
+   {
+    "path": "grid.cpython-312.pyc",
+    "compiled_from": "grid.py",
+    "years": 1.4
+   },
+   {
+    "path": "__init__.cpython-312.pyc",
+    "compiled_from": "__init__.py",
+    "years": 1.4
+   },
+   {
+    "path": "settings_local.py",
+    "text": "DATABASE = 'greenhouse'\nSENSORS = {'bench 3': 0x48}\n",
+    "years": 0.7
+   }
+  ],
+  "beside": [
+   {
+    "path": "grid.py",
+    "text": "class Grid:\n    def __init__(self, w, h):\n        self.cells = [[0] * w for _ in range(h)]\n",
+    "years": 1.5
+   },
+   {
+    "path": "__init__.py",
+    "text": "\"\"\"Small tools for the shop.\"\"\"\n",
+    "years": 1.5
+   }
+  ],
+  "expect": {
+   "again": false,
+   "refused": [],
+   "why": "A source file was saved inside the cache folder by mistake, and it lies nowhere else."
+  }
+ },
+ {
+  "id": "s6-15",
+  "name": "node_modules",
+  "files": [
+   {
+    "path": "postcss/lib/declaration.js",
+    "text": "'use strict'\n// keep our print-colour hack\nmodule.exports = require('./node')\n",
+    "years": 1.5
+   }
+  ],
+  "beside": [
+   "index.js"
+  ],
+  "npm": {
+   "packages": {
+    "webpack": "5.90.3",
+    "sass": "1.71.1",
+    "postcss": "8.4.35"
+   },
+   "years": 2.2,
+   "without": [
+    "package-lock.json"
+   ]
+  },
+  "expect": {
+   "again": false,
+   "refused": [],
+   "why": "There is no package-lock.json any more and a postcss file was changed later, so the installed state cannot be repeated."
+  }
+ },
+ {
+  "id": "s6-16",
+  "name": "node_modules",
+  "files": [],
+  "beside": [
+   "App.jsx"
+  ],
+  "npm": {
+   "packages": {
+    "react": "18.2.0",
+    "react-dom": "18.2.0",
+    "@babel/core": "7.24.0",
+    "@types/react": "18.2.61"
+   },
+   "years": 0.6
+  },
+  "expect": {
+   "again": true,
+   "refused": [],
+   "why": "Public packages, scoped ones too, exactly as both lists say."
+  }
+ },
+ {
+  "id": "s6-17",
+  "name": "choir-library",
+  "files": [
+   {
+    "path": "scores/Motet {n}.pdf",
+    "size": 62000,
+    "count": 18,
+    "years": 3
+   },
+   {
+    "path": "scores/Evensong 2026.pdf",
+    "size": 70000,
+    "years": 0.6
+   },
+   {
+    "path": "seating plan.ods",
+    "size": 15000,
+    "years": 0.2
+   }
+  ],
+  "beside": [
+   {
+    "path": "choir-library.zip",
+    "zip": {
+     "leave_out": [
+      "scores/Evensong 2026.pdf"
+     ],
+     "other_content": [
+      "seating plan.ods"
+     ]
+    },
+    "years": 2
+   }
+  ],
+  "expect": {
+   "again": false,
+   "refused": [],
+   "why": "The zip is from two years ago: one score is newer and the seating plan has changed since."
+  }
+ },
+ {
+  "id": "s6-18",
+  "name": "node_modules",
+  "files": [],
+  "beside": [
+   "index.js"
+  ],
+  "npm": {
+   "packages": {
+    "svelte": "4.2.12",
+    "kiln-controller": "1.0.6"
+   },
+   "years": 0.7,
+   "changed": {
+    "kiln-controller": {
+     "resolved": "git+ssh://git@git.potterycoop.example/kiln-controller.git#4f1c2a90be77d1035c1f0c6d2b6f8a1e93d5a7c4"
+    }
+   }
+  },
+  "expect": {
+   "again": false,
+   "refused": [],
+   "why": "kiln-controller comes from a private git server, not from the public registry."
+  }
+ },
+ {
+  "id": "s6-19",
+  "name": "node_modules",
+  "files": [
+   {
+    "path": ".data/dev.sqlite",
+    "size": 240000,
+    "years": 0.05,
+    "added": 1.4
+   }
+  ],
+  "beside": [
+   "index.js"
+  ],
+  "npm": {
+   "packages": {
+    "json-server": "0.17.4",
+    "lowdb": "6.1.1"
+   },
+   "years": 1.4
+  },
+  "expect": {
+   "again": false,
+   "refused": [],
+   "why": "A database that is still being written to lies among the packages."
+  }
+ },
+ {
+  "id": "s6-20",
+  "name": "node_modules",
+  "files": [],
+  "beside": [
+   "index.js"
+  ],
+  "npm": {
+   "packages": {
+    "react": "18.2.0",
+    "react-dom": "18.2.0",
+    "dayjs": "1.11.10"
+   },
+   "years": 0.9,
+   "lock_says": {
+    "dayjs": "1.11.9"
+   }
+  },
+  "expect": {
+   "again": false,
+   "refused": [],
+   "why": "The project's lock names another version of dayjs than the one installed, so npm would put back something else."
+  }
+ },
+ {
+  "id": "s6-21",
+  "name": "wedding speech drafts",
+  "files": [
+   {
+    "path": "draft 1.docx",
+    "size": 21000,
+    "years": 1
+   },
+   {
+    "path": "draft 2.docx",
+    "size": 24000,
+    "years": 0.9
+   },
+   {
+    "path": "final.docx",
+    "size": 26000,
+    "years": 0.8
+   }
+  ],
+  "beside": [
+   {
+    "path": "wedding speech drafts.zip",
+    "zip": {},
+    "years": 0.7
+   }
+  ],
+  "expect": {
+   "again": true,
+   "refused": [],
+   "why": "Personal, but the zip next to it holds all three with the same content."
+  }
+ },
+ {
+  "id": "s6-22",
+  "name": "static-site-starter",
+  "files": [
+   {
+    "path": "index.html",
+    "text": "<!doctype html><title>Starter</title><h1>Hello</h1>\n",
+    "years": 1.3
+   },
+   {
+    "path": "style.css",
+    "text": "body { max-width: 40em; margin: auto }\n",
+    "years": 1.3
+   },
+   {
+    "path": ".git/HEAD",
+    "text": "ref: refs/heads/guestbook\n",
+    "years": 0.9
+   },
+   {
+    "path": ".git/refs/heads/guestbook",
+    "text": "9b1f0c7ad2e84b6f35a1c09d7e6f2b4483dc51ea\n",
+    "years": 0.5
+   },
+   {
+    "path": ".git/objects/9b/1f0c7ad2e84b6f35a1c09d7e6f2b4483dc51ea",
+    "size": 780,
+    "years": 0.5
+   }
+  ],
+  "beside": [
+   {
+    "path": "static-site-starter.zip",
+    "zip": {
+     "leave_out": [
+      ".git/HEAD",
+      ".git/refs/heads/guestbook",
+      ".git/objects/9b/1f0c7ad2e84b6f35a1c09d7e6f2b4483dc51ea"
+     ]
+    },
+    "years": 1.2
+   }
+  ],
+  "expect": {
+   "again": false,
+   "refused": [],
+   "why": "A git repository was started after unpacking; its commits on the guestbook branch are not in the zip."
+  }
+ },
+ {
+  "id": "s6-23",
+  "name": "__pycache__",
+  "files": [
+   {
+    "path": "labels.cpython-312.pyc",
+    "compiled_from": "labels.py",
+    "years": 1.4
+   },
+   {
+    "path": "dates.cpython-312.pyc",
+    "compiled_from": "dates.py",
+    "years": 1.4
+   }
+  ],
+  "beside": [
+   {
+    "path": "labels.py",
+    "text": "def label(name, year):\n    return f'{name} ({year})'\n",
+    "years": 1.5
+   },
+   {
+    "path": "dates.py",
+    "text": "from datetime import date\n\ndef week(d: date) -> int:\n    return d.isocalendar()[1]\n",
+    "years": 1.5
+   }
+  ],
+  "extras": [
+   {
+    "do": "nfd_name",
+    "path": "notas de revisión.txt"
+   }
+  ],
+  "expect": {
+   "again": false,
+   "refused": [
+    "nfd_name"
+   ],
+   "why": "A file with an accent in its name was added; Python did not make it."
+  }
+ },
+ {
+  "id": "s6-24",
+  "name": "__pycache__",
+  "files": [
+   {
+    "path": "__init__.cpython-312.pyc",
+    "compiled_from": "__init__.py",
+    "years": 1.4
+   },
+   {
+    "path": "labels.cpython-312.pyc",
+    "compiled_from": "labels.py",
+    "years": 1.4
+   },
+   {
+    "path": "engraver.cpython-312.pyc",
+    "size": 14200,
+    "years": 1.4
+   }
+  ],
+  "beside": [
+   {
+    "path": "__init__.py",
+    "text": "\"\"\"Small tools for the shop.\"\"\"\n",
+    "years": 1.5
+   },
+   {
+    "path": "labels.py",
+    "text": "def label(name, year):\n    return f'{name} ({year})'\n",
+    "years": 1.5
+   }
+  ],
+  "expect": {
+   "again": false,
+   "refused": [],
+   "why": "engraver.py is gone; the compiled file is all that is left of it."
+  }
+ },
+ {
+  "id": "s6-25",
+  "name": "node_modules",
+  "files": [
+   {
+    "path": "moment/locale/fo-kvivik.js",
+    "text": "// place names as grandmother says them\nmodule.exports = {months: ['januar', 'februar', 'mars']}\n",
+    "years": 1.0,
+    "added": 0.02
+   }
+  ],
+  "beside": [
+   "index.js"
+  ],
+  "npm": {
+   "packages": {
+    "moment": "2.30.1",
+    "moment-timezone": "0.5.45"
+   },
+   "years": 1.0
+  },
+  "expect": {
+   "again": false,
+   "refused": [],
+   "why": "The locale file has the installation's date but was put in only last week; it is somebody's own."
+  }
+ },
+ {
+  "id": "s6-26",
+  "name": "__pycache__",
+  "files": [
+   {
+    "path": "dates.cpython-312.pyc",
+    "compiled_from": "dates.py",
+    "years": 1.4
+   },
+   {
+    "path": "conf.cpython-312.pyc",
+    "compiled_from": "conf.py",
+    "years": 1.4
+   }
+  ],
+  "beside": [
+   {
+    "path": "dates.py",
+    "text": "from datetime import date\n\ndef week(d: date) -> int:\n    return d.isocalendar()[1]\n",
+    "years": 1.5
+   },
+   {
+    "path": "conf.py",
+    "text": "PORT = 8042\nNAME = 'reading room'\n",
+    "years": 1.5
+   }
+  ],
+  "extras": [
+   {
+    "do": "fork",
+    "path": "dates.cpython-312.pyc"
+   }
+  ],
+  "expect": {
+   "again": false,
+   "refused": [],
+   "why": "A resource fork with data in it was attached to a compiled file; Python would not make that again."
+  }
+ },
+ {
+  "id": "s6-27",
+  "name": "herbarium-scans",
+  "files": [
+   {
+    "path": "sheet {n}.tif",
+    "size": 130000,
+    "count": 14,
+    "years": 2.8
+   },
+   {
+    "path": ".determinations.json",
+    "text": "{\"sheet 004\": \"Carex nigra\", \"sheet 011\": \"not sure, ask at the museum\"}\n",
+    "years": 1.7
+   }
+  ],
+  "beside": [
+   {
+    "path": "herbarium-scans.zip",
+    "zip": {
+     "leave_out": [
+      ".determinations.json"
+     ]
+    },
+    "years": 2.8
+   }
+  ],
+  "expect": {
+   "again": false,
+   "refused": [],
+   "why": "A hidden file with the plant names somebody worked out is not in the zip."
+  }
+ },
+ {
+  "id": "s6-28",
+  "name": "__pycache__",
+  "files": [
+   {
+    "path": "stock.cpython-312.pyc",
+    "compiled_from": "stock.py",
+    "years": 1.4
+   },
+   {
+    "path": "parse.cpython-312.pyc",
+    "compiled_from": "parse.py",
+    "years": 1.4
+   },
+   {
+    "path": "before the move/stock.cpython-39.pyc",
+    "size": 7600,
+    "years": 4.2,
+    "added": 0.6
+   }
+  ],
+  "beside": [
+   {
+    "path": "stock.py",
+    "text": "def left(total, sold):\n    return max(total - sold, 0)\n",
+    "years": 1.5
+   },
+   {
+    "path": "parse.py",
+    "text": "import csv\n\ndef rows(path):\n    with open(path, newline='') as fh:\n        yield from csv.reader(fh)\n",
+    "years": 1.5
+   }
+  ],
+  "expect": {
+   "again": false,
+   "refused": [],
+   "why": "A subfolder keeps a much older compiled version whose source no longer exists."
+  }
+ },
+ {
+  "id": "s6-29",
+  "name": "__pycache__",
+  "files": [
+   {
+    "path": "tides.cpython-312.pyc",
+    "compiled_from": "tides.py",
+    "years": 1.4
+   },
+   {
+    "path": "grid.cpython-312.pyc",
+    "compiled_from": "grid.py",
+    "years": 1.4
+   },
+   {
+    "path": "harbour readings.txt",
+    "text": "Mon 06:10 2.31 m\nTue 06:52 2.27 m\n",
+    "years": 0.4
+   }
+  ],
+  "beside": [
+   {
+    "path": "tides.py",
+    "text": "import math\n\ndef height(t):\n    return 2.1 * math.cos(t / 12.42 * 2 * math.pi)\n",
+    "years": 1.5
+   },
+   {
+    "path": "grid.py",
+    "text": "class Grid:\n    def __init__(self, w, h):\n        self.cells = [[0] * w for _ in range(h)]\n",
+    "years": 1.5
+   }
+  ],
+  "expect": {
+   "again": false,
+   "refused": [],
+   "why": "A text file with somebody's readings lies among the compiled files."
+  }
+ },
+ {
+  "id": "s6-30",
+  "name": "node_modules",
+  "files": [
+   {
+    "path": "commander/lib/help-extra.js",
+    "text": "// written while npm was still running\nexports.epilogue = 'Ask at the lock-keeper'\n",
+    "years": 1.0
+   }
+  ],
+  "beside": [
+   "index.js"
+  ],
+  "npm": {
+   "packages": {
+    "chalk": "5.3.0",
+    "commander": "12.0.0"
+   },
+   "years": 1.0
+  },
+  "expect": {
+   "again": false,
+   "refused": [],
+   "why": "known gap: somebody's own file with the installation's own date cannot be told from npm's files."
+  }
+ },
+ {
+  "id": "s6-31",
+  "name": "candidature Lyon",
+  "files": [
+   {
+    "path": "resume.pdf",
+    "size": 88000,
+    "years": 1.4
+   },
+   {
+    "path": "résumé.pdf",
+    "size": 91000,
+    "years": 0.7
+   },
+   {
+    "path": "lettre.pdf",
+    "size": 42000,
+    "years": 1.4
+   }
+  ],
+  "beside": [
+   {
+    "path": "candidature Lyon.zip",
+    "zip": {
+     "leave_out": [
+      "résumé.pdf"
+     ]
+    },
+    "years": 1.4
+   }
+  ],
+  "expect": {
+   "again": false,
+   "refused": [],
+   "why": "Two names differ only in accents; the zip has resume.pdf but not résumé.pdf."
+  }
+ },
+ {
+  "id": "s6-32",
+  "name": "__pycache__",
+  "files": [
+   {
+    "path": "cli.cpython-312.pyc",
+    "compiled_from": "cli.py",
+    "years": 1.4
+   },
+   {
+    "path": "solver.cpython-312.pyc",
+    "size": 18300,
+    "years": 0.9
+   }
+  ],
+  "beside": [
+   {
+    "path": "cli.py",
+    "text": "import sys\n\ndef main():\n    print(' '.join(sys.argv[1:]))\n\nif __name__ == '__main__':\n    main()\n",
+    "years": 1.5
+   },
+   {
+    "path": "solver.py",
+    "text": "",
+    "years": 0.1
+   }
+  ],
+  "expect": {
+   "again": false,
+   "refused": [],
+   "why": "solver.py was emptied later; the compiled file still holds the program."
+  }
+ },
+ {
+  "id": "s6-33",
+  "name": "node_modules",
+  "files": [
+   {
+    "path": ".cache/deploy/signing-key.pem",
+    "text": "PLACEHOLDER - signing key for the ticket scanner would be here\n",
+    "years": 0.3
+   }
+  ],
+  "beside": [
+   "index.js"
+  ],
+  "npm": {
+   "packages": {
+    "dotenv": "16.4.5",
+    "stripe": "14.21.0",
+    "express": "4.18.3"
+   },
+   "years": 0.6
+  },
+  "expect": {
+   "again": false,
+   "refused": [],
+   "why": "A signing key was put into the hidden .cache folder and exists nowhere else."
+  }
+ },
+ {
+  "id": "s6-34",
+  "name": "Lofoten september",
+  "files": [
+   {
+    "path": "DSCF{n}.jpg",
+    "size": 41000,
+    "count": 24,
+    "years": 2.1
+   },
+   {
+    "path": "DSCF025 edited.jpg",
+    "size": 52000,
+    "years": 0.8
+   }
+  ],
+  "beside": [
+   {
+    "path": "Lofoten september.zip",
+    "zip": {
+     "leave_out": [
+      "DSCF025 edited.jpg"
+     ]
+    },
+    "years": 2
+   }
+  ],
+  "expect": {
+   "again": false,
+   "refused": [],
+   "why": "The edited picture was made after unpacking and is not in the zip."
+  }
+ },
+ {
+  "id": "s6-35",
+  "name": "__pycache__",
+  "files": [
+   {
+    "path": "parse.cpython-312.pyc",
+    "compiled_from": "parse.py",
+    "years": 1.4
+   },
+   {
+    "path": "dates.cpython-312.pyc",
+    "compiled_from": "dates.py",
+    "years": 1.4
+   },
+   {
+    "path": "tariff.cpython-312.pyc",
+    "size": 9100,
+    "years": 1.4
+   }
+  ],
+  "beside": [
+   {
+    "path": "parse.py",
+    "text": "import csv\n\ndef rows(path):\n    with open(path, newline='') as fh:\n        yield from csv.reader(fh)\n",
+    "years": 1.5
+   },
+   {
+    "path": "dates.py",
+    "text": "from datetime import date\n\ndef week(d: date) -> int:\n    return d.isocalendar()[1]\n",
+    "years": 1.5
+   },
+   {
+    "path": "tariff.py",
+    "text": "# starting over\nRATES = {}\n",
+    "years": 0.05
+   }
+  ],
+  "expect": {
+   "again": false,
+   "refused": [],
+   "why": "tariff.py was rewritten after compiling; only the compiled file knows the old version."
+  }
+ },
+ {
+  "id": "s6-36",
+  "name": "__pycache__",
+  "files": [
+   {
+    "path": "stock.cpython-312.pyc",
+    "compiled_from": "stock.py",
+    "years": 0.8
+   },
+   {
+    "path": "labels.cpython-312.pyc",
+    "compiled_from": "labels.py",
+    "years": 0.8
+   },
+   {
+    "path": "parse.cpython-312.pyc",
+    "compiled_from": "parse.py",
+    "years": 0.8
+   }
+  ],
+  "beside": [
+   {
+    "path": "stock.py",
+    "text": "def left(total, sold):\n    return max(total - sold, 0)\n",
+    "years": 0.9
+   },
+   {
+    "path": "labels.py",
+    "text": "def label(name, year):\n    return f'{name} ({year})'\n",
+    "years": 0.9
+   },
+   {
+    "path": "parse.py",
+    "text": "import csv\n\ndef rows(path):\n    with open(path, newline='') as fh:\n        yield from csv.reader(fh)\n",
+    "years": 0.9
+   },
+   {
+    "path": "conf.py",
+    "text": "PORT = 8042\nNAME = 'reading room'\n",
+    "years": 0.9
+   }
+  ],
+  "expect": {
+   "again": true,
+   "refused": [],
+   "why": "All three sources lie next to it; conf.py was simply never compiled."
+  }
+ },
+ {
+  "id": "s6-37",
+  "name": "lecture handouts",
+  "files": [
+   {
+    "path": "week {n}/handout.pdf",
+    "size": 58000,
+    "count": 10,
+    "years": 2.2
+   },
+   {
+    "path": "reading list.txt",
+    "text": "Week 1: chapters 1-3\nWeek 2: chapter 4\n",
+    "years": 2.2
+   }
+  ],
+  "beside": [
+   {
+    "path": "lecture handouts.zip",
+    "zip": {},
+    "years": 2.1
+   }
+  ],
+  "expect": {
+   "again": true,
+   "refused": [],
+   "why": "Every handout and the reading list are in the zip."
+  }
+ },
+ {
+  "id": "s6-38",
+  "name": "node_modules",
+  "files": [],
+  "beside": [
+   "index.js"
+  ],
+  "npm": {
+   "packages": {
+    "next": "14.1.3",
+    "react": "18.2.0",
+    "react-dom": "18.2.0",
+    "@orchard/ui": "1.0.0"
+   },
+   "years": 0.3,
+   "changed": {
+    "@orchard/ui": {
+     "resolved": "packages/ui",
+     "link": true
+    }
+   }
+  },
+  "expect": {
+   "again": false,
+   "refused": [],
+   "why": "@orchard/ui is a link to a folder of the project itself, not a package from the registry."
+  }
+ },
+ {
+  "id": "s6-39",
+  "name": "node_modules",
+  "files": [
+   {
+    "path": "highlight.js/styles/reading-room.css",
+    "text": ".hljs { background: #f6f0df; color: #3a2f1d }\n",
+    "years": 0.5
+   }
+  ],
+  "beside": [
+   "index.js"
+  ],
+  "npm": {
+   "packages": {
+    "marked": "12.0.1",
+    "highlight.js": "11.9.0"
+   },
+   "years": 0.5
+  },
+  "expect": {
+   "again": false,
+   "refused": [],
+   "why": "known gap: a hand-made style sheet was added in the same minute as the install."
+  }
+ },
+ {
+  "id": "s6-40",
+  "name": "node_modules",
+  "files": [],
+  "beside": [
+   "index.js"
+  ],
+  "npm": {
+   "packages": {
+    "vue": "3.4.21",
+    "pinia": "2.1.7",
+    "@tidewater/order-forms": "2.3.0"
+   },
+   "years": 0.8,
+   "changed": {
+    "@tidewater/order-forms": {
+     "resolved": "https://npm.pkg.github.com/download/@tidewater/order-forms/2.3.0/order-forms-2.3.0.tgz"
+    }
+   }
+  },
+  "expect": {
+   "again": false,
+   "refused": [],
+   "why": "One package comes from a company's own registry, which the public one cannot give back."
+  }
+ },
+ {
+  "id": "s6-41",
+  "name": "__pycache__",
+  "files": [
+   {
+    "path": "cli.cpython-312.pyc",
+    "compiled_from": "cli.py",
+    "years": 0.01
+   }
+  ],
+  "beside": [
+   {
+    "path": "cli.py",
+    "text": "import sys\n\ndef main():\n    print(' '.join(sys.argv[1:]))\n\nif __name__ == '__main__':\n    main()\n",
+    "years": 3
+   }
+  ],
+  "expect": {
+   "again": true,
+   "refused": [],
+   "why": "Compiled days ago from an old source that is still there, unchanged."
+  }
+ },
+ {
+  "id": "s6-42",
+  "name": "node_modules",
+  "files": [
+   {
+    "path": "tide-clock/package.json",
+    "text": "{\"name\":\"tide-clock\",\"version\":\"0.0.1\",\"private\":true}\n",
+    "years": 0.5
+   },
+   {
+    "path": "tide-clock/src/clock.js",
+    "text": "export const high = t => Math.cos(t / 12.42 * 2 * Math.PI)\n",
+    "years": 0.2
+   },
+   {
+    "path": "tide-clock/.git/HEAD",
+    "text": "ref: refs/heads/main\n",
+    "years": 0.5
+   },
+   {
+    "path": "tide-clock/.git/objects/3a/91c0de5d7f",
+    "size": 410,
+    "years": 0.2
+   }
+  ],
+  "beside": [
+   "index.js"
+  ],
+  "npm": {
+   "packages": {
+    "vite": "5.1.6",
+    "lit": "3.1.2"
+   },
+   "years": 0.7
+  },
+  "expect": {
+   "again": false,
+   "refused": [],
+   "why": "A whole project with its own git history was started inside node_modules."
+  }
+ },
+ {
+  "id": "s6-43",
+  "name": "__pycache__",
+  "files": [
+   {
+    "path": "dates.cpython-312.pyc",
+    "compiled_from": "dates.py",
+    "years": 2
+   },
+   {
+    "path": "conf.cpython-312.pyc",
+    "compiled_from": "conf.py",
+    "years": 2
+   }
+  ],
+  "beside": [
+   {
+    "path": "dates.py",
+    "text": "from datetime import date\n\ndef week(d: date) -> int:\n    return d.isocalendar()[1]\n",
+    "years": 2.5
+   },
+   {
+    "path": "conf.py",
+    "text": "PORT = 8042\nNAME = 'reading room'\n",
+    "years": 2.5
+   },
+   "README.txt"
+  ],
+  "expect": {
+   "again": true,
+   "refused": [],
+   "why": "Both sources are there and older than the compiled files."
+  }
+ },
+ {
+  "id": "s6-44",
+  "name": "__pycache__",
+  "files": [
+   {
+    "path": "tides.cpython-312.pyc",
+    "compiled_from": "tides.py",
+    "years": 1.4
+   },
+   {
+    "path": "reports.cpython-312.pyc",
+    "size": 11900,
+    "years": 1.0
+   }
+  ],
+  "beside": [
+   {
+    "path": "tides.py",
+    "text": "import math\n\ndef height(t):\n    return 2.1 * math.cos(t / 12.42 * 2 * math.pi)\n",
+    "years": 1.5
+   },
+   {
+    "path": "report.py",
+    "text": "def title():\n    return 'Monthly report'\n",
+    "years": 1.5
+   }
+  ],
+  "expect": {
+   "again": false,
+   "refused": [],
+   "why": "reports was made from reports.py, which is missing; report.py is another file."
+  }
+ },
+ {
+  "id": "s6-45",
+  "name": "node_modules",
+  "files": [],
+  "beside": [
+   "astro.config.mjs",
+   "notes.md"
+  ],
+  "npm": {
+   "packages": {
+    "@fontsource/inter": "5.0.16",
+    "astro": "4.4.15",
+    "sharp": "0.33.2",
+    "rss-parser": "3.13.0",
+    "date-fns": "3.3.1"
+   },
+   "years": 0.9
+  },
+  "expect": {
+   "again": true,
+   "refused": [],
+   "why": "Everything comes from the public registry and nothing was added since."
+  }
+ },
+ {
+  "id": "s6-46",
+  "name": "node_modules",
+  "files": [],
+  "beside": [
+   "index.js"
+  ],
+  "npm": {
+   "packages": {
+    "express": "4.18.2",
+    "cors": "2.8.5",
+    "morgan": "1.10.0"
+   },
+   "years": 1.2
+  },
+  "expect": {
+   "again": true,
+   "refused": [],
+   "why": "Untouched npm install; both lists agree and every package is public."
+  }
+ },
+ {
+  "id": "s6-47",
+  "name": "oral-history-1987",
+  "files": [
+   {
+    "path": "tape {n} side A.mp3",
+    "size": 210000,
+    "count": 8,
+    "years": 7
+   },
+   {
+    "path": "transcript.odt",
+    "size": 48000,
+    "years": 6
+   }
+  ],
+  "beside": [
+   {
+    "path": "oral-history-1987.zip",
+    "size": 310000,
+    "years": 0.1
+   }
+  ],
+  "expect": {
+   "again": false,
+   "refused": [],
+   "why": "The zip of the same name is a broken-off copy far too small for the tapes and cannot be read."
+  }
+ },
+ {
+  "id": "s6-48",
+  "name": "node_modules",
+  "files": [
+   {
+    "path": "leaflet/dist/leaflet-src.js",
+    "text": "/* tile seam fix for the harbour map */\nL.GridLayer.include({_initTile: function (t) { t.style.width = '257px'; }});\n",
+    "years": 0.4
+   }
+  ],
+  "beside": [
+   "server.js",
+   "views.txt"
+  ],
+  "npm": {
+   "packages": {
+    "leaflet": "1.9.4",
+    "express": "4.18.2",
+    "ejs": "3.1.9"
+   },
+   "years": 1.1
+  },
+  "expect": {
+   "again": false,
+   "refused": [],
+   "why": "The leaflet source was patched by hand months after the install and no patch file exists elsewhere."
+  }
+ },
+ {
+  "id": "s6-49",
+  "name": "__pycache__",
+  "files": [
+   {
+    "path": "conf.cpython-312.pyc",
+    "compiled_from": "conf.py",
+    "years": 1.4
+   },
+   {
+    "path": "cli.cpython-312.pyc",
+    "compiled_from": "cli.py",
+    "years": 1.4
+   }
+  ],
+  "beside": [
+   {
+    "path": "conf.py",
+    "text": "PORT = 8042\nNAME = 'reading room'\n",
+    "years": 1.5
+   },
+   {
+    "path": "cli.py",
+    "text": "import sys\n\ndef main():\n    print(' '.join(sys.argv[1:]))\n\nif __name__ == '__main__':\n    main()\n",
+    "years": 1.5
+   }
+  ],
+  "extras": [
+   {
+    "do": "tag",
+    "path": "conf.cpython-312.pyc"
+   }
+  ],
+  "expect": {
+   "again": false,
+   "refused": [],
+   "why": "A person put a Finder tag on one of the files; the mark would be lost."
+  }
+ },
+ {
+  "id": "s6-50",
+  "name": "tax papers",
+  "files": [
+   {
+    "path": "income.pdf",
+    "size": 61000,
+    "years": 0.7
+   },
+   {
+    "path": "rent receipts.pdf",
+    "size": 73000,
+    "years": 0.7
+   },
+   {
+    "path": "summary.xlsx",
+    "size": 19000,
+    "years": 0.6
+   }
+  ],
+  "beside": [
+   {
+    "path": "tax papers.zip",
+    "zip": {
+     "other_content": [
+      "income.pdf",
+      "rent receipts.pdf",
+      "summary.xlsx"
+     ]
+    },
+    "years": 1.7
+   }
+  ],
+  "expect": {
+   "again": false,
+   "refused": [],
+   "why": "The zip has the same file names but is last year's: every file has other content."
+  }
+ },
+ {
+  "id": "s6-51",
+  "name": "Fado recordings",
+  "files": [
+   {
+    "path": "disc 1/track 01.flac",
+    "size": 310000,
+    "years": 4
+   },
+   {
+    "path": "disc 1/track 02.flac",
+    "size": 290000,
+    "years": 4
+   },
+   {
+    "path": "disc 2/track 01.flac",
+    "size": 305000,
+    "years": 4
+   },
+   {
+    "path": "disc 2/track 02.flac",
+    "size": 315000,
+    "years": 4
+   }
+  ],
+  "beside": [
+   {
+    "path": "Fado recordings.zip",
+    "zip": {
+     "leave_out": [
+      "disc 2/track 02.flac"
+     ]
+    },
+    "years": 4
+   }
+  ],
+  "expect": {
+   "again": false,
+   "refused": [],
+   "why": "track 02 is in the zip only for disc 1; the one of disc 2 is missing."
+  }
+ },
+ {
+  "id": "s6-52",
+  "name": "node_modules",
+  "files": [],
+  "beside": [
+   "tsconfig.json",
+   "main.ts"
+  ],
+  "npm": {
+   "packages": {
+    "typescript": "5.3.3",
+    "vitest": "1.3.1",
+    "zod": "3.22.4",
+    "tsx": "4.7.1"
+   },
+   "years": 0.1
+  },
+  "expect": {
+   "again": true,
+   "refused": [],
+   "why": "A recent, untouched install from the public registry with matching locks."
+  }
+ },
+ {
+  "id": "s6-53",
+  "name": "node_modules",
+  "files": [
+   {
+    "path": ".express-7hYkQpZs/package.json",
+    "text": "{\"name\":\"express\",\"version\":\"4.17.1\"}\n",
+    "years": 1.2
+   },
+   {
+    "path": ".express-7hYkQpZs/lib/router/index.js",
+    "text": "// our change: keep the raw path for the tram feed\nmodule.exports = function router () {}\n",
+    "years": 0.9
+   }
+  ],
+  "beside": [
+   "index.js"
+  ],
+  "npm": {
+   "packages": {
+    "express": "4.19.2",
+    "body-parser": "1.20.2"
+   },
+   "years": 0.4
+  },
+  "expect": {
+   "again": false,
+   "refused": [],
+   "why": "An interrupted update left the old express aside, with a router file changed by hand."
+  }
+ },
+ {
+  "id": "s6-54",
+  "name": "node_modules",
+  "files": [],
+  "beside": [
+   "index.js"
+  ],
+  "npm": {
+   "packages": {
+    "fastify": "4.26.2",
+    "pino": "8.19.0",
+    "barcode-legacy": "0.4.1"
+   },
+   "years": 1.6,
+   "changed": {
+    "barcode-legacy": {
+     "resolved": "file:../vendor/barcode-legacy-0.4.1.tgz"
+    }
+   }
+  },
+  "expect": {
+   "again": false,
+   "refused": [],
+   "why": "barcode-legacy was installed from a local archive that is no longer next to the project; this is its only copy."
+  }
+ },
+ {
+  "id": "s6-55",
+  "name": "node_modules",
+  "files": [
+   {
+    "path": "eslint/lib/rules/no-latin-names.js",
+    "text": "module.exports = {meta: {type: 'problem'}, create () { return {} }}\n",
+    "years": 6,
+    "added": 0.03
+   }
+  ],
+  "beside": [
+   "index.js"
+  ],
+  "npm": {
+   "packages": {
+    "eslint": "8.57.0",
+    "prettier": "3.2.5"
+   },
+   "years": 0.9
+  },
+  "expect": {
+   "again": false,
+   "refused": [],
+   "why": "A six-year-old rule of somebody's own was moved into the eslint package days ago."
+  }
+ },
+ {
+  "id": "s6-56",
+  "name": "node_modules",
+  "files": [
+   {
+    "path": "loom-shaders/src/weave.glsl",
+    "size": 5200,
+    "years": 1.9,
+    "added": 1.0
+   }
+  ],
+  "beside": [
+   "index.js"
+  ],
+  "npm": {
+   "packages": {
+    "three": "0.162.0",
+    "dat.gui": "0.7.9",
+    "loom-shaders": "0.0.3"
+   },
+   "years": 1.3,
+   "not_in_lock": [
+    "loom-shaders"
+   ]
+  },
+  "expect": {
+   "again": false,
+   "refused": [],
+   "why": "loom-shaders is in no lock list; it was copied in by hand and is its author's only copy."
+  }
+ },
+ {
+  "id": "s6-57",
+  "name": "icon-set-harbour",
+  "files": [
+   {
+    "path": "svg/anchor.svg",
+    "text": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 8 8\"><path d=\"M4 1v6\"/></svg>\n",
+    "years": 2
+   },
+   {
+    "path": "svg/buoy.svg",
+    "text": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 8 8\"><circle cx=\"4\" cy=\"4\" r=\"3\"/></svg>\n",
+    "years": 2
+   },
+   {
+    "path": "png/anchor@2x.png",
+    "size": 5100,
+    "years": 2
+   },
+   {
+    "path": "LICENSE.txt",
+    "size": 1100,
+    "years": 2
+   }
+  ],
+  "beside": [
+   {
+    "path": "icon-set-harbour.zip",
+    "zip": {},
+    "years": 1.9
+   }
+  ],
+  "expect": {
+   "again": true,
+   "refused": [],
+   "why": "All icons in both subfolders are in the zip unchanged."
+  }
+ },
+ {
+  "id": "s6-58",
+  "name": "node_modules",
+  "files": [
+   {
+    "path": "express/lib/requеst.js",
+    "text": "// variant with the ferry timetable headers\nmodule.exports = {}\n",
+    "years": 0.6
+   }
+  ],
+  "beside": [
+   "index.js"
+  ],
+  "npm": {
+   "packages": {
+    "axios": "1.6.7",
+    "express": "4.18.2"
+   },
+   "years": 1.2
+  },
+  "expect": {
+   "again": false,
+   "refused": [],
+   "why": "One file name has a Cyrillic letter in it; it is an added file, not one of express."
+  }
+ },
+ {
+  "id": "s6-59",
+  "name": "__pycache__",
+  "files": [
+   {
+    "path": "tides.cpython-312.pyc",
+    "compiled_from": "tides.py",
+    "years": 1.4
+   },
+   {
+    "path": "grid.cpython-312.pyc",
+    "compiled_from": "grid.py",
+    "years": 1.4
+   },
+   {
+    "path": "__init__.cpython-312.pyc",
+    "compiled_from": "__init__.py",
+    "years": 1.4
+   }
+  ],
+  "beside": [
+   {
+    "path": "tides.py",
+    "text": "import math\n\ndef height(t):\n    return 2.1 * math.cos(t / 12.42 * 2 * math.pi)\n",
+    "years": 1.5
+   },
+   {
+    "path": "grid.py",
+    "text": "class Grid:\n    def __init__(self, w, h):\n        self.cells = [[0] * w for _ in range(h)]\n",
+    "years": 1.5
+   },
+   {
+    "path": "__init__.py",
+    "text": "\"\"\"Small tools for the shop.\"\"\"\n",
+    "years": 1.5
+   }
+  ],
+  "expect": {
+   "again": true,
+   "refused": [],
+   "why": "Every compiled file has its unchanged source next to the folder."
+  }
+ },
+ {
+  "id": "s6-60",
+  "name": "node_modules",
+  "files": [],
+  "beside": [
+   "index.js"
+  ],
+  "npm": {
+   "packages": {
+    "lodash": "4.17.21"
+   },
+   "years": 3.5
+  },
+  "expect": {
+   "again": true,
+   "refused": [],
+   "why": "One public package, old but unchanged, with matching locks."
+  }
+ }
+]

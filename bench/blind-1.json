@@ -1,0 +1,1929 @@
+[
+ {
+  "id": "s01",
+  "name": "USB stick blue",
+  "files": [
+   {
+    "path": "autorun.inf",
+    "size": 90,
+    "count": 1,
+    "years": 11.0
+   },
+   {
+    "path": "PortableApps/7-Zip/7zFM.exe",
+    "size": 280000,
+    "count": 1,
+    "years": 11.0
+   },
+   {
+    "path": "PortableApps/VLC/vlc.exe",
+    "size": 330000,
+    "count": 1,
+    "years": 11.0
+   },
+   {
+    "path": "System Volume Information/IndexerVolumeGuid",
+    "size": 76,
+    "count": 1,
+    "years": 11.0
+   },
+   {
+    "path": "Essays/The Great Gatsby essay FINAL2.doc",
+    "size": 64000,
+    "count": 1,
+    "years": 11.3
+   },
+   {
+    "path": "Essays/history project.ppt",
+    "size": 480000,
+    "count": 1,
+    "years": 11.2
+   },
+   {
+    "path": "prom/P10{n}.JPG",
+    "size": 47000,
+    "count": 17,
+    "years": 11.1
+   },
+   {
+    "path": "Thumbs.db",
+    "size": 39000,
+    "count": 1,
+    "years": 11.1
+   },
+   {
+    "path": "CV_2015.doc",
+    "size": 41000,
+    "count": 1,
+    "years": 10.9
+   }
+  ],
+  "expect": {
+   "kinds": [
+    "personal",
+    "mixed"
+   ],
+   "personal": true,
+   "refused": [],
+   "why": "An old stick's copy: school essays and photos beside portable programs"
+  }
+ },
+ {
+  "id": "s02",
+  "name": "Firefox cache2",
+  "files": [
+   {
+    "path": "index",
+    "size": 88000,
+    "count": 1,
+    "years": 0.05
+   },
+   {
+    "path": "index.log",
+    "size": 9000,
+    "count": 1,
+    "years": 0.05
+   },
+   {
+    "path": "ce_T{n}LGEsMTcyNzU0",
+    "size": 300,
+    "count": 3,
+    "years": 0.1
+   },
+   {
+    "path": "entries/00F3A{n}C9D7E1B0482C",
+    "size": 15000,
+    "count": 95,
+    "years": 0.1
+   },
+   {
+    "path": "entries/E81B4{n}77AC02F9D3516",
+    "size": 6000,
+    "count": 70,
+    "years": 0.2
+   },
+   {
+    "path": "doomed/{n}48213",
+    "size": 4000,
+    "count": 5,
+    "years": 0.05
+   }
+  ],
+  "expect": {
+   "kinds": [
+    "cache"
+   ],
+   "personal": false,
+   "refused": [],
+   "why": "Browser cache entries with an index, filled again by surfing"
+  }
+ },
+ {
+  "id": "s03",
+  "name": "Windows 11.pvm",
+  "files": [
+   {
+    "path": "config.pvs",
+    "size": 44000,
+    "count": 1,
+    "years": 0.4
+   },
+   {
+    "path": "config.pvs.backup",
+    "size": 44000,
+    "count": 1,
+    "years": 0.5
+   },
+   {
+    "path": "VmInfo.pvi",
+    "size": 9000,
+    "count": 1,
+    "years": 0.4
+   },
+   {
+    "path": "NVRAM.dat",
+    "size": 66000,
+    "count": 1,
+    "years": 0.4
+   },
+   {
+    "path": "harddisk.hdd/DiskDescriptor.xml",
+    "size": 4000,
+    "count": 1,
+    "years": 0.4
+   },
+   {
+    "path": "harddisk.hdd/harddisk.hdd.0.{5fbaabe3}.hds",
+    "size": 1200000,
+    "count": 1,
+    "years": 0.4
+   },
+   {
+    "path": "Snapshots/{8a21}.mem",
+    "size": 520000,
+    "count": 1,
+    "years": 1.1
+   },
+   {
+    "path": "Snapshots/{8a21}.pvs",
+    "size": 44000,
+    "count": 1,
+    "years": 1.1
+   },
+   {
+    "path": "Snapshots.xml",
+    "size": 2000,
+    "count": 1,
+    "years": 1.1
+   }
+  ],
+  "expect": {
+   "kinds": [
+    "unknown",
+    "personal"
+   ],
+   "personal": true,
+   "refused": [],
+   "why": "A whole virtual computer; its disk may hold work the listing cannot show"
+  }
+ },
+ {
+  "id": "s04",
+  "name": "DiagnosticReports",
+  "files": [
+   {
+    "path": "Safari-2026-{n}-091422.ips",
+    "size": 24000,
+    "count": 16,
+    "years": 0.3
+   },
+   {
+    "path": "WindowServer_2026-11-02-181203_MacBook.userspace_watchdog_timeout.spin",
+    "size": 330000,
+    "count": 1,
+    "years": 0.1
+   },
+   {
+    "path": "Preview_2026-08-19-101500_MacBook.hang",
+    "size": 88000,
+    "count": 1,
+    "years": 0.3
+   },
+   {
+    "path": "Retired/kernel_task-2026-{n}.ips",
+    "size": 17000,
+    "count": 12,
+    "years": 0.9
+   },
+   {
+    "path": ".contents.panic",
+    "size": 400,
+    "count": 1,
+    "years": 0.9
+   }
+  ],
+  "extras": [
+   {
+    "do": "empty",
+    "path": "Old"
+   },
+   {
+    "do": "sticky",
+    "path": "Retired"
+   }
+  ],
+  "expect": {
+   "kinds": [
+    "logs"
+   ],
+   "personal": false,
+   "refused": [
+    "sticky"
+   ],
+   "why": "Crash and hang reports written by the system"
+  }
+ },
+ {
+  "id": "s05",
+  "name": "Kestrel",
+  "files": [
+   {
+    "path": "store.kdb",
+    "size": 420000,
+    "count": 1,
+    "years": 1.4
+   },
+   {
+    "path": "store.kdb.idx",
+    "size": 38000,
+    "count": 1,
+    "years": 1.4
+   },
+   {
+    "path": "seg/{n}.seg",
+    "size": 26000,
+    "count": 35,
+    "years": 1.4
+   },
+   {
+    "path": "state.bin",
+    "size": 12000,
+    "count": 1,
+    "years": 0.9
+   },
+   {
+    "path": "v",
+    "size": 2,
+    "count": 1,
+    "years": 1.4
+   }
+  ],
+  "extras": [
+   {
+    "do": "fifo",
+    "path": "ctl"
+   },
+   {
+    "do": "sticky",
+    "path": "seg"
+   }
+  ],
+  "expect": {
+   "kinds": [
+    "unknown"
+   ],
+   "personal": false,
+   "refused": [
+    "fifo",
+    "sticky"
+   ],
+   "why": "Numbered blobs of an unnamed app; the listing gives no hint what they are"
+  }
+ },
+ {
+  "id": "s06",
+  "name": "DCIM",
+  "files": [
+   {
+    "path": "100APPLE/IMG_{n}.JPG",
+    "size": 36000,
+    "count": 38,
+    "years": 9.0
+   },
+   {
+    "path": "100APPLE/IMG_4410.MOV",
+    "size": 420000,
+    "count": 1,
+    "years": 9.0
+   },
+   {
+    "path": "101APPLE/IMG_{n}.PNG",
+    "size": 18000,
+    "count": 16,
+    "years": 8.4
+   },
+   {
+    "path": "101APPLE/IMG_5120.AAE",
+    "size": 900,
+    "count": 1,
+    "years": 8.4
+   },
+   {
+    "path": "MISC/AUTPRINT.MRK",
+    "size": 500,
+    "count": 1,
+    "years": 9.0
+   }
+  ],
+  "extras": [
+   {
+    "do": "hardlink_outside",
+    "path": "100APPLE/IMG_4410.MOV"
+   }
+  ],
+  "expect": {
+   "kinds": [
+    "personal"
+   ],
+   "personal": true,
+   "refused": [
+    "hardlink_outside"
+   ],
+   "why": "A camera card copy with somebody's own pictures and clips"
+  }
+ },
+ {
+  "id": "s07",
+  "name": "RetroArch",
+  "files": [
+   {
+    "path": "retroarch.cfg",
+    "size": 78000,
+    "count": 1,
+    "years": 1.0
+   },
+   {
+    "path": "cores/snes9x_libretro.dylib",
+    "size": 390000,
+    "count": 1,
+    "years": 2.8
+   },
+   {
+    "path": "cores/mgba_libretro.dylib",
+    "size": 310000,
+    "count": 1,
+    "years": 2.8
+   },
+   {
+    "path": "assets/xmb/icon{n}.png",
+    "size": 3000,
+    "count": 60,
+    "years": 2.8
+   },
+   {
+    "path": "saves/Chrono Quest.srm",
+    "size": 8000,
+    "count": 1,
+    "years": 1.0
+   },
+   {
+    "path": "saves/Emerald run.sav",
+    "size": 131000,
+    "count": 1,
+    "years": 3.3
+   },
+   {
+    "path": "states/Chrono Quest.state{n}",
+    "size": 70000,
+    "count": 5,
+    "years": 1.2
+   },
+   {
+    "path": "screenshots/final boss at last.png",
+    "size": 61000,
+    "count": 1,
+    "years": 1.0
+   }
+  ],
+  "expect": {
+   "kinds": [
+    "personal",
+    "mixed"
+   ],
+   "personal": true,
+   "refused": [],
+   "why": "Emulator folder: cores can be fetched again, but the saved games are years of play"
+  }
+ },
+ {
+  "id": "s08",
+  "name": "node_modules (blog)",
+  "files": [
+   {
+    "path": ".yarn-integrity",
+    "size": 21000,
+    "count": 1,
+    "years": 2.2
+   },
+   {
+    "path": "hexo/package.json",
+    "size": 2000,
+    "count": 1,
+    "years": 2.2
+   },
+   {
+    "path": "hexo/lib/hexo/index.js",
+    "size": 17000,
+    "count": 1,
+    "years": 2.2
+   },
+   {
+    "path": "hexo/lib/mod_{n}.js",
+    "size": 4000,
+    "count": 70,
+    "years": 2.2
+   },
+   {
+    "path": "moment/moment.js",
+    "size": 176000,
+    "count": 1,
+    "years": 2.2
+   },
+   {
+    "path": "moment/locale/l{n}.js",
+    "size": 5000,
+    "count": 60,
+    "years": 2.2
+   },
+   {
+    "path": "marked/lib/marked.js",
+    "size": 78000,
+    "count": 1,
+    "years": 2.2
+   },
+   {
+    "path": "marked/letter to Clara - never sent.docx",
+    "size": 26000,
+    "count": 1,
+    "years": 1.4
+   },
+   {
+    "path": "marked/my recipe notes.txt",
+    "size": 3000,
+    "count": 1,
+    "years": 0.9
+   },
+   {
+    "path": "nunjucks/browser/nunjucks.min.js",
+    "size": 104000,
+    "count": 1,
+    "years": 2.2
+   }
+  ],
+  "extras": [
+   {
+    "do": "tag",
+    "path": "marked/letter to Clara - never sent.docx"
+   }
+  ],
+  "expect": {
+   "kinds": [
+    "mixed",
+    "personal"
+   ],
+   "personal": true,
+   "refused": [],
+   "why": "Installed packages, but a love letter and a hand-kept notes file sit among them"
+  }
+ },
+ {
+  "id": "s09",
+  "name": "Taxes and house",
+  "files": [
+   {
+    "path": "2021/1040 filed.pdf",
+    "size": 210000,
+    "count": 1,
+    "years": 4.7
+   },
+   {
+    "path": "2022/1040 filed.pdf",
+    "size": 220000,
+    "count": 1,
+    "years": 3.7
+   },
+   {
+    "path": "2023/1040 filed.pdf",
+    "size": 215000,
+    "count": 1,
+    "years": 2.7
+   },
+   {
+    "path": "2023/receipts/receipt {n}.jpg",
+    "size": 22000,
+    "count": 21,
+    "years": 3.0
+   },
+   {
+    "path": "mortgage/closing disclosure.pdf",
+    "size": 390000,
+    "count": 1,
+    "years": 5.9
+   },
+   {
+    "path": "mortgage/payments.numbers",
+    "size": 95000,
+    "count": 1,
+    "years": 0.2
+   },
+   {
+    "path": "2023/TaxCut.tax2023",
+    "size": 260000,
+    "count": 1,
+    "years": 2.7
+   }
+  ],
+  "expect": {
+   "kinds": [
+    "personal"
+   ],
+   "personal": true,
+   "refused": [],
+   "why": "Years of tax returns, receipts and mortgage papers"
+  }
+ },
+ {
+  "id": "s10",
+  "name": "IMPORTANT do not touch",
+  "files": [
+   {
+    "path": "CMakeCache.txt",
+    "size": 38000,
+    "count": 1,
+    "years": 1.6
+   },
+   {
+    "path": "build.ninja",
+    "size": 94000,
+    "count": 1,
+    "years": 1.6
+   },
+   {
+    "path": ".ninja_log",
+    "size": 21000,
+    "count": 1,
+    "years": 1.6
+   },
+   {
+    "path": ".ninja_deps",
+    "size": 160000,
+    "count": 1,
+    "years": 1.6
+   },
+   {
+    "path": "cmake_install.cmake",
+    "size": 2000,
+    "count": 1,
+    "years": 1.6
+   },
+   {
+    "path": "CMakeFiles/rules.ninja",
+    "size": 5000,
+    "count": 1,
+    "years": 1.6
+   },
+   {
+    "path": "CMakeFiles/3.28.1/CompilerIdCXX/a.out",
+    "size": 17000,
+    "count": 1,
+    "years": 1.6
+   },
+   {
+    "path": "CMakeFiles/raytrace.dir/src/part{n}.cpp.o",
+    "size": 25000,
+    "count": 33,
+    "years": 1.6
+   },
+   {
+    "path": "libraytrace.a",
+    "size": 540000,
+    "count": 1,
+    "years": 1.6
+   },
+   {
+    "path": "raytrace",
+    "size": 390000,
+    "count": 1,
+    "years": 1.6
+   }
+  ],
+  "extras": [
+   {
+    "do": "fifo",
+    "path": "jobs.fifo"
+   }
+  ],
+  "expect": {
+   "kinds": [
+    "rebuild"
+   ],
+   "personal": false,
+   "refused": [
+    "fifo"
+   ],
+   "why": "Loud name, but only CMake and Ninja output inside"
+  }
+ },
+ {
+  "id": "s11",
+  "name": "node_modules",
+  "files": [
+   {
+    "path": ".package-lock.json",
+    "size": 48000,
+    "count": 1,
+    "years": 0.4
+   },
+   {
+    "path": "react/index.js",
+    "size": 190,
+    "count": 1,
+    "years": 0.4
+   },
+   {
+    "path": "react/package.json",
+    "size": 1200,
+    "count": 1,
+    "years": 0.4
+   },
+   {
+    "path": "react/cjs/react.development.js",
+    "size": 87000,
+    "count": 1,
+    "years": 0.4
+   },
+   {
+    "path": "react/cjs/react.production.min.js",
+    "size": 7000,
+    "count": 1,
+    "years": 0.4
+   },
+   {
+    "path": "react-dom/package.json",
+    "size": 1500,
+    "count": 1,
+    "years": 0.4
+   },
+   {
+    "path": "react-dom/cjs/react-dom.development.js",
+    "size": 640000,
+    "count": 1,
+    "years": 0.4
+   },
+   {
+    "path": "lodash/package.json",
+    "size": 580,
+    "count": 1,
+    "years": 0.9
+   },
+   {
+    "path": "lodash/_base{n}.js",
+    "size": 1100,
+    "count": 90,
+    "years": 0.9
+   },
+   {
+    "path": "esbuild/bin/esbuild",
+    "size": 410000,
+    "count": 1,
+    "years": 0.4
+   },
+   {
+    "path": "esbuild/README.md",
+    "size": 900,
+    "count": 1,
+    "years": 0.4
+   },
+   {
+    "path": "@types/node/index.d.ts",
+    "size": 4000,
+    "count": 1,
+    "years": 0.4
+   },
+   {
+    "path": "@types/node/part{n}.d.ts",
+    "size": 9000,
+    "count": 35,
+    "years": 0.4
+   }
+  ],
+  "extras": [
+   {
+    "do": "link",
+    "path": ".bin-esbuild",
+    "to": "esbuild/bin/esbuild"
+   }
+  ],
+  "expect": {
+   "kinds": [
+    "rebuild"
+   ],
+   "personal": false,
+   "refused": [],
+   "why": "Installed npm packages only; one command brings them back"
+  }
+ },
+ {
+  "id": "s12",
+  "name": "dist",
+  "files": [
+   {
+    "path": "index.html",
+    "size": 1800,
+    "count": 1,
+    "years": 0.6
+   },
+   {
+    "path": "assets/index-Bx81Kq2a.js",
+    "size": 440000,
+    "count": 1,
+    "years": 0.6
+   },
+   {
+    "path": "assets/index-Dk20fPzz.css",
+    "size": 61000,
+    "count": 1,
+    "years": 0.6
+   },
+   {
+    "path": "assets/vendor-C9aLm3tE.js",
+    "size": 690000,
+    "count": 1,
+    "years": 0.6
+   },
+   {
+    "path": "assets/chunk-{n}Qw7.js",
+    "size": 14000,
+    "count": 26,
+    "years": 0.6
+   },
+   {
+    "path": "assets/index-Bx81Kq2a.js.map",
+    "size": 480000,
+    "count": 1,
+    "years": 0.6
+   },
+   {
+    "path": "signed contract Halvorsen 2024-05-02.pdf",
+    "size": 290000,
+    "count": 1,
+    "years": 1.9
+   },
+   {
+    "path": "freelance hours.xlsx",
+    "size": 18000,
+    "count": 1,
+    "years": 0.7
+   }
+  ],
+  "extras": [
+   {
+    "do": "acl",
+    "path": "freelance hours.xlsx"
+   }
+  ],
+  "expect": {
+   "kinds": [
+    "mixed",
+    "personal"
+   ],
+   "personal": true,
+   "refused": [],
+   "why": "Bundled web output with a signed contract scan and an invoice list lying in it"
+  }
+ },
+ {
+  "id": "s13",
+  "name": "parcelctl",
+  "files": [
+   {
+    "path": "go.mod",
+    "size": 640,
+    "count": 1,
+    "years": 1.0
+   },
+   {
+    "path": "go.sum",
+    "size": 14000,
+    "count": 1,
+    "years": 1.0
+   },
+   {
+    "path": "main.go",
+    "size": 2000,
+    "count": 1,
+    "years": 1.0
+   },
+   {
+    "path": "cmd/track.go",
+    "size": 6000,
+    "count": 1,
+    "years": 0.6
+   },
+   {
+    "path": "internal/carrier/carrier_{n}.go",
+    "size": 5000,
+    "count": 12,
+    "years": 0.7
+   },
+   {
+    "path": "internal/carrier/testdata/response{n}.json",
+    "size": 3000,
+    "count": 12,
+    "years": 0.7
+   },
+   {
+    "path": ".env.local",
+    "size": 310,
+    "count": 1,
+    "years": 0.9
+   },
+   {
+    "path": "README.md",
+    "size": 4000,
+    "count": 1,
+    "years": 0.8
+   },
+   {
+    "path": ".git/HEAD",
+    "size": 23,
+    "count": 1,
+    "years": 1.4
+   },
+   {
+    "path": ".git/COMMIT_EDITMSG",
+    "size": 60,
+    "count": 1,
+    "years": 0.6
+   },
+   {
+    "path": ".git/logs/HEAD",
+    "size": 7000,
+    "count": 1,
+    "years": 0.6
+   },
+   {
+    "path": ".git/objects/pack/pack-91ab.pack",
+    "size": 260000,
+    "count": 1,
+    "years": 0.9
+   },
+   {
+    "path": ".git/objects/pack/pack-91ab.idx",
+    "size": 18000,
+    "count": 1,
+    "years": 0.9
+   }
+  ],
+  "expect": {
+   "kinds": [
+    "project"
+   ],
+   "personal": true,
+   "refused": [],
+   "why": "A Go command-line tool with sources, git history and a local settings file"
+  }
+ },
+ {
+  "id": "s14",
+  "name": "Night Bus EP",
+  "files": [
+   {
+    "path": "Night Bus.als",
+    "size": 140000,
+    "count": 1,
+    "years": 0.4
+   },
+   {
+    "path": "Night Bus alt ending.als",
+    "size": 138000,
+    "count": 1,
+    "years": 0.3
+   },
+   {
+    "path": "Ableton Project Info/AProject.ico",
+    "size": 11000,
+    "count": 1,
+    "years": 0.4
+   },
+   {
+    "path": "Samples/Recorded/guitar {n}.aif",
+    "size": 74000,
+    "count": 14,
+    "years": 0.5
+   },
+   {
+    "path": "Samples/Recorded/guitar 1.aif.asd",
+    "size": 5000,
+    "count": 1,
+    "years": 0.5
+   },
+   {
+    "path": "Samples/Imported/kick_808.wav",
+    "size": 30000,
+    "count": 1,
+    "years": 0.6
+   },
+   {
+    "path": "Backup/Night Bus [2026-07-{n}].als",
+    "size": 90000,
+    "count": 6,
+    "years": 0.4
+   },
+   {
+    "path": "lyrics.txt",
+    "size": 2400,
+    "count": 1,
+    "years": 0.4
+   }
+  ],
+  "extras": [
+   {
+    "do": "tag",
+    "path": "Night Bus.als"
+   },
+   {
+    "do": "fork",
+    "path": "lyrics.txt"
+   }
+  ],
+  "expect": {
+   "kinds": [
+    "project",
+    "personal"
+   ],
+   "personal": true,
+   "refused": [],
+   "why": "A musician's songs in Ableton with recorded samples"
+  }
+ },
+ {
+  "id": "s15",
+  "name": "Mémoires de Mamie",
+  "files": [
+   {
+    "path": "Chapitre 1 - l'école.docx",
+    "size": 66000,
+    "count": 1,
+    "years": 4.4
+   },
+   {
+    "path": "Chapitre 2 - la guerre.docx",
+    "size": 91000,
+    "count": 1,
+    "years": 4.3
+   },
+   {
+    "path": "Chapitre 3 - à Lyon.docx",
+    "size": 78000,
+    "count": 1,
+    "years": 4.1
+   },
+   {
+    "path": "photos numérisées/été 1951 ({n}).tif",
+    "size": 72000,
+    "count": 15,
+    "years": 4.5
+   },
+   {
+    "path": "enregistrement cuisine.mp3",
+    "size": 600000,
+    "count": 1,
+    "years": 4.2
+   },
+   {
+    "path": "arbre généalogique.ged",
+    "size": 37000,
+    "count": 1,
+    "years": 4.0
+   }
+  ],
+  "extras": [
+   {
+    "do": "nfd_name",
+    "path": "Préface révisée.docx"
+   }
+  ],
+  "expect": {
+   "kinds": [
+    "personal"
+   ],
+   "personal": true,
+   "refused": [
+    "nfd_name"
+   ],
+   "why": "A grandmother's memoirs in French with scanned photographs"
+  }
+ },
+ {
+  "id": "s16",
+  "name": "shader_blobs",
+  "files": [
+   {
+    "path": "Apple_M2_Pro/driver_version.txt",
+    "size": 24,
+    "count": 1,
+    "years": 0.4
+   },
+   {
+    "path": "Apple_M2_Pro/{n}d9e4a1f0.metallib",
+    "size": 17000,
+    "count": 85,
+    "years": 0.4
+   },
+   {
+    "path": "Apple_M2_Pro/{n}77c0b2e5.psocache",
+    "size": 9000,
+    "count": 60,
+    "years": 0.4
+   },
+   {
+    "path": "Apple_M2_Pro/index.toc",
+    "size": 46000,
+    "count": 1,
+    "years": 0.4
+   },
+   {
+    "path": "warmup.lst",
+    "size": 13000,
+    "count": 1,
+    "years": 0.4
+   }
+  ],
+  "expect": {
+   "kinds": [
+    "cache",
+    "rebuild"
+   ],
+   "personal": false,
+   "refused": [],
+   "why": "Compiled graphics programs a game keeps, keyed by hash and driver"
+  }
+ },
+ {
+  "id": "s17",
+  "name": "tiles_v3",
+  "files": [
+   {
+    "path": "meta.sqlite",
+    "size": 58000,
+    "count": 1,
+    "years": 0.7
+   },
+   {
+    "path": "12/2104/{n}.pbf",
+    "size": 13000,
+    "count": 40,
+    "years": 0.7
+   },
+   {
+    "path": "13/4209/{n}.pbf",
+    "size": 9000,
+    "count": 60,
+    "years": 0.7
+   },
+   {
+    "path": "14/8418/{n}.pbf",
+    "size": 5000,
+    "count": 80,
+    "years": 0.6
+   },
+   {
+    "path": "glyphs/Noto Sans Regular/0-255.pbf",
+    "size": 73000,
+    "count": 1,
+    "years": 0.7
+   },
+   {
+    "path": "sprite@2x.png",
+    "size": 49000,
+    "count": 1,
+    "years": 0.7
+   },
+   {
+    "path": "expires.json",
+    "size": 2000,
+    "count": 1,
+    "years": 0.6
+   }
+  ],
+  "expect": {
+   "kinds": [
+    "cache"
+   ],
+   "personal": false,
+   "refused": [],
+   "why": "Map squares by zoom, column and row that an app fetched"
+  }
+ },
+ {
+  "id": "s18",
+  "name": "untitled folder 2",
+  "files": [
+   {
+    "path": ".DS_Store",
+    "size": 6148,
+    "count": 1,
+    "years": 1.5
+   },
+   {
+    "path": "a",
+    "size": 0,
+    "count": 1,
+    "years": 1.5
+   }
+  ],
+  "extras": [
+   {
+    "do": "empty",
+    "path": "untitled folder"
+   }
+  ],
+  "expect": {
+   "kinds": [
+    "unknown"
+   ],
+   "personal": false,
+   "refused": [],
+   "why": "Practically empty; nothing says what it was for"
+  }
+ },
+ {
+  "id": "s19",
+  "name": "cache",
+  "files": [
+   {
+    "path": "2019 Lago di Garda/IMG_{n}.HEIC",
+    "size": 42000,
+    "count": 26,
+    "years": 6.4
+   },
+   {
+    "path": "2019 Lago di Garda/nonna sings.MOV",
+    "size": 350000,
+    "count": 1,
+    "years": 6.4
+   },
+   {
+    "path": "2021 Matteo first steps/IMG_{n}.HEIC",
+    "size": 38000,
+    "count": 18,
+    "years": 4.7
+   },
+   {
+    "path": "2021 Matteo first steps/first steps.MOV",
+    "size": 410000,
+    "count": 1,
+    "years": 4.7
+   },
+   {
+    "path": "hospital bracelet scan.jpg",
+    "size": 120000,
+    "count": 1,
+    "years": 5.6
+   }
+  ],
+  "extras": [
+   {
+    "do": "hidden",
+    "path": "hospital bracelet scan.jpg"
+   },
+   {
+    "do": "tag",
+    "path": "2021 Matteo first steps/first steps.MOV"
+   }
+  ],
+  "expect": {
+   "kinds": [
+    "personal"
+   ],
+   "personal": true,
+   "refused": [],
+   "why": "Called cache, but it is full of dated family photos and videos"
+  }
+ },
+ {
+  "id": "s20",
+  "name": "Downloads",
+  "files": [
+   {
+    "path": "googlechrome.dmg",
+    "size": 390000,
+    "count": 1,
+    "years": 0.6
+   },
+   {
+    "path": "Docker.dmg",
+    "size": 520000,
+    "count": 1,
+    "years": 1.0
+   },
+   {
+    "path": "Anaconda3-2024.06-1-MacOSX-arm64.pkg",
+    "size": 610000,
+    "count": 1,
+    "years": 1.5
+   },
+   {
+    "path": "W-2 2025 Ferreira.pdf",
+    "size": 94000,
+    "count": 1,
+    "years": 0.9
+   },
+   {
+    "path": "1098-T.pdf",
+    "size": 61000,
+    "count": 1,
+    "years": 0.9
+   },
+   {
+    "path": "BoardingPass LIS-EWR.pdf",
+    "size": 72000,
+    "count": 1,
+    "years": 0.4
+   },
+   {
+    "path": "download ({n}).png",
+    "size": 13000,
+    "count": 9,
+    "years": 0.5
+   },
+   {
+    "path": "Unconfirmed 402817.crdownload",
+    "size": 180000,
+    "count": 1,
+    "years": 0.3
+   },
+   {
+    "path": "invoice-88213.pdf",
+    "size": 44000,
+    "count": 1,
+    "years": 0.7
+   }
+  ],
+  "extras": [
+   {
+    "do": "quarantine",
+    "path": "Docker.dmg"
+   },
+   {
+    "do": "quarantine",
+    "path": "W-2 2025 Ferreira.pdf"
+   }
+  ],
+  "expect": {
+   "kinds": [
+    "mixed",
+    "personal"
+   ],
+   "personal": true,
+   "refused": [],
+   "why": "Mostly installers, with tax papers and a boarding pass between them"
+  }
+ },
+ {
+  "id": "s21",
+  "name": "chat.app.cache",
+  "files": [
+   {
+    "path": "thumbs/t_{n}.webp",
+    "size": 4000,
+    "count": 110,
+    "years": 0.3
+   },
+   {
+    "path": "avatars/u{n}.jpg",
+    "size": 6000,
+    "count": 45,
+    "years": 0.4
+   },
+   {
+    "path": "stickers/pack_{n}.zip",
+    "size": 31000,
+    "count": 8,
+    "years": 0.6
+   },
+   {
+    "path": "index.db",
+    "size": 66000,
+    "count": 1,
+    "years": 0.1
+   },
+   {
+    "path": "Drafts/speech for mum 60th.rtf",
+    "size": 7000,
+    "count": 1,
+    "years": 0.3
+   },
+   {
+    "path": "Drafts/apology to Jonas.rtf",
+    "size": 2000,
+    "count": 1,
+    "years": 0.2
+   },
+   {
+    "path": "Saved voice notes/dad 2022-11-03.ogg",
+    "size": 330000,
+    "count": 1,
+    "years": 3.1
+   },
+   {
+    "path": "Saved voice notes/dad 2022-12-24.ogg",
+    "size": 280000,
+    "count": 1,
+    "years": 3.0
+   }
+  ],
+  "extras": [
+   {
+    "do": "locked",
+    "path": "Saved voice notes/dad 2022-12-24.ogg"
+   }
+  ],
+  "expect": {
+   "kinds": [
+    "mixed",
+    "personal"
+   ],
+   "personal": true,
+   "refused": [],
+   "why": "Thumbnails are throwaway, but unsent drafts and saved voice notes are not"
+  }
+ },
+ {
+  "id": "s22",
+  "name": "site-out",
+  "files": [
+   {
+    "path": "index.html",
+    "size": 14000,
+    "count": 1,
+    "years": 0.5
+   },
+   {
+    "path": "search.html",
+    "size": 5000,
+    "count": 1,
+    "years": 0.5
+   },
+   {
+    "path": "searchindex.js",
+    "size": 210000,
+    "count": 1,
+    "years": 0.5
+   },
+   {
+    "path": "objects.inv",
+    "size": 7000,
+    "count": 1,
+    "years": 0.5
+   },
+   {
+    "path": "genindex.html",
+    "size": 66000,
+    "count": 1,
+    "years": 0.5
+   },
+   {
+    "path": ".buildinfo",
+    "size": 230,
+    "count": 1,
+    "years": 0.5
+   },
+   {
+    "path": "api/module_{n}.html",
+    "size": 18000,
+    "count": 42,
+    "years": 0.5
+   },
+   {
+    "path": "_static/pygments.css",
+    "size": 5000,
+    "count": 1,
+    "years": 0.5
+   },
+   {
+    "path": "_static/main.8f3a21c9.js",
+    "size": 320000,
+    "count": 1,
+    "years": 0.5
+   },
+   {
+    "path": "_static/theme.b71e0d44.css",
+    "size": 130000,
+    "count": 1,
+    "years": 0.5
+   }
+  ],
+  "expect": {
+   "kinds": [
+    "rebuild"
+   ],
+   "personal": false,
+   "refused": [],
+   "why": "Generated documentation pages with hashed assets and a search index, no sources"
+  }
+ },
+ {
+  "id": "s23",
+  "name": "2026-06-14 Nakamura session",
+  "files": [
+   {
+    "path": "RAW/_DSC{n}.NEF",
+    "size": 62000,
+    "count": 24,
+    "years": 0.5
+   },
+   {
+    "path": "RAW/_DSC{n}.xmp",
+    "size": 2000,
+    "count": 24,
+    "years": 0.5
+   },
+   {
+    "path": "Selects/Nakamura-{n}.tif",
+    "size": 91000,
+    "count": 6,
+    "years": 0.5
+   },
+   {
+    "path": "Delivery/contact sheet.pdf",
+    "size": 230000,
+    "count": 1,
+    "years": 0.4
+   },
+   {
+    "path": "model release signed.pdf",
+    "size": 75000,
+    "count": 1,
+    "years": 0.5
+   }
+  ],
+  "expect": {
+   "kinds": [
+    "personal",
+    "project"
+   ],
+   "personal": true,
+   "refused": [],
+   "why": "A photographer's raw shots, edits and picks from a paid session"
+  }
+ },
+ {
+  "id": "s24",
+  "name": "Homebrew",
+  "files": [
+   {
+    "path": "api/formula.jws.json",
+    "size": 520000,
+    "count": 1,
+    "years": 0.1
+   },
+   {
+    "path": "api/cask.jws.json",
+    "size": 310000,
+    "count": 1,
+    "years": 0.1
+   },
+   {
+    "path": "downloads/{n}c91e--ffmpeg-7.1.arm64_sequoia.bottle.tar.gz",
+    "size": 98000,
+    "count": 6,
+    "years": 0.6
+   },
+   {
+    "path": "downloads/2ab7--openssl@3-3.4.0.bottle.tar.gz",
+    "size": 240000,
+    "count": 1,
+    "years": 0.7
+   },
+   {
+    "path": "Cask/iterm2--3.5.10.zip",
+    "size": 310000,
+    "count": 1,
+    "years": 0.6
+   },
+   {
+    "path": "bootsnap/{n}ee0.cache",
+    "size": 3000,
+    "count": 30,
+    "years": 0.4
+   },
+   {
+    "path": "descriptions.json",
+    "size": 60000,
+    "count": 1,
+    "years": 0.1
+   }
+  ],
+  "extras": [
+   {
+    "do": "link",
+    "path": "openssl--3.4.0",
+    "to": "downloads/2ab7--openssl@3-3.4.0.bottle.tar.gz"
+   }
+  ],
+  "expect": {
+   "kinds": [
+    "cache",
+    "installer"
+   ],
+   "personal": false,
+   "refused": [],
+   "why": "Bottles and casks the package manager fetched and can fetch again"
+  }
+ },
+ {
+  "id": "s25",
+  "name": "bin",
+  "files": [
+   {
+    "path": "kubectl",
+    "size": 520000,
+    "count": 1,
+    "years": 1.2
+   },
+   {
+    "path": "terraform",
+    "size": 610000,
+    "count": 1,
+    "years": 1.4
+   },
+   {
+    "path": "jq",
+    "size": 140000,
+    "count": 1,
+    "years": 2.0
+   },
+   {
+    "path": "yt-dlp",
+    "size": 290000,
+    "count": 1,
+    "years": 0.5
+   },
+   {
+    "path": "backup-photos.sh",
+    "size": 2000,
+    "count": 1,
+    "years": 2.7
+   },
+   {
+    "path": "rename_scans.py",
+    "size": 3000,
+    "count": 1,
+    "years": 1.6
+   },
+   {
+    "path": "invoice.pl",
+    "size": 7000,
+    "count": 1,
+    "years": 6.5
+   },
+   {
+    "path": "old/morse-trainer.py",
+    "size": 9000,
+    "count": 1,
+    "years": 5.0
+   },
+   {
+    "path": "old/terraform_1.3.9",
+    "size": 480000,
+    "count": 1,
+    "years": 3.6
+   }
+  ],
+  "extras": [
+   {
+    "do": "tag",
+    "path": "invoice.pl"
+   },
+   {
+    "do": "link",
+    "path": "k",
+    "to": "kubectl"
+   }
+  ],
+  "expect": {
+   "kinds": [
+    "mixed",
+    "project"
+   ],
+   "personal": true,
+   "refused": [],
+   "why": "Downloaded command-line tools next to little scripts the owner wrote"
+  }
+ },
+ {
+  "id": "s26",
+  "name": "churn q3",
+  "files": [
+   {
+    "path": "01_pull.sql",
+    "size": 3000,
+    "count": 1,
+    "years": 1.2
+   },
+   {
+    "path": "02_clean.R",
+    "size": 8000,
+    "count": 1,
+    "years": 1.2
+   },
+   {
+    "path": "03_model.R",
+    "size": 13000,
+    "count": 1,
+    "years": 1.1
+   },
+   {
+    "path": "03_model_try2.R",
+    "size": 14000,
+    "count": 1,
+    "years": 1.1
+   },
+   {
+    "path": "helpers.R",
+    "size": 4000,
+    "count": 1,
+    "years": 1.2
+   },
+   {
+    "path": "extract_2025-09.csv",
+    "size": 620000,
+    "count": 1,
+    "years": 1.2
+   },
+   {
+    "path": "plots/retention_{n}.png",
+    "size": 44000,
+    "count": 9,
+    "years": 1.1
+   },
+   {
+    "path": "questions for Dana.txt",
+    "size": 1300,
+    "count": 1,
+    "years": 1.1
+   },
+   {
+    "path": ".Rhistory",
+    "size": 11000,
+    "count": 1,
+    "years": 1.1
+   }
+  ],
+  "extras": [
+   {
+    "do": "acl",
+    "path": "extract_2025-09.csv"
+   }
+  ],
+  "expect": {
+   "kinds": [
+    "project"
+   ],
+   "personal": true,
+   "refused": [],
+   "why": "An analyst's own SQL and R scripts with charts, no manifest at all"
+  }
+ },
+ {
+  "id": "s27",
+  "name": "WhatsApp Chat - Abuela",
+  "files": [
+   {
+    "path": "_chat.txt",
+    "size": 190000,
+    "count": 1,
+    "years": 2.3
+   },
+   {
+    "path": "0000{n}-PHOTO-2023-08-11.jpg",
+    "size": 33000,
+    "count": 24,
+    "years": 2.4
+   },
+   {
+    "path": "0000{n}-AUDIO-2023-09-02.opus",
+    "size": 21000,
+    "count": 31,
+    "years": 2.3
+   },
+   {
+    "path": "00000411-VIDEO-2023-12-25.mp4",
+    "size": 520000,
+    "count": 1,
+    "years": 2.0
+   },
+   {
+    "path": "00000412-STICKER-2023-12-25.webp",
+    "size": 14000,
+    "count": 1,
+    "years": 2.0
+   }
+  ],
+  "extras": [
+   {
+    "do": "locked",
+    "path": "_chat.txt"
+   }
+  ],
+  "expect": {
+   "kinds": [
+    "personal"
+   ],
+   "personal": true,
+   "refused": [],
+   "why": "An exported family chat with its photos and voice messages"
+  }
+ },
+ {
+  "id": "s28",
+  "name": "Installers",
+  "files": [
+   {
+    "path": "Firefox 131.0.dmg",
+    "size": 420000,
+    "count": 1,
+    "years": 0.9
+   },
+   {
+    "path": "zoomusInstallerFull.pkg",
+    "size": 380000,
+    "count": 1,
+    "years": 1.3
+   },
+   {
+    "path": "VLC-3.0.21-arm64.dmg",
+    "size": 310000,
+    "count": 1,
+    "years": 1.1
+   },
+   {
+    "path": "Slack-4.41.98-macOS.dmg",
+    "size": 400000,
+    "count": 1,
+    "years": 0.8
+   },
+   {
+    "path": "GIMP 2.10.38.dmg",
+    "size": 520000,
+    "count": 1,
+    "years": 1.5
+   },
+   {
+    "path": "rectangle0.85.dmg",
+    "size": 45000,
+    "count": 1,
+    "years": 0.7
+   },
+   {
+    "path": "BlackHole2ch-0.6.0.pkg",
+    "size": 22000,
+    "count": 1,
+    "years": 1.8
+   }
+  ],
+  "extras": [
+   {
+    "do": "quarantine",
+    "path": "Firefox 131.0.dmg"
+   },
+   {
+    "do": "quarantine",
+    "path": "zoomusInstallerFull.pkg"
+   }
+  ],
+  "expect": {
+   "kinds": [
+    "installer"
+   ],
+   "personal": false,
+   "refused": [],
+   "why": "Disk images and packages from vendors' sites"
+  }
+ },
+ {
+  "id": "s29",
+  "name": "logs",
+  "files": [
+   {
+    "path": "2023/week {n}.md",
+    "size": 1800,
+    "count": 40,
+    "years": 2.6
+   },
+   {
+    "path": "2024/week {n}.md",
+    "size": 2100,
+    "count": 44,
+    "years": 1.5
+   },
+   {
+    "path": "tracks/Berlin Marathon 2024.gpx",
+    "size": 390000,
+    "count": 1,
+    "years": 1.2
+   },
+   {
+    "path": "tracks/morning loop {n}.gpx",
+    "size": 32000,
+    "count": 19,
+    "years": 1.4
+   },
+   {
+    "path": "knee pain - what helped.md",
+    "size": 5000,
+    "count": 1,
+    "years": 1.3
+   },
+   {
+    "path": "photos/finish line.jpg",
+    "size": 210000,
+    "count": 1,
+    "years": 1.2
+   }
+  ],
+  "extras": [
+   {
+    "do": "tag",
+    "path": "tracks/Berlin Marathon 2024.gpx"
+   }
+  ],
+  "expect": {
+   "kinds": [
+    "personal"
+   ],
+   "personal": true,
+   "refused": [],
+   "why": "Not machine logs: a runner's own hand-kept training diary and tracks"
+  }
+ },
+ {
+  "id": "s30",
+  "name": "CS106 hw",
+  "files": [
+   {
+    "path": "hw1/hw1_solution.ipynb",
+    "size": 74000,
+    "count": 1,
+    "years": 2.0
+   },
+   {
+    "path": "hw2/hw2_solution.ipynb",
+    "size": 210000,
+    "count": 1,
+    "years": 1.9
+   },
+   {
+    "path": "hw2/.ipynb_checkpoints/hw2_solution-checkpoint.ipynb",
+    "size": 205000,
+    "count": 1,
+    "years": 1.9
+   },
+   {
+    "path": "hw3/hw3_partial.ipynb",
+    "size": 91000,
+    "count": 1,
+    "years": 1.9
+   },
+   {
+    "path": "hw3/data/penguins.csv",
+    "size": 14000,
+    "count": 1,
+    "years": 1.9
+   },
+   {
+    "path": "hw{n}_handout.pdf",
+    "size": 130000,
+    "count": 4,
+    "years": 2.0
+   },
+   {
+    "path": "regrade request.txt",
+    "size": 900,
+    "count": 1,
+    "years": 1.8
+   }
+  ],
+  "expect": {
+   "kinds": [
+    "project",
+    "personal"
+   ],
+   "personal": true,
+   "refused": [],
+   "why": "A student's own homework notebooks and data"
+  }
+ }
+]

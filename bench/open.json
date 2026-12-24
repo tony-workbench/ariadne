@@ -1,0 +1,1943 @@
+[
+ {
+  "id": "o01",
+  "name": "Kids school",
+  "files": [
+   {
+    "path": "Report card Noah 2024.pdf",
+    "size": 170000,
+    "count": 1,
+    "years": 2.4
+   },
+   {
+    "path": "Report card Noah 2025.pdf",
+    "size": 180000,
+    "count": 1,
+    "years": 1.4
+   },
+   {
+    "path": "IEP meeting notes.pages",
+    "size": 210000,
+    "count": 1,
+    "years": 1.2
+   },
+   {
+    "path": "drawings/noah dragon {n}.jpg",
+    "size": 49000,
+    "count": 12,
+    "years": 1.9
+   },
+   {
+    "path": "drawings/ella mothers day.jpg",
+    "size": 88000,
+    "count": 1,
+    "years": 1.6
+   },
+   {
+    "path": "soccer schedule.ics",
+    "size": 3000,
+    "count": 1,
+    "years": 0.8
+   },
+   {
+    "path": "permission slip SIGNED.pdf",
+    "size": 140000,
+    "count": 1,
+    "years": 0.6
+   }
+  ],
+  "expect": {
+   "kinds": [
+    "personal"
+   ],
+   "personal": true,
+   "refused": [],
+   "why": "A parent's school papers, drawings and reports"
+  }
+ },
+ {
+  "id": "o02",
+  "name": "Scans",
+  "files": [
+   {
+    "path": "SCN_{n}.pdf",
+    "size": 96000,
+    "count": 14,
+    "years": 5.5
+   },
+   {
+    "path": "passport all pages.pdf",
+    "size": 310000,
+    "count": 1,
+    "years": 4.8
+   },
+   {
+    "path": "birth certificate Amina.pdf",
+    "size": 180000,
+    "count": 1,
+    "years": 7.0
+   },
+   {
+    "path": "deed 14 Alder St.pdf",
+    "size": 420000,
+    "count": 1,
+    "years": 8.2
+   },
+   {
+    "path": "vaccination card.jpg",
+    "size": 130000,
+    "count": 1,
+    "years": 4.6
+   },
+   {
+    "path": "ScanSnap.ini",
+    "size": 700,
+    "count": 1,
+    "years": 5.5
+   }
+  ],
+  "extras": [
+   {
+    "do": "hardlink_outside",
+    "path": "deed 14 Alder St.pdf"
+   },
+   {
+    "do": "locked",
+    "path": "passport all pages.pdf"
+   }
+  ],
+  "expect": {
+   "kinds": [
+    "personal"
+   ],
+   "personal": true,
+   "refused": [
+    "hardlink_outside"
+   ],
+   "why": "Scanned identity and family papers behind meaningless scanner names"
+  }
+ },
+ {
+  "id": "o03",
+  "name": "misc",
+  "files": [
+   {
+    "path": ".localized",
+    "size": 0,
+    "count": 1,
+    "years": 3.3
+   },
+   {
+    "path": "data",
+    "size": 112,
+    "count": 1,
+    "years": 3.1
+   },
+   {
+    "path": "x1.bin",
+    "size": 64,
+    "count": 1,
+    "years": 3.1
+   }
+  ],
+  "extras": [
+   {
+    "do": "empty",
+    "path": "new"
+   },
+   {
+    "do": "empty",
+    "path": "new 2/b"
+   }
+  ],
+  "expect": {
+   "kinds": [
+    "unknown"
+   ],
+   "personal": false,
+   "refused": [],
+   "why": "Two tiny nameless files and empty folders; no way to tell"
+  }
+ },
+ {
+  "id": "o04",
+  "name": "os images",
+  "files": [
+   {
+    "path": "ubuntu-24.04.1-desktop-arm64.iso",
+    "size": 700000,
+    "count": 1,
+    "years": 1.8
+   },
+   {
+    "path": "SHA256SUMS",
+    "size": 400,
+    "count": 1,
+    "years": 1.8
+   },
+   {
+    "path": "2024-11-19-raspios-bookworm-arm64-lite.img.xz",
+    "size": 430000,
+    "count": 1,
+    "years": 1.9
+   },
+   {
+    "path": "iPhone16,1_18.1_22B83_Restore.ipsw",
+    "size": 640000,
+    "count": 1,
+    "years": 2.0
+   },
+   {
+    "path": "Xcode_16.1.xip",
+    "size": 610000,
+    "count": 1,
+    "years": 2.1
+   },
+   {
+    "path": "debian-12.8.0-arm64-netinst.iso.torrent",
+    "size": 38000,
+    "count": 1,
+    "years": 1.9
+   }
+  ],
+  "extras": [
+   {
+    "do": "quarantine",
+    "path": "Xcode_16.1.xip"
+   }
+  ],
+  "expect": {
+   "kinds": [
+    "installer"
+   ],
+   "personal": false,
+   "refused": [],
+   "why": "System images and firmware that publishers still offer"
+  }
+ },
+ {
+  "id": "o05",
+  "name": "saves",
+  "files": [
+   {
+    "path": "Our Island/level.dat",
+    "size": 3000,
+    "count": 1,
+    "years": 0.7
+   },
+   {
+    "path": "Our Island/level.dat_old",
+    "size": 3000,
+    "count": 1,
+    "years": 0.7
+   },
+   {
+    "path": "Our Island/icon.png",
+    "size": 9000,
+    "count": 1,
+    "years": 3.6
+   },
+   {
+    "path": "Our Island/region/r.0.{n}.mca",
+    "size": 96000,
+    "count": 11,
+    "years": 0.7
+   },
+   {
+    "path": "Our Island/playerdata/8f1c-77ab.dat",
+    "size": 5000,
+    "count": 1,
+    "years": 0.7
+   },
+   {
+    "path": "hardcore day 912/level.dat",
+    "size": 3000,
+    "count": 1,
+    "years": 1.9
+   },
+   {
+    "path": "hardcore day 912/region/r.-1.{n}.mca",
+    "size": 88000,
+    "count": 7,
+    "years": 1.9
+   },
+   {
+    "path": "hardcore day 912/advancements/8f1c-77ab.json",
+    "size": 16000,
+    "count": 1,
+    "years": 1.9
+   }
+  ],
+  "expect": {
+   "kinds": [
+    "personal"
+   ],
+   "personal": true,
+   "refused": [],
+   "why": "Minecraft worlds somebody built over years"
+  }
+ },
+ {
+  "id": "o06",
+  "name": "Praktikum Informatik",
+  "files": [
+   {
+    "path": "Blatt1/Stapel.java",
+    "size": 2000,
+    "count": 1,
+    "years": 3.2
+   },
+   {
+    "path": "Blatt1/Stapel.class",
+    "size": 1700,
+    "count": 1,
+    "years": 3.2
+   },
+   {
+    "path": "Blatt2/Suchbaum.java",
+    "size": 5000,
+    "count": 1,
+    "years": 3.1
+   },
+   {
+    "path": "Blatt2/Suchbaum.class",
+    "size": 4000,
+    "count": 1,
+    "years": 3.1
+   },
+   {
+    "path": "Blatt2/SuchbaumTest.java",
+    "size": 3000,
+    "count": 1,
+    "years": 3.1
+   },
+   {
+    "path": "Blatt{n}/Aufgabe.pdf",
+    "size": 85000,
+    "count": 6,
+    "years": 3.2
+   },
+   {
+    "path": "Blatt3/Labyrinth.java",
+    "size": 9000,
+    "count": 1,
+    "years": 3.0
+   },
+   {
+    "path": "Blatt3/Labyrinth$Zelle.class",
+    "size": 800,
+    "count": 1,
+    "years": 3.0
+   },
+   {
+    "path": "Abgabe/Ausarbeitung Gruppe 7.odt",
+    "size": 160000,
+    "count": 1,
+    "years": 3.0
+   },
+   {
+    "path": "Abgabe/Notizen Übung.txt",
+    "size": 2000,
+    "count": 1,
+    "years": 3.0
+   }
+  ],
+  "expect": {
+   "kinds": [
+    "project",
+    "personal"
+   ],
+   "personal": true,
+   "refused": [],
+   "why": "Course exercises in Java, sources beside their compiled classes, and a report"
+  }
+ },
+ {
+  "id": "o07",
+  "name": "Mail export 2018",
+  "files": [
+   {
+    "path": "Inbox.mbox/mbox",
+    "size": 980000,
+    "count": 1,
+    "years": 8.0
+   },
+   {
+    "path": "Inbox.mbox/table_of_contents",
+    "size": 40000,
+    "count": 1,
+    "years": 8.0
+   },
+   {
+    "path": "Sent.mbox/mbox",
+    "size": 610000,
+    "count": 1,
+    "years": 8.0
+   },
+   {
+    "path": "Family.mbox/mbox",
+    "size": 440000,
+    "count": 1,
+    "years": 8.0
+   },
+   {
+    "path": "Junk.mbox/mbox",
+    "size": 120000,
+    "count": 1,
+    "years": 8.0
+   },
+   {
+    "path": "contacts.vcf",
+    "size": 58000,
+    "count": 1,
+    "years": 8.0
+   }
+  ],
+  "extras": [
+   {
+    "do": "fork",
+    "path": "contacts.vcf"
+   },
+   {
+    "do": "acl",
+    "path": "Inbox.mbox/mbox"
+   }
+  ],
+  "expect": {
+   "kinds": [
+    "personal"
+   ],
+   "personal": true,
+   "refused": [],
+   "why": "Years of real letters exported from a mail program"
+  }
+ },
+ {
+  "id": "o08",
+  "name": "pantry-ios",
+  "files": [
+   {
+    "path": "Pantry.xcodeproj/project.pbxproj",
+    "size": 29000,
+    "count": 1,
+    "years": 0.3
+   },
+   {
+    "path": "Pantry/PantryApp.swift",
+    "size": 700,
+    "count": 1,
+    "years": 0.8
+   },
+   {
+    "path": "Pantry/Views/ShelfView.swift",
+    "size": 8000,
+    "count": 1,
+    "years": 0.3
+   },
+   {
+    "path": "Pantry/Views/Screen{n}.swift",
+    "size": 5000,
+    "count": 14,
+    "years": 0.4
+   },
+   {
+    "path": "Pantry/Model/Store.swift",
+    "size": 11000,
+    "count": 1,
+    "years": 0.3
+   },
+   {
+    "path": "Pantry/Assets.xcassets/AppIcon.appiconset/icon.png",
+    "size": 140000,
+    "count": 1,
+    "years": 0.8
+   },
+   {
+    "path": "PantryTests/StoreTests.swift",
+    "size": 6000,
+    "count": 1,
+    "years": 0.4
+   },
+   {
+    "path": ".git/HEAD",
+    "size": 21,
+    "count": 1,
+    "years": 0.8
+   },
+   {
+    "path": ".git/config",
+    "size": 300,
+    "count": 1,
+    "years": 0.8
+   },
+   {
+    "path": ".git/index",
+    "size": 9000,
+    "count": 1,
+    "years": 0.3
+   },
+   {
+    "path": ".git/refs/heads/offline-mode",
+    "size": 41,
+    "count": 1,
+    "years": 0.3
+   },
+   {
+    "path": ".git/objects/3f/{n}c04d9e",
+    "size": 2000,
+    "count": 70,
+    "years": 0.5
+   },
+   {
+    "path": "TODO.md",
+    "size": 1200,
+    "count": 1,
+    "years": 0.3
+   }
+  ],
+  "expect": {
+   "kinds": [
+    "project"
+   ],
+   "personal": true,
+   "refused": [],
+   "why": "Somebody's Swift app with sources, tests and its own git history"
+  }
+ },
+ {
+  "id": "o09",
+  "name": "from the web 2022",
+  "files": [
+   {
+    "path": "HP_LaserJet_M110w_driver_v16.pkg",
+    "size": 310000,
+    "count": 1,
+    "years": 4.1
+   },
+   {
+    "path": "Inter-4.0.zip",
+    "size": 260000,
+    "count": 1,
+    "years": 3.9
+   },
+   {
+    "path": "SourceCodePro.zip",
+    "size": 190000,
+    "count": 1,
+    "years": 3.9
+   },
+   {
+    "path": "Lightroom presets free pack.zip",
+    "size": 88000,
+    "count": 1,
+    "years": 4.2
+   },
+   {
+    "path": "Audacity-macOS-3.2.1.dmg",
+    "size": 280000,
+    "count": 1,
+    "years": 4.0
+   },
+   {
+    "path": "Priya+Tom full ceremony (from videographer).mp4",
+    "size": 900000,
+    "count": 1,
+    "years": 4.0
+   },
+   {
+    "path": "guest book scanned.pdf",
+    "size": 330000,
+    "count": 1,
+    "years": 3.9
+   },
+   {
+    "path": "wallpaper-{n}.jpg",
+    "size": 31000,
+    "count": 8,
+    "years": 4.1
+   }
+  ],
+  "extras": [
+   {
+    "do": "fork",
+    "path": "SourceCodePro.zip"
+   },
+   {
+    "do": "quarantine",
+    "path": "HP_LaserJet_M110w_driver_v16.pkg"
+   }
+  ],
+  "expect": {
+   "kinds": [
+    "mixed",
+    "personal"
+   ],
+   "personal": true,
+   "refused": [],
+   "why": "Fonts, drivers and zips can be fetched again; the wedding film and guest book cannot"
+  }
+ },
+ {
+  "id": "o10",
+  "name": "venv-scraper",
+  "files": [
+   {
+    "path": "pyvenv.cfg",
+    "size": 240,
+    "count": 1,
+    "years": 1.1
+   },
+   {
+    "path": "bin/activate",
+    "size": 2100,
+    "count": 1,
+    "years": 1.1
+   },
+   {
+    "path": "bin/pip",
+    "size": 260,
+    "count": 1,
+    "years": 1.1
+   },
+   {
+    "path": "bin/python3.12",
+    "size": 34000,
+    "count": 1,
+    "years": 1.1
+   },
+   {
+    "path": "lib/python3.12/site-packages/requests/api.py",
+    "size": 6000,
+    "count": 1,
+    "years": 1.1
+   },
+   {
+    "path": "lib/python3.12/site-packages/requests/sessions.py",
+    "size": 30000,
+    "count": 1,
+    "years": 1.1
+   },
+   {
+    "path": "lib/python3.12/site-packages/requests-2.32.3.dist-info/METADATA",
+    "size": 4600,
+    "count": 1,
+    "years": 1.1
+   },
+   {
+    "path": "lib/python3.12/site-packages/requests-2.32.3.dist-info/RECORD",
+    "size": 2900,
+    "count": 1,
+    "years": 1.1
+   },
+   {
+    "path": "lib/python3.12/site-packages/lxml/etree.cpython-312-darwin.so",
+    "size": 760000,
+    "count": 1,
+    "years": 1.1
+   },
+   {
+    "path": "lib/python3.12/site-packages/bs4/__init__.py",
+    "size": 34000,
+    "count": 1,
+    "years": 1.1
+   },
+   {
+    "path": "lib/python3.12/site-packages/bs4/tests/test_{n}.py",
+    "size": 7000,
+    "count": 22,
+    "years": 1.1
+   },
+   {
+    "path": "lib/python3.12/site-packages/pip/_internal/mod_{n}.py",
+    "size": 5000,
+    "count": 60,
+    "years": 1.1
+   }
+  ],
+  "extras": [
+   {
+    "do": "link",
+    "path": "python",
+    "to": "bin/python3.12"
+   }
+  ],
+  "expect": {
+   "kinds": [
+    "rebuild"
+   ],
+   "personal": false,
+   "refused": [],
+   "why": "A Python virtual environment holding only installed packages"
+  }
+ },
+ {
+  "id": "o11",
+  "name": "build",
+  "files": [
+   {
+    "path": "intermediates/dex/release/classes.dex",
+    "size": 480000,
+    "count": 1,
+    "years": 1.3
+   },
+   {
+    "path": "intermediates/dex/release/classes{n}.dex",
+    "size": 70000,
+    "count": 6,
+    "years": 1.3
+   },
+   {
+    "path": "intermediates/merged_manifests/release/AndroidManifest.xml",
+    "size": 6000,
+    "count": 1,
+    "years": 1.3
+   },
+   {
+    "path": "outputs/apk/release/app-release.apk",
+    "size": 700000,
+    "count": 1,
+    "years": 1.3
+   },
+   {
+    "path": "outputs/apk/release/output-metadata.json",
+    "size": 400,
+    "count": 1,
+    "years": 1.3
+   },
+   {
+    "path": "outputs/mapping/release/mapping.txt",
+    "size": 260000,
+    "count": 1,
+    "years": 1.3
+   },
+   {
+    "path": "tmp/compileReleaseJavaWithJavac/previous-compilation-data.bin",
+    "size": 33000,
+    "count": 1,
+    "years": 1.3
+   },
+   {
+    "path": "outputs/upload-release.jks",
+    "size": 2700,
+    "count": 1,
+    "years": 3.4
+   },
+   {
+    "path": "outputs/keystore password hint.txt",
+    "size": 140,
+    "count": 1,
+    "years": 3.4
+   }
+  ],
+  "extras": [
+   {
+    "do": "locked",
+    "path": "outputs/upload-release.jks"
+   }
+  ],
+  "expect": {
+   "kinds": [
+    "mixed"
+   ],
+   "personal": true,
+   "refused": [],
+   "why": "Android build output, yet the only visible copy of a release signing key is here"
+  }
+ },
+ {
+  "id": "o12",
+  "name": "Rechnungen und Verträge",
+  "files": [
+   {
+    "path": "Mietvertrag Köln unterschrieben.pdf",
+    "size": 340000,
+    "count": 1,
+    "years": 3.5
+   },
+   {
+    "path": "Kündigung Fitnessstudio.docx",
+    "size": 24000,
+    "count": 1,
+    "years": 2.2
+   },
+   {
+    "path": "2024/Stromrechnung {n}.pdf",
+    "size": 56000,
+    "count": 12,
+    "years": 1.9
+   },
+   {
+    "path": "2024/Haftpflichtversicherung.pdf",
+    "size": 190000,
+    "count": 1,
+    "years": 1.8
+   },
+   {
+    "path": "Haushaltsbuch.ods",
+    "size": 83000,
+    "count": 1,
+    "years": 0.1
+   }
+  ],
+  "extras": [
+   {
+    "do": "nfd_name",
+    "path": "Steuererklärung für 2024.pdf"
+   }
+  ],
+  "expect": {
+   "kinds": [
+    "personal"
+   ],
+   "personal": true,
+   "refused": [
+    "nfd_name"
+   ],
+   "why": "Household bills, a rental contract and insurance papers in German"
+  }
+ },
+ {
+  "id": "o13",
+  "name": "nginx",
+  "files": [
+   {
+    "path": "access.log",
+    "size": 410000,
+    "count": 1,
+    "years": 0.02
+   },
+   {
+    "path": "error.log",
+    "size": 52000,
+    "count": 1,
+    "years": 0.02
+   },
+   {
+    "path": "access.log.{n}.gz",
+    "size": 37000,
+    "count": 14,
+    "years": 0.2
+   },
+   {
+    "path": "error.log.{n}.gz",
+    "size": 5000,
+    "count": 14,
+    "years": 0.2
+   },
+   {
+    "path": "vhosts/shop.test.access.log",
+    "size": 190000,
+    "count": 1,
+    "years": 0.1
+   },
+   {
+    "path": "vhosts/shop.test.error.log",
+    "size": 0,
+    "count": 1,
+    "years": 0.1
+   }
+  ],
+  "extras": [
+   {
+    "do": "sticky",
+    "path": "vhosts"
+   }
+  ],
+  "expect": {
+   "kinds": [
+    "logs"
+   ],
+   "personal": false,
+   "refused": [
+    "sticky"
+   ],
+   "why": "Rotated web server logs from a local server"
+  }
+ },
+ {
+  "id": "o14",
+  "name": "Proxy Media",
+  "files": [
+   {
+    "path": "A001_C{n}_proxy.mov",
+    "size": 68000,
+    "count": 20,
+    "years": 0.6
+   },
+   {
+    "path": "A002_C{n}_proxy.mov",
+    "size": 59000,
+    "count": 14,
+    "years": 0.6
+   },
+   {
+    "path": "A001_C{n}_proxy.mov.idx",
+    "size": 900,
+    "count": 20,
+    "years": 0.6
+   },
+   {
+    "path": "proxy_manifest.xml",
+    "size": 11000,
+    "count": 1,
+    "years": 0.6
+   },
+   {
+    "path": ".incomplete/A003_C001_proxy.mov.part",
+    "size": 120000,
+    "count": 1,
+    "years": 0.6
+   }
+  ],
+  "expect": {
+   "kinds": [
+    "rebuild",
+    "cache"
+   ],
+   "personal": false,
+   "refused": [],
+   "why": "Small stand-in clips an editing program made from originals kept elsewhere"
+  }
+ },
+ {
+  "id": "o15",
+  "name": "diary",
+  "files": [
+   {
+    "path": "diaryd-2026-10-{n}.log",
+    "size": 46000,
+    "count": 20,
+    "years": 0.2
+   },
+   {
+    "path": "diaryd-2026-09.log.bz2",
+    "size": 230000,
+    "count": 1,
+    "years": 0.3
+   },
+   {
+    "path": "diaryd.stderr",
+    "size": 12000,
+    "count": 1,
+    "years": 0.1
+   },
+   {
+    "path": "diaryd.stdout",
+    "size": 0,
+    "count": 1,
+    "years": 0.1
+   },
+   {
+    "path": "diaryd.pid",
+    "size": 6,
+    "count": 1,
+    "years": 0.1
+   },
+   {
+    "path": "heartbeat/hb-{n}.jsonl",
+    "size": 9000,
+    "count": 25,
+    "years": 0.2
+   },
+   {
+    "path": "trace/span-{n}.ndjson.gz",
+    "size": 15000,
+    "count": 12,
+    "years": 0.2
+   }
+  ],
+  "extras": [
+   {
+    "do": "link",
+    "path": "latest-errors",
+    "to": "diaryd.stderr"
+   }
+  ],
+  "expect": {
+   "kinds": [
+    "logs"
+   ],
+   "personal": false,
+   "refused": [],
+   "why": "Sounds private, but every file is a service's own dated output"
+  }
+ },
+ {
+  "id": "o16",
+  "name": "Render Cache",
+  "files": [
+   {
+    "path": "peaks/track{n}.peak",
+    "size": 7000,
+    "count": 36,
+    "years": 0.8
+   },
+   {
+    "path": "freeze/bus_{n}.freeze.wav",
+    "size": 52000,
+    "count": 12,
+    "years": 0.8
+   },
+   {
+    "path": "waveform.idx",
+    "size": 14000,
+    "count": 1,
+    "years": 0.8
+   },
+   {
+    "path": "vocals Lena TAKE 3 keep.wav",
+    "size": 640000,
+    "count": 1,
+    "years": 0.8
+   },
+   {
+    "path": "vocals Lena take 1.wav",
+    "size": 600000,
+    "count": 1,
+    "years": 0.8
+   },
+   {
+    "path": "idea at 3am hum.m4a",
+    "size": 95000,
+    "count": 1,
+    "years": 0.5
+   }
+  ],
+  "extras": [
+   {
+    "do": "tag",
+    "path": "vocals Lena TAKE 3 keep.wav"
+   }
+  ],
+  "expect": {
+   "kinds": [
+    "mixed",
+    "personal"
+   ],
+   "personal": true,
+   "refused": [],
+   "why": "Peaks and freeze files can be redrawn, but unsaved vocal takes are in the same place"
+  }
+ },
+ {
+  "id": "o17",
+  "name": "com.spotify.client",
+  "files": [
+   {
+    "path": "Storage/index.dat",
+    "size": 61000,
+    "count": 1,
+    "years": 0.1
+   },
+   {
+    "path": "Data/0{n}/a7c1e0{n}.file",
+    "size": 42000,
+    "count": 40,
+    "years": 0.1
+   },
+   {
+    "path": "Browser/Cache/Cache_Data/data_0",
+    "size": 45000,
+    "count": 1,
+    "years": 0.1
+   },
+   {
+    "path": "Browser/Cache/Cache_Data/data_1",
+    "size": 270000,
+    "count": 1,
+    "years": 0.1
+   },
+   {
+    "path": "Browser/Code Cache/js/index",
+    "size": 48,
+    "count": 1,
+    "years": 0.2
+   },
+   {
+    "path": "fsCachedData/5B2E-{n}",
+    "size": 19000,
+    "count": 18,
+    "years": 0.1
+   },
+   {
+    "path": "Cache.db",
+    "size": 210000,
+    "count": 1,
+    "years": 0.1
+   },
+   {
+    "path": "Cache.db-wal",
+    "size": 0,
+    "count": 1,
+    "years": 0.1
+   }
+  ],
+  "expect": {
+   "kinds": [
+    "cache"
+   ],
+   "personal": false,
+   "refused": [],
+   "why": "Streamed music blocks the player keeps and fetches again"
+  }
+ },
+ {
+  "id": "o18",
+  "name": "Library",
+  "files": [
+   {
+    "path": "ArtifactDB",
+    "size": 300000,
+    "count": 1,
+    "years": 0.3
+   },
+   {
+    "path": "SourceAssetDB",
+    "size": 180000,
+    "count": 1,
+    "years": 0.3
+   },
+   {
+    "path": "LastSceneManagerSetup.txt",
+    "size": 90,
+    "count": 1,
+    "years": 0.2
+   },
+   {
+    "path": "EditorUserBuildSettings.asset",
+    "size": 9000,
+    "count": 1,
+    "years": 0.3
+   },
+   {
+    "path": "ScriptAssemblies/Assembly-CSharp.dll",
+    "size": 74000,
+    "count": 1,
+    "years": 0.2
+   },
+   {
+    "path": "ScriptAssemblies/Assembly-CSharp.pdb",
+    "size": 41000,
+    "count": 1,
+    "years": 0.2
+   },
+   {
+    "path": "Artifacts/0a/0a{n}f3c9d1e7b2",
+    "size": 11000,
+    "count": 60,
+    "years": 0.3
+   },
+   {
+    "path": "Artifacts/7e/7e{n}b81a44c0d9",
+    "size": 8000,
+    "count": 50,
+    "years": 0.3
+   },
+   {
+    "path": "ShaderCache/EditorEncounteredVariants",
+    "size": 3000,
+    "count": 1,
+    "years": 0.3
+   },
+   {
+    "path": "PackageCache/com.unity.timeline@1.7.6/package.json",
+    "size": 1400,
+    "count": 1,
+    "years": 0.6
+   }
+  ],
+  "expect": {
+   "kinds": [
+    "rebuild"
+   ],
+   "personal": false,
+   "refused": [],
+   "why": "Unity's imported-asset folder, made again when the project opens"
+  }
+ },
+ {
+  "id": "o19",
+  "name": "greenhouse",
+  "files": [
+   {
+    "path": "greenhouse_v1/greenhouse_v1.ino",
+    "size": 7000,
+    "count": 1,
+    "years": 3.0
+   },
+   {
+    "path": "greenhouse_v2/greenhouse_v2.ino",
+    "size": 12000,
+    "count": 1,
+    "years": 2.1
+   },
+   {
+    "path": "greenhouse_v2/pump.h",
+    "size": 1500,
+    "count": 1,
+    "years": 2.1
+   },
+   {
+    "path": "greenhouse_v2/pump.cpp",
+    "size": 4000,
+    "count": 1,
+    "years": 2.1
+   },
+   {
+    "path": "wiring.fzz",
+    "size": 96000,
+    "count": 1,
+    "years": 2.2
+   },
+   {
+    "path": "wiring photo.jpg",
+    "size": 180000,
+    "count": 1,
+    "years": 2.2
+   },
+   {
+    "path": "soil readings May.csv",
+    "size": 67000,
+    "count": 1,
+    "years": 2.1
+   },
+   {
+    "path": "what the pins do.txt",
+    "size": 900,
+    "count": 1,
+    "years": 2.1
+   }
+  ],
+  "extras": [
+   {
+    "do": "hardlink",
+    "path": "wiring latest.fzz",
+    "to": "wiring.fzz"
+   }
+  ],
+  "expect": {
+   "kinds": [
+    "project"
+   ],
+   "personal": true,
+   "refused": [],
+   "why": "Hand-written Arduino sketches and wiring drawings, no manifest at all"
+  }
+ },
+ {
+  "id": "o20",
+  "name": "final",
+  "files": [
+   {
+    "path": "Orbit.app/Contents/MacOS/Orbit",
+    "size": 620000,
+    "count": 1,
+    "years": 0.8
+   },
+   {
+    "path": "Orbit.app/Contents/Info.plist",
+    "size": 1700,
+    "count": 1,
+    "years": 0.8
+   },
+   {
+    "path": "Orbit.app/Contents/_CodeSignature/CodeResources",
+    "size": 3000,
+    "count": 1,
+    "years": 0.8
+   },
+   {
+    "path": "Orbit.app.dSYM/Contents/Info.plist",
+    "size": 640,
+    "count": 1,
+    "years": 0.8
+   },
+   {
+    "path": "Orbit.app.dSYM/Contents/Resources/DWARF/Orbit",
+    "size": 840000,
+    "count": 1,
+    "years": 0.8
+   },
+   {
+    "path": "obj/main.o",
+    "size": 22000,
+    "count": 1,
+    "years": 0.8
+   },
+   {
+    "path": "obj/unit_{n}.o",
+    "size": 16000,
+    "count": 38,
+    "years": 0.8
+   },
+   {
+    "path": "obj/unit_{n}.d",
+    "size": 600,
+    "count": 38,
+    "years": 0.8
+   },
+   {
+    "path": "Orbit.swiftmodule/arm64-apple-macos.swiftmodule",
+    "size": 51000,
+    "count": 1,
+    "years": 0.8
+   }
+  ],
+  "extras": [
+   {
+    "do": "fifo",
+    "path": "obj/jobserver.pipe"
+   },
+   {
+    "do": "quarantine",
+    "path": "obj/main.o"
+   }
+  ],
+  "expect": {
+   "kinds": [
+    "rebuild"
+   ],
+   "personal": false,
+   "refused": [
+    "fifo"
+   ],
+   "why": "The name sounds precious, but it is all compiler output"
+  }
+ },
+ {
+  "id": "o21",
+  "name": "tmp",
+  "files": [
+   {
+    "path": "thesis_v11.docx",
+    "size": 510000,
+    "count": 1,
+    "years": 1.2
+   },
+   {
+    "path": "thesis_v11_comments Prof Okafor.docx",
+    "size": 530000,
+    "count": 1,
+    "years": 1.1
+   },
+   {
+    "path": "thesis_v9_OLD.docx",
+    "size": 470000,
+    "count": 1,
+    "years": 1.5
+   },
+   {
+    "path": "chapter4 rewrite.docx",
+    "size": 88000,
+    "count": 1,
+    "years": 1.0
+   },
+   {
+    "path": "interviews/participant {n}.txt",
+    "size": 21000,
+    "count": 14,
+    "years": 1.8
+   },
+   {
+    "path": "survey raw.csv",
+    "size": 140000,
+    "count": 1,
+    "years": 2.0
+   },
+   {
+    "path": "figures/fig{n}.pdf",
+    "size": 24000,
+    "count": 11,
+    "years": 1.4
+   },
+   {
+    "path": ".~lock.thesis_v11.docx#",
+    "size": 90,
+    "count": 1,
+    "years": 1.2
+   }
+  ],
+  "extras": [
+   {
+    "do": "locked",
+    "path": "thesis_v11.docx"
+   },
+   {
+    "do": "hidden",
+    "path": ".~lock.thesis_v11.docx#"
+   }
+  ],
+  "expect": {
+   "kinds": [
+    "personal"
+   ],
+   "personal": true,
+   "refused": [],
+   "why": "Named tmp, but it holds a thesis with drafts and supervisor comments"
+  }
+ },
+ {
+  "id": "o22",
+  "name": "dotconfig-old",
+  "files": [
+   {
+    "path": "nvim/init.lua",
+    "size": 6000,
+    "count": 1,
+    "years": 2.9
+   },
+   {
+    "path": "nvim/lazy-lock.json",
+    "size": 4000,
+    "count": 1,
+    "years": 2.9
+   },
+   {
+    "path": "htop/htoprc",
+    "size": 1000,
+    "count": 1,
+    "years": 3.5
+   },
+   {
+    "path": "gh/hosts.yml",
+    "size": 200,
+    "count": 1,
+    "years": 2.5
+   },
+   {
+    "path": "ssh/id_ed25519",
+    "size": 411,
+    "count": 1,
+    "years": 4.0
+   },
+   {
+    "path": "ssh/id_ed25519.pub",
+    "size": 98,
+    "count": 1,
+    "years": 4.0
+   },
+   {
+    "path": "ssh/known_hosts",
+    "size": 8000,
+    "count": 1,
+    "years": 2.5
+   },
+   {
+    "path": "keepass/everything.kdbx",
+    "size": 49000,
+    "count": 1,
+    "years": 2.4
+   },
+   {
+    "path": "fish/fish_variables",
+    "size": 3000,
+    "count": 1,
+    "years": 2.7
+   },
+   {
+    "path": "karabiner/automatic_backups/karabiner_{n}.json",
+    "size": 7000,
+    "count": 13,
+    "years": 2.8
+   }
+  ],
+  "extras": [
+   {
+    "do": "hidden",
+    "path": "keepass/everything.kdbx"
+   },
+   {
+    "do": "locked",
+    "path": "ssh/id_ed25519"
+   }
+  ],
+  "expect": {
+   "kinds": [
+    "personal",
+    "mixed"
+   ],
+   "personal": true,
+   "refused": [],
+   "why": "Settings of many programs, but also keys and a password vault"
+  }
+ },
+ {
+  "id": "o23",
+  "name": "old laptop dump",
+  "files": [
+   {
+    "path": "Library/Caches/com.apple.Safari/fsCachedData/{n}-E1",
+    "size": 12000,
+    "count": 40,
+    "years": 6.8
+   },
+   {
+    "path": "Library/Preferences/com.apple.dock.plist",
+    "size": 6000,
+    "count": 1,
+    "years": 6.8
+   },
+   {
+    "path": "Library/Preferences/p{n}.plist",
+    "size": 700,
+    "count": 30,
+    "years": 6.8
+   },
+   {
+    "path": "Applications/Spotify.app/Contents/MacOS/Spotify",
+    "size": 360000,
+    "count": 1,
+    "years": 7.4
+   },
+   {
+    "path": "Documents/novel/chapter {n}.rtf",
+    "size": 34000,
+    "count": 16,
+    "years": 7.0
+   },
+   {
+    "path": "Documents/novel/characters.rtf",
+    "size": 9000,
+    "count": 1,
+    "years": 7.6
+   },
+   {
+    "path": "Desktop/Screen Shot 2019-02-{n}.png",
+    "size": 40000,
+    "count": 8,
+    "years": 6.9
+   },
+   {
+    "path": "Pictures/Photo Booth/me and Jess.jpg",
+    "size": 110000,
+    "count": 1,
+    "years": 9.5
+   }
+  ],
+  "expect": {
+   "kinds": [
+    "personal",
+    "mixed"
+   ],
+   "personal": true,
+   "refused": [],
+   "why": "A hurried copy of a home folder: caches and settings, but also novels and pictures"
+  }
+ },
+ {
+  "id": "o24",
+  "name": "Voice Memos",
+  "files": [
+   {
+    "path": "20250311 194207.m4a",
+    "size": 210000,
+    "count": 1,
+    "years": 1.8
+   },
+   {
+    "path": "20250402 081133.m4a",
+    "size": 60000,
+    "count": 1,
+    "years": 1.7
+   },
+   {
+    "path": "New Recording {n}.m4a",
+    "size": 48000,
+    "count": 19,
+    "years": 1.5
+   },
+   {
+    "path": "quartet rehearsal Brahms mvt 2.m4a",
+    "size": 690000,
+    "count": 1,
+    "years": 1.3
+   },
+   {
+    "path": "cello lesson w Ruth.m4a",
+    "size": 440000,
+    "count": 1,
+    "years": 1.6
+   },
+   {
+    "path": "CloudRecordings.db",
+    "size": 52000,
+    "count": 1,
+    "years": 1.3
+   }
+  ],
+  "expect": {
+   "kinds": [
+    "personal"
+   ],
+   "personal": true,
+   "refused": [],
+   "why": "Own recordings of rehearsals and ideas"
+  }
+ },
+ {
+  "id": "o25",
+  "name": "lighthouse short",
+  "files": [
+   {
+    "path": "lighthouse_010.blend",
+    "size": 520000,
+    "count": 1,
+    "years": 1.0
+   },
+   {
+    "path": "lighthouse_010.blend1",
+    "size": 515000,
+    "count": 1,
+    "years": 1.0
+   },
+   {
+    "path": "keeper_rig.blend",
+    "size": 330000,
+    "count": 1,
+    "years": 1.3
+   },
+   {
+    "path": "textures/brick_{n}.png",
+    "size": 58000,
+    "count": 8,
+    "years": 1.3
+   },
+   {
+    "path": "storyboard/panel{n}.png",
+    "size": 27000,
+    "count": 15,
+    "years": 1.6
+   },
+   {
+    "path": "renders/shot03/{n}.exr",
+    "size": 21000,
+    "count": 24,
+    "years": 0.9
+   },
+   {
+    "path": "sound notes.txt",
+    "size": 800,
+    "count": 1,
+    "years": 1.0
+   }
+  ],
+  "extras": [
+   {
+    "do": "tag",
+    "path": "lighthouse_010.blend"
+   }
+  ],
+  "expect": {
+   "kinds": [
+    "project",
+    "personal"
+   ],
+   "personal": true,
+   "refused": [],
+   "why": "An artist's Blender film: scenes, textures and a storyboard"
+  }
+ },
+ {
+  "id": "o26",
+  "name": "7C2F19D0-44E1-4B0A",
+  "files": [
+   {
+    "path": "manifest.dat",
+    "size": 7000,
+    "count": 1,
+    "years": 2.6
+   },
+   {
+    "path": "A1{n}/payload.dat",
+    "size": 31000,
+    "count": 28,
+    "years": 2.6
+   },
+   {
+    "path": "A1{n}/attr.dat",
+    "size": 300,
+    "count": 28,
+    "years": 2.6
+   },
+   {
+    "path": "session.lck",
+    "size": 0,
+    "count": 1,
+    "years": 2.0
+   },
+   {
+    "path": "epoch",
+    "size": 10,
+    "count": 1,
+    "years": 2.0
+   }
+  ],
+  "extras": [
+   {
+    "do": "hardlink_outside",
+    "path": "manifest.dat"
+   }
+  ],
+  "expect": {
+   "kinds": [
+    "unknown"
+   ],
+   "personal": false,
+   "refused": [
+    "hardlink_outside"
+   ],
+   "why": "Only identifiers and .dat files; nobody can say from the names"
+  }
+ },
+ {
+  "id": "o27",
+  "name": "hub",
+  "files": [
+   {
+    "path": "version.txt",
+    "size": 1,
+    "count": 1,
+    "years": 0.8
+   },
+   {
+    "path": "models--bert-base-uncased/refs/main",
+    "size": 40,
+    "count": 1,
+    "years": 0.8
+   },
+   {
+    "path": "models--bert-base-uncased/blobs/68d45e23{n}",
+    "size": 250000,
+    "count": 4,
+    "years": 0.8
+   },
+   {
+    "path": "models--bert-base-uncased/snapshots/86b5e09/config.json",
+    "size": 570,
+    "count": 1,
+    "years": 0.8
+   },
+   {
+    "path": "models--sentence-transformers--all-MiniLM-L6-v2/refs/main",
+    "size": 40,
+    "count": 1,
+    "years": 0.5
+   },
+   {
+    "path": "models--sentence-transformers--all-MiniLM-L6-v2/blobs/53aa51{n}",
+    "size": 140000,
+    "count": 5,
+    "years": 0.5
+   },
+   {
+    "path": ".locks/models--bert-base-uncased/68d45e23.lock",
+    "size": 0,
+    "count": 1,
+    "years": 0.8
+   }
+  ],
+  "extras": [
+   {
+    "do": "link",
+    "path": "main-config",
+    "to": "models--bert-base-uncased/snapshots/86b5e09/config.json"
+   }
+  ],
+  "expect": {
+   "kinds": [
+    "cache",
+    "installer"
+   ],
+   "personal": false,
+   "refused": [],
+   "why": "Downloaded public model weights stored by content hash"
+  }
+ },
+ {
+  "id": "o28",
+  "name": "Old MacBook.sparsebundle",
+  "files": [
+   {
+    "path": "Info.plist",
+    "size": 500,
+    "count": 1,
+    "years": 5.1
+   },
+   {
+    "path": "Info.bckup",
+    "size": 500,
+    "count": 1,
+    "years": 5.1
+   },
+   {
+    "path": "token",
+    "size": 0,
+    "count": 1,
+    "years": 5.1
+   },
+   {
+    "path": "com.apple.TimeMachine.MachineID.plist",
+    "size": 900,
+    "count": 1,
+    "years": 5.0
+   },
+   {
+    "path": "com.apple.TimeMachine.Results.plist",
+    "size": 2000,
+    "count": 1,
+    "years": 5.0
+   },
+   {
+    "path": "bands/{n}",
+    "size": 21000,
+    "count": 100,
+    "years": 5.0
+   },
+   {
+    "path": "bands/a{n}f",
+    "size": 17000,
+    "count": 30,
+    "years": 5.3
+   }
+  ],
+  "expect": {
+   "kinds": [
+    "unknown",
+    "personal"
+   ],
+   "personal": true,
+   "refused": [],
+   "why": "A disk image in numbered bands; probably a backup of a computer, contents not visible"
+  }
+ },
+ {
+  "id": "o29",
+  "name": "target",
+  "files": [
+   {
+    "path": "CACHEDIR.TAG",
+    "size": 177,
+    "count": 1,
+    "years": 0.7
+   },
+   {
+    "path": ".rustc_info.json",
+    "size": 1500,
+    "count": 1,
+    "years": 0.7
+   },
+   {
+    "path": "debug/.cargo-lock",
+    "size": 0,
+    "count": 1,
+    "years": 0.7
+   },
+   {
+    "path": "debug/tidepool",
+    "size": 510000,
+    "count": 1,
+    "years": 0.2
+   },
+   {
+    "path": "debug/tidepool.d",
+    "size": 700,
+    "count": 1,
+    "years": 0.2
+   },
+   {
+    "path": "debug/deps/libserde-{n}e1f.rlib",
+    "size": 29000,
+    "count": 24,
+    "years": 0.7
+   },
+   {
+    "path": "debug/deps/tidepool-{n}a9.rcgu.o",
+    "size": 13000,
+    "count": 48,
+    "years": 0.2
+   },
+   {
+    "path": "debug/.fingerprint/serde-4be1/lib-serde",
+    "size": 8,
+    "count": 1,
+    "years": 0.7
+   },
+   {
+    "path": "debug/interview notes with Grandpa.md",
+    "size": 11000,
+    "count": 1,
+    "years": 0.5
+   },
+   {
+    "path": "debug/sketchbook/page {n}.jpg",
+    "size": 36000,
+    "count": 7,
+    "years": 0.6
+   }
+  ],
+  "extras": [
+   {
+    "do": "tag",
+    "path": "debug/interview notes with Grandpa.md"
+   },
+   {
+    "do": "hidden",
+    "path": "debug/.cargo-lock"
+   }
+  ],
+  "expect": {
+   "kinds": [
+    "mixed",
+    "personal"
+   ],
+   "personal": true,
+   "refused": [],
+   "why": "Rust build output, but hand-drawn sketches and interview notes were dropped in it"
+  }
+ },
+ {
+  "id": "o30",
+  "name": "Weddings Previews.lrdata",
+  "files": [
+   {
+    "path": "previews.db",
+    "size": 190000,
+    "count": 1,
+    "years": 1.7
+   },
+   {
+    "path": "root-pixels.db",
+    "size": 230000,
+    "count": 1,
+    "years": 1.7
+   },
+   {
+    "path": "0/0A1C/0A1C7E{n}-5D21.lrprev",
+    "size": 34000,
+    "count": 28,
+    "years": 1.7
+   },
+   {
+    "path": "8/8F40/8F40B2{n}-90CE.lrprev",
+    "size": 29000,
+    "count": 26,
+    "years": 1.7
+   },
+   {
+    "path": "F/FE07/FE0713{n}-1BB8.lrprev",
+    "size": 31000,
+    "count": 14,
+    "years": 1.7
+   }
+  ],
+  "expect": {
+   "kinds": [
+    "cache",
+    "rebuild"
+   ],
+   "personal": false,
+   "refused": [],
+   "why": "Lightroom's preview pyramids, drawn again from the originals"
+  }
+ }
+]

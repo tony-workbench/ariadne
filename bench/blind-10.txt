@@ -1,0 +1,27 @@
+blind-10.json is the set exactly as its author, a separate AI agent, wrote it. The author saw the written rule
+and not the code. The set was opened once, on the finished program, with Python 3.15.2.
+
+SHA-256  e13ba0d436dbe29eb37b2ffd01a869a1003efa586e258f89bb0284f0ec586d68
+
+First run
+  can come back, and found          25 of 25
+  cannot, but said to                0 of 75
+  folders changed                    0 of 100
+  losses not named, wrong refusals   0 of 100
+  damaged backups accepted           0 of 194
+
+These files decide what can come back, as they were when the set was opened:
+
+813c07595c31316c6bd6ad55ac28bf431d5b9fe5228161b412c93734105cccce  ariadne/facts.py
+de090c5954d5b37b1c6d7630d209f5e01d45b37fce476935ba531ca2d845e6c4  ariadne/npm.py
+ff666fcf5e954d7b3311844c2f4d48c39c4d234f8718e7331687f634cbd7395b  ariadne/pyc.py
+161189fced1180d01a10f51a1b8ccf8e0058adf5141c16d1dbc845682f02ae79  ariadne/ziphead.py
+3118b6f4b556841cc3f9417eaed326b825cb94511b77137cce802afa82d3f23a  ariadne/meta.py
+d50aae25a30ab6e121b963f51eea53be5e47fdec9a31983b7c458a262c1562dd  ariadne/common.py
+8fcab7449926eefeec734666b77c4adfcd1a7cf768c88408416899464bf50f92  ariadne/appledouble.py
+
+Four of them have changed since: facts.py, npm.py, common.py and appledouble.py. A reader found a changed permission that
+was let pass, so the rule was made stricter; this can only take a verdict away. The set gives the same answers as before.
+blind-11.txt names the files as they are now.
+
+result-blind-10.json has the answer for each folder. It comes from a second run of the same program, with the same totals.

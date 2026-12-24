@@ -1,0 +1,4 @@
+blind-4.json keeps its folder names, also the Chinese ones, which are written as JSON escapes: a sealed set that
+was opened is not changed afterwards. The rest of this repository is in English.
+
+SHA-256  f4916164f2e56e3adf9d75916bddd09347848884358061f3bf31d9ec0bdb07d3

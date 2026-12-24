@@ -1,0 +1,62 @@
+blind-14.json was written by an AI agent that did not see the program's code, its tests, its findings or its fixes. It saw
+the written rule, the README, bench/run.py, which builds the folders, and the thirteen earlier sets with their results and
+notes. It did not run Ariadne.
+
+SHA-256  17a1a90b0d71d07b7529e3be41d7524ef9b737d20be2420810a5c4d1106f8931
+
+110 folders: 30 can come back, 80 cannot or get no verdict. 53 are packages of npm, of which 15 come back, 54 are folders
+with a zip, of which 15 come back, and 3 are compiled files of Python, about which the program no longer says anything.
+
+How each label was made, on a Mac with macOS 27.2.1, npm 10.9.9, Node 22.23.4 and Python 3.15.2 of Homebrew
+  built with the building part of bench/run.py                         110 of 110
+  made again by the real tool, and the same                             30 of 30
+  the real tool refused, warned, or made something else                 77 of 80
+  by the rule alone, without a run (Python)                              3 of 80
+
+npm ran as "npm ci --offline --ignore-scripts --no-audit --no-fund" with a home, cache, settings and logs of its own. ditto
+and unzip each unpacked into an empty folder, and both have to give the same without an error. Compared were names, contents,
+folders, links, permissions, group, flags, access lists and attributes; left out were dates, download marks and the Finder's
+own .DS_Store and empty .localized. The finished file was tried four times, twice without a language set and twice with the
+language of the shell set to UTF-8, each time with the same labels. For the final runs macOS allowed the tools no network and
+let them write only in the trial folder. The same method gave the known labels of blind-12 and blind-13 for all 164 cases of
+npm and zip but five, which rest on scripts that --ignore-scripts leaves out.
+
+bench/run.py imports the program, so its building part ran with stand-ins, written by the author, for the parts of the program
+that it needs. How the program's own parts write npm's lists was not tried. The file uses only words of the format that earlier
+sets use too.
+
+True ones that the written rule cannot find, since it is silent about them on purpose
+  npm  k023 k057 k063 k097
+  zip  k032 k054 k061
+At most 23 of the 30 can be found: 11 of npm and 12 of zip.
+  k016 k035 k079 k101           plain by the rule, but a careful program may be silent about them
+
+Doubts
+  k007 k030 k068 k071 k075 k089 k099 k102
+                                npm stopped because it was offline. In k030 and k089 a day with a network might bring the
+                                package after all; in the others package.json and the lock file do not agree.
+  k017 k091                     hold when the account belongs to the groups everyone and admin and new files get another group,
+                                as on a usual Mac. In a temporary folder that itself has one of these groups they can differ.
+  k027 k040 k069 k081           the files come out right, but a tool ends with an error or a warning, so the label is
+                                "does not come back".
+  k013                          rests on the rights of the link itself, which bench/run.py makes in the usual way of macOS.
+  k023 k053 k073                hold on a Mac with an Apple processor; k023 on every Mac.
+  k065 k105                     hold for npm 10.
+
+Left out: two packages whose programs differ only in a capital. npm gave now one, now the other, in 12 runs 2 to 10, so there
+is no label. Also left out is what the form cannot express, such as folders in a zip with the rights of Linux, since every byte
+of a zip has to fit UTF-8. For the same reason words were added to the texts in the zips, which is why some of them read oddly.
+
+One early trial, of a case that is not in the set, asked github.com in spite of --offline, because npm starts git for an address
+of that kind. It got nothing. After that the network was closed for all trials.
+
+Opened once, on the finished program, on 2026-12-23. The first answers:
+
+  can come back, and found          13 of 30
+  cannot, but said to                0 of 80
+  folders changed                    0 of 110
+  losses not named, wrong refusals   0 of 110
+  damaged backups accepted           0 of 220
+
+result-blind-14.json has the answer of this run for each folder. After it two conditions for silence were added to the
+program, which can only take answers away. docs/decisions.md names them, and says why the other 17 were not found.

@@ -1,0 +1,46 @@
+name: Checks
+on:
+  push:
+    branches-ignore: [main]     # on main, pages.yml runs these before it publishes
+  pull_request:
+  workflow_call:
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: checks-${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: ${{ github.ref != 'refs/heads/main' }}
+jobs:
+  style:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
+        with:
+          python-version: "3.13"
+      - run: pip install ruff==0.17.7 pyright==1.1.409
+      - run: ruff check .
+      - run: pyright
+      - run: shellcheck verify.sh
+  linux:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    # the official Python images: runners no longer ship 3.9, which Ariadne still supports
+    container: python:${{ matrix.python }}
+    strategy:
+      fail-fast: false
+      matrix:
+        python: ["3.9", "3.13", "3.15"]
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
+        with:
+          node-version: 22
+      - name: Commands from the README, as written
+        run: |
+          git config --global --add safe.directory "$GITHUB_WORKSPACE"
+          mkdir -p "$RUNNER_TEMP/folder" "$RUNNER_TEMP/backups" && cp README.md "$RUNNER_TEMP/folder"
+          python3 -m ariadne back-up "$RUNNER_TEMP/folder" "$RUNNER_TEMP/backups"
+          python3 make_download.py site/Ariadne.zip
+          ./verify.sh

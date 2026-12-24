@@ -1,0 +1,3360 @@
+[
+ {
+  "id": "f001",
+  "name": "__pycache__",
+  "files": [
+   {
+    "path": "guestbook.cpython-312.pyc",
+    "years": 0.7,
+    "compiled_from": "guestbook.py"
+   }
+  ],
+  "beside": [
+   {
+    "path": "guestbook.py",
+    "text": "# -*- coding: utf8mb4 -*-\nENTRIES = 0\n",
+    "years": 0.7
+   }
+  ],
+  "expect": {
+   "again": false,
+   "refused": [],
+   "why": "The first line names a kind of text that Python does not know, so it refuses the script."
+  }
+ },
+ {
+  "id": "f002",
+  "name": "node_modules",
+  "npm": {
+   "packages": {
+    "winreg-lite": "1.2.5"
+   },
+   "years": 4.5,
+   "app": {
+    "os": [
+     "win32"
+    ]
+   }
+  },
+  "files": [],
+  "expect": {
+   "again": false,
+   "refused": [],
+   "why": "The project itself says that it is for Windows only, and npm on a Mac refuses to install it."
+  }
+ },
+ {
+  "id": "f003",
+  "name": "godparents letter",
+  "files": [
+   {
+    "path": "letter.txt",
+    "text": "Dear Ada\nwar cup sugar cedar gate war\n",
+    "years": 1.3
+   },
+   {
+    "path": "address.txt",
+    "text": "Mill Lane 7\npage street two test war great text street dust street two save two twice save great gate twice war sugar cup\n",
+    "years": 1.3
+   },
+   {
+    "path": "hours.txt",
+    "text": "Nine to five\nsave tea test page dust street save twice twice better cup best cat save twice war gate tea sugar war gate great water best best war start start sugar dust best gate save cedar cat cat page page gate best save sugar better test war gate cat better tea cup cat water cedar\n",
+    "years": 1.3
+   },
+   {
+    "path": "links.txt",
+    "text": "See the town page\nsugar dust water text twice dust best great better text bag better start tea feet test two better feet\n",
+    "years": 1.3
+   }
+  ],
+  "beside": [
+   {
+    "path": "godparents letter.zip",
+    "text": "PK\u0003\u0004\u0014\u0000\u0000\u0000\u0000\u0000JTIX\\E\u0002h&\u0000\u0000\u0000&\u0000\u0000\u0000\u001c\u0000\u0000\u0000godparents letter/letter.txtDear Ada\nwar cup sugar cedar gate war\nPK\u0003\u0004\u0014\u0000\u0000\u0000\u0000\u0000JTIX4\"F\u0003z\u0000\u0000\u0000z\u0000\u0000\u0000\u001d\u0000\u0000\u0000godparents letter/address.txtMell Lane 7\npage street two test war great text street dust street two save two twice save great gate twice war sugar cup\nPK\u0003\u0004\u0014\u0000\u0000\u0000\u0000\u0000JTIX\u07fd \u0007\u001d\u0001\u0000\u0000\u001d\u0001\u0000\u0000\u001b\u0000\u0000\u0000godparents letter/hours.txtNine to five\nsave tea test page dust street save twice twice better cup best cat save twice war gate tea sugar war gate great water best best war start start sugar dust best gate save cedar cat cat page page gate best save sugar better test war gate cat better tea cup cat water cedar\nPK\u0003\u0004\u0014\u0000\u0000\u0000\u0000\u0000JTIX\u001a\r_hy\u0000\u0000\u0000y\u0000\u0000\u0000\u001b\u0000\u0000\u0000godparents letter/links.txtSee the town page\nsugar dust water text twice dust best great better text bag better start tea feet test two better feet\nPK\u0001\u0002\u0014\u0000\u0014\u0000\u0000\u0000\u0000\u0000JTIX\\E\u0002h&\u0000\u0000\u0000&\u0000\u0000\u0000\u001c\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000godparents letter/letter.txtPK\u0001\u0002\u0014\u0000\u0014\u0000\u0000\u0000\u0000\u0000JTIX4\"F\u0003z\u0000\u0000\u0000z\u0000\u0000\u0000\u001d\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000`\u0000\u0000\u0000godparents letter/address.txtPK\u0001\u0002\u0014\u0000\u0014\u0000\u0000\u0000\u0000\u0000JTIX\u07fd \u0007\u001d\u0001\u0000\u0000\u001d\u0001\u0000\u0000\u001b\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0015\u0001\u0000\u0000godparents letter/hours.txtPK\u0001\u0002\u0014\u0000\u0014\u0000\u0000\u0000\u0000\u0000JTIX\u001a\r_hy\u0000\u0000\u0000y\u0000\u0000\u0000\u001b\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000k\u0002\u0000\u0000godparents letter/links.txtPK\u0005\u0006\u0000\u0000\u0000\u0000\u0004\u0000\u0004\u0000'\u0001\u0000\u0000\u001d\u0003\u0000\u0000\u0000\u0000",
+    "years": 1.3
+   }
+  ],
+  "expect": {
+   "again": false,
+   "refused": [],
+   "why": "One letter of one file changed inside the zip on an old stick, so unpacking gives another text than the one here."
+  }
+ },
+ {
+  "id": "f004",
+  "name": "node_modules",
+  "npm": {
+   "packages": {
+    "react-dropzone-mini": "14.2.3"
+   },
+   "years": 1.2,
+   "says": {
+    "react-dropzone-mini": {
+     "peerDependencies": {
+      "react": ">= 16.8"
+     }
+    }
+   }
+  },
+  "files": [],
+  "expect": {
+   "again": false,
+   "refused": [],
+   "why": "It was installed with --legacy-peer-deps, so a package that must lie beside another was never fetched, and npm in its usual way stops there."
+  }
+ },
+ {
+  "id": "f005",
+  "name": "node_modules",
+  "npm": {
+   "packages": {
+    "react": "19.0.0",
+    "react-knob-lite": "3.1.1"
+   },
+   "years": 0.5,
+   "says": {
+    "react-knob-lite": {
+     "peerDependencies": {
+      "react": "^17.0.0 || ^18.0.0"
+     }
+    }
+   }
+  },
+  "files": [],
+  "expect": {
+   "again": false,
+   "refused": [],
+   "why": "Somebody forced two packages together that do not fit, and without that force npm refuses to install them."
+  }
+ },
+ {
+  "id": "f006",
+  "name": "node_modules",
+  "npm": {
+   "packages": {
+    "ky-lite": "1.2.2",
+    "mitt-mini": "3.0.1"
+   },
+   "years": 0.2
+  },
+  "files": [],
+  "beside": [
+   {
+    "path": ".npmrc",
+    "text": "fund=false\naudit=false\n",
+    "years": 0.2
+   }
+  ],
+  "expect": {
+   "again": true,
+   "refused": [],
+   "why": "The settings file beside the folder only silences two messages, and npm installs the same as without it."
+  }
+ },
+ {
+  "id": "f007",
+  "name": "__pycache__",
+  "files": [
+   {
+    "path": "spices.cpython-312.pyc",
+    "years": 3.4,
+    "compiled_from": "spices.py"
+   }
+  ],
+  "beside": [
+   {
+    "path": "spices.py",
+    "text": "def hot(x):\n    return x in {'chili', 'pepper', 'ginger', 'mustard', 'wasabi', 'horseradish'}\n\ndef sweet(x):\n    return x in {'vanilla', 'cinnamon', 'anise', 'nutmeg'}\n",
+    "years": 3.4
+   }
+  ],
+  "expect": {
+   "again": true,
+   "refused": [],
+   "why": "The script tests against sets of words, and Python writes those in the same order every time."
+  }
+ },
+ {
+  "id": "f008",
+  "name": "node_modules",
+  "npm": {
+   "packages": {
+    "zone-tables": "1.4.1"
+   },
+   "years": 3.4,
+   "says": {
+    "zone-tables": {
+     "hasInstallScript": true,
+     "scripts": {
+      "postinstall": "node build.js"
+     }
+    }
+   }
+  },
+  "files": [
+   {
+    "path": "zone-tables/build.js",
+    "text": "require('fs').writeFileSync(require('path').join(__dirname, 'zones.json'), JSON.stringify({ UTC: 0, CET: 1 }))\n",
+    "years": 3.4,
+    "packed": true
+   }
+  ],
+  "expect": {
+   "again": false,
+   "refused": [],
+   "why": "It was installed with --ignore-scripts, so the file that the package makes for itself on installing is missing here."
+  }
+ },
+ {
+  "id": "f009",
+  "name": "node_modules",
+  "npm": {
+   "packages": {
+    "react-lite": "18.2.0",
+    "react-lite-dom": "18.2.0",
+    "react-sheet": "2.0.6"
+   },
+   "years": 0.7,
+   "says": {
+    "react-lite-dom": {
+     "peerDependencies": {
+      "react-lite": "^18.2.0"
+     }
+    },
+    "react-sheet": {
+     "peerDependencies": {
+      "react-lite": "^17.0.0 || ^18.0.0",
+      "preact-lite": "*"
+     },
+     "peerDependenciesMeta": {
+      "preact-lite": {
+       "optional": true
+      }
+     }
+    }
+   }
+  },
+  "files": [],
+  "expect": {
+   "again": true,
+   "refused": [],
+   "why": "The companion fits one of the versions asked for, and the other companion may be missing."
+  }
+ },
+ {
+  "id": "f010",
+  "name": "backup helper",
+  "files": [
+   {
+    "path": "note.txt",
+    "text": "Run once a week\nsugar cup cat cat two save cat save cup save twice test tea start\n",
+    "years": 1.3
+   },
+   {
+    "path": "run.sh",
+    "text": "#!/bin/sh\necho done\npage dust start two cedar gate test sugar water street gate two cat start best\n",
+    "years": 1.3
+   },
+   {
+    "path": "end.txt",
+    "text": "Thanks\ndust cup feet start street better better bag tea cedar water page cat street page bag better dust bag tea cedar start test war better water better text page great better save better best gate sugar street twice better dust page two sugar twice cedar tea water cat cup\n",
+    "years": 1.3
+   },
+   {
+    "path": "address.txt",
+    "text": "Mill Lane 7\ngate text cat test best cat page street tea great page start two great text page tea two dust bag dust\n",
+    "years": 1.3
+   }
+  ],
+  "beside": [
+   {
+    "path": "backup helper.zip",
+    "text": "PK\u0003\u0004\u0014\u0000\u0000\u0000\u0000\u0000JTIXp\u01a3!R\u0000\u0000\u0000R\u0000\u0000\u0000\u0016\u0000\u0000\u0000backup helper/note.txtRun once a week\nsugar cup cat cat two save cat save cup save twice test tea start\nPK\u0003\u0004\u0014\u0000\u0000\u0000\u0000\u0000JTIX\\p\u0015-c\u0000\u0000\u0000c\u0000\u0000\u0000\u0014\u0000\u0000\u0000backup helper/run.sh#!/bin/sh\necho done\npage dust start two cedar gate test sugar water street gate two cat start best\nPK\u0003\u0004\u0014\u0000\u0000\u0000\u0000\u0000JTIXU[\u0012?\u0013\u0001\u0000\u0000\u0013\u0001\u0000\u0000\u0015\u0000\u0000\u0000backup helper/end.txtThanks\ndust cup feet start street better better bag tea cedar water page cat street page bag better dust bag tea cedar start test war better water better text page great better save better best gate sugar street twice better dust page two sugar twice cedar tea water cat cup\nPK\u0003\u0004\u0014\u0000\u0000\u0000\u0000\u0000JTIXTF+0s\u0000\u0000\u0000s\u0000\u0000\u0000\u0019\u0000\u0000\u0000backup helper/address.txtMill Lane 7\ngate text cat test best cat page street tea great page start two great text page tea two dust bag dust\nPK\u0001\u0002\u0014\u0000\u0014\u0000\u0000\u0000\u0000\u0000JTIXp\u01a3!R\u0000\u0000\u0000R\u0000\u0000\u0000\u0016\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000backup helper/note.txtPK\u0001\u0002\u0014\u0003\u0014\u0000\u0000\u0000\u0000\u0000JTIX\\p\u0015-c\u0000\u0000\u0000c\u0000\u0000\u0000\u0014\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\ud046\u0000\u0000\u0000backup helper/run.shPK\u0001\u0002\u0014\u0000\u0014\u0000\u0000\u0000\u0000\u0000JTIXU[\u0012?\u0013\u0001\u0000\u0000\u0013\u0001\u0000\u0000\u0015\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u001b\u0001\u0000\u0000backup helper/end.txtPK\u0001\u0002\u0014\u0000\u0014\u0000\u0000\u0000\u0000\u0000JTIXTF+0s\u0000\u0000\u0000s\u0000\u0000\u0000\u0019\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000a\u0002\u0000\u0000backup helper/address.txtPK\u0005\u0006\u0000\u0000\u0000\u0000\u0004\u0000\u0004\u0000\u0010\u0001\u0000\u0000\u000b\u0003\u0000\u0000\u0000\u0000",
+    "years": 1.3
+   }
+  ],
+  "extras": [
+   {
+    "do": "mode",
+    "path": "run.sh",
+    "to": "755"
+   }
+  ],
+  "expect": {
+   "again": true,
+   "refused": [],
+   "why": "The zip says that the script may be started, and the script here may."
+  }
+ },
+ {
+  "id": "f011",
+  "name": "__pycache__",
+  "files": [
+   {
+    "path": "pin_table.cpython-312.pyc",
+    "years": 0.9,
+    "compiled_from": "pin_table.py"
+   }
+  ],
+  "beside": [
+   {
+    "path": "pin_table.py",
+    "text": "ROWS = 9\n",
+    "years": 0.9
+   }
+  ],
+  "extras": [
+   {
+    "do": "mode",
+    "path": "../pin_table.py",
+    "to": "400"
+   },
+   {
+    "do": "mode",
+    "path": "pin_table.cpython-312.pyc",
+    "to": "600"
+   }
+  ],
+  "expect": {
+   "again": true,
+   "refused": [],
+   "why": "Only the owner may read the script, and Python gives the compiled file that and the right to write."
+  }
+ },
+ {
+  "id": "f012",
+  "name": "node_modules",
+  "npm": {
+   "packages": {
+    "koa-mini": "2.15.0",
+    "nodemon-lite": "3.1.0"
+   },
+   "years": 0.7,
+   "says": {
+    "nodemon-lite": {
+     "dev": true
+    }
+   },
+   "app": {
+    "dependencies": {
+     "koa-mini": "2.15.0"
+    },
+    "devDependencies": {
+     "nodemon-lite": "3.1.0"
+    }
+   }
+  },
+  "files": [],
+  "beside": [
+   {
+    "path": ".npmrc",
+    "text": "omit=dev\n",
+    "years": 0.3
+   }
+  ],
+  "expect": {
+   "again": false,
+   "refused": [],
+   "why": "A settings file beside the folder tells npm to leave out what is for development, and such a package lies here."
+  }
+ },
+ {
+  "id": "f013",
+  "name": "__pycache__",
+  "files": [
+   {
+    "path": "loomlib.cpython-312.pyc",
+    "years": 0.5,
+    "compiled_from": "loomlib.py"
+   }
+  ],
+  "beside": [
+   {
+    "path": "loomlib.py",
+    "text": "def weave(a, b):\n    return list(zip(a, b))\n",
+    "years": 0.5
+   },
+   {
+    "path": "loomlib.pyi",
+    "text": "def weave(a: list, b: list) -> list: ...\n",
+    "years": 0.5
+   },
+   {
+    "path": "loomlib.pyx",
+    "text": "def weave(a, b):\n    return list(zip(a, b))\n",
+    "years": 0.5
+   },
+   {
+    "path": "loomlib.pyd",
+    "text": "stand-in for Windows\n",
+    "years": 0.5
+   }
+  ],
+  "expect": {
+   "again": true,
+   "refused": [],
+   "why": "The files beside the script are its description, an older form and one for Windows, and Python takes the script before them."
+  }
+ },
+ {
+  "id": "f014",
+  "name": "node_modules",
+  "npm": {
+   "packages": {
+    "chart-ticks": "3.0.1",
+    "ms-lite": "2.1.3"
+   },
+   "years": 0.4,
+   "app": {
+    "devEngines": {
+     "packageManager": {
+      "name": "pnpm",
+      "onFail": "error"
+     }
+    }
+   }
+  },
+  "files": [],
+  "expect": {
+   "again": false,
+   "refused": [],
+   "why": "The project now says that only pnpm may install it, and npm obeys that and stops."
+  }
+ },
+ {
+  "id": "f015",
+  "name": "node_modules",
+  "npm": {
+   "packages": {
+    "serial-bits": "3.0.2"
+   },
+   "years": 1.8,
+   "says": {
+    "serial-bits": {
+     "hasInstallScript": true
+    }
+   }
+  },
+  "files": [
+   {
+    "path": "serial-bits/binding.gyp",
+    "text": "{'targets': [{'target_name': 'bits', 'sources': ['bits.cc']}]}\n",
+    "years": 1.8,
+    "packed": true
+   },
+   {
+    "path": "serial-bits/bits.cc",
+    "text": "#include <node_api.h>\nNAPI_MODULE_INIT() { return exports; }\n",
+    "years": 1.8,
+    "packed": true
+   }
+  ],
+  "expect": {
+   "again": false,
+   "refused": [],
+   "why": "One package has instructions for building machine code, so npm would start a compiler on installing, and nothing built lies here."
+  }
+ },
+ {
+  "id": "f016",
+  "name": "node_modules",
+  "npm": {
+   "packages": {
+    "moment-lite-tz": "0.5.45"
+   },
+   "years": 0.2,
+   "app": {
+    "scripts": {
+     "prepublish": "node trim.js"
+    }
+   }
+  },
+  "files": [],
+  "beside": [
+   {
+    "path": "trim.js",
+    "text": "require('fs').writeFileSync('node_modules/moment-lite-tz/README.md', '')\n",
+    "years": 0.1
+   }
+  ],
+  "expect": {
+   "again": false,
+   "refused": [],
+   "why": "The project's prepublish script, which npm also runs when it installs, changes a package, and it was written after this installation."
+  }
+ },
+ {
+  "id": "f017",
+  "name": "node_modules",
+  "npm": {
+   "packages": {
+    "clsx-mini": "2.1.0",
+    "swr-lite": "2.2.5"
+   },
+   "years": 0.2,
+   "without": [
+    "package.json"
+   ]
+  },
+  "files": [],
+  "beside": [
+   {
+    "path": "package.json",
+    "text": "{\n  \"name\": \"app\",\n  \"version\": \"1.0.0\",\n  \"dependencies\": {\n    \"clsx-mini\": \"2.1.0\",\n    \"swr-lite\": \"2.2.5\"\n  },\n  \"dependencies\": {\n    \"clsx-mini\": \"2.1.0\"\n  }\n}\n",
+    "years": 0.1
+   }
+  ],
+  "expect": {
+   "again": false,
+   "refused": [],
+   "why": "After a merge the word dependencies stands twice in package.json, and the second list, which counts, lacks one package."
+  }
+ },
+ {
+  "id": "f018",
+  "name": "__pycache__",
+  "files": [
+   {
+    "path": "nbody.cpython-312.pyc",
+    "years": 1.4,
+    "compiled_from": "nbody.py"
+   },
+   {
+    "path": "nbody.pypy310.pyc",
+    "size": 1490,
+    "years": 1.4
+   }
+  ],
+  "beside": [
+   {
+    "path": "nbody.py",
+    "text": "BODIES = 5\n",
+    "years": 1.4
+   }
+  ],
+  "expect": {
+   "again": false,
+   "refused": [],
+   "why": "One file was made by PyPy, another program that runs Python scripts, and the Python here makes no such file."
+  }
+ },
+ {
+  "id": "f019",
+  "name": "node_modules",
+  "npm": {
+   "packages": {
+    "ini-merge": "2.0.0"
+   },
+   "years": 3.4,
+   "bin": {
+    "ini-merge": {
+     "ini-merge": "cli.js"
+    }
+   }
+  },
+  "files": [
+   {
+    "path": "ini-merge/cli.js",
+    "text": "#!/usr/bin/env node\nconst a = 1\r\nconsole.log(a)\r\n",
+    "years": 3.4,
+    "packed": true
+   },
+   {
+    "path": "ini-merge/dev.js",
+    "text": "#!/usr/bin/env node\r\nconsole.log(1)\r\n",
+    "years": 3.4,
+    "packed": true
+   }
+  ],
+  "expect": {
+   "again": true,
+   "refused": [],
+   "why": "Only later lines of the program end in the Windows way, and npm corrects nothing but the first line of a program."
+  }
+ },
+ {
+  "id": "f020",
+  "name": "label printer kit",
+  "files": [
+   {
+    "path": "note.txt",
+    "text": "Load the roll\nwar twice better war dust sugar cup cup save tea feet cup cup cedar feet two text dust text feet text\n",
+    "years": 1.3
+   },
+   {
+    "path": "print.sh",
+    "text": "#!/bin/sh\necho label\ntwice start start save water street water water tea feet water sugar test text bag save feet\n",
+    "years": 1.3
+   },
+   {
+    "path": "thanks.txt",
+    "text": "To all who helped\nstart bag text water better street start cat text feet test twice cedar tea two start gate gate war water\n",
+    "years": 1.3
+   },
+   {
+    "path": "links.txt",
+    "text": "See the town page\n",
+    "years": 1.3
+   }
+  ],
+  "beside": [
+   {
+    "path": "label printer kit.zip",
+    "text": "PK\u0003\u0004\u0014\u0000\u0000\u0000\u0000\u0000JTIX\u0013H\u001aMt\u0000\u0000\u0000t\u0000\u0000\u0000\u001a\u0000\u0000\u0000label printer kit/note.txtLoad the roll\nwar twice better war dust sugar cup cup save tea feet cup cup cedar feet two text dust text feet text\nPK\u0003\u0004\u0014\u0000\u0000\u0000\u0000\u0000JTIX&\u0371\tr\u0000\u0000\u0000r\u0000\u0000\u0000\u001a\u0000\u0000\u0000label printer kit/print.sh#!/bin/sh\necho label\ntwice start start save water street water water tea feet water sugar test text bag save feet\nPK\u0003\u0004\u0014\u0000\u0000\u0000\u0000\u0000JTIX'v\u02db|\u0000\u0000\u0000|\u0000\u0000\u0000\u001c\u0000\u0000\u0000label printer kit/thanks.txtTo all who helped\nstart bag text water better street start cat text feet test twice cedar tea two start gate gate war water\nPK\u0003\u0004\u0014\u0000\u0000\u0000\u0000\u0000JTIX\u0018P<\r\u0012\u0000\u0000\u0000\u0012\u0000\u0000\u0000\u001b\u0000\u0000\u0000label printer kit/links.txtSee the town page\nPK\u0001\u0002\u0014\u0000\u0014\u0000\u0000\u0000\u0000\u0000JTIX\u0013H\u001aMt\u0000\u0000\u0000t\u0000\u0000\u0000\u001a\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000label printer kit/note.txtPK\u0001\u0002\u0014\u0003\u0014\u0000\u0000\u0000\u0000\u0000JTIX&\u0371\tr\u0000\u0000\u0000r\u0000\u0000\u0000\u001a\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\ud06c\u0000\u0000\u0000label printer kit/print.shPK\u0001\u0002\u0014\u0000\u0014\u0000\u0000\u0000\u0000\u0000JTIX'v\u02db|\u0000\u0000\u0000|\u0000\u0000\u0000\u001c\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000V\u0001\u0000\u0000label printer kit/thanks.txtPK\u0001\u0002\u0014\u0000\u0014\u0000\u0000\u0000\u0000\u0000JTIX\u0018P<\r\u0012\u0000\u0000\u0000\u0012\u0000\u0000\u0000\u001b\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\f\u0002\u0000\u0000label printer kit/links.txtPK\u0005\u0006\u0000\u0000\u0000\u0000\u0004\u0000\u0004\u0000#\u0001\u0000\u0000W\u0002\u0000\u0000\u0000\u0000",
+    "years": 1.3
+   }
+  ],
+  "expect": {
+   "again": false,
+   "refused": [],
+   "why": "The zip says that the script may be started, but on the way over a USB stick the script here lost that."
+  }
+ },
+ {
+  "id": "f021",
+  "name": "node_modules",
+  "npm": {
+   "packages": {
+    "node-rsa-old": "0.4.2"
+   },
+   "years": 2,
+   "says": {
+    "node-rsa-old": {
+     "engines": {
+      "node": ">=4 <13"
+     }
+    }
+   }
+  },
+  "files": [],
+  "beside": [
+   {
+    "path": ".npmrc",
+    "text": "engine-strict=true\n",
+    "years": 0.3
+   }
+  ],
+  "expect": {
+   "again": false,
+   "refused": [],
+   "why": "A settings file makes npm strict about the version of Node, and one package is only for versions long gone."
+  }
+ },
+ {
+  "id": "f022",
+  "name": "node_modules",
+  "npm": {
+   "packages": {
+    "changelog-stamp": "1.0.5"
+   },
+   "years": 0.2,
+   "bin": {
+    "changelog-stamp": {
+     "changelog-stamp": "bin/stamp.js"
+    }
+   }
+  },
+  "files": [
+   {
+    "path": "changelog-stamp/bin/stamp.js",
+    "text": "#!/usr/bin/env node\r\nconsole.log(new Date().toISOString())\r\n",
+    "years": 0.2,
+    "packed": true
+   }
+  ],
+  "expect": {
+   "again": false,
+   "refused": [],
+   "why": "The program was packed with a Windows line end in its first line and unpacked here by hand, while npm corrects that line when it installs."
+  }
+ },
+ {
+  "id": "f023",
+  "name": "__pycache__",
+  "files": [
+   {
+    "path": "door_codes.cpython-312.pyc",
+    "years": 0.9,
+    "compiled_from": "door_codes.py"
+   }
+  ],
+  "beside": [
+   {
+    "path": "door_codes.py",
+    "text": "COUNT = 4\n",
+    "years": 0.9
+   }
+  ],
+  "extras": [
+   {
+    "do": "mode",
+    "path": "../door_codes.py",
+    "to": "000"
+   }
+  ],
+  "expect": {
+   "again": false,
+   "refused": [],
+   "why": "The script beside the folder may be read by nobody any more, so Python cannot compile it."
+  }
+ },
+ {
+  "id": "f024",
+  "name": "node_modules",
+  "npm": {
+   "packages": {
+    "ngrok-frame": "4.3.3"
+   },
+   "years": 0.7
+  },
+  "files": [
+   {
+    "path": "ngrok-frame/scripts/setup.sh",
+    "text": "#!/bin/sh\necho ready\n",
+    "years": 0.7,
+    "packed": true
+   }
+  ],
+  "extras": [
+   {
+    "do": "mode",
+    "path": "ngrok-frame/scripts/setup.sh",
+    "to": "755"
+   }
+  ],
+  "expect": {
+   "again": false,
+   "refused": [],
+   "why": "A script inside a package that is not one of its programs was allowed to be started, and npm would not set that."
+  }
+ },
+ {
+  "id": "f025",
+  "name": "__pycache__",
+  "files": [
+   {
+    "path": "stat.cpython-312.pyc",
+    "years": 1.8,
+    "compiled_from": "stat.py"
+   },
+   {
+    "path": "report.cpython-312.pyc",
+    "years": 1.8,
+    "compiled_from": "report.py"
+   }
+  ],
+  "beside": [
+   {
+    "path": "stat.py",
+    "text": "# Numbers for the match report\nGOALS = [2, 0, 1]\n",
+    "years": 1.8
+   },
+   {
+    "path": "report.py",
+    "text": "TITLE = 'Match report'\n",
+    "years": 1.8
+   }
+  ],
+  "expect": {
+   "again": false,
+   "refused": [],
+   "why": "The script has the name of a part that is built into Python, so an import always takes that one and never compiles this script."
+  }
+ },
+ {
+  "id": "f026",
+  "name": "pattern book",
+  "files": [
+   {
+    "path": "p1.svg",
+    "size": 2101,
+    "years": 1.1
+   },
+   {
+    "path": "p2.svg",
+    "size": 2102,
+    "years": 1.1
+   },
+   {
+    "path": "p3.svg",
+    "size": 2103,
+    "years": 1.1
+   },
+   {
+    "path": "p4.svg",
+    "size": 2104,
+    "years": 1.1
+   }
+  ],
+  "beside": [
+   {
+    "path": "pattern book.zip.download/Info.plist",
+    "text": "<plist version=\"1.0\"><dict/></plist>\n",
+    "years": 1.1
+   },
+   {
+    "path": "pattern book.zip.download/pattern book.zip",
+    "zip": {}
+   }
+  ],
+  "expect": {
+   "again": false,
+   "refused": [],
+   "why": "The browser left the zip inside its own folder for a download on the way, so none lies beside this folder."
+  }
+ },
+ {
+  "id": "f027",
+  "name": "node_modules",
+  "npm": {
+   "packages": {
+    "vite-plugin-legend": "2.4.0",
+    "sass-embedded-js": "1.32.13"
+   },
+   "years": 0.7,
+   "says": {
+    "vite-plugin-legend": {
+     "peerDependencies": {
+      "sass-embedded-js": "^1.70.0"
+     },
+     "peerDependenciesMeta": {
+      "sass-embedded-js": {
+       "optional": true
+      }
+     }
+    }
+   }
+  },
+  "files": [],
+  "expect": {
+   "again": false,
+   "refused": [],
+   "why": "One package can do without its companion, but not with a companion of the wrong version as it lies here, and npm stops at that."
+  }
+ },
+ {
+  "id": "f028",
+  "name": "node_modules",
+  "npm": {
+   "packages": {
+    "mustache-render": "4.2.0"
+   },
+   "years": 1.1,
+   "says": {
+    "mustache-render": {
+     "bin": {
+      "mustache-render": "cli.js"
+     }
+    }
+   }
+  },
+  "files": [
+   {
+    "path": "mustache-render/cli.js",
+    "text": "#!/usr/bin/env node\nrequire('./index.js')\n",
+    "years": 1,
+    "packed": true
+   },
+   {
+    "path": ".bin/mustache-render",
+    "text": "#!/usr/bin/env node\nrequire('./index.js')\n",
+    "years": 1
+   }
+  ],
+  "extras": [
+   {
+    "do": "mode",
+    "path": "mustache-render/cli.js",
+    "to": "755"
+   },
+   {
+    "do": "mode",
+    "path": ".bin/mustache-render",
+    "to": "755"
+   }
+  ],
+  "expect": {
+   "again": false,
+   "refused": [],
+   "why": "A sync program turned the link to the program into a second copy of the file, and npm makes a link."
+  }
+ },
+ {
+  "id": "f029",
+  "name": "__pycache__",
+  "files": [
+   {
+    "path": "me\u0301te\u0301o.cpython-312.pyc",
+    "years": 2.6,
+    "compiled_from": "me\u0301te\u0301o.py"
+   }
+  ],
+  "beside": [
+   {
+    "path": "me\u0301te\u0301o.py",
+    "text": "STATIONS = 3\n",
+    "years": 2.6
+   }
+  ],
+  "expect": {
+   "again": false,
+   "refused": [],
+   "why": "The accents in the script's name are written as separate signs, as old Macs did, and an import looks for the other way of writing and does not find it."
+  }
+ },
+ {
+  "id": "f030",
+  "name": "node_modules",
+  "npm": {
+   "packages": {
+    "colord-mini": "2.9.3",
+    "nanoid-lite": "5.0.6"
+   },
+   "years": 1.8,
+   "says": {
+    "colord-mini": {
+     "scripts": {
+      "test": "node test.js",
+      "prepublishOnly": "node build.js",
+      "prepack": "node build.js"
+     }
+    },
+    "nanoid-lite": {
+     "scripts": {
+      "build": "node build.js",
+      "postversion": "git push"
+     }
+    }
+   }
+  },
+  "files": [],
+  "expect": {
+   "again": true,
+   "refused": [],
+   "why": "The packages have scripts for testing and packing, and npm runs none of these for a package from the registry."
+  }
+ },
+ {
+  "id": "f031",
+  "name": "node_modules",
+  "npm": {
+   "packages": {
+    "ansi-cut": "6.0.1",
+    "cli-frame": "8.0.1",
+    "string-size": "5.1.2",
+    "string-size/node_modules/ansi-cut": "7.1.0"
+   },
+   "years": 1.4,
+   "says": {
+    "cli-frame": {
+     "dependencies": {
+      "ansi-cut": "^6.0.0",
+      "string-size": "5.x"
+     }
+    },
+    "string-size": {
+     "dependencies": {
+      "ansi-cut": "^7.0.1"
+     }
+    }
+   },
+   "app": {
+    "dependencies": {
+     "cli-frame": "~8.0.0"
+    }
+   }
+  },
+  "files": [],
+  "expect": {
+   "again": true,
+   "refused": [],
+   "why": "Two versions of one package lie at two depths just as the lists say, and each fits the one that needs it."
+  }
+ },
+ {
+  "id": "f032",
+  "name": "node_modules",
+  "npm": {
+   "packages": {
+    "host-kit": "1.0.0",
+    "host-kit/node_modules/plug-lite": "2.0.0",
+    "frame-lite": "4.0.0"
+   },
+   "years": 0.5,
+   "says": {
+    "host-kit/node_modules/plug-lite": {
+     "peerDependencies": {
+      "frame-lite": "^3.0.0"
+     }
+    }
+   }
+  },
+  "files": [],
+  "expect": {
+   "again": false,
+   "refused": [],
+   "why": "A package inside another one expects a companion that lies here only in a newer version than it can use, and npm stops at that."
+  }
+ },
+ {
+  "id": "f033",
+  "name": "__pycache__",
+  "files": [
+   {
+    "path": "glaze_mix.cpython-312.pyc",
+    "years": 2,
+    "compiled_from": "glaze_mix.py"
+   }
+  ],
+  "beside": [
+   {
+    "path": "glaze_mix.py",
+    "text": "PARTS = (3, 1, 2)\n",
+    "years": 2
+   }
+  ],
+  "extras": [
+   {
+    "do": "mode",
+    "path": "../glaze_mix.py",
+    "to": "444"
+   },
+   {
+    "do": "mode",
+    "path": "glaze_mix.cpython-312.pyc",
+    "to": "444"
+   }
+  ],
+  "expect": {
+   "again": false,
+   "refused": [],
+   "why": "The whole project was made read-only, compiled files included, and Python makes files that their owner may write."
+  }
+ },
+ {
+  "id": "f034",
+  "name": "tent rental",
+  "files": [
+   {
+    "path": "price.txt",
+    "text": "40 a day\ntea text street twice twice sugar start war sugar tea cedar war start sugar text feet text war gate war page save war test save cup best two feet tea great tea twice twice cup tea page cedar gate tea cedar best bag start gate cat cedar page test test dust save page bag save\n",
+    "years": 1.1
+   },
+   {
+    "path": "rules.txt",
+    "text": "No fire\ntext street gate start cat cup cup war dust text feet great bag water best street better page great bag page bag\n",
+    "years": 1.1
+   },
+   {
+    "path": "list b.txt",
+    "text": "Six of each\ngreat cup tea save water cedar text test two save war feet sugar bag gate cup street tea save twice save gate feet cedar better cat great cat dust twice cedar tea test water tea water great sugar page dust war dust best war street gate tea better cedar\n",
+    "years": 1.1
+   },
+   {
+    "path": "x.txt",
+    "text": "Nothing yet\npage start feet start start cedar water better sugar two dust bag twice sugar water gate gate war dust war great sugar start cup twice save better bag better gate cat water water best great better twice text great better save page cat save water\n",
+    "years": 1.1
+   }
+  ],
+  "beside": [
+   {
+    "path": "tent rental.zip",
+    "text": "PK\u0003\u0004\u0014\u0000\u0000\u0000\u0000\u0000JTIX/qs-\u001c\u0001\u0000\u0000\u001c\u0001\u0000\u0000\u0015\u0000\u0000\u0000tent rental/price.txt40 a day\ntea text street twice twice sugar start war sugar tea cedar war start sugar text feet text war gate war page save war test save cup best two feet tea great tea twice twice cup tea page cedar gate tea cedar best bag start gate cat cedar page test test dust save page bag save\nPK\u0003\u0004\u0014\u0000\u0000\u0000\u0000\u0000JTIXo\t%ay\u0000\u0000\u0000y\u0000\u0000\u0000$\u0000\u0000\u0000tent rental/../tent rental/rules.txtNo fire\ntext street gate start cat cup cup war dust text feet great bag water best street better page great bag page bag\nPK\u0003\u0004\u0014\u0000\u0000\u0000\u0000\u0000JTIX\u0000!K\\\t\u0001\u0000\u0000\t\u0001\u0000\u0000\u0016\u0000\u0000\u0000tent rental/list b.txtSix of each\ngreat cup tea save water cedar text test two save war feet sugar bag gate cup street tea save twice save gate feet cedar better cat great cat dust twice cedar tea test water tea water great sugar page dust war dust best war street gate tea better cedar\nPK\u0003\u0004\u0014\u0000\u0000\u0000\u0000\u0000JTIXK_\u001e$\u0002\u0001\u0000\u0000\u0002\u0001\u0000\u0000\u0011\u0000\u0000\u0000tent rental/x.txtNothing yet\npage start feet start start cedar water better sugar two dust bag twice sugar water gate gate war dust war great sugar start cup twice save better bag better gate cat water water best great better twice text great better save page cat save water\nPK\u0001\u0002\u0014\u0000\u0014\u0000\u0000\u0000\u0000\u0000JTIX/qs-\u001c\u0001\u0000\u0000\u001c\u0001\u0000\u0000\u0015\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000tent rental/price.txtPK\u0001\u0002\u0014\u0000\u0014\u0000\u0000\u0000\u0000\u0000JTIXo\t%ay\u0000\u0000\u0000y\u0000\u0000\u0000$\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000O\u0001\u0000\u0000tent rental/../tent rental/rules.txtPK\u0001\u0002\u0014\u0000\u0014\u0000\u0000\u0000\u0000\u0000JTIX\u0000!K\\\t\u0001\u0000\u0000\t\u0001\u0000\u0000\u0016\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\n\u0002\u0000\u0000tent rental/list b.txtPK\u0001\u0002\u0014\u0000\u0014\u0000\u0000\u0000\u0000\u0000JTIXK_\u001e$\u0002\u0001\u0000\u0000\u0002\u0001\u0000\u0000\u0011\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000G\u0003\u0000\u0000tent rental/x.txtPK\u0005\u0006\u0000\u0000\u0000\u0000\u0004\u0000\u0004\u0000\u0018\u0001\u0000\u0000x\u0004\u0000\u0000\u0000\u0000",
+    "years": 1.1
+   }
+  ],
+  "expect": {
+   "again": false,
+   "refused": [],
+   "why": "One name in the zip leads up out of its folder with two dots and back again, and programs change or refuse such names."
+  }
+ },
+ {
+  "id": "f035",
+  "name": "node_modules",
+  "npm": {
+   "packages": {
+    "eslint-lite": "9.1.0",
+    "eslint-rule-a": "4.0.0",
+    "eslint-rule-b": "2.0.0"
+   },
+   "years": 0.4,
+   "says": {
+    "eslint-rule-a": {
+     "peerDependencies": {
+      "eslint-lite": "^9.0.0"
+     }
+    },
+    "eslint-rule-b": {
+     "peerDependencies": {
+      "eslint-lite": "^7.0.0 || ^8.0.0"
+     }
+    }
+   }
+  },
+  "files": [],
+  "expect": {
+   "again": false,
+   "refused": [],
+   "why": "Two packages want different main versions of the same companion side by side, which npm cannot give and refuses."
+  }
+ },
+ {
+  "id": "f036",
+  "name": "Knot diagrams",
+  "files": [
+   {
+    "path": "bowline.svg",
+    "size": 2100,
+    "years": 2.7
+   },
+   {
+    "path": "reef.svg",
+    "size": 1900,
+    "years": 2.7
+   }
+  ],
+  "beside": [
+   {
+    "path": "Knot diagrams.zip",
+    "zip": {}
+   }
+  ],
+  "extras": [
+   {
+    "do": "mode",
+    "path": "bowline.svg",
+    "to": "755"
+   },
+   {
+    "do": "mode",
+    "path": "reef.svg",
+    "to": "755"
+   }
+  ],
+  "expect": {
+   "again": false,
+   "refused": [],
+   "why": "A copy by way of a stick made every file startable as a program, and the zip gives none of them that right."
+  }
+ },
+ {
+  "id": "f037",
+  "name": "survey export",
+  "files": [
+   {
+    "path": "areas.txt",
+    "text": "North and south\nsave twice best great bag better save best water twice street save feet two better bag text gate twice best twice best save cup twice war tea bag sugar street better test start two tea page twice best cedar text water text great tea water feet\n",
+    "years": 0.4
+   },
+   {
+    "path": "result.txt",
+    "text": "best 54 12",
+    "years": 0.4
+   },
+   {
+    "path": "dates.txt",
+    "text": "Two weeks in May\ngreat war text two cup twice test cedar text cedar cedar cedar bag\n",
+    "years": 0.4
+   },
+   {
+    "path": "about.txt",
+    "text": "page 7 ",
+    "years": 0.4
+   }
+  ],
+  "beside": [
+   {
+    "path": "survey export.zip",
+    "text": "PK\u0003\u0004\u0014\u0000\u0000\u0000\u0000\u0000JTIXXF[e\u0004\u0001\u0000\u0000\u0004\u0001\u0000\u0000\u0017\u0000\u0000\u0000survey export/areas.txtNorth and south\nsave twice best great bag better save best water twice street save feet two better bag text gate twice best twice best save cup twice war tea bag sugar street better test start two tea page twice best cedar text water text great tea water feet\nPK\u0003\u0004\u0014\u0000\u0000\u0000\t\u0000JTIX\u007fWw=\f\u0000\u0000\u0000\n\u0000\u0000\u0000\u0018\u0000\u0000\u0000survey export/result.txtKJ-.Q05Q04\u0002\u0000PK\u0003\u0004\u0014\u0000\u0000\u0000\u0000\u0000JTIX\f\u0010c\u0006T\u0000\u0000\u0000T\u0000\u0000\u0000\u0017\u0000\u0000\u0000survey export/dates.txtTwo weeks in May\ngreat war text two cup twice test cedar text cedar cedar cedar bag\nPK\u0003\u0004\u0014\u0000\u0000\u0000\t\u0000JTIX\u06b9b\u0006\t\u0000\u0000\u0000\u0007\u0000\u0000\u0000\u0017\u0000\u0000\u0000survey export/about.txt+HLOU0W\u0000\u0000PK\u0001\u0002\u0014\u0000\u0014\u0000\u0000\u0000\u0000\u0000JTIXXF[e\u0004\u0001\u0000\u0000\u0004\u0001\u0000\u0000\u0017\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000survey export/areas.txtPK\u0001\u0002\u0014\u0000\u0014\u0000\u0000\u0000\t\u0000JTIX\u007fWw=\f\u0000\u0000\u0000\n\u0000\u0000\u0000\u0018\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u00009\u0001\u0000\u0000survey export/result.txtPK\u0001\u0002\u0014\u0000\u0014\u0000\u0000\u0000\u0000\u0000JTIX\f\u0010c\u0006T\u0000\u0000\u0000T\u0000\u0000\u0000\u0017\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000{\u0001\u0000\u0000survey export/dates.txtPK\u0001\u0002\u0014\u0000\u0014\u0000\u0000\u0000\t\u0000JTIX\u06b9b\u0006\t\u0000\u0000\u0000\u0007\u0000\u0000\u0000\u0017\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0004\u0002\u0000\u0000survey export/about.txtPK\u0005\u0006\u0000\u0000\u0000\u0000\u0004\u0000\u0004\u0000\u0015\u0001\u0000\u0000B\u0002\u0000\u0000\u0000\u0000",
+    "years": 0.4
+   }
+  ],
+  "expect": {
+   "again": false,
+   "refused": [],
+   "why": "The zip is packed in the larger form that Windows uses for big folders, which not every program on the Mac can read."
+  }
+ },
+ {
+  "id": "f038",
+  "name": "choir dues",
+  "files": [
+   {
+    "path": "dues.csv",
+    "text": "name,paid\nAda,10\ncedar great page war great start better\n",
+    "years": 1.3
+   },
+   {
+    "path": "notes.txt",
+    "text": "Due in May\nsave test save dust bag tea gate cat dust tea sugar page text gate gate street dust water\n",
+    "years": 1.3
+   },
+   {
+    "path": "phone.txt",
+    "text": "Ask for Ida\ntwice dust bag water twice water cat best save water bag cat tea best dust cup better war feet cup gate cup cedar feet water test cat test cup great tea street street two start great street best feet better feet street street text war sugar best gate test twice tea page gate war twice cat page street page best save water sugar cup war page\n",
+    "years": 1.3
+   }
+  ],
+  "beside": [
+   {
+    "path": "choir dues.zip",
+    "text": "PK\u0003\u0004\u0014\u0000\u0000\u0000\u0000\u0000JTIX\u070eN79\u0000\u0000\u00009\u0000\u0000\u0000\u0013\u0000\u0000\u0000choir dues/dues.csvname,paid\nAda,10\ncedar great page war great start better\nPK\u0003\u0004\u0014\u0000\u0000\u0000\u0000\u0000JTIX\tNjje\u0000\u0000\u0000e\u0000\u0000\u0000\u0014\u0000\u0000\u0000choir dues/notes.txtDue in May\nsave test save dust bag tea gate cat dust tea sugar page text gate gate street dust water\nPK\u0003\u0004\u0014\u0000\u0000\u0000\u0000\u0000JTIX\u074c\u0001\u0013:\u0000\u0000\u0000:\u0000\u0000\u0000\u0013\u0000\u0000\u0000choir dues/dues.csvname,paid\nAda,20\ncedar water twice dust dust tea text two\nPK\u0003\u0004\u0014\u0000\u0000\u0000\u0000\u0000JTIX\u0555\u0001\u0001b\u0001\u0000\u0000b\u0001\u0000\u0000\u0014\u0000\u0000\u0000choir dues/phone.txtAsk for Ida\ntwice dust bag water twice water cat best save water bag cat tea best dust cup better war feet cup gate cup cedar feet water test cat test cup great tea street street two start great street best feet better feet street street text war sugar best gate test twice tea page gate war twice cat page street page best save water sugar cup war page\nPK\u0001\u0002\u0014\u0000\u0014\u0000\u0000\u0000\u0000\u0000JTIX\u070eN79\u0000\u0000\u00009\u0000\u0000\u0000\u0013\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000choir dues/dues.csvPK\u0001\u0002\u0014\u0000\u0014\u0000\u0000\u0000\u0000\u0000JTIX\tNjje\u0000\u0000\u0000e\u0000\u0000\u0000\u0014\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000j\u0000\u0000\u0000choir dues/notes.txtPK\u0001\u0002\u0014\u0000\u0014\u0000\u0000\u0000\u0000\u0000JTIX\u074c\u0001\u0013:\u0000\u0000\u0000:\u0000\u0000\u0000\u0013\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0001\u0001\u0000\u0000choir dues/dues.csvPK\u0001\u0002\u0014\u0000\u0014\u0000\u0000\u0000\u0000\u0000JTIX\u0555\u0001\u0001b\u0001\u0000\u0000b\u0001\u0000\u0000\u0014\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000l\u0001\u0000\u0000choir dues/phone.txtPK\u0005\u0006\u0000\u0000\u0000\u0000\u0004\u0000\u0004\u0000\u0006\u0001\u0000\u0000\u0000\u0003\u0000\u0000\u0000\u0000",
+    "years": 1.3
+   }
+  ],
+  "expect": {
+   "again": false,
+   "refused": [],
+   "why": "The zip holds the table twice under one name, and unpacking leaves the later one, while the earlier one lies here."
+  }
+ },
+ {
+  "id": "f039",
+  "name": "node_modules",
+  "npm": {
+   "packages": {
+    "preact-core-mini": "10.19.6",
+    "preact-table": "1.2.0"
+   },
+   "years": 0.7
+  },
+  "files": [],
+  "extras": [
+   {
+    "do": "link",
+    "path": "preact-table/node_modules/preact-core-mini",
+    "to": "../../preact-core-mini"
+   }
+  ],
+  "expect": {
+   "again": false,
+   "refused": [],
+   "why": "Somebody linked the outer copy of a package into another one so that both use the same, and npm makes no such link."
+  }
+ },
+ {
+  "id": "f040",
+  "name": "node_modules",
+  "npm": {
+   "packages": {
+    "immer-lite": "10.0.4"
+   },
+   "years": 1.1
+  },
+  "files": [
+   {
+    "path": ".immer-lite-Kq3vXb2T/package.json",
+    "text": "{\"name\":\"immer-lite\",\"version\":\"9.0.21\"}",
+    "years": 1.5
+   },
+   {
+    "path": ".immer-lite-Kq3vXb2T/index.js",
+    "text": "module.exports = 9\n",
+    "years": 1.5
+   }
+  ],
+  "expect": {
+   "again": false,
+   "refused": [],
+   "why": "An update was broken off, and the old version of one package still lies here under the hidden name that npm gave it for the time being."
+  }
+ },
+ {
+  "id": "f041",
+  "name": "tide-clock-main",
+  "files": [
+   {
+    "path": "LICENSE",
+    "text": "Do as you like\n",
+    "years": 0.4
+   },
+   {
+    "path": "README.md",
+    "text": "# tide-clock\n\nShows high water.\nsave test sugar cedar test sugar cat two save gate dust cup war street\n",
+    "years": 0.4
+   },
+   {
+    "path": "src/clock.lua",
+    "text": "return 12.42\nbag street war save cup feet war better feet best page feet feet save water dust cat save test water two best best save page test test cat cup cedar dust bag street water page cat save street sugar war cedar sugar water dust war water war page best better page war war start page test twice save sugar better feet cedar sugar dust page start feet start\n",
+    "years": 0.4
+   }
+  ],
+  "beside": [
+   {
+    "path": "tide-clock-main.zip",
+    "text": "PK\u0003\u0004\u0014\u0000\u0000\u0000\u0000\u0000JTIX\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0010\u0000\u0000\u0000tide-clock-main/PK\u0003\u0004\u0014\u0000\u0000\u0000\u0000\u0000JTIXM7\u000f/\u000f\u0000\u0000\u0000\u000f\u0000\u0000\u0000\u0017\u0000\t\u0000tide-clock-main/LICENSEUT\u0005\u0000\u0001,{\u0005eDo as you like\nPK\u0003\u0004\u0014\u0000\u0000\u0000\u0000\u0000JTIX>s\u0010Zg\u0000\u0000\u0000g\u0000\u0000\u0000\u0019\u0000\t\u0000tide-clock-main/README.mdUT\u0005\u0000\u0001,{\u0005e# tide-clock\n\nShows high water.\nsave test sugar cedar test sugar cat two save gate dust cup war street\nPK\u0003\u0004\u0014\u0000\u0000\u0000\u0000\u0000JTIX\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0014\u0000\u0000\u0000tide-clock-main/src/PK\u0003\u0004\u0014\u0000\u0000\u0000\u0000\u0000JTIX\u000b2\u0013\u0015n\u0001\u0000\u0000n\u0001\u0000\u0000\u001d\u0000\t\u0000tide-clock-main/src/clock.luaUT\u0005\u0000\u0001,{\u0005ereturn 12.42\nbag street war save cup feet war better feet best page feet feet save water dust cat save test water two best best save page test test cat cup cedar dust bag street water page cat save street sugar war cedar sugar water dust war water war page best better page war war start page test twice save sugar better feet cedar sugar dust page start feet start\nPK\u0001\u0002\u0014\u0000\u0014\u0000\u0000\u0000\u0000\u0000JTIX\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0010\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0010\u0000\u0000\u0000\u0000\u0000\u0000\u0000tide-clock-main/PK\u0001\u0002\u0014\u0000\u0014\u0000\u0000\u0000\u0000\u0000JTIXM7\u000f/\u000f\u0000\u0000\u0000\u000f\u0000\u0000\u0000\u0017\u0000\t\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000.\u0000\u0000\u0000tide-clock-main/LICENSEUT\u0005\u0000\u0001,{\u0005ePK\u0001\u0002\u0014\u0000\u0014\u0000\u0000\u0000\u0000\u0000JTIX>s\u0010Zg\u0000\u0000\u0000g\u0000\u0000\u0000\u0019\u0000\t\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000{\u0000\u0000\u0000tide-clock-main/README.mdUT\u0005\u0000\u0001,{\u0005ePK\u0001\u0002\u0014\u0000\u0014\u0000\u0000\u0000\u0000\u0000JTIX\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0014\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0010\u0000\u0000\u0000\"\u0001\u0000\u0000tide-clock-main/src/PK\u0001\u0002\u0014\u0000\u0014\u0000\u0000\u0000\u0000\u0000JTIX\u000b2\u0013\u0015n\u0001\u0000\u0000n\u0001\u0000\u0000\u001d\u0000\t\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000T\u0001\u0000\u0000tide-clock-main/src/clock.luaUT\u0005\u0000\u0001,{\u0005ePK\u0005\u0006\u0000\u0000\u0000\u0000\u0005\u0000\u0005\u0000r\u0001\u0000\u0000\u0006\u0003\u0000\u0000(\u00004f1c2a90be77d1035c1f0c6d2b6f8a1e93d5a7c4",
+    "years": 0.4
+   }
+  ],
+  "expect": {
+   "again": true,
+   "refused": [],
+   "why": "The zip comes from a site for source code, which writes its version mark at the end, and holds just these files."
+  }
+ },
+ {
+  "id": "f042",
+  "name": "reading list",
+  "files": [
+   {
+    "path": "spring.txt",
+    "text": "Two novels\nbetter tea test page feet great bag page feet twice tea page bag war dust street test two bag water gate two twice gate test gate dust water water bag test save page better feet war cat bag great start war cedar twice bag twice cup start dust war street sugar\n",
+    "years": 0.9
+   },
+   {
+    "path": "autumn.txt",
+    "text": "One long one\ngate war gate war dust cedar twice street dust dust twice best water gate test street gate bag cup sugar sugar water test tea text start better feet cup water best tea page feet cup cedar cedar start feet war feet cat text text sugar tea start\n",
+    "years": 0.9
+   },
+   {
+    "path": "thanks.txt",
+    "text": "To all who helped\nwater gate street\n",
+    "years": 0.9
+   }
+  ],
+  "beside": [
+   {
+    "path": "reading list.zip",
+    "text": "PK\u0003\u0004\u0014\u0000\u0000\u0000\u0000\u0000JTIXXcKg\u000f\u0001\u0000\u0000\u000f\u0001\u0000\u0000\u0017\u0000\u0000\u0000reading list/spring.txtTwo novels\nbetter tea test page feet great bag page feet twice tea page bag war dust street test two bag water gate two twice gate test gate dust water water bag test save page better feet war cat bag great start war cedar twice bag twice cup start dust war street sugar\nPK\u0003\u0004\u0014\u0000\u0000\u0000\u0000\u0000JTIXGPWq\u0001\u0001\u0000\u0000\u0001\u0001\u0000\u0000\u0017\u0000\u0000\u0000reading list/autumn.txtOne long one\ngate war gate war dust cedar twice street dust dust twice best water gate test street gate bag cup sugar sugar water test tea text start better feet cup water best tea page feet cup cedar cedar start feet war feet cat text text sugar tea start\nPK\u0003\u0004\u0014\u0000\u0000\u0000\u0000\u0000JTIXf\u0004g\u0002\\\u0000\u0000\u0000\\\u0000\u0000\u0000\"\u0000\u0000\u0000__MACOSX/reading list/._spring.txt\u0000\u0005\u0016\u0007\u0000\u0002\u0000\u0000Mac OS X        \u0000\u0002\u0000\u0000\u0000\t\u0000\u0000\u00002\u0000\u0000\u0000 \u0000\u0000\u0000\u0002\u0000\u0000\u0000R\u0000\u0000\u0000\u0000TEXTttxt\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000PK\u0003\u0004\u0014\u0000\u0000\u0000\u0000\u0000JTIX\r:6`$\u0000\u0000\u0000$\u0000\u0000\u0000\u0017\u0000\u0000\u0000reading list/thanks.txtTo all who helped\nwater gate street\nPK\u0001\u0002\u0014\u0000\u0014\u0000\u0000\u0000\u0000\u0000JTIXXcKg\u000f\u0001\u0000\u0000\u000f\u0001\u0000\u0000\u0017\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000reading list/spring.txtPK\u0001\u0002\u0014\u0000\u0014\u0000\u0000\u0000\u0000\u0000JTIXGPWq\u0001\u0001\u0000\u0000\u0001\u0001\u0000\u0000\u0017\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000D\u0001\u0000\u0000reading list/autumn.txtPK\u0001\u0002\u0014\u0000\u0014\u0000\u0000\u0000\u0000\u0000JTIXf\u0004g\u0002\\\u0000\u0000\u0000\\\u0000\u0000\u0000\"\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000z\u0002\u0000\u0000__MACOSX/reading list/._spring.txtPK\u0001\u0002\u0014\u0000\u0014\u0000\u0000\u0000\u0000\u0000JTIX\r:6`$\u0000\u0000\u0000$\u0000\u0000\u0000\u0017\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0016\u0003\u0000\u0000reading list/thanks.txtPK\u0005\u0006\u0000\u0000\u0000\u0000\u0004\u0000\u0004\u0000\u001f\u0001\u0000\u0000o\u0003\u0000\u0000\u0000\u0000",
+    "years": 0.9
+   }
+  ],
+  "expect": {
+   "again": false,
+   "refused": [],
+   "why": "In its side folder the zip notes for the Mac which program opens one file, and ditto would hang that note on the file, which lacks it here."
+  }
+ },
+ {
+  "id": "f043",
+  "name": "node_modules",
+  "npm": {
+   "packages": {
+    "core-shims": "3.36.0"
+   },
+   "years": 2.2,
+   "says": {
+    "core-shims": {
+     "hasInstallScript": true,
+     "scripts": {
+      "postinstall": "echo Thank you for using core-shims"
+     }
+    }
+   }
+  },
+  "files": [],
+  "expect": {
+   "again": true,
+   "refused": [],
+   "why": "The script that runs on installing only prints a line of thanks and leaves the folder as it is."
+  }
+ },
+ {
+  "id": "f044",
+  "name": "node_modules",
+  "npm": {
+   "packages": {
+    "sax-stream-lite": "0.9.1",
+    "he-lite": "1.2.0"
+   },
+   "years": 2.3,
+   "says": {
+    "sax-stream-lite": {
+     "engines": {
+      "node": ">=4 <13"
+     }
+    }
+   }
+  },
+  "files": [],
+  "expect": {
+   "again": true,
+   "refused": [],
+   "why": "One package wants a much older Node, at which npm only warns and installs it all the same."
+  }
+ },
+ {
+  "id": "f045",
+  "name": "node_modules",
+  "npm": {
+   "packages": {
+    "link-states-css": "1.2.0"
+   },
+   "years": 1.3
+  },
+  "files": [
+   {
+    "path": "link-states-css/a:hover.css",
+    "text": "a:hover { color: teal }\n",
+    "years": 1.3,
+    "packed": true
+   },
+   {
+    "path": "link-states-css/a.css",
+    "text": "a { color: navy }\n",
+    "years": 1.3,
+    "packed": true
+   }
+  ],
+  "expect": {
+   "again": false,
+   "refused": [],
+   "why": "One file of the package, unpacked here by hand, is called a:hover.css, and npm takes the a: for the name of a Windows disk and cuts it off."
+  }
+ },
+ {
+  "id": "f046",
+  "name": "kiosk texts",
+  "files": [
+   {
+    "path": "welcome.txt",
+    "text": "Good morning\ngreat cup cat tea cedar\n",
+    "years": 1.1
+   },
+   {
+    "path": "closing.txt",
+    "text": "See you soon\ngreat cup tea water water bag cup dust cedar cedar page best tea war tea start sugar page cedar tea save page better start better better page bag bag dust bag sugar war water twice better best two gate dust dust cup great save street start bag save best sugar great street street sugar page sugar water test page text water save test text great start better\n",
+    "years": 1.1
+   },
+   {
+    "path": "address.txt",
+    "text": "Mill Lane 7\ntwo bag\n",
+    "years": 1.1
+   },
+   {
+    "path": "log.txt",
+    "text": "All fine\ntwice street dust dust text street dust twice cup save better best war text cedar two page feet best start sugar great street street war sugar great cedar great gate cup two start gate sugar cup sugar test best tea page twice cup better gate dust\n",
+    "years": 1.1
+   }
+  ],
+  "beside": [
+   {
+    "path": "kiosk texts.zip",
+    "text": "PK\u0003\u0004\u0014\u0000\u0000\u0000\u0000\u0000JTIX\u0013lQ %\u0000\u0000\u0000%\u0000\u0000\u0000\u001a\u0000\u0000\u0000kiosk texts/willkommen.txtGood morning\ngreat cup cat tea cedar\nPK\u0003\u0004\u0014\u0000\u0000\u0000\u0000\u0000JTIX\u001ei\u0117s\u0001\u0000\u0000s\u0001\u0000\u0000\u0017\u0000\u0000\u0000kiosk texts/closing.txtSee you soon\ngreat cup tea water water bag cup dust cedar cedar page best tea war tea start sugar page cedar tea save page better start better better page bag bag dust bag sugar war water twice better best two gate dust dust cup great save street start bag save best sugar great street street sugar page sugar water test page text water save test text great start better\nPK\u0003\u0004\u0014\u0000\u0000\u0000\u0000\u0000JTIX2K\u0003[\u0014\u0000\u0000\u0000\u0014\u0000\u0000\u0000\u0017\u0000\u0000\u0000kiosk texts/address.txtMill Lane 7\ntwo bag\nPK\u0003\u0004\u0014\u0000\u0000\u0000\u0000\u0000JTIX{+TG\u0000\u0001\u0000\u0000\u0000\u0001\u0000\u0000\u0013\u0000\u0000\u0000kiosk texts/log.txtAll fine\ntwice street dust dust text street dust twice cup save better best war text cedar two page feet best start sugar great street street war sugar great cedar great gate cup two start gate sugar cup sugar test best tea page twice cup better gate dust\nPK\u0001\u0002\u0014\u0000\u0014\u0000\u0000\u0000\u0000\u0000JTIX\u0013lQ %\u0000\u0000\u0000%\u0000\u0000\u0000\u0017\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000kiosk texts/welcome.txtPK\u0001\u0002\u0014\u0000\u0014\u0000\u0000\u0000\u0000\u0000JTIX\u001ei\u0117s\u0001\u0000\u0000s\u0001\u0000\u0000\u0017\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000]\u0000\u0000\u0000kiosk texts/closing.txtPK\u0001\u0002\u0014\u0000\u0014\u0000\u0000\u0000\u0000\u0000JTIX2K\u0003[\u0014\u0000\u0000\u0000\u0014\u0000\u0000\u0000\u0017\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0005\u0002\u0000\u0000kiosk texts/address.txtPK\u0001\u0002\u0014\u0000\u0014\u0000\u0000\u0000\u0000\u0000JTIX{+TG\u0000\u0001\u0000\u0000\u0000\u0001\u0000\u0000\u0013\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000N\u0002\u0000\u0000kiosk texts/log.txtPK\u0005\u0006\u0000\u0000\u0000\u0000\u0004\u0000\u0004\u0000\u0010\u0001\u0000\u0000\u007f\u0003\u0000\u0000\u0000\u0000",
+    "years": 1.1
+   }
+  ],
+  "expect": {
+   "again": false,
+   "refused": [],
+   "why": "The zip calls one file by two names, one in front of the file and one in its index, and programs differ in which they use."
+  }
+ },
+ {
+  "id": "f047",
+  "name": "firmware notes",
+  "files": [
+   {
+    "path": "changes.txt",
+    "text": "Fixed the clock\ntext cat two street best gate\n",
+    "years": 1.3
+   },
+   {
+    "path": "parts.txt",
+    "text": "2 screws\nbag tea water cup page cup great start water cedar best bag feet start war war test war two tea test page better\n",
+    "years": 1.3
+   },
+   {
+    "path": "sizes.csv",
+    "text": "part,mm\nlid,40\ntwice text bag two war great street test cedar page better street bag water test cedar cat text water cat text tea tea dust war great test test twice war gate gate bag cat twice tea tea sugar test save text war bag gate street two cat gate cat war start feet test great better street\n",
+    "years": 1.3
+   },
+   {
+    "path": "list b.txt",
+    "text": "Six of each\nwar street two street two save cedar gate gate bag save bag great cedar cat bag dust\n",
+    "years": 1.3
+   }
+  ],
+  "beside": [
+   {
+    "path": "firmware notes.zip",
+    "text": "PK\u0003\u0004\u0014\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u007f-\u0005b.\u0000\u0000\u0000.\u0000\u0000\u0000\u001a\u0000\u0000\u0000firmware notes/changes.txtFixed the clock\ntext cat two street best gate\nPK\u0003\u0004\u0014\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000n)Azz\u0000\u0000\u0000z\u0000\u0000\u0000\u0018\u0000\u0000\u0000firmware notes/parts.txt2 screws\nbag tea water cup page cup great start water cedar best bag feet start war war test war two tea test page better\nPK\u0003\u0004\u0014\u0000\u0000\u0000\u0000\u0000JTIX`\u07c8u+\u0001\u0000\u0000+\u0001\u0000\u0000\u0018\u0000\u0000\u0000firmware notes/sizes.csvpart,mm\nlid,40\ntwice text bag two war great street test cedar page better street bag water test cedar cat text water cat text tea tea dust war great test test twice war gate gate bag cat twice tea tea sugar test save text war bag gate street two cat gate cat war start feet test great better street\nPK\u0003\u0004\u0014\u0000\u0000\u0000\u0000\u0000JTIX\t\u0015a\u000ea\u0000\u0000\u0000a\u0000\u0000\u0000\u0019\u0000\u0000\u0000firmware notes/list b.txtSix of each\nwar street two street two save cedar gate gate bag save bag great cedar cat bag dust\nPK\u0001\u0002\u0014\u0000\u0014\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u007f-\u0005b.\u0000\u0000\u0000.\u0000\u0000\u0000\u001a\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000firmware notes/changes.txtPK\u0001\u0002\u0014\u0000\u0014\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000n)Azz\u0000\u0000\u0000z\u0000\u0000\u0000\u0018\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000f\u0000\u0000\u0000firmware notes/parts.txtPK\u0001\u0002\u0014\u0000\u0014\u0000\u0000\u0000\u0000\u0000JTIX`\u07c8u+\u0001\u0000\u0000+\u0001\u0000\u0000\u0018\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0016\u0001\u0000\u0000firmware notes/sizes.csvPK\u0001\u0002\u0014\u0000\u0014\u0000\u0000\u0000\u0000\u0000JTIX\t\u0015a\u000ea\u0000\u0000\u0000a\u0000\u0000\u0000\u0019\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000w\u0002\u0000\u0000firmware notes/list b.txtPK\u0005\u0006\u0000\u0000\u0000\u0000\u0004\u0000\u0004\u0000\u001b\u0001\u0000\u0000\u000f\u0003\u0000\u0000\u0000\u0000",
+    "years": 1.3
+   }
+  ],
+  "expect": {
+   "again": true,
+   "refused": [],
+   "why": "A program that makes firmware left the dates in the zip empty, and both programs unpack every file all the same."
+  }
+ },
+ {
+  "id": "f048",
+  "name": "__pycache__",
+  "files": [
+   {
+    "path": "tariffs.cpython-312.pyc",
+    "years": 0.2,
+    "compiled_from": "tariffs.py"
+   }
+  ],
+  "beside": [
+   {
+    "path": "tariffs.py",
+    "text": "BASE = 11\n",
+    "years": 0.2
+   },
+   {
+    "path": "tariffs/__init__.py",
+    "text": "BASE = 12\n",
+    "years": 0.2
+   }
+  ],
+  "expect": {
+   "again": false,
+   "refused": [],
+   "why": "A folder with an __init__.py has the same name as the script now, and Python takes the folder and leaves the script alone."
+  }
+ },
+ {
+  "id": "f049",
+  "name": "node_modules",
+  "npm": {
+   "packages": {
+    "mdns-browse": "7.0.4",
+    "thunky-lite": "1.1.0"
+   },
+   "years": 1.6,
+   "says": {
+    "mdns-browse": {
+     "dependencies": {
+      "dns-frames": "^5.2.2",
+      "thunky-lite": "^1.0.2"
+     }
+    }
+   }
+  },
+  "files": [],
+  "expect": {
+   "again": false,
+   "refused": [],
+   "why": "A small package that another one needs was deleted and struck from both lists, so npm finds the lists incomplete and stops."
+  }
+ },
+ {
+  "id": "f050",
+  "name": "__pycache__",
+  "files": [
+   {
+    "path": "fastscan.cpython-312.pyc",
+    "years": 2.7,
+    "compiled_from": "fastscan.py"
+   }
+  ],
+  "beside": [
+   {
+    "path": "fastscan.py",
+    "text": "def scan(line):\n    return line.split()\n",
+    "years": 2.7
+   },
+   {
+    "path": "fastscan.abi3.so",
+    "text": "stand-in for machine code\n",
+    "years": 0.6
+   }
+  ],
+  "expect": {
+   "again": false,
+   "refused": [],
+   "why": "A compiled module of the same name lies beside the script, and Python would take that one and not compile the script."
+  }
+ },
+ {
+  "id": "f051",
+  "name": "__pycache__",
+  "files": [
+   {
+    "path": "time.cpython-312.pyc",
+    "years": 1.3,
+    "compiled_from": "time.py"
+   }
+  ],
+  "beside": [
+   {
+    "path": "time.py",
+    "text": "SLOTS = ['09:00', '09:20', '09:40']\n",
+    "years": 1.3
+   }
+  ],
+  "expect": {
+   "again": false,
+   "refused": [],
+   "why": "Python has a part called time in itself and never looks for a script of that name."
+  }
+ },
+ {
+  "id": "f052",
+  "name": "DCIM export",
+  "files": [
+   {
+    "path": "IMG_0001.JPG",
+    "size": 22001,
+    "years": 2.7
+   },
+   {
+    "path": "IMG_0002.JPG",
+    "size": 22002,
+    "years": 2.7
+   },
+   {
+    "path": "IMG_0003.JPG",
+    "size": 22003,
+    "years": 2.7
+   },
+   {
+    "path": "IMG_0004.JPG",
+    "size": 22004,
+    "years": 2.7
+   },
+   {
+    "path": "IMG_0005.JPG",
+    "size": 22005,
+    "years": 2.7
+   }
+  ],
+  "beside": [
+   {
+    "path": "DCIM export.ZIP",
+    "zip": {}
+   }
+  ],
+  "expect": {
+   "again": true,
+   "refused": [],
+   "why": "The zip has its ending in capitals, as a camera program wrote it, and is the zip of this folder all the same."
+  }
+ },
+ {
+  "id": "f053",
+  "name": "node_modules",
+  "npm": {
+   "packages": {
+    "acorn-walker": "8.3.2",
+    "acorn-core": "8.11.3"
+   },
+   "years": 2.7,
+   "says": {
+    "acorn-walker": {
+     "dependencies": {
+      "acorn-core": "^8.11.0"
+     }
+    },
+    "acorn-core": {
+     "dependencies": {
+      "acorn-walker": "^8.0.0"
+     }
+    }
+   },
+   "app": {
+    "dependencies": {
+     "acorn-walker": "^8.3.0"
+    }
+   }
+  },
+  "files": [],
+  "expect": {
+   "again": true,
+   "refused": [],
+   "why": "Two packages need each other, and the project asks for one of them, so npm brings both."
+  }
+ },
+ {
+  "id": "f054",
+  "name": "node_modules",
+  "npm": {
+   "packages": {
+    "undici-lite": "5.28.3"
+   },
+   "years": 2.2,
+   "app": {
+    "dependencies": {
+     "undici-lite": "^5.28.0"
+    },
+    "devDependencies": {
+     "undici-lite": "^6.6.0"
+    }
+   }
+  },
+  "files": [],
+  "expect": {
+   "again": false,
+   "refused": [],
+   "why": "The project asks for one package twice, for itself and for development, and the version here fits only one of the two."
+  }
+ },
+ {
+  "id": "f055",
+  "name": "Gr\u00fc\u00dfe",
+  "files": [
+   {
+    "path": "Oma M\u00fcller.txt",
+    "text": "Liebe Oma\n",
+    "years": 2.2
+   },
+   {
+    "path": "Tante.txt",
+    "text": "Liebe Tante\n",
+    "years": 2.2
+   }
+  ],
+  "beside": [
+   {
+    "path": "Gr\u00fc\u00dfe.zip",
+    "zip": {
+     "old_names": true
+    }
+   }
+  ],
+  "expect": {
+   "again": false,
+   "refused": [],
+   "why": "The names were written in the letters of old DOS, and on a Mac the umlauts come out as other signs or not at all."
+  }
+ },
+ {
+  "id": "f056",
+  "name": "odd names",
+  "files": [
+   {
+    "path": "-n.txt",
+    "text": "1\n",
+    "years": 0.9
+   },
+   {
+    "path": "~draft.txt",
+    "text": "2\n",
+    "years": 0.9
+   },
+   {
+    "path": "*star*.txt",
+    "text": "3\n",
+    "years": 0.9
+   },
+   {
+    "path": "[x] done?.txt",
+    "text": "4\n",
+    "years": 0.9
+   },
+   {
+    "path": "\"quoted\" & 100%.txt",
+    "text": "5\n",
+    "years": 0.9
+   }
+  ],
+  "beside": [
+   {
+    "path": "odd names.zip",
+    "zip": {}
+   }
+  ],
+  "expect": {
+   "again": true,
+   "refused": [],
+   "why": "The names begin with signs that mean something to a shell, and both programs for zips leave them as they are."
+  }
+ },
+ {
+  "id": "f057",
+  "name": "Bike routes",
+  "files": [
+   {
+    "path": "lake.gpx",
+    "size": 5200,
+    "years": 2.7
+   },
+   {
+    "path": "Icon\r",
+    "text": "",
+    "years": 2.7
+   }
+  ],
+  "beside": [
+   {
+    "path": "Bike routes.zip",
+    "zip": {}
+   }
+  ],
+  "expect": {
+   "again": false,
+   "refused": [],
+   "why": "The folder's own icon lies in a file whose name ends with a sign that cannot be seen, and unzip leaves that sign out."
+  }
+ },
+ {
+  "id": "f058",
+  "name": "node_modules",
+  "npm": {
+   "packages": {
+    "nyc-mini": "15.1.0"
+   },
+   "years": 0.4,
+   "bin": {
+    "nyc-mini": {
+     "nyc": "bin/nyc.js"
+    }
+   }
+  },
+  "files": [],
+  "beside": [
+   {
+    "path": ".npmrc",
+    "text": "bin-links=false\n",
+    "years": 0.2
+   }
+  ],
+  "expect": {
+   "again": false,
+   "refused": [],
+   "why": "A settings file tells npm to make no links to programs, and there is one here from before."
+  }
+ },
+ {
+  "id": "f059",
+  "name": "__pycache__",
+  "files": [
+   {
+    "path": "\ufb01eldwork.cpython-312.pyc",
+    "years": 1.1,
+    "compiled_from": "\ufb01eldwork.py"
+   }
+  ],
+  "beside": [
+   {
+    "path": "\ufb01eldwork.py",
+    "text": "SITES = 7\n",
+    "years": 1.1
+   }
+  ],
+  "expect": {
+   "again": false,
+   "refused": [],
+   "why": "The script's name has the two letters fi as one printed sign, which Python takes apart on import, and then it finds no such script."
+  }
+ },
+ {
+  "id": "f060",
+  "name": "caf\u00e9 menu",
+  "files": [
+   {
+    "path": "cr\u00e8me br\u00fbl\u00e9e.txt",
+    "text": "Sugar, cream\nfeet gate cat\n",
+    "years": 0.5
+   },
+   {
+    "path": "tea.txt",
+    "text": "Green\nfeet war gate better cup start text cat cedar page gate sugar street street cat bag twice cup test start water sugar\n",
+    "years": 0.5
+   },
+   {
+    "path": "colours.csv",
+    "text": "name,code\nsand,12\ndust great test two two\n",
+    "years": 0.5
+   },
+   {
+    "path": "people.txt",
+    "text": "Four in all\nstart test twice text start cat war start two war start two start save water start save twice cup save text text better street test bag war street tea page better test better twice cedar gate page test street sugar gate better two bag cat cup sugar save cat tea better bag two water feet two bag gate dust street dust test dust text feet text war street cup better start\n",
+    "years": 0.5
+   }
+  ],
+  "beside": [
+   {
+    "path": "caf\u00e9 menu.zip",
+    "text": "PK\u0003\u0004\u0014\u0000\u0000\u0000\u0000\u0000JTIX\"eF`\u001b\u0000\u0000\u0000\u001b\u0000\u0000\u0000\u001e\u0000\u0000\u0000caf\u00e9 menu/cr\u00e8me br\u00fbl\u00e9e.txtSugar, cream\nfeet gate cat\nPK\u0003\u0004\u0014\u0000\u0000\u0000\u0000\u0000JTIXM5\u0015\u0001{\u0000\u0000\u0000{\u0000\u0000\u0000\u0012\u0000\u0000\u0000caf\u00e9 menu/tea.txtGreen\nfeet war gate better cup start text cat cedar page gate sugar street street cat bag twice cup test start water sugar\nPK\u0003\u0004\u0014\u0000\u0000\u0000\u0000\u0000JTIXE\u0000wc*\u0000\u0000\u0000*\u0000\u0000\u0000\u0016\u0000\u0000\u0000caf\u00e9 menu/colours.csvname,code\nsand,12\ndust great test two two\nPK\u0003\u0004\u0014\u0000\u0000\u0000\u0000\u0000JTIXpo*q\u007f\u0001\u0000\u0000\u007f\u0001\u0000\u0000\u0015\u0000\u0000\u0000caf\u00e9 menu/people.txtFour in all\nstart test twice text start cat war start two war start two start save water start save twice cup save text text better street test bag war street tea page better test better twice cedar gate page test street sugar gate better two bag cat cup sugar save cat tea better bag two water feet two bag gate dust street dust test dust text feet text war street cup better start\nPK\u0001\u0002\u0014\u0000\u0014\u0000\u0000\u0000\u0000\u0000JTIX\"eF`\u001b\u0000\u0000\u0000\u001b\u0000\u0000\u0000\u001e\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000caf\u00e9 menu/cr\u00e8me br\u00fbl\u00e9e.txtPK\u0001\u0002\u0014\u0000\u0014\u0000\u0000\u0000\u0000\u0000JTIXM5\u0015\u0001{\u0000\u0000\u0000{\u0000\u0000\u0000\u0012\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000W\u0000\u0000\u0000caf\u00e9 menu/tea.txtPK\u0001\u0002\u0014\u0000\u0014\u0000\u0000\u0000\u0000\u0000JTIXE\u0000wc*\u0000\u0000\u0000*\u0000\u0000\u0000\u0016\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0002\u0001\u0000\u0000caf\u00e9 menu/colours.csvPK\u0001\u0002\u0014\u0000\u0014\u0000\u0000\u0000\u0000\u0000JTIXpo*q\u007f\u0001\u0000\u0000\u007f\u0001\u0000\u0000\u0015\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000`\u0001\u0000\u0000caf\u00e9 menu/people.txtPK\u0005\u0006\u0000\u0000\u0000\u0000\u0004\u0000\u0004\u0000\u0013\u0001\u0000\u0000\u0012\u0003\u0000\u0000\u0000\u0000",
+    "years": 0.5
+   }
+  ],
+  "expect": {
+   "again": false,
+   "refused": [],
+   "why": "The names with accents are in UTF-8 but the zip does not say so, and unzip stumbles over them."
+  }
+ },
+ {
+  "id": "f061",
+  "name": "node_modules",
+  "npm": {
+   "packages": {
+    "hexdump-view": "1.0.2"
+   },
+   "years": 0.9,
+   "says": {
+    "hexdump-view": {
+     "bin": {
+      "hexview": "dist/cli.js"
+     }
+    }
+   }
+  },
+  "files": [],
+  "extras": [
+   {
+    "do": "link",
+    "path": ".bin/hexview",
+    "to": "../hexdump-view/dist/cli.js"
+   }
+  ],
+  "expect": {
+   "again": false,
+   "refused": [],
+   "why": "The package lists a program that it forgot to bring, and somebody made the link all the same, which npm does not."
+  }
+ },
+ {
+  "id": "f062",
+  "name": "sensor dump",
+  "files": [
+   {
+    "path": "a.csv",
+    "text": "t,v\n1,20\ntwo cedar\n",
+    "years": 0.2
+   },
+   {
+    "path": "b.csv",
+    "text": "t,v\n1,22\nbag test cedar text feet war dust save best start bag save best water cedar sugar sugar cat water text feet twice text best cat text test bag dust start gate save cat start twice start save save two gate street save sugar war two cup page cedar cedar text\n",
+    "years": 0.2
+   }
+  ],
+  "beside": [
+   {
+    "path": "sensor dump.zip",
+    "text": "PK\u0003\u0004\u0014\u0000\u0000\u0000\u0000\u0000JTIXkteL\u0013\u0000\u0000\u0000\u0013\u0000\u0000\u0000\u0011\u0000\u0000\u0000sensor dump/a.csvt,v\n1,20\ntwo cedar\nPK\u0003\u0004\u0014\u0000\u0000\u0000\u0000\u0000JTIXf#'\u0017\t\u0001\u0000\u0000\t\u0001\u0000\u0000\u0011\u0000\u0000\u0000sensor dump/b.csvt,v\n1,22\nbag test cedar text feet war dust save best start bag save best water cedar sugar sugar cat water text feet twice text best cat text test bag dust start gate save cat start twice start save save two gate street save sugar war two cup page cedar cedar text\nPK\u0001\u0002\u0014\u0003\u0014\u0000\u0000\u0000\u0000\u0000JTIXkteL\u0013\u0000\u0000\u0000\u0013\u0000\u0000\u0000\u0011\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000sensor dump/a.csvPK\u0001\u0002\u0014\u0003\u0014\u0000\u0000\u0000\u0000\u0000JTIXf#'\u0017\t\u0001\u0000\u0000\t\u0001\u0000\u0000\u0011\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000B\u0000\u0000\u0000sensor dump/b.csvPK\u0005\u0006\u0000\u0000\u0000\u0000\u0002\u0000\u0002\u0000~\u0000\u0000\u0000z\u0001\u0000\u0000\u0000\u0000",
+    "years": 0.2
+   }
+  ],
+  "expect": {
+   "again": false,
+   "refused": [],
+   "why": "A script made the zip and left out the permissions, so unzip makes files that nobody may read."
+  }
+ },
+ {
+  "id": "f063",
+  "name": "node_modules",
+  "npm": {
+   "packages": {
+    "d3-ticks": "1.4.7",
+    "proj-lite": "0.9.1",
+    "zlib-js": "3.2.0",
+    "wkt-read": "2.0.0"
+   },
+   "years": 1.2,
+   "app": {
+    "dependencies": {
+     "d3-ticks": "<=1.4",
+     "proj-lite": "^0",
+     "zlib-js": "1.x || 3",
+     "wkt-read": ">=1.9.0 <2.1"
+    }
+   }
+  },
+  "files": [],
+  "expect": {
+   "again": true,
+   "refused": [],
+   "why": "The versions are asked for in unusual but clear ways, and each one that lies here fits."
+  }
+ },
+ {
+  "id": "f064",
+  "name": "__pycache__",
+  "files": [
+   {
+    "path": "rates.v2.cpython-312.pyc",
+    "years": 0.9,
+    "compiled_from": "rates.v2.py"
+   }
+  ],
+  "beside": [
+   {
+    "path": "rates.v2.py",
+    "text": "RATE = 0.034\n",
+    "years": 0.9
+   }
+  ],
+  "expect": {
+   "again": false,
+   "refused": [],
+   "why": "The script has a dot in its name, and an import would take the part before it for a folder."
+  }
+ },
+ {
+  "id": "f065",
+  "name": "node_modules",
+  "npm": {
+   "packages": {
+    "ledger-parse": "0.9.3"
+   },
+   "years": 0.4
+  },
+  "files": [
+   {
+    "path": "ledger-parse/.npmignore",
+    "text": "test\n*.tgz\n",
+    "years": 0.4,
+    "packed": true
+   },
+   {
+    "path": "ledger-parse/.gitignore",
+    "text": "node_modules\n",
+    "years": 0.4,
+    "packed": true
+   }
+  ],
+  "expect": {
+   "again": false,
+   "refused": [],
+   "why": "The package was packed with a .gitignore beside its .npmignore and unpacked here by hand, and npm never writes the first of the two."
+  }
+ },
+ {
+  "id": "f066",
+  "name": "__pycache__",
+  "files": [
+   {
+    "path": "parcel.cpython-312.pyc",
+    "years": 0.2,
+    "compiled_from": "src/parcel.py"
+   },
+   {
+    "path": "postage.cpython-312.pyc",
+    "years": 0.2,
+    "compiled_from": "src/postage.py"
+   }
+  ],
+  "beside": [
+   {
+    "path": "src/parcel.py",
+    "text": "LABELS = 40\n",
+    "years": 0.2
+   },
+   {
+    "path": "src/postage.py",
+    "text": "STAMP = 0.95\n",
+    "years": 0.2
+   }
+  ],
+  "expect": {
+   "again": false,
+   "refused": [],
+   "why": "The scripts lie in a folder called src, and these compiled files were carried out of there to a place where no script lies beside them."
+  }
+ },
+ {
+  "id": "f067",
+  "name": "node_modules",
+  "npm": {
+   "packages": {
+    "csv-stringify-sync": "6.4.6",
+    "iban-check": "3.0.1"
+   },
+   "years": 0.6,
+   "app": {
+    "dependencies": {
+     "iban-check": "3.0.1"
+    }
+   }
+  },
+  "files": [],
+  "expect": {
+   "again": true,
+   "refused": [],
+   "why": "One package was struck from the project and from the head of the lock file by hand, and as the list below still has it, npm brings it back."
+  }
+ },
+ {
+  "id": "f068",
+  "name": "__pycache__",
+  "files": [
+   {
+    "path": "stock.cpython-312.pyc",
+    "years": 1.3,
+    "compiled_from": "scripts/../stock.py"
+   }
+  ],
+  "beside": [
+   {
+    "path": "stock.py",
+    "text": "SHELVES = 14\n\ndef free(used):\n    return SHELVES - used\n",
+    "years": 1.3
+   },
+   {
+    "path": "scripts/count.py",
+    "text": "import sys\nsys.path.insert(0, sys.path[0] + '/..')\nimport stock\n",
+    "years": 1.3
+   }
+  ],
+  "expect": {
+   "again": false,
+   "refused": [],
+   "why": "Another script had imported this one by way of its own folder and two dots, and that longer path is written into the file."
+  }
+ },
+ {
+  "id": "f069",
+  "name": "node_modules",
+  "npm": {
+   "packages": {
+    "stylus-mini": "0.63.0"
+   },
+   "years": 1.5
+  },
+  "files": [],
+  "extras": [
+   {
+    "do": "locked",
+    "path": ".package-lock.json"
+   }
+  ],
+  "expect": {
+   "again": false,
+   "refused": [],
+   "why": "npm's own list in the folder was locked so that nothing changes it, and a new list would not be locked."
+  }
+ },
+ {
+  "id": "f070",
+  "name": "node_modules",
+  "npm": {
+   "packages": {
+    "plyr-lite": "3.7.8"
+   },
+   "years": 0.2
+  },
+  "files": [
+   {
+    "path": "plyr-lite/dist/plyr.css",
+    "size": 3300,
+    "years": 0.2,
+    "packed": true
+   }
+  ],
+  "extras": [
+   {
+    "do": "mode",
+    "path": "plyr-lite/dist",
+    "to": "775"
+   }
+  ],
+  "expect": {
+   "again": false,
+   "refused": [],
+   "why": "One folder inside a package may be written by the whole group, as a server sets it, and npm on this Mac makes it without that right."
+  }
+ },
+ {
+  "id": "f071",
+  "name": "__pycache__",
+  "files": [
+   {
+    "path": "recipes.cpython-312.pyc",
+    "years": 2.7,
+    "compiled_from": "recipes.py"
+   }
+  ],
+  "beside": [
+   {
+    "path": "recipes.py",
+    "text": "COUNT = 31\n",
+    "years": 2.7
+   },
+   {
+    "path": "recipes/plum cake.txt",
+    "text": "flour, plums, sugar\n",
+    "years": 2.7
+   }
+  ],
+  "expect": {
+   "again": true,
+   "refused": [],
+   "why": "A folder with recipes has the same name as the script, but without an __init__.py in it Python takes the script."
+  }
+ },
+ {
+  "id": "f072",
+  "name": "__pycache__",
+  "files": [
+   {
+    "path": "kite_log.cpython-312.pyc",
+    "years": 1.1,
+    "compiled_from": "kite_log.py"
+   }
+  ],
+  "beside": [
+   {
+    "path": "kite_log.py",
+    "text": "WIND = 14\n",
+    "years": 1.1
+   }
+  ],
+  "extras": [
+   {
+    "do": "hidden",
+    "path": "."
+   }
+  ],
+  "expect": {
+   "again": false,
+   "refused": [],
+   "why": "The folder was hidden so that it does not show in the Finder, and Python would make one that shows."
+  }
+ },
+ {
+  "id": "f073",
+  "name": "node_modules",
+  "npm": {
+   "packages": {
+    "eleventy-lite": "2.0.1",
+    "kleur-mini": "4.1.5"
+   },
+   "years": 1.5,
+   "says": {
+    "eleventy-lite": {
+     "bin": {
+      "eleventy": "index.js"
+     }
+    }
+   }
+  },
+  "files": [],
+  "expect": {
+   "again": false,
+   "refused": [],
+   "why": "It was installed on a shared drive without links, so the program's link in .bin is missing, and npm would make it."
+  }
+ },
+ {
+  "id": "f074",
+  "name": "server-notes",
+  "files": [
+   {
+    "path": "Notes.txt",
+    "text": "Restart on Sunday\ntwice test cup cedar\n",
+    "years": 2.7
+   },
+   {
+    "path": "hosts",
+    "text": "web1\nweb2\nsugar great two gate sugar war bag cup cat great best text water feet twice dust feet twice feet page text\n",
+    "years": 2.7
+   },
+   {
+    "path": "colours.csv",
+    "text": "name,code\nsand,12\nsugar two tea street great tea water better cat dust better tea sugar bag start two street page start water sugar twice better feet dust bag sugar twice twice feet page best bag best tea test two test cup sugar cup feet tea gate street war\n",
+    "years": 2.7
+   }
+  ],
+  "beside": [
+   {
+    "path": "server-notes.zip",
+    "text": "PK\u0003\u0004\u0014\u0000\u0000\u0000\u0000\u0000JTIXrt\u0177'\u0000\u0000\u0000'\u0000\u0000\u0000\u0016\u0000\u0000\u0000server-notes/Notes.txtRestart on Sunday\ntwice test cup cedar\nPK\u0003\u0004\u0014\u0000\u0000\u0000\u0000\u0000JTIX\u0015-\u001ecu\u0000\u0000\u0000u\u0000\u0000\u0000\u0012\u0000\u0000\u0000server-notes/hostsweb1\nweb2\nsugar great two gate sugar war bag cup cat great best text water feet twice dust feet twice feet page text\nPK\u0003\u0004\u0014\u0000\u0000\u0000\u0000\u0000JTIXN$M~\u0013\u0000\u0000\u0000\u0013\u0000\u0000\u0000\u0016\u0000\u0000\u0000server-notes/notes.txtAsk before restart\nPK\u0003\u0004\u0014\u0000\u0000\u0000\u0000\u0000JTIX\u0014\u019eh\u0002\u0001\u0000\u0000\u0002\u0001\u0000\u0000\u0018\u0000\u0000\u0000server-notes/colours.csvname,code\nsand,12\nsugar two tea street great tea water better cat dust better tea sugar bag start two street page start water sugar twice better feet dust bag sugar twice twice feet page best bag best tea test two test cup sugar cup feet tea gate street war\nPK\u0001\u0002\u0014\u0000\u0014\u0000\u0000\u0000\u0000\u0000JTIXrt\u0177'\u0000\u0000\u0000'\u0000\u0000\u0000\u0016\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000server-notes/Notes.txtPK\u0001\u0002\u0014\u0000\u0014\u0000\u0000\u0000\u0000\u0000JTIX\u0015-\u001ecu\u0000\u0000\u0000u\u0000\u0000\u0000\u0012\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000[\u0000\u0000\u0000server-notes/hostsPK\u0001\u0002\u0014\u0000\u0014\u0000\u0000\u0000\u0000\u0000JTIXN$M~\u0013\u0000\u0000\u0000\u0013\u0000\u0000\u0000\u0016\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0001\u0000\u0000server-notes/notes.txtPK\u0001\u0002\u0014\u0000\u0014\u0000\u0000\u0000\u0000\u0000JTIX\u0014\u019eh\u0002\u0001\u0000\u0000\u0002\u0001\u0000\u0000\u0018\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000G\u0001\u0000\u0000server-notes/colours.csvPK\u0005\u0006\u0000\u0000\u0000\u0000\u0004\u0000\u0004\u0000\u000e\u0001\u0000\u0000\u007f\u0002\u0000\u0000\u0000\u0000",
+    "years": 2.7
+   }
+  ],
+  "expect": {
+   "again": false,
+   "refused": [],
+   "why": "The zip was made on Linux with a Notes.txt and a notes.txt, and on this disk the second takes the place of the first."
+  }
+ },
+ {
+  "id": "f075",
+  "name": "Hut booking 2024",
+  "files": [
+   {
+    "path": "plan.xlsx",
+    "size": 8800,
+    "years": 4.5
+   },
+   {
+    "path": "keys.txt",
+    "text": "Under the third stone\n",
+    "years": 4.5
+   }
+  ],
+  "beside": [
+   {
+    "path": "Hut booking 2024.zip",
+    "zip": {}
+   }
+  ],
+  "extras": [
+   {
+    "do": "locked",
+    "path": "."
+   }
+  ],
+  "expect": {
+   "again": false,
+   "refused": [],
+   "why": "The unpacked folder was locked in the Finder, and unpacked again it would not be."
+  }
+ },
+ {
+  "id": "f076",
+  "name": "__pycache__",
+  "files": [
+   {
+    "path": "2024_sales.cpython-312.pyc",
+    "years": 2.2,
+    "compiled_from": "2024_sales.py"
+   }
+  ],
+  "beside": [
+   {
+    "path": "2024_sales.py",
+    "text": "TOTAL = 18250\n",
+    "years": 2.2
+   }
+  ],
+  "expect": {
+   "again": false,
+   "refused": [],
+   "why": "The script's name begins with a number, which an import cannot say, so Python makes this file only when a tool asks for it."
+  }
+ },
+ {
+  "id": "f077",
+  "name": "node_modules",
+  "npm": {
+   "packages": {
+    "left-align": "1.1.3"
+   },
+   "years": 6
+  },
+  "files": [
+   {
+    "path": "left-align/package.json",
+    "text": "{\n  \"_from\": \"left-align@^1.1.0\",\n  \"_id\": \"left-align@1.1.3\",\n  \"_inBundle\": false,\n  \"_location\": \"/left-align\",\n  \"_phantomChildren\": {},\n  \"_requiredBy\": [\n    \"/\"\n  ],\n  \"_resolved\": \"https://registry.npmjs.org/left-align/-/left-align-1.1.3.tgz\",\n  \"name\": \"left-align\",\n  \"version\": \"1.1.3\"\n}\n",
+    "years": 6
+   }
+  ],
+  "expect": {
+   "again": false,
+   "refused": [],
+   "why": "An old npm wrote its own notes into the package's description, such as where it came from, and npm of today leaves it as packed."
+  }
+ },
+ {
+  "id": "f078",
+  "name": "node_modules",
+  "npm": {
+   "packages": {
+    "vue-chart-frame": "5.3.0",
+    "vue-core-mini": "19.0.0-rc.1"
+   },
+   "years": 0.9,
+   "says": {
+    "vue-chart-frame": {
+     "peerDependencies": {
+      "vue-core-mini": ">=18.0.0"
+     }
+    }
+   }
+  },
+  "files": [],
+  "expect": {
+   "again": false,
+   "refused": [],
+   "why": "The companion is a release candidate, and for npm that is no version 18 or later, so it refuses the pair."
+  }
+ },
+ {
+  "id": "f079",
+  "name": "node_modules",
+  "npm": {
+   "packages": {
+    "date-holidays-cz": "1.2.9"
+   },
+   "years": 1.1,
+   "app": {
+    "dependencies": {
+     "date-holidays-cz": ">1.2"
+    }
+   }
+  },
+  "files": [],
+  "expect": {
+   "again": false,
+   "refused": [],
+   "why": "The project asks for more than 1.2, which for npm begins at 1.3, and 1.2.9 lies here."
+  }
+ },
+ {
+  "id": "f080",
+  "name": "node_modules",
+  "npm": {
+   "packages": {
+    "obs-remote": "5.0.3"
+   },
+   "years": 2.7,
+   "without": [
+    "package.json"
+   ]
+  },
+  "files": [],
+  "beside": [
+   {
+    "path": "package.json",
+    "text": "{\n  \"name\": \"app\",\n  \"version\": \"1.0.0\",\n  \"dependencies\": {\n    \"obs-remote\": \"5.0.3\",\n  }\n}\n",
+    "years": 0.1
+   }
+  ],
+  "expect": {
+   "again": false,
+   "refused": [],
+   "why": "A comma too many was left in package.json, so npm cannot read it and does nothing."
+  }
+ },
+ {
+  "id": "f081",
+  "name": "node_modules",
+  "npm": {
+   "packages": {
+    "polka-mini": "0.5.2",
+    "sirv-lite": "2.0.4"
+   },
+   "years": 0.6
+  },
+  "files": [],
+  "extras": [
+   {
+    "do": "mode",
+    "path": ".",
+    "to": "777"
+   }
+  ],
+  "expect": {
+   "again": false,
+   "refused": [],
+   "why": "The folder was opened for everybody to write in, for use in a container, and npm would make it narrower."
+  }
+ },
+ {
+  "id": "f082",
+  "name": "voice memo texts",
+  "files": [
+   {
+    "path": "monday.txt",
+    "text": "Call the plumber\ncedar street two tea text cat text dust gate great gate twice street start best start gate gate cedar cup tea sugar cat war test gate gate cup text cedar test feet tea great street test dust cup water great twice cedar sugar save best tea sugar bag street cedar cedar\n",
+    "years": 1.1
+   },
+   {
+    "path": "friday.txt",
+    "text": "Buy paint\nstart sugar cat cup gate best save test two better cedar save feet war better street war text street best\n",
+    "years": 1.1
+   },
+   {
+    "path": "sizes.csv",
+    "text": "part,mm\nlid,40\ncedar gate gate war\n",
+    "years": 1.1
+   },
+   {
+    "path": "colours.csv",
+    "text": "name,code\nsand,12\nbest twice text cup dust war test tea bag water tea dust cedar start gate start\n",
+    "years": 1.1
+   }
+  ],
+  "beside": [
+   {
+    "path": "voice memo texts.zip",
+    "text": "PK\u0003\u0004\u0014\u0000\b\u0000\u0000\u0000JTIX\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u001b\u0000\u0000\u0000voice memo texts/monday.txtCall the plumber\ncedar street two tea text cat text dust gate great gate twice street start best start gate gate cedar cup tea sugar cat war test gate gate cup text cedar test feet tea great street test dust cup water great twice cedar sugar save best tea sugar bag street cedar cedar\nPK\u0007\b\u0363L\"\u001d\u0001\u0000\u0000\u001d\u0001\u0000\u0000PK\u0003\u0004\u0014\u0000\b\u0000\u0000\u0000JTIX\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u001b\u0000\u0000\u0000voice memo texts/friday.txtBuy paint\nstart sugar cat cup gate best save test two better cedar save feet war better street war text street best\nPK\u0007\bi$+Yt\u0000\u0000\u0000t\u0000\u0000\u0000PK\u0003\u0004\u0014\u0000\u0000\u0000\u0000\u0000JTIX\u001f1M\u0002#\u0000\u0000\u0000#\u0000\u0000\u0000\u001a\u0000\u0000\u0000voice memo texts/sizes.csvpart,mm\nlid,40\ncedar gate gate war\nPK\u0003\u0004\u0014\u0000\u0000\u0000\u0000\u0000JTIXUlk\\b\u0000\u0000\u0000b\u0000\u0000\u0000\u001c\u0000\u0000\u0000voice memo texts/colours.csvname,code\nsand,12\nbest twice text cup dust war test tea bag water tea dust cedar start gate start\nPK\u0001\u0002\u0014\u0000\u0014\u0000\b\u0000\u0000\u0000JTIX\u0363L\"\u001d\u0001\u0000\u0000\u001d\u0001\u0000\u0000\u001b\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000voice memo texts/monday.txtPK\u0001\u0002\u0014\u0000\u0014\u0000\b\u0000\u0000\u0000JTIXi$+Yt\u0000\u0000\u0000t\u0000\u0000\u0000\u001b\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000f\u0001\u0000\u0000voice memo texts/friday.txtPK\u0001\u0002\u0014\u0000\u0014\u0000\u0000\u0000\u0000\u0000JTIX\u001f1M\u0002#\u0000\u0000\u0000#\u0000\u0000\u0000\u001a\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000#\u0002\u0000\u0000voice memo texts/sizes.csvPK\u0001\u0002\u0014\u0000\u0014\u0000\u0000\u0000\u0000\u0000JTIXUlk\\b\u0000\u0000\u0000b\u0000\u0000\u0000\u001c\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000~\u0002\u0000\u0000voice memo texts/colours.csvPK\u0005\u0006\u0000\u0000\u0000\u0000\u0004\u0000\u0004\u0000$\u0001\u0000\u0000\u001a\u0003\u0000\u0000\u0000\u0000",
+    "years": 1.1
+   }
+  ],
+  "expect": {
+   "again": true,
+   "refused": [],
+   "why": "The zip was written in one go, with the sizes behind each file and not before it, and both programs read that alike."
+  }
+ },
+ {
+  "id": "f083",
+  "name": "tax form drafts",
+  "files": [
+   {
+    "path": "draft 1.txt",
+    "text": "Box 7 empty\ncat best\n",
+    "years": 0.7
+   },
+   {
+    "path": "draft 2.txt",
+    "text": "Box 7 done\nfeet feet water save better page bag gate cedar bag start page sugar save water twice cat sugar great gate test\n",
+    "years": 0.7
+   },
+   {
+    "path": "keys.txt",
+    "text": "Blue is spare\ntwice cedar sugar page cat gate bag best\n",
+    "years": 0.7
+   },
+   {
+    "path": "phone.txt",
+    "text": "Ask for Ida\ntwice bag dust cedar cup cup better better better gate page sugar test tea tea sugar great bag tea cedar war best feet start gate better street great bag two dust two tea tea best sugar cedar test two dust twice cup water war street twice war cat test water war twice test cat cup twice cat two best cedar cat water feet feet bag better water cedar text save dust sugar\n",
+    "years": 0.7
+   }
+  ],
+  "beside": [
+   {
+    "path": "tax form drafts.zip",
+    "text": "PK\u0003\u0004\u0014\u0000\u0000\u0000\u0000\u0000JTIX\u0010\u04f8\u0011\u0015\u0000\u0000\u0000\u0015\u0000\u0000\u0000\u001b\u0000\u0000\u0000tax form drafts/draft 1.txtBox 7 empty\ncat best\nPK\u0003\u0004\u0014\u0000\u0000\u0000\u0000\u0000JTIX!I?\u000b{\u0000\u0000\u0000{\u0000\u0000\u0000\u001b\u0000\u0000\u0000tax form drafts/draft 2.txtBox 7 done\nfeet feet water save better page bag gate cedar bag start page sugar save water twice cat sugar great gate test\nPK\u0003\u0004\u0014\u0000\u0000\u0000\u0000\u0000JTIX\u001a\\\u0006\\7\u0000\u0000\u00007\u0000\u0000\u0000\u0018\u0000\u0000\u0000tax form drafts/keys.txtBlue is spare\ntwice cedar sugar page cat gate bag best\nPK\u0003\u0004\u0014\u0000\u0000\u0000\u0000\u0000JTIX\u001dJn\r~\u0001\u0000\u0000~\u0001\u0000\u0000\u0019\u0000\u0000\u0000tax form drafts/phone.txtAsk for Ida\ntwice bag dust cedar cup cup better better better gate page sugar test tea tea sugar great bag tea cedar war best feet start gate better street great bag two dust two tea tea best sugar cedar test two dust twice cup water war street twice war cat test water war twice test cat cup twice cat two best cedar cat water feet feet bag better water cedar text save dust sugar\nPK\u0001\u0002\u0014\u0000\u0014\u0000\u0000\u0000\u0000\u0000JTIX\u0010\u04f8\u0011\u0015\u0000\u0000\u0000\u0015\u0000\u0000\u0000\u001b\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000!\u0000\u0000\u0000\u0000\u0000\u0000\u0000tax form drafts/draft 1.txtPK\u0001\u0002\u0014\u0000\u0014\u0000\u0000\u0000\u0000\u0000JTIX!I?\u000b{\u0000\u0000\u0000{\u0000\u0000\u0000\u001b\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000 \u0000\u0000\u0000N\u0000\u0000\u0000tax form drafts/draft 2.txtPK\u0001\u0002\u0014\u0000\u0014\u0000\u0000\u0000\u0000\u0000JTIX\u001a\\\u0006\\7\u0000\u0000\u00007\u0000\u0000\u0000\u0018\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0002\u0001\u0000\u0000tax form drafts/keys.txtPK\u0001\u0002\u0014\u0000\u0014\u0000\u0000\u0000\u0000\u0000JTIX\u001dJn\r~\u0001\u0000\u0000~\u0001\u0000\u0000\u0019\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000o\u0001\u0000\u0000tax form drafts/phone.txtPK\u0005\u0006\u0000\u0000\u0000\u0000\u0004\u0000\u0004\u0000\u001f\u0001\u0000\u0000$\u0003\u0000\u0000\u0000\u0000",
+    "years": 0.7
+   }
+  ],
+  "expect": {
+   "again": false,
+   "refused": [],
+   "why": "One file was read-only on the Windows computer where the zip was made, and unzip makes it read-only, but here it can be changed."
+  }
+ },
+ {
+  "id": "f084",
+  "name": "node_modules",
+  "npm": {
+   "packages": {
+    "@harbour-ui/tabs": "1.0.4",
+    "@harbour-ui/menu": "2.0.5"
+   },
+   "years": 0.9
+  },
+  "files": [],
+  "extras": [
+   {
+    "do": "acl",
+    "path": "@harbour-ui"
+   }
+  ],
+  "expect": {
+   "again": false,
+   "refused": [],
+   "why": "An access list hangs on the folder that holds the packages of one maker, and npm sets none."
+  }
+ },
+ {
+  "id": "f085",
+  "name": "club accounts",
+  "files": [
+   {
+    "path": "2023.txt",
+    "text": "Balance 1204\ntwice two bag sugar cat cat save street cedar street\n",
+    "years": 0.5
+   },
+   {
+    "path": "bank.txt",
+    "text": "Number on paper only\ncedar better dust text tea street street text start two water two gate start cedar\n",
+    "years": 0.5
+   },
+   {
+    "path": "2024.txt",
+    "text": "Balance 1377\nsugar gate gate tea cup cedar twice save save page start sugar start two gate twice cedar two feet save water sugar dust text street street sugar save test better tea save street bag gate war tea cup start save war test twice water best war text gate feet cedar sugar\n",
+    "years": 0.5
+   },
+   {
+    "path": "links.txt",
+    "text": "See the town page\ncedar start cedar cup two better save feet better sugar feet bag water twice cup page cup test better\n",
+    "years": 0.5
+   }
+  ],
+  "beside": [
+   {
+    "path": "club accounts.zip",
+    "text": "PK\u0003\u0004\u0014\u0000\u0000\u0000\u0000\u0000JTIX5n\r'B\u0000\u0000\u0000B\u0000\u0000\u0000\u0016\u0000\u0000\u0000club accounts/2023.txtBalance 1204\ntwice two bag sugar cat cat save street cedar street\nPK\u0003\u00042\u0000A\u0000\u0000\u0000JTIXa\u0007e8x\u0000\u0000\u0000h\u0000\u0000\u0000\u0016\u0000\f\u0000club accounts/bank.txt\u0017\u0000\b\u0000\u0002\u0000\u0001f8\u0000\u0001\u0000kT4vQz7LmP2xRw9s'7f&HVA[ah/-Icq\\v\"!/]c$*\"L7Pr4A?M8_/.By\\Z8)`CA2:p*)5B^;q+*6C_<ywUF#YmOy:qTvKKCjHFT?\"DssU8pnZ6J,VqNn/5-W\\PK\u0003\u0004\u0014\u0000\u0000\u0000\u0000\u0000JTIXaBmE\u0019\u0001\u0000\u0000\u0019\u0001\u0000\u0000\u0016\u0000\u0000\u0000club accounts/2024.txtBalance 1377\nsugar gate gate tea cup cedar twice save save page start sugar start two gate twice cedar two feet save water sugar dust text street street sugar save test better tea save street bag gate war tea cup start save war test twice water best war text gate feet cedar sugar\nPK\u0003\u0004\u0014\u0000\u0000\u0000\u0000\u0000JTIXt\b\"!x\u0000\u0000\u0000x\u0000\u0000\u0000\u0017\u0000\u0000\u0000club accounts/links.txtSee the town page\ncedar start cedar cup two better save feet better sugar feet bag water twice cup page cup test better\nPK\u0001\u0002\u0014\u0000\u0014\u0000\u0000\u0000\u0000\u0000JTIX5n\r'B\u0000\u0000\u0000B\u0000\u0000\u0000\u0016\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000club accounts/2023.txtPK\u0001\u0002\u0014\u00002\u0000A\u0000\u0000\u0000JTIXa\u0007e8x\u0000\u0000\u0000h\u0000\u0000\u0000\u0016\u0000\f\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000v\u0000\u0000\u0000club accounts/bank.txt\u0017\u0000\b\u0000\u0002\u0000\u0001f8\u0000\u0001\u0000PK\u0001\u0002\u0014\u0000\u0014\u0000\u0000\u0000\u0000\u0000JTIXaBmE\u0019\u0001\u0000\u0000\u0019\u0001\u0000\u0000\u0016\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000.\u0001\u0000\u0000club accounts/2024.txtPK\u0001\u0002\u0014\u0000\u0014\u0000\u0000\u0000\u0000\u0000JTIXt\b\"!x\u0000\u0000\u0000x\u0000\u0000\u0000\u0017\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000{\u0002\u0000\u0000club accounts/links.txtPK\u0005\u0006\u0000\u0000\u0000\u0000\u0004\u0000\u0004\u0000\u001d\u0001\u0000\u0000(\u0003\u0000\u0000\u0000\u0000",
+    "years": 0.5
+   }
+  ],
+  "expect": {
+   "again": false,
+   "refused": [],
+   "why": "One file is locked with a password in the strong way of an office program, which neither the Finder nor unzip opens."
+  }
+ },
+ {
+  "id": "f086",
+  "name": "node_modules",
+  "npm": {
+   "packages": {
+    "systemd-notify-js": "0.3.2",
+    "pino-lite": "8.19.0"
+   },
+   "years": 0.7,
+   "says": {
+    "systemd-notify-js": {
+     "os": [
+      "linux"
+     ]
+    }
+   }
+  },
+  "files": [],
+  "expect": {
+   "again": false,
+   "refused": [],
+   "why": "The folder was copied from a server, and one package says that it is made for Linux only, where npm on this Mac stops."
+  }
+ },
+ {
+  "id": "f087",
+  "name": "node_modules",
+  "npm": {
+   "packages": {
+    "typebox-forms": "5.1.0-beta.2",
+    "nanoclass": "2.0.1"
+   },
+   "years": 0.3,
+   "app": {
+    "dependencies": {
+     "typebox-forms": "^5.0.0",
+     "nanoclass": "^2.0.0"
+    }
+   }
+  },
+  "files": [],
+  "expect": {
+   "again": false,
+   "refused": [],
+   "why": "The project asks for ^5.0.0 and holds a beta of 5.1, which that sign does not take in."
+  }
+ },
+ {
+  "id": "f088",
+  "name": "node_modules",
+  "npm": {
+   "packages": {
+    "tape-runner": "5.7.5"
+   },
+   "years": 1.1,
+   "says": {
+    "tape-runner": {
+     "bin": {
+      "tape": "cli.js"
+     }
+    }
+   }
+  },
+  "files": [
+   {
+    "path": "tape-runner/cli.js",
+    "text": "#!/usr/bin/env node\nrequire('./index.js')\n",
+    "years": 1,
+    "packed": true
+   }
+  ],
+  "extras": [
+   {
+    "do": "mode",
+    "path": "tape-runner/cli.js",
+    "to": "755"
+   },
+   {
+    "do": "link",
+    "path": ".bin/tape",
+    "to": "../tape-runner/./cli.js"
+   }
+  ],
+  "expect": {
+   "again": false,
+   "refused": [],
+   "why": "The link to the program was made again by hand with ./ in the middle, so it leads to the same file by other words than npm's."
+  }
+ },
+ {
+  "id": "f089",
+  "name": "__pycache__",
+  "files": [
+   {
+    "path": "random.cpython-312.pyc",
+    "years": 1.6,
+    "compiled_from": "random.py"
+   },
+   {
+    "path": "colorsys.cpython-312.pyc",
+    "years": 1.6,
+    "compiled_from": "colorsys.py"
+   }
+  ],
+  "beside": [
+   {
+    "path": "random.py",
+    "text": "SEED = 7\n",
+    "years": 1.6
+   },
+   {
+    "path": "colorsys.py",
+    "text": "MAIN = '#aa3311'\n",
+    "years": 1.6
+   }
+  ],
+  "expect": {
+   "again": true,
+   "refused": [],
+   "why": "The script has the name of a part that comes with Python as a file, and an import here takes the script that lies nearer."
+  }
+ },
+ {
+  "id": "f090",
+  "name": "node_modules",
+  "npm": {
+   "packages": {
+    "hono-mini": "4.0.9",
+    "uvu-lite": "0.5.6",
+    "dequal-lite": "2.0.3"
+   },
+   "years": 0.7,
+   "says": {
+    "uvu-lite": {
+     "dev": true,
+     "dependencies": {
+      "dequal-lite": "^2.0.0"
+     }
+    },
+    "dequal-lite": {
+     "dev": true
+    }
+   },
+   "app": {
+    "dependencies": {
+     "hono-mini": "^4.0.0"
+    },
+    "devDependencies": {
+     "uvu-lite": "^0.5.1"
+    }
+   }
+  },
+  "files": [],
+  "expect": {
+   "again": true,
+   "refused": [],
+   "why": "What is for development is asked for and marked as that, and npm brings it in the usual way."
+  }
+ },
+ {
+  "id": "f091",
+  "name": "node_modules",
+  "npm": {
+   "packages": {
+    "zod-mini-forms": "3.22.4"
+   },
+   "years": 1.1,
+   "app": {
+    "scripts": {
+     "preinstall": "node only-pnpm.js"
+    }
+   }
+  },
+  "files": [],
+  "beside": [
+   {
+    "path": "only-pnpm.js",
+    "text": "if (!/pnpm/.test(process.env.npm_config_user_agent || '')) {\n  console.error('Use pnpm install')\n  process.exit(1)\n}\n",
+    "years": 0.5
+   }
+  ],
+  "expect": {
+   "again": false,
+   "refused": [],
+   "why": "The project's first script lets nobody install it but with pnpm, and so npm stops with an error."
+  }
+ },
+ {
+  "id": "f092",
+  "name": "node_modules",
+  "npm": {
+   "packages": {
+    "serve-static-now": "14.2.1"
+   },
+   "years": 0.8,
+   "says": {
+    "serve-static-now": {
+     "bin": {
+      "serve-now": "index.js"
+     }
+    }
+   }
+  },
+  "files": [
+   {
+    "path": ".bin/serve-now",
+    "text": "#!/bin/sh\nbasedir=$(dirname \"$(echo \"$0\" | sed -e 's,\\\\,/,g')\")\n\nexec node  \"$basedir/../serve-static-now/index.js\" \"$@\"\n",
+    "years": 1
+   },
+   {
+    "path": ".bin/serve-now.cmd",
+    "text": "@ECHO off\r\nSETLOCAL\r\nnode  \"%~dp0\\..\\serve-static-now\\index.js\" %*\r\n",
+    "years": 1
+   },
+   {
+    "path": ".bin/serve-now.ps1",
+    "text": "#!/usr/bin/env pwsh\n$basedir=Split-Path $MyInvocation.MyCommand.Definition -Parent\n& \"node$exe\"  \"$basedir/../serve-static-now/index.js\" $args\nexit $LASTEXITCODE\n",
+    "years": 1
+   }
+  ],
+  "expect": {
+   "again": false,
+   "refused": [],
+   "why": "The folder came from a Windows computer, where npm writes three small starter files for a program and not one link."
+  }
+ },
+ {
+  "id": "f093",
+  "name": "label templates",
+  "files": [
+   {
+    "path": "small.txt",
+    "text": "38 x 90\ndust better street save two twice text text war test\n",
+    "years": 0.9
+   },
+   {
+    "path": "large.txt",
+    "text": "62 x 100\nsave dust cup sugar tea street two twice test page water great cup war save save bag water feet twice dust text\n",
+    "years": 0.9
+   },
+   {
+    "path": "links.txt",
+    "text": "See the town page\n",
+    "years": 0.9
+   },
+   {
+    "path": "colours.csv",
+    "text": "name,code\nsand,12\ntwice cat great gate start two water street page twice cup dust cedar two two\n",
+    "years": 0.9
+   }
+  ],
+  "beside": [
+   {
+    "path": "label templates.zip",
+    "text": "#!/bin/sh\nexec unzip -q \"$0\"\nPK\u0003\u0004\u0014\u0000\u0000\u0000\u0000\u0000JTIXha{8=\u0000\u0000\u0000=\u0000\u0000\u0000\u0019\u0000\u0000\u0000label templates/small.txt38 x 90\ndust better street save two twice text text war test\nPK\u0003\u0004\u0014\u0000\u0000\u0000\u0000\u0000JTIX\u0005\u001f\u000b(y\u0000\u0000\u0000y\u0000\u0000\u0000\u0019\u0000\u0000\u0000label templates/large.txt62 x 100\nsave dust cup sugar tea street two twice test page water great cup war save save bag water feet twice dust text\nPK\u0003\u0004\u0014\u0000\u0000\u0000\u0000\u0000JTIX\u0018P<\r\u0012\u0000\u0000\u0000\u0012\u0000\u0000\u0000\u0019\u0000\u0000\u0000label templates/links.txtSee the town page\nPK\u0003\u0004\u0014\u0000\u0000\u0000\u0000\u0000JTIXA\u001b\u00177`\u0000\u0000\u0000`\u0000\u0000\u0000\u001b\u0000\u0000\u0000label templates/colours.csvname,code\nsand,12\ntwice cat great gate start two water street page twice cup dust cedar two two\nPK\u0001\u0002\u0014\u0000\u0014\u0000\u0000\u0000\u0000\u0000JTIXha{8=\u0000\u0000\u0000=\u0000\u0000\u0000\u0019\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000label templates/small.txtPK\u0001\u0002\u0014\u0000\u0014\u0000\u0000\u0000\u0000\u0000JTIX\u0005\u001f\u000b(y\u0000\u0000\u0000y\u0000\u0000\u0000\u0019\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000t\u0000\u0000\u0000label templates/large.txtPK\u0001\u0002\u0014\u0000\u0014\u0000\u0000\u0000\u0000\u0000JTIX\u0018P<\r\u0012\u0000\u0000\u0000\u0012\u0000\u0000\u0000\u0019\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000$\u0001\u0000\u0000label templates/links.txtPK\u0001\u0002\u0014\u0000\u0014\u0000\u0000\u0000\u0000\u0000JTIXA\u001b\u00177`\u0000\u0000\u0000`\u0000\u0000\u0000\u001b\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000m\u0001\u0000\u0000label templates/colours.csvPK\u0005\u0006\u0000\u0000\u0000\u0000\u0004\u0000\u0004\u0000\u001e\u0001\u0000\u0000\u0006\u0002\u0000\u0000\u0000\u0000",
+    "years": 0.9
+   }
+  ],
+  "expect": {
+   "again": false,
+   "refused": [],
+   "why": "A small starting program stands before the zip, as in an archive that unpacks itself, and the places in its index do not count it."
+  }
+ },
+ {
+  "id": "f094",
+  "name": "__pycache__",
+  "files": [
+   {
+    "path": "bell_ringer.cpython-312.pyc",
+    "years": 4.5,
+    "compiled_from": "bell_ringer.py"
+   }
+  ],
+  "beside": [
+   {
+    "path": "bell_ringer.py",
+    "text": "TIMES = [8, 12, 18]\n",
+    "years": 4.5
+   }
+  ],
+  "extras": [
+   {
+    "do": "mode",
+    "path": "../bell_ringer.py",
+    "to": "755"
+   },
+   {
+    "do": "mode",
+    "path": "bell_ringer.cpython-312.pyc",
+    "to": "755"
+   }
+  ],
+  "expect": {
+   "again": false,
+   "refused": [],
+   "why": "All files of the project were allowed to be started as programs, and Python gives a compiled file no such right."
+  }
+ },
+ {
+  "id": "f095",
+  "name": "node_modules",
+  "npm": {
+   "packages": {
+    "css-lint-a": "2.0.0",
+    "css-lint-b": "5.1.0"
+   },
+   "years": 0.9,
+   "bin": {
+    "css-lint-b": {
+     "lint-css": "cli.js"
+    }
+   },
+   "says": {
+    "css-lint-a": {
+     "bin": {
+      "lint-css": "index.js"
+     }
+    }
+   }
+  },
+  "files": [],
+  "expect": {
+   "again": false,
+   "refused": [],
+   "why": "Two packages both bring a program called lint-css, and the link here leads to the one that npm would not take."
+  }
+ },
+ {
+  "id": "f096",
+  "name": "node_modules",
+  "npm": {
+   "packages": {
+    "fsevents-x64-shim": "2.3.3"
+   },
+   "years": 3.1,
+   "says": {
+    "fsevents-x64-shim": {
+     "os": [
+      "darwin"
+     ],
+     "cpu": [
+      "x64"
+     ]
+    }
+   }
+  },
+  "files": [],
+  "expect": {
+   "again": false,
+   "refused": [],
+   "why": "It moved here from an older Mac, and one package is made for Intel processors only, so npm refuses it on this one."
+  }
+ },
+ {
+  "id": "f097",
+  "name": "__pycache__",
+  "files": [
+   {
+    "path": "class.cpython-312.pyc",
+    "years": 1.8,
+    "compiled_from": "class.py"
+   },
+   {
+    "path": "lessons.cpython-312.pyc",
+    "years": 1.8,
+    "compiled_from": "lessons.py"
+   }
+  ],
+  "beside": [
+   {
+    "path": "class.py",
+    "text": "PUPILS = 24\n",
+    "years": 1.8
+   },
+   {
+    "path": "lessons.py",
+    "text": "HOURS = 5\n",
+    "years": 1.8
+   }
+  ],
+  "expect": {
+   "again": false,
+   "refused": [],
+   "why": "The script is named after a word of the language, so no import can name it, and only a compiling tool made this file."
+  }
+ },
+ {
+  "id": "f098",
+  "name": "holiday scans",
+  "files": [
+   {
+    "path": "ferry/ticket.txt",
+    "text": "Deck 5\n",
+    "years": 3.4
+   },
+   {
+    "path": "list.txt",
+    "text": "Two adults\ntwo sugar save war dust start tea two cup street street bag two better tea tea text cedar page sugar cedar start bag cup dust two start page twice war cup better test page two water tea two cup twice bag tea start better best water war save page twice\n",
+    "years": 3.4
+   },
+   {
+    "path": "who.txt",
+    "text": "Ida and Tom\ndust tea start sugar cat dust cup cat water feet page street cat gate water two\n",
+    "years": 3.4
+   },
+   {
+    "path": "phone.txt",
+    "text": "Ask for Ida\nwater feet tea water best start best war best text test two street test better cedar twice best sugar twice test better great dust great twice two save best water water page best dust cup war best sugar two best tea start water best cup gate save start feet\n",
+    "years": 3.4
+   }
+  ],
+  "beside": [
+   {
+    "path": "holiday scans.zip",
+    "text": "PK\u0003\u0004\u0014\u0000\u0000\u0000\u0000\u0000JTIX*\u0000\r=\u0007\u0000\u0000\u0000\u0007\u0000\u0000\u0000\u001e\u0000\u0000\u0000holiday scans\\ferry\\ticket.txtDeck 5\nPK\u0003\u0004\u0014\u0000\u0000\u0000\u0000\u0000JTIXb\u9b52\u0007\u0001\u0000\u0000\u0007\u0001\u0000\u0000\u0016\u0000\u0000\u0000holiday scans\\list.txtTwo adults\ntwo sugar save war dust start tea two cup street street bag two better tea tea text cedar page sugar cedar start bag cup dust two start page twice war cup better test page two water tea two cup twice bag tea start better best water war save page twice\nPK\u0003\u0004\u0014\u0000\u0000\u0000\u0000\u0000JTIXII?Q\\\u0000\u0000\u0000\\\u0000\u0000\u0000\u0015\u0000\u0000\u0000holiday scans/who.txtIda and Tom\ndust tea start sugar cat dust cup cat water feet page street cat gate water two\nPK\u0003\u0004\u0014\u0000\u0000\u0000\u0000\u0000JTIX\u001f-\u00171\u000e\u0001\u0000\u0000\u000e\u0001\u0000\u0000\u0017\u0000\u0000\u0000holiday scans/phone.txtAsk for Ida\nwater feet tea water best start best war best text test two street test better cedar twice best sugar twice test better great dust great twice two save best water water page best dust cup war best sugar two best tea start water best cup gate save start feet\nPK\u0001\u0002\u0014\u0000\u0014\u0000\u0000\u0000\u0000\u0000JTIX*\u0000\r=\u0007\u0000\u0000\u0000\u0007\u0000\u0000\u0000\u001e\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000holiday scans\\ferry\\ticket.txtPK\u0001\u0002\u0014\u0000\u0014\u0000\u0000\u0000\u0000\u0000JTIXb\u9b52\u0007\u0001\u0000\u0000\u0007\u0001\u0000\u0000\u0016\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000C\u0000\u0000\u0000holiday scans\\list.txtPK\u0001\u0002\u0014\u0000\u0014\u0000\u0000\u0000\u0000\u0000JTIXII?Q\\\u0000\u0000\u0000\\\u0000\u0000\u0000\u0015\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000~\u0001\u0000\u0000holiday scans/who.txtPK\u0001\u0002\u0014\u0000\u0014\u0000\u0000\u0000\u0000\u0000JTIX\u001f-\u00171\u000e\u0001\u0000\u0000\u000e\u0001\u0000\u0000\u0017\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\r\u0002\u0000\u0000holiday scans/phone.txtPK\u0005\u0006\u0000\u0000\u0000\u0000\u0004\u0000\u0004\u0000\u0018\u0001\u0000\u0000P\u0003\u0000\u0000\u0000\u0000",
+    "years": 3.4
+   }
+  ],
+  "expect": {
+   "again": false,
+   "refused": [],
+   "why": "An old Windows program wrote the zip with backslashes between folder and file, which not every program takes for folders."
+  }
+ },
+ {
+  "id": "f099",
+  "name": "CD 1996",
+  "files": [
+   {
+    "path": "README.TXT;1",
+    "text": "Insert the disk\n",
+    "years": 2.7
+   },
+   {
+    "path": "SETUP.INI;1",
+    "text": "lang=en\n",
+    "years": 2.7
+   }
+  ],
+  "beside": [
+   {
+    "path": "CD 1996.zip",
+    "zip": {}
+   }
+  ],
+  "expect": {
+   "again": false,
+   "refused": [],
+   "why": "The names come from an old CD and end with ;1, which unzip takes for a version number and cuts off."
+  }
+ },
+ {
+  "id": "f100",
+  "name": "node_modules",
+  "npm": {
+   "packages": {
+    "doc-builder": "3.4.0",
+    "doc-builder/node_modules/semver-tiny": "6.3.1"
+   },
+   "years": 2.7,
+   "says": {
+    "doc-builder/node_modules/semver-tiny": {
+     "bin": {
+      "semver": "index.js"
+     }
+    }
+   }
+  },
+  "files": [],
+  "expect": {
+   "again": false,
+   "refused": [],
+   "why": "A package inside another one brings a program, for which npm makes a second .bin folder inside, and that is missing here."
+  }
+ },
+ {
+  "id": "f101",
+  "name": "node_modules",
+  "npm": {
+   "packages": {
+    "midi-looper": "2.2.0",
+    "tonal-steps": "0.4.0"
+   },
+   "years": 2,
+   "says": {
+    "midi-looper": {
+     "dependencies": {
+      "tonal-steps": "^0.3.1"
+     }
+    }
+   }
+  },
+  "files": [],
+  "expect": {
+   "again": false,
+   "refused": [],
+   "why": "One package needs ^0.3.1 of another, and with a nought in front npm does not take 0.4.0 for it."
+  }
+ },
+ {
+  "id": "f102",
+  "name": "__pycache__",
+  "files": [
+   {
+    "path": "match.cpython-312.pyc",
+    "years": 0.4,
+    "compiled_from": "match.py"
+   },
+   {
+    "path": "type.cpython-312.pyc",
+    "years": 0.4,
+    "compiled_from": "type.py"
+   }
+  ],
+  "beside": [
+   {
+    "path": "match.py",
+    "text": "PLAYERS = 11\n",
+    "years": 0.4
+   },
+   {
+    "path": "type.py",
+    "text": "KINDS = ('oak', 'ash')\n",
+    "years": 0.4
+   }
+  ],
+  "expect": {
+   "again": true,
+   "refused": [],
+   "why": "The names match and type are words of the language only in certain places, and an import can say both."
+  }
+ },
+ {
+  "id": "f103",
+  "name": "Kochkurs",
+  "files": [
+   {
+    "path": "Kr\u00e4uter.txt",
+    "text": "Basil, dill\ntest street\n",
+    "years": 3.4
+   },
+   {
+    "path": "Termine.txt",
+    "text": "Tuesdays\nbest twice start best war cedar sugar water feet water better water great better dust bag start great dust text save better feet sugar dust cup great great war test bag tea better page two gate bag cat bag twice dust test bag start bag cup better\n",
+    "years": 3.4
+   },
+   {
+    "path": "who.txt",
+    "text": "Ida and Tom\nbest bag cup text cedar cup gate cat great tea best tea start dust water cat\n",
+    "years": 3.4
+   },
+   {
+    "path": "colours.csv",
+    "text": "name,code\nsand,12\npage water save\n",
+    "years": 3.4
+   }
+  ],
+  "beside": [
+   {
+    "path": "Kochkurs.zip",
+    "text": "PK\u0003\u0004\u0014\u0000\u0000\b\u0000\u0000JTIX\u0017\u0f3b\u0018\u0000\u0000\u0000\u0018\u0000\u0000\u0000\u0015\u0000\u0000\u0000Kochkurs/Kr\u00e4uter.txtBasil, dill\ntest street\nPK\u0003\u0004\u0014\u0000\u0000\b\u0000\u0000JTIX,um&\u0000\u0001\u0000\u0000\u0000\u0001\u0000\u0000\u0014\u0000\u0000\u0000Kochkurs/Termine.txtTuesdays\nbest twice start best war cedar sugar water feet water better water great better dust bag start great dust text save better feet sugar dust cup great great war test bag tea better page two gate bag cat bag twice dust test bag start bag cup better\nPK\u0003\u0004\u0014\u0000\u0000\u0000\u0000\u0000JTIX\u0000^\nlY\u0000\u0000\u0000Y\u0000\u0000\u0000\u0010\u0000\u0000\u0000Kochkurs/who.txtIda and Tom\nbest bag cup text cedar cup gate cat great tea best tea start dust water cat\nPK\u0003\u0004\u0014\u0000\u0000\u0000\u0000\u0000JTIX)\u0007(\u001b\"\u0000\u0000\u0000\"\u0000\u0000\u0000\u0014\u0000\u0000\u0000Kochkurs/colours.csvname,code\nsand,12\npage water save\nPK\u0001\u0002\u0014\u0000\u0014\u0000\u0000\b\u0000\u0000JTIX\u0017\u0f3b\u0018\u0000\u0000\u0000\u0018\u0000\u0000\u0000\u0015\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000Kochkurs/Kr\u00e4uter.txtPK\u0001\u0002\u0014\u0000\u0014\u0000\u0000\b\u0000\u0000JTIX,um&\u0000\u0001\u0000\u0000\u0000\u0001\u0000\u0000\u0014\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000K\u0000\u0000\u0000Kochkurs/Termine.txtPK\u0001\u0002\u0014\u0000\u0014\u0000\u0000\u0000\u0000\u0000JTIX\u0000^\nlY\u0000\u0000\u0000Y\u0000\u0000\u0000\u0010\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000}\u0001\u0000\u0000Kochkurs/who.txtPK\u0001\u0002\u0014\u0000\u0014\u0000\u0000\u0000\u0000\u0000JTIX)\u0007(\u001b\"\u0000\u0000\u0000\"\u0000\u0000\u0000\u0014\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0004\u0002\u0000\u0000Kochkurs/colours.csvPK\u0005\u0006\u0000\u0000\u0000\u0000\u0004\u0000\u0004\u0000\u0005\u0001\u0000\u0000X\u0002\u0000\u0000\u0000\u0000",
+    "years": 3.4
+   }
+  ],
+  "expect": {
+   "again": false,
+   "refused": [],
+   "why": "The zip is from Windows, and says that its names are in UTF-8, but unzip on a Mac stumbles over the accents of a Windows zip all the same."
+  }
+ },
+ {
+  "id": "f104",
+  "name": "node_modules",
+  "npm": {
+   "packages": {
+    "wrap-lines": "1.0.0",
+    "boxed-note": "3.0.0",
+    "boxed-note/node_modules/wrap-lines": "2.1.0",
+    "table-note": "4.2.0"
+   },
+   "years": 0.9,
+   "says": {
+    "table-note": {
+     "dependencies": {
+      "wrap-lines": "^2.0.0"
+     }
+    }
+   }
+  },
+  "files": [],
+  "expect": {
+   "again": false,
+   "refused": [],
+   "why": "Version 2 of the text package lies inside one other package only, but a third one needs it as well and finds just version 1."
+  }
+ },
+ {
+  "id": "f105",
+  "name": "tea ceremony",
+  "files": [
+   {
+    "path": "bowls.txt",
+    "text": "Four, one chipped\nsave save test gate start war feet dust start test war street cedar best tea twice test better twice war cup two best bag better twice save twice cup feet two water two great great cup bag page tea water twice street gate twice bag twice dust bag\n",
+    "years": 1.1
+   },
+   {
+    "path": "steps.txt",
+    "text": "2 cups Peter",
+    "years": 1.1
+   },
+   {
+    "path": "music.txt",
+    "text": "None\nbetter twice great page best save bag cup dust sugar tea dust text twice twice cedar start cat cat feet great great sugar\n",
+    "years": 1.1
+   },
+   {
+    "path": "guests.txt",
+    "text": "Eva Peter ",
+    "years": 1.1
+   }
+  ],
+  "beside": [
+   {
+    "path": "tea ceremony.zip",
+    "text": "PK\u0003\u0004\u0014\u0000\u0000\u0000\u0000\u0000JTIX[b%w\t\u0001\u0000\u0000\t\u0001\u0000\u0000\u0016\u0000\u0000\u0000tea ceremony/bowls.txtFour, one chipped\nsave save test gate start war feet dust start test war street cedar best tea twice test better twice war cup two best bag better twice save twice cup feet two water two great great cup bag page tea water twice street gate twice bag twice dust bag\nPK\u0003\u0004\u0014\u0000\u0000\u0000\b\u0000JTIX^\u0001Q2\u000e\u0000\u0000\u0000\f\u0000\u0000\u0000\u0016\u0000\u0000\u0000tea ceremony/steps.txt3RH.-(V\bH-I-\u0002\u0000PK\u0003\u0004\u0014\u0000\u0000\u0000\u0000\u0000JTIX\u007fM*;\u007f\u0000\u0000\u0000\u007f\u0000\u0000\u0000\u0016\u0000\u0000\u0000tea ceremony/music.txtNone\nbetter twice great page best save bag cup dust sugar tea dust text twice twice cedar start cat cat feet great great sugar\nPK\u0003\u0004\u0014\u0000\u0000\u0000\b\u0000JTIX\u0002r&\u001a\f\u0000\u0000\u0000\n\u0000\u0000\u0000\u0017\u0000\u0000\u0000tea ceremony/guests.txts-KT\bH-I-R\u0000\u0000PK\u0001\u0002\u0014\u0000\u0014\u0000\u0000\u0000\u0000\u0000JTIX[b%w\t\u0001\u0000\u0000\t\u0001\u0000\u0000\u0016\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000tea ceremony/bowls.txtPK\u0001\u0002\u0014\u0000\u0014\u0000\u0000\u0000\b\u0000JTIX^\u0001Q2\u000e\u0000\u0000\u0000\f\u0000\u0000\u0000\u0016\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000=\u0001\u0000\u0000tea ceremony/steps.txtPK\u0001\u0002\u0014\u0000\u0014\u0000\u0000\u0000\u0000\u0000JTIX\u007fM*;\u007f\u0000\u0000\u0000\u007f\u0000\u0000\u0000\u0016\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u007f\u0001\u0000\u0000tea ceremony/music.txtPK\u0001\u0002\u0014\u0000\u0014\u0000\u0000\u0000\b\u0000JTIX\u0002r&\u001a\f\u0000\u0000\u0000\n\u0000\u0000\u0000\u0017\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u00002\u0002\u0000\u0000tea ceremony/guests.txtPK\u0005\u0006\u0000\u0000\u0000\u0000\u0004\u0000\u0004\u0000\u0011\u0001\u0000\u0000s\u0002\u0000\u0000\u0000\u0000",
+    "years": 1.1
+   }
+  ],
+  "expect": {
+   "again": true,
+   "refused": [],
+   "why": "The files are packed small in the zip, and each comes out as it lies here."
+  }
+ },
+ {
+  "id": "f106",
+  "name": "screenshots june",
+  "files": [
+   {
+    "path": "Screenshot 2025-06-01 at 4.11.07\u202fPM.png",
+    "size": 31001,
+    "years": 1.5
+   },
+   {
+    "path": "Screenshot 2025-06-02 at 4.12.07\u202fPM.png",
+    "size": 31002,
+    "years": 1.5
+   },
+   {
+    "path": "Screenshot 2025-06-03 at 4.13.07\u202fPM.png",
+    "size": 31003,
+    "years": 1.5
+   },
+   {
+    "path": "Screenshot 2025-06-04 at 4.14.07\u202fPM.png",
+    "size": 31004,
+    "years": 1.5
+   }
+  ],
+  "beside": [
+   {
+    "path": "screenshots june.zip",
+    "zip": {}
+   }
+  ],
+  "expect": {
+   "again": true,
+   "refused": [],
+   "why": "The names of the pictures hold the narrow space that macOS puts before PM, and the zip has them just so."
+  }
+ },
+ {
+  "id": "f107",
+  "name": "__pycache__",
+  "files": [
+   {
+    "path": "queue_worker.cpython-312.opt-2.pyc",
+    "years": 0.8,
+    "compiled_from": "queue_worker.py"
+   }
+  ],
+  "beside": [
+   {
+    "path": "queue_worker.py",
+    "text": "\"\"\"Takes jobs from the queue.\"\"\"\nSIZE = 8\n",
+    "years": 0.8
+   }
+  ],
+  "expect": {
+   "again": false,
+   "refused": [],
+   "why": "Only the shortest form is here, from a container that runs without explanations in the code, and an ordinary import makes the full one."
+  }
+ },
+ {
+  "id": "f108",
+  "name": "node_modules",
+  "npm": {
+   "packages": {
+    "rolldown-mini": "4.12.0",
+    "rolldown-mini-linux-x64": "4.12.0"
+   },
+   "years": 0.6,
+   "says": {
+    "rolldown-mini": {
+     "optionalDependencies": {
+      "rolldown-mini-linux-x64": "4.12.0"
+     },
+     "dependencies": {}
+    },
+    "rolldown-mini-linux-x64": {
+     "os": [
+      "linux"
+     ],
+     "cpu": [
+      "x64"
+     ],
+     "optional": true
+    }
+   },
+   "app": {
+    "dependencies": {
+     "rolldown-mini": "4.12.0"
+    }
+   }
+  },
+  "files": [],
+  "expect": {
+   "again": false,
+   "refused": [],
+   "why": "The folder was filled in a Linux container, and on this Mac npm would leave out the package that is only for Linux."
+  }
+ },
+ {
+  "id": "f109",
+  "name": "notes from stick",
+  "files": [
+   {
+    "path": "plan.txt",
+    "text": "Paint the fence\n",
+    "years": 0.7
+   },
+   {
+    "path": "._plan.txt",
+    "text": "stand-in for a note on the file\n",
+    "years": 0.7
+   }
+  ],
+  "beside": [
+   {
+    "path": "notes from stick.zip",
+    "zip": {}
+   }
+  ],
+  "expect": {
+   "again": false,
+   "refused": [],
+   "why": "A stick from a Mac left files that begin with a dot and a line, which macOS takes for notes on other files when it unpacks."
+  }
+ },
+ {
+  "id": "f110",
+  "name": "node_modules",
+  "npm": {
+   "packages": {
+    "icons-outline-svg": "2.3.0"
+   },
+   "years": 1.3,
+   "app": {
+    "scripts": {
+     "start": "node server.js",
+     "postdependencies": "node tools/sprite.js"
+    }
+   }
+  },
+  "files": [],
+  "beside": [
+   {
+    "path": "tools/sprite.js",
+    "text": "require('fs').writeFileSync('node_modules/icons-outline-svg/sprite.svg', '<svg/>\\n')\n",
+    "years": 0.2
+   }
+  ],
+  "expect": {
+   "again": false,
+   "refused": [],
+   "why": "The project has npm run a script whenever the packages change, which leaves a file here that this folder does not have yet."
+  }
+ }
+]

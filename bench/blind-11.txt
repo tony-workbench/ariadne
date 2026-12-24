@@ -1,0 +1,38 @@
+blind-11.json is the set exactly as its author, a separate AI agent, wrote it. The author saw the written rule, the
+earlier sets and bench/run.py, which builds the folders, and not the code, its tests or its findings. The set was
+opened once, on the finished program, with Python 3.15.2.
+
+SHA-256  1caeac757796827e3848dd9505bf48d3ae1cf0cfd05cce6eaf284b44651101ba
+
+First run
+  can come back, and found          25 of 25
+  cannot, but said to                0 of 75
+  folders changed                    0 of 100
+  losses not named, wrong refusals   0 of 100
+  damaged backups accepted           0 of 200
+
+result-blind-11.json has the answer of this run for each folder.
+
+After blind-10 a reader found a changed permission that was let pass. blind-10 held no such case. The rule was made
+stricter, and this set was opened after that. These files decided what can come back when the set was opened. Since then facts.py, npm.py, pyc.py
+and ziphead.py were made stricter and lock.py was added; deciding.txt has the files as they are now:
+
+39902e85dd52b984df712e36d7790cdd605d77ab0a91f2878e16af3b2f6a841c  ariadne/facts.py
+ba1f6fab4812dad0ae684cf6be46e2a7a053b219952511993850175d3ed02da3  ariadne/npm.py
+ff666fcf5e954d7b3311844c2f4d48c39c4d234f8718e7331687f634cbd7395b  ariadne/pyc.py
+161189fced1180d01a10f51a1b8ccf8e0058adf5141c16d1dbc845682f02ae79  ariadne/ziphead.py
+3118b6f4b556841cc3f9417eaed326b825cb94511b77137cce802afa82d3f23a  ariadne/meta.py
+5ad74fa23e7120fa1e3fb45279a178f301d1f97b2001e1098e69df39da9acb94  ariadne/common.py
+e0954cd84cfb410127cb092cd3a08ef8ebb1d9e571852f83aa90b8ad7e37e266  ariadne/appledouble.py
+
+100 folders: 25 can come back, 75 cannot. In 26 of the 75 something that hangs on a file or folder decides it, such as
+permissions, a tag, a lock or an access list.
+
+How the author checked it, on a Mac with Python 3.15.2, without Ariadne
+  built with bench/run.py, the program's parts replaced by stand-ins   100 of 100
+  made again by npm (offline), Python, ditto or unzip, and the same     25 of 25
+  made again, and different in just the place meant                     57 of 75
+  cannot be known or made by the written rule, read one by one          18 of 75
+  labels read a second time from the cases alone                       100 of 100
+
+"The same" leaves out dates, download marks and the Finder's own .DS_Store and empty .localized, as the rule does.

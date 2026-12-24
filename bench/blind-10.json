@@ -1,0 +1,3272 @@
+[
+ {
+  "id": "t001",
+  "name": "__pycache__",
+  "files": [
+   {
+    "path": "ledger.cpython-312.pyc",
+    "size": 1100,
+    "years": 0.8,
+    "compiled_from": "ledger.py"
+   },
+   {
+    "path": "ledger.cpython-312.pyc.4389130352",
+    "size": 700,
+    "years": 0.7
+   }
+  ],
+  "beside": [
+   {
+    "path": "ledger.py",
+    "text": "ACCOUNTS = {}\n",
+    "years": 0.8
+   }
+  ],
+  "expect": {
+   "again": false,
+   "refused": [],
+   "why": "A half-written file stayed behind when the computer lost power while Python was saving."
+  }
+ },
+ {
+  "id": "t002",
+  "name": "node_modules.werkte-noch",
+  "npm": {
+   "packages": {
+    "jquery": "3.7.1",
+    "bootstrap": "4.6.2"
+   },
+   "years": 2.7
+  },
+  "files": [],
+  "expect": {
+   "again": false,
+   "refused": [],
+   "why": "This is a set-aside copy under another name, and npm would never write to it."
+  }
+ },
+ {
+  "id": "t003",
+  "name": "node_modules",
+  "npm": {
+   "packages": {
+    "pdfjs-dist": "3.11.174",
+    "canvas-confetti": "1.9.2"
+   },
+   "years": 1.5
+  },
+  "files": [
+   {
+    "path": "pdfjs-dist/web/locale/cy/viewer.ftl",
+    "size": 5100,
+    "years": 1.5,
+    "packed": true
+   }
+  ],
+  "extras": [
+   {
+    "do": "comment",
+    "path": "pdfjs-dist"
+   }
+  ],
+  "expect": {
+   "again": false,
+   "refused": [],
+   "why": "A Finder comment on one package folder would be lost."
+  }
+ },
+ {
+  "id": "t004",
+  "name": "__pycache__",
+  "files": [
+   {
+    "path": "gr\u00f6\u00dfen.cpython-312.pyc",
+    "size": 1100,
+    "years": 1,
+    "compiled_from": "gr\u00f6\u00dfen.py"
+   },
+   {
+    "path": "\u0441\u043a\u043b\u0430\u0434.cpython-312.pyc",
+    "size": 1100,
+    "years": 1,
+    "compiled_from": "\u0441\u043a\u043b\u0430\u0434.py"
+   },
+   {
+    "path": "caf\u00e9.cpython-312.pyc",
+    "size": 1100,
+    "years": 1,
+    "compiled_from": "caf\u00e9.py"
+   }
+  ],
+  "beside": [
+   {
+    "path": "gr\u00f6\u00dfen.py",
+    "text": "EU = [36, 37, 38]\n",
+    "years": 1
+   },
+   {
+    "path": "\u0441\u043a\u043b\u0430\u0434.py",
+    "text": "def count(x):\n    return len(x)\n",
+    "years": 1
+   },
+   {
+    "path": "caf\u00e9.py",
+    "text": "PRICE = 2.4\n",
+    "years": 1
+   }
+  ],
+  "expect": {
+   "again": true,
+   "refused": [],
+   "why": "The modules have accented and Cyrillic names, and each source lies next to the folder."
+  }
+ },
+ {
+  "id": "t005",
+  "name": "node_modules",
+  "npm": {
+   "packages": {
+    "next": "14.1.0",
+    "react": "18.2.0",
+    "react-dom": "18.2.0"
+   },
+   "years": 0.2,
+   "lock_says": {
+    "next": "14.1.4"
+   }
+  },
+  "files": [],
+  "expect": {
+   "again": false,
+   "refused": [],
+   "why": "After an update from colleagues the lock file asks for a newer version than the folder holds."
+  }
+ },
+ {
+  "id": "t006",
+  "name": "Traducciones quechua",
+  "files": [
+   {
+    "path": "glosario.csv",
+    "size": 17000,
+    "years": 2
+   },
+   {
+    "path": ".localized",
+    "size": 46,
+    "years": 1
+   }
+  ],
+  "beside": [
+   {
+    "path": "Traducciones quechua.zip",
+    "zip": {
+     "leave_out": [
+      ".localized"
+     ]
+    }
+   }
+  ],
+  "expect": {
+   "again": false,
+   "refused": [],
+   "why": "The .localized file here is not empty, so it is not the mark that macOS sets."
+  }
+ },
+ {
+  "id": "t007",
+  "name": "node_modules",
+  "npm": {
+   "packages": {
+    "nodemailer": "6.9.11"
+   },
+   "years": 1.1
+  },
+  "files": [
+   {
+    "path": "nodemailer/lib/dkim/sign.js",
+    "size": 3900,
+    "years": 1.1,
+    "packed": true
+   },
+   {
+    "path": "nodemailer/lib/dkim/._sign.js",
+    "size": 4096,
+    "years": 0.5
+   },
+   {
+    "path": "._nodemailer",
+    "size": 4096,
+    "years": 0.5
+   }
+  ],
+  "expect": {
+   "again": false,
+   "refused": [],
+   "why": "The project travelled on a USB stick, which left extra files with a dot and a line in front."
+  }
+ },
+ {
+  "id": "t008",
+  "name": "node_modules",
+  "npm": {
+   "packages": {
+    "mocha": "10.3.0"
+   },
+   "years": 1,
+   "bin": {
+    "mocha": {
+     "mocha": "bin/mocha.js"
+    }
+   }
+  },
+  "files": [
+   {
+    "path": "mocha/bin/mocha.js",
+    "text": "#!/usr/bin/env node\nconsole.log('hier');\nrequire('../lib/cli/cli').main();\n",
+    "years": 0.1
+   }
+  ],
+  "expect": {
+   "again": false,
+   "refused": [],
+   "why": "A line for debugging was written into the package's program, which now differs from the archive."
+  }
+ },
+ {
+  "id": "t009",
+  "name": "Izlet Bled 2023",
+  "files": [
+   {
+    "path": "dan 1/avtobus/IMG_{n}.jpg",
+    "size": 21000,
+    "count": 60,
+    "years": 1.5
+   },
+   {
+    "path": "dan 2/jezero/\u010doln/IMG_9{n}.jpg",
+    "size": 24000,
+    "count": 45,
+    "years": 1.5
+   },
+   {
+    "path": "program.pdf",
+    "size": 48000,
+    "years": 1.6
+   }
+  ],
+  "beside": [
+   {
+    "path": "Izlet Bled 2023.zip",
+    "zip": {}
+   }
+  ],
+  "expect": {
+   "again": true,
+   "refused": [],
+   "why": "Every photo of the school trip is in the zip next to it, down to the deepest folder."
+  }
+ },
+ {
+  "id": "t010",
+  "name": "Install\u00e1torok",
+  "files": [
+   {
+    "path": "LibreOffice_24.2_MacOS_aarch64.dmg",
+    "size": 2400000,
+    "years": 0.6
+   },
+   {
+    "path": "Inkscape-1.3.2.dmg",
+    "size": 1900000,
+    "years": 0.8
+   },
+   {
+    "path": "nyomtat\u00f3-illeszt\u0151.pkg",
+    "size": 600000,
+    "years": 2
+   }
+  ],
+  "expect": {
+   "again": false,
+   "refused": [],
+   "why": "Downloaded installers get no verdict, even when they can be loaded again."
+  }
+ },
+ {
+  "id": "t011",
+  "name": "node_modules",
+  "npm": {
+   "packages": {
+    "vue": "3.4.21",
+    "@tramplan/ui": "0.0.0"
+   },
+   "years": 0.3,
+   "changed": {
+    "@tramplan/ui": {
+     "resolved": "packages/ui",
+     "link": true
+    }
+   }
+  },
+  "files": [],
+  "expect": {
+   "again": false,
+   "refused": [],
+   "why": "One package is only a link to a workspace folder in the same project."
+  }
+ },
+ {
+  "id": "t012",
+  "name": "site_survey_final (rev C)",
+  "files": [
+   {
+    "path": "plan.dwg",
+    "size": 120000,
+    "years": 1.2,
+    "added": 0.02
+   },
+   {
+    "path": "plan.bak",
+    "size": 119000,
+    "years": 1.2,
+    "added": 0.4
+   },
+   {
+    "path": "notes copy 2.txt",
+    "size": 900,
+    "years": 1.2,
+    "added": 0.02
+   },
+   {
+    "path": "old/plan_rev B.dwg",
+    "size": 117000,
+    "years": 1.4,
+    "added": 0.02
+   }
+  ],
+  "beside": [
+   {
+    "path": "site_survey_final (rev C).zip",
+    "zip": {}
+   },
+   "site_survey_final (rev D).pdf"
+  ],
+  "expect": {
+   "again": true,
+   "refused": [],
+   "why": "The files were put here at different times, but the zip holds every one with the same content."
+  }
+ },
+ {
+  "id": "t013",
+  "name": "node_modules",
+  "npm": {
+   "packages": {
+    "tone": "14.7.77",
+    "webmidi": "3.1.8"
+   },
+   "years": 1.2
+  },
+  "files": [
+   {
+    "path": "tone/build/esm/source/buffer/Player.js",
+    "size": 5200,
+    "years": 1.2,
+    "packed": true
+   }
+  ],
+  "extras": [
+   {
+    "do": "empty",
+    "path": "tone/build/esm/source/buffer/muestras nuevas"
+   }
+  ],
+  "expect": {
+   "again": false,
+   "refused": [],
+   "why": "An empty folder was made deep inside a package, and its archive has no such folder."
+  }
+ },
+ {
+  "id": "t014",
+  "name": "node_modules",
+  "files": [
+   {
+    "path": ".yarn-integrity",
+    "size": 9000,
+    "years": 0.7
+   },
+   {
+    "path": "svelte/package.json",
+    "size": 4100,
+    "years": 0.7
+   },
+   {
+    "path": "svelte/index.js",
+    "size": 2000,
+    "years": 0.7
+   },
+   {
+    "path": "esm-env/package.json",
+    "size": 800,
+    "years": 0.7
+   }
+  ],
+  "beside": [
+   "package.json",
+   "yarn.lock"
+  ],
+  "expect": {
+   "again": false,
+   "refused": [],
+   "why": "These packages were installed by yarn, which gets no verdict."
+  }
+ },
+ {
+  "id": "t015",
+  "name": "plugin-calendario-main",
+  "files": [
+   {
+    "path": "calendario.php",
+    "size": 14000,
+    "years": 0.3
+   },
+   {
+    "path": "readme.txt",
+    "size": 2100,
+    "years": 0.6
+   },
+   {
+    "path": ".git/HEAD",
+    "size": 23,
+    "years": 0.5
+   },
+   {
+    "path": ".git/objects/4b/825dc642cb6eb9a060e54bf8d69288fbee4904",
+    "size": 170,
+    "years": 0.4
+   }
+  ],
+  "beside": [
+   {
+    "path": "plugin-calendario-main.zip",
+    "zip": {
+     "leave_out": [
+      ".git/HEAD",
+      ".git/objects/4b/825dc642cb6eb9a060e54bf8d69288fbee4904"
+     ]
+    }
+   }
+  ],
+  "expect": {
+   "again": false,
+   "refused": [],
+   "why": "Work went on after unpacking, and the history of changes exists only in this folder."
+  }
+ },
+ {
+  "id": "t016",
+  "name": "Partitions chorale",
+  "files": [
+   {
+    "path": "Kyrie/alto.pdf",
+    "size": 40000,
+    "years": 3
+   },
+   {
+    "path": "Kyrie/basse.pdf",
+    "size": 41000,
+    "years": 3
+   },
+   {
+    "path": ".localized",
+    "size": 0,
+    "years": 2
+   }
+  ],
+  "beside": [
+   {
+    "path": "Partitions chorale.zip",
+    "zip": {
+     "leave_out": [
+      ".localized"
+     ]
+    }
+   }
+  ],
+  "expect": {
+   "again": true,
+   "refused": [],
+   "why": "Only the empty .localized is missing in the zip, and that is macOS's own mark."
+  }
+ },
+ {
+  "id": "t017",
+  "name": ".venv",
+  "files": [
+   {
+    "path": "pyvenv.cfg",
+    "size": 240,
+    "years": 1
+   },
+   {
+    "path": "bin/activate",
+    "size": 2100,
+    "years": 1
+   },
+   {
+    "path": "lib/python3.12/site-packages/numpy/__init__.py",
+    "size": 17000,
+    "years": 1
+   },
+   {
+    "path": "lib/python3.12/site-packages/numpy/version.py",
+    "size": 300,
+    "years": 1
+   }
+  ],
+  "beside": [
+   "requirements.txt"
+  ],
+  "expect": {
+   "again": false,
+   "refused": [],
+   "why": "This is a virtual environment, which gets no verdict even with a list of its packages beside it."
+  }
+ },
+ {
+  "id": "t018",
+  "name": "__pycache__",
+  "files": [
+   {
+    "path": "tariff.cpython-312.pyc",
+    "size": 1100,
+    "years": 1.4,
+    "compiled_from": "tariff_until_june.py"
+   }
+  ],
+  "beside": [
+   {
+    "path": "tariff_until_june.py",
+    "text": "KWH = 0.31\nBASE = 12\n",
+    "years": 1.4
+   },
+   {
+    "path": "tariff.py",
+    "text": "KWH = 0.36\nBASE = 14\nNIGHT = 0.22\n",
+    "years": 0.1
+   }
+  ],
+  "expect": {
+   "again": false,
+   "refused": [],
+   "why": "The old script was set aside under a new name, and the script now in its place gives another result."
+  }
+ },
+ {
+  "id": "t019",
+  "name": "node_modules",
+  "npm": {
+   "packages": {
+    "@babel/core": "7.24.0",
+    "@babel/parser": "7.24.0",
+    "@babel/types": "7.24.0",
+    "@fontsource/inter": "5.0.16",
+    "@types/node": "20.11.24",
+    "@tanstack/query-core": "5.24.1",
+    "@tanstack/react-query": "5.24.1"
+   },
+   "years": 0.8
+  },
+  "files": [],
+  "expect": {
+   "again": true,
+   "refused": [],
+   "why": "Seven scoped packages of a Finnish ferry timetable, all as they were downloaded."
+  }
+ },
+ {
+  "id": "t020",
+  "name": "__pycache__",
+  "files": [
+   {
+    "path": "exchange_rates.cpython-312.pyc",
+    "size": 1100,
+    "years": 0.5,
+    "compiled_from": "exchange_rates.py"
+   },
+   {
+    "path": "_private_helpers.cpython-312.pyc",
+    "size": 1100,
+    "years": 0.5,
+    "compiled_from": "_private_helpers.py"
+   }
+  ],
+  "beside": [
+   {
+    "path": "exchange_rates.py",
+    "text": "BASE = 'TND'\n",
+    "years": 0.5
+   },
+   {
+    "path": "_private_helpers.py",
+    "text": "def _clean(s):\n    return s.strip()\n",
+    "years": 0.5
+   }
+  ],
+  "extras": [
+   {
+    "do": "quarantine",
+    "path": "exchange_rates.cpython-312.pyc"
+   }
+  ],
+  "expect": {
+   "again": true,
+   "refused": [],
+   "why": "The download mark on the compiled file is set by macOS and does not count."
+  }
+ },
+ {
+  "id": "t021",
+  "name": "__pycache__",
+  "files": [
+   {
+    "path": "wave_model.cpython-312.pyc",
+    "size": 1100,
+    "years": 0.6,
+    "compiled_from": "wave_model.py"
+   },
+   {
+    "path": "wave_model.speed-4.py312.nbi",
+    "size": 1400,
+    "years": 0.5
+   },
+   {
+    "path": "wave_model.speed-4.py312.1.nbc",
+    "size": 38000,
+    "years": 0.5
+   }
+  ],
+  "beside": [
+   {
+    "path": "wave_model.py",
+    "text": "import math\ndef speed(d):\n    return math.sqrt(9.81 * d)\n",
+    "years": 0.6
+   }
+  ],
+  "expect": {
+   "again": false,
+   "refused": [],
+   "why": "A number-crunching library keeps its machine code here, which Python itself would not make."
+  }
+ },
+ {
+  "id": "t022",
+  "name": "node_modules",
+  "npm": {
+   "packages": {
+    "three": "0.161.0",
+    "cannon-es": "0.20.0"
+   },
+   "years": 0.9
+  },
+  "files": [
+   {
+    "path": "three/examples/fonts/droid/droid_sans_bold.typeface.json",
+    "size": 61000,
+    "years": 0.9,
+    "packed": true
+   }
+  ],
+  "extras": [
+   {
+    "do": "quarantine",
+    "path": "three/examples/fonts/droid/droid_sans_bold.typeface.json"
+   }
+  ],
+  "expect": {
+   "again": true,
+   "refused": [],
+   "why": "The download mark on one file is added by macOS and does not count."
+  }
+ },
+ {
+  "id": "t023",
+  "name": "press_photos_regatta",
+  "files": [
+   {
+    "path": "boat {n}.jpg",
+    "size": 52000,
+    "count": 20,
+    "years": 1
+   }
+  ],
+  "beside": [
+   {
+    "path": "press_photos_regatta.zip",
+    "zip": {}
+   }
+  ],
+  "extras": [
+   {
+    "do": "tag",
+    "path": "boat 014.jpg"
+   }
+  ],
+  "expect": {
+   "again": false,
+   "refused": [],
+   "why": "The Finder tag on one picture was set by hand and is not in the zip."
+  }
+ },
+ {
+  "id": "t024",
+  "name": "node_modules",
+  "npm": {
+   "packages": {
+    "i18n-iso-countries": "7.11.0",
+    "slugify": "1.6.6"
+   },
+   "years": 2
+  },
+  "files": [
+   {
+    "path": "slugify/test/fixtures/cr\u00e8me br\u00fbl\u00e9e.txt",
+    "size": 90,
+    "years": 2,
+    "packed": true
+   },
+   {
+    "path": "slugify/test/fixtures/\u0141\u00f3d\u017a.txt",
+    "size": 70,
+    "years": 2,
+    "packed": true
+   },
+   {
+    "path": "i18n-iso-countries/langs/extra/\u00edslenska.json",
+    "size": 4100,
+    "years": 2,
+    "packed": true
+   }
+  ],
+  "expect": {
+   "again": true,
+   "refused": [],
+   "why": "The files with accented names came in the package's own archive."
+  }
+ },
+ {
+  "id": "t025",
+  "name": "Library",
+  "files": [
+   {
+    "path": "ArtifactDB",
+    "size": 300000,
+    "years": 0.5
+   },
+   {
+    "path": "SourceAssetDB",
+    "size": 120000,
+    "years": 0.5
+   },
+   {
+    "path": "ScriptAssemblies/Assembly-CSharp.dll",
+    "size": 45000,
+    "years": 0.5
+   },
+   {
+    "path": "Artifacts/0a/0a{n}",
+    "size": 3000,
+    "count": 40,
+    "years": 0.5
+   }
+  ],
+  "beside": [
+   "Assets.csproj"
+  ],
+  "expect": {
+   "again": false,
+   "refused": [],
+   "why": "A game engine's import folder is made by the engine, and only the three cases get a verdict."
+  }
+ },
+ {
+  "id": "t026",
+  "name": "node_modules",
+  "npm": {
+   "packages": {
+    "better-sqlite3": "9.4.3",
+    "bindings": "1.5.0"
+   },
+   "years": 1
+  },
+  "files": [
+   {
+    "path": "better-sqlite3/build/Release/better_sqlite3.node",
+    "size": 1900000,
+    "years": 1
+   }
+  ],
+  "expect": {
+   "again": false,
+   "refused": [],
+   "why": "The install script compiled a database driver on this Mac, and that file is in no archive."
+  }
+ },
+ {
+  "id": "t027",
+  "name": "\u0648\u0635\u0641\u0627\u062a",
+  "files": [
+   {
+    "path": "\u062e\u0628\u0632.pdf",
+    "size": 31000,
+    "years": 2
+   },
+   {
+    "path": "\u65e5\u672c\u8a9e/\u5473\u564c\u6c41.pdf",
+    "size": 28000,
+    "years": 2
+   },
+   {
+    "path": "\u0635\u0648\u0631/\u0635\u0648\u0631\u0629 {n}.jpg",
+    "size": 15000,
+    "count": 12,
+    "years": 2
+   }
+  ],
+  "beside": [
+   {
+    "path": "\u0648\u0635\u0641\u0627\u062a.zip",
+    "zip": {}
+   },
+   "notes.txt"
+  ],
+  "expect": {
+   "again": true,
+   "refused": [],
+   "why": "The names are in Arabic and Japanese, and the zip holds each file with the same content."
+  }
+ },
+ {
+  "id": "t028",
+  "name": "vendor",
+  "files": [
+   {
+    "path": "autoload.php",
+    "size": 770,
+    "years": 1.2
+   },
+   {
+    "path": "composer/installed.json",
+    "size": 31000,
+    "years": 1.2
+   },
+   {
+    "path": "monolog/monolog/src/Monolog/Logger.php",
+    "size": 24000,
+    "years": 1.2
+   }
+  ],
+  "beside": [
+   "composer.json",
+   "composer.lock"
+  ],
+  "expect": {
+   "again": false,
+   "refused": [],
+   "why": "These are PHP libraries from Composer, and only the three cases get a verdict."
+  }
+ },
+ {
+  "id": "t029",
+  "name": "node_modules",
+  "npm": {
+   "packages": {
+    "chart.js": "4.4.2",
+    "chartjs-plugin-datalabels": "2.2.0"
+   },
+   "years": 1
+  },
+  "files": [
+   {
+    "path": "chart.js/docs/colours/palettes.md",
+    "size": 3300,
+    "years": 1,
+    "packed": true
+   }
+  ],
+  "extras": [
+   {
+    "do": "tag",
+    "path": "chart.js/docs/colours/palettes.md"
+   }
+  ],
+  "expect": {
+   "again": false,
+   "refused": [],
+   "why": "One file carries a Finder tag that npm would not set again."
+  }
+ },
+ {
+  "id": "t030",
+  "name": "\u03a0\u03c1\u03bf\u03cb\u03c0\u03bf\u03bb\u03bf\u03b3\u03b9\u03c3\u03bc\u03cc\u03c2",
+  "files": [
+   {
+    "path": "\u03ad\u03be\u03bf\u03b4\u03b1.csv",
+    "text": "item;eur\nroof;4180\npaint;0620\n",
+    "years": 0.8
+   },
+   {
+    "path": "\u03c3\u03c7\u03ad\u03b4\u03b9\u03bf.pdf",
+    "size": 54000,
+    "years": 0.8
+   }
+  ],
+  "beside": [
+   {
+    "path": "\u03a0\u03c1\u03bf\u03cb\u03c0\u03bf\u03bb\u03bf\u03b3\u03b9\u03c3\u03bc\u03cc\u03c2.zip",
+    "zip": {
+     "other_content": [
+      "\u03ad\u03be\u03bf\u03b4\u03b1.csv"
+     ]
+    }
+   }
+  ],
+  "expect": {
+   "again": false,
+   "refused": [],
+   "why": "One amount was corrected without changing the length of the file, so its content is another one."
+  }
+ },
+ {
+  "id": "t031",
+  "name": "dist",
+  "files": [
+   {
+    "path": "index.html",
+    "size": 1400,
+    "years": 0.2
+   },
+   {
+    "path": "assets/index-B7c{n}.js",
+    "size": 72000,
+    "count": 5,
+    "years": 0.2
+   },
+   {
+    "path": "assets/style-Dk2.css",
+    "size": 18000,
+    "years": 0.2
+   }
+  ],
+  "beside": [
+   "package.json",
+   "vite.config.js"
+  ],
+  "expect": {
+   "again": false,
+   "refused": [],
+   "why": "The web pages were built from the project beside it, and build folders get no verdict."
+  }
+ },
+ {
+  "id": "t032",
+  "name": "node_modules",
+  "npm": {
+   "packages": {
+    "@angular/cli": "17.2.1",
+    "rxjs": "7.8.1",
+    "tslib": "2.6.2"
+   },
+   "years": 0.7,
+   "bin": {
+    "@angular/cli": {
+     "ng": "bin/ng.js"
+    }
+   }
+  },
+  "files": [],
+  "expect": {
+   "again": true,
+   "refused": [],
+   "why": "The scoped package brings the program and npm made its link."
+  }
+ },
+ {
+  "id": "t033",
+  "name": "node_modules",
+  "npm": {
+   "packages": {
+    "gatsby-plugin-image": "3.13.1",
+    "sharp": "0.32.6"
+   },
+   "years": 1.9
+  },
+  "files": [
+   {
+    "path": "sharp/lib/resize.js.orig",
+    "size": 19000,
+    "years": 1.2
+   }
+  ],
+  "expect": {
+   "again": false,
+   "refused": [],
+   "why": "A patch tool kept the file as it was before the patch, and no archive holds that copy."
+  }
+ },
+ {
+  "id": "t034",
+  "name": "node_modules",
+  "npm": {
+   "packages": {
+    "ansi-regex": "5.0.1",
+    "balanced-match": "1.0.2",
+    "brace-expansion": "1.1.11",
+    "callsites": "3.1.0",
+    "chownr": "2.0.0",
+    "color-name": "1.1.4",
+    "concat-map": "0.0.1",
+    "deep-is": "0.1.4",
+    "delayed-stream": "1.0.0",
+    "depd": "2.0.0",
+    "ee-first": "1.1.1",
+    "encodeurl": "1.0.2",
+    "escape-html": "1.0.3",
+    "esutils": "2.0.3",
+    "etag": "1.8.1",
+    "fast-deep-equal": "3.1.3",
+    "forwarded": "0.2.0",
+    "fresh": "0.5.2",
+    "fs.realpath": "1.0.0",
+    "has-flag": "4.0.0",
+    "imurmurhash": "0.1.4",
+    "inflight": "1.0.6",
+    "inherits": "2.0.4",
+    "ipaddr.js": "1.9.1",
+    "is-extglob": "2.1.1",
+    "isexe": "2.0.0",
+    "json-buffer": "3.0.1",
+    "keyv": "4.5.4",
+    "lodash.merge": "4.6.2",
+    "media-typer": "0.3.0",
+    "merge-descriptors": "1.0.1",
+    "methods": "1.1.2",
+    "ms": "2.1.3",
+    "natural-compare": "1.4.0",
+    "negotiator": "0.6.3",
+    "once": "1.4.0",
+    "parent-module": "1.0.1",
+    "parseurl": "1.3.3",
+    "path-key": "3.1.1",
+    "range-parser": "1.2.1"
+   },
+   "years": 1.3
+  },
+  "files": [],
+  "expect": {
+   "again": true,
+   "refused": [],
+   "why": "Forty small packages of a Brazilian bakery's order form, none of them touched."
+  }
+ },
+ {
+  "id": "t035",
+  "name": "Pods",
+  "files": [
+   {
+    "path": "Manifest.lock",
+    "size": 1800,
+    "years": 2
+   },
+   {
+    "path": "Alamofire/Source/Core/Session.swift",
+    "size": 61000,
+    "years": 2
+   },
+   {
+    "path": "Pods.xcodeproj/project.pbxproj",
+    "size": 88000,
+    "years": 2
+   }
+  ],
+  "beside": [
+   "Podfile",
+   "Podfile.lock"
+  ],
+  "expect": {
+   "again": false,
+   "refused": [],
+   "why": "Libraries for an iPhone app from CocoaPods get no verdict."
+  }
+ },
+ {
+  "id": "t036",
+  "name": "node_modules",
+  "files": [
+   {
+    "path": ".modules.yaml",
+    "size": 2100,
+    "years": 0.4
+   },
+   {
+    "path": ".pnpm/lock.yaml",
+    "size": 12000,
+    "years": 0.4
+   },
+   {
+    "path": ".pnpm/hono@4.0.9/node_modules/hono/package.json",
+    "size": 3900,
+    "years": 0.4
+   }
+  ],
+  "beside": [
+   "package.json",
+   "pnpm-lock.yaml"
+  ],
+  "expect": {
+   "again": false,
+   "refused": [],
+   "why": "These packages were installed by pnpm, which gets no verdict."
+  }
+ },
+ {
+  "id": "t037",
+  "name": "node_modules",
+  "npm": {
+   "packages": {
+    "vite": "5.1.4",
+    "rollup": "4.12.0"
+   },
+   "years": 0.3
+  },
+  "files": [],
+  "extras": [
+   {
+    "do": "fifo",
+    "path": ".vite-dev.pipe"
+   }
+  ],
+  "expect": {
+   "again": false,
+   "refused": [
+    "fifo"
+   ],
+   "why": "A pipe that a crashed development server left behind lies among the packages."
+  }
+ },
+ {
+  "id": "t038",
+  "name": "node_modules",
+  "npm": {
+   "packages": {
+    "pino": "8.19.0",
+    "sonic-boom": "3.8.0"
+   },
+   "years": 0.8
+  },
+  "files": [],
+  "beside": [
+   {
+    "path": ".npmrc",
+    "text": "omit=optional\nlegacy-peer-deps=true\n",
+    "years": 0.8
+   }
+  ],
+  "expect": {
+   "again": false,
+   "refused": [],
+   "why": "A settings file for npm lies next to the folder and can lead it to other packages."
+  }
+ },
+ {
+  "id": "t039",
+  "name": "node_modules",
+  "npm": {
+   "packages": {
+    "express": "4.18.3",
+    "body-parser": "1.20.2",
+    "cookie": "0.5.0",
+    "debug": "2.6.9",
+    "finalhandler": "1.2.0",
+    "qs": "6.11.0",
+    "send": "0.18.0",
+    "vary": "1.1.2",
+    "unpipe": "1.0.0"
+   },
+   "years": 2.2,
+   "cache": {
+    "vary": "gone"
+   }
+  },
+  "files": [],
+  "expect": {
+   "again": false,
+   "refused": [],
+   "why": "The archive of one small package among nine is no longer in npm's cache."
+  }
+ },
+ {
+  "id": "t040",
+  "name": "__pycache__ kopie",
+  "files": [
+   {
+    "path": "bus_lines.cpython-312.pyc",
+    "size": 1100,
+    "years": 1,
+    "compiled_from": "bus_lines.py"
+   }
+  ],
+  "beside": [
+   {
+    "path": "bus_lines.py",
+    "text": "LINES = [4, 18]\n",
+    "years": 1
+   }
+  ],
+  "expect": {
+   "again": false,
+   "refused": [],
+   "why": "This is a renamed copy, and Python only ever writes to a folder called __pycache__."
+  }
+ },
+ {
+  "id": "t041",
+  "name": "typeface_sketches_1998",
+  "files": [
+   {
+    "path": "Grotesk regular",
+    "size": 47000,
+    "years": 12
+   },
+   {
+    "path": "Grotesk bold",
+    "size": 48000,
+    "years": 12
+   },
+   {
+    "path": "specimen.eps",
+    "size": 90000,
+    "years": 12
+   }
+  ],
+  "beside": [
+   {
+    "path": "typeface_sketches_1998.zip",
+    "zip": {}
+   }
+  ],
+  "extras": [
+   {
+    "do": "fork",
+    "path": "Grotesk bold"
+   }
+  ],
+  "expect": {
+   "again": false,
+   "refused": [],
+   "why": "An old drawing carries a second part that is attached to the file and not in the zip."
+  }
+ },
+ {
+  "id": "t042",
+  "name": "__pycache__",
+  "files": [
+   {
+    "path": "choir_rota.cpython-312.pyc",
+    "size": 1100,
+    "years": 1.3,
+    "compiled_from": "choir_rota.py"
+   },
+   {
+    "path": ".attendance.cpython-312.pyc.icloud",
+    "size": 190,
+    "years": 1
+   }
+  ],
+  "beside": [
+   {
+    "path": "choir_rota.py",
+    "text": "VOICES = ['alto', 'bas']\n",
+    "years": 1.3
+   },
+   {
+    "path": "attendance.py",
+    "text": "PRESENT = []\n",
+    "years": 1.3
+   }
+  ],
+  "expect": {
+   "again": false,
+   "refused": [],
+   "why": "One entry is only iCloud's placeholder for a file that was moved off the Mac."
+  }
+ },
+ {
+  "id": "t043",
+  "name": "__pycache__",
+  "files": [
+   {
+    "path": "well_logs.cpython-312.pyc",
+    "size": 1100,
+    "years": 2.3,
+    "compiled_from": "well_logs.py"
+   }
+  ],
+  "beside": [
+   {
+    "path": "well_logs.py",
+    "text": "DEPTH = 420\n",
+    "years": 2.3
+   }
+  ],
+  "extras": [
+   {
+    "do": "hardlink_outside",
+    "path": "well_logs.cpython-312.pyc"
+   }
+  ],
+  "expect": {
+   "again": false,
+   "refused": [
+    "hardlink_outside"
+   ],
+   "why": "The compiled file has a second name somewhere outside the folder."
+  }
+ },
+ {
+  "id": "t044",
+  "name": "node_modules",
+  "npm": {
+   "packages": {
+    "commander": "11.1.0",
+    "kleur": "4.1.5"
+   },
+   "years": 1.7
+  },
+  "files": [],
+  "beside": [
+   "npm-shrinkwrap.json"
+  ],
+  "expect": {
+   "again": false,
+   "refused": [],
+   "why": "A second kind of lock file lies next to the folder, and npm would follow that one."
+  }
+ },
+ {
+  "id": "t045",
+  "name": "node_modules",
+  "npm": {
+   "packages": {
+    "babel-loader": "9.1.3",
+    "webpack": "5.90.3"
+   },
+   "years": 0.6
+  },
+  "files": [
+   {
+    "path": ".cache/babel-loader/3f9a{n}.json",
+    "size": 4200,
+    "count": 18,
+    "years": 0.3
+   }
+  ],
+  "expect": {
+   "again": false,
+   "refused": [],
+   "why": "The build tool keeps its own compiled results in a hidden folder among the packages."
+  }
+ },
+ {
+  "id": "t046",
+  "name": "ringing-records-export",
+  "files": [
+   {
+    "path": "records.sqlite",
+    "size": 200000,
+    "years": 1
+   },
+   {
+    "path": "records.sqlite-wal",
+    "size": 41000,
+    "years": 0.2
+   },
+   {
+    "path": "records.sqlite-shm",
+    "size": 32768,
+    "years": 0.2
+   }
+  ],
+  "beside": [
+   {
+    "path": "ringing-records-export.zip",
+    "zip": {
+     "leave_out": [
+      "records.sqlite-wal",
+      "records.sqlite-shm"
+     ]
+    }
+   }
+  ],
+  "expect": {
+   "again": false,
+   "refused": [],
+   "why": "The bird database was opened, and its newest entries are in a side file that is not in the zip."
+  }
+ },
+ {
+  "id": "t047",
+  "name": "__pycache__",
+  "files": [
+   {
+    "path": "grade_book.cpython-312.pyc",
+    "size": 1100,
+    "years": 1.5,
+    "compiled_from": "grade_book.py"
+   },
+   {
+    "path": "term_dates.cpython-312.pyc",
+    "size": 1100,
+    "years": 1.5,
+    "compiled_from": "term_dates.py"
+   }
+  ],
+  "beside": [
+   {
+    "path": "grade_book.py",
+    "text": "SCALE = 20\n",
+    "years": 1.5
+   },
+   {
+    "path": "term_dates.py",
+    "text": "WEEKS = 36\n",
+    "years": 1.5
+   }
+  ],
+  "extras": [
+   {
+    "do": "locked",
+    "path": "grade_book.cpython-312.pyc"
+   }
+  ],
+  "expect": {
+   "again": false,
+   "refused": [],
+   "why": "Somebody locked one of the files, and Python would make it without the lock."
+  }
+ },
+ {
+  "id": "t048",
+  "name": "__pycache__",
+  "files": [
+   {
+    "path": "hives.cpython-312.pyc",
+    "size": 1100,
+    "years": 0.9,
+    "compiled_from": "hives.py"
+   },
+   {
+    "path": "queens.cpython-312.pyc",
+    "size": 1100,
+    "years": 0.9,
+    "compiled_from": "queens.py"
+   },
+   {
+    "path": "swarms.cpython-312.pyc",
+    "size": 1100,
+    "years": 0.9,
+    "compiled_from": "swarms.py"
+   },
+   {
+    "path": "frames.cpython-312.pyc",
+    "size": 1100,
+    "years": 0.9,
+    "compiled_from": "frames.py"
+   },
+   {
+    "path": "honey.cpython-312.pyc",
+    "size": 1100,
+    "years": 0.9,
+    "compiled_from": "honey.py"
+   },
+   {
+    "path": "wax.cpython-312.pyc",
+    "size": 1100,
+    "years": 0.9,
+    "compiled_from": "wax.py"
+   },
+   {
+    "path": "mites.cpython-312.pyc",
+    "size": 1100,
+    "years": 0.9,
+    "compiled_from": "mites.py"
+   },
+   {
+    "path": "feeding.cpython-312.pyc",
+    "size": 1100,
+    "years": 0.9,
+    "compiled_from": "feeding.py"
+   },
+   {
+    "path": "weather.cpython-312.pyc",
+    "size": 1100,
+    "years": 0.9,
+    "compiled_from": "weather.py"
+   },
+   {
+    "path": "forage.cpython-312.pyc",
+    "size": 1100,
+    "years": 0.9,
+    "compiled_from": "forage.py"
+   },
+   {
+    "path": "labels.cpython-312.pyc",
+    "size": 1100,
+    "years": 0.9,
+    "compiled_from": "labels.py"
+   },
+   {
+    "path": "orders.cpython-312.pyc",
+    "size": 1100,
+    "years": 0.9,
+    "compiled_from": "orders.py"
+   },
+   {
+    "path": "export.cpython-312.pyc",
+    "size": 1100,
+    "years": 0.9,
+    "compiled_from": "export.py"
+   },
+   {
+    "path": "report.cpython-312.pyc",
+    "size": 1100,
+    "years": 0.9,
+    "compiled_from": "report.py"
+   }
+  ],
+  "beside": [
+   {
+    "path": "hives.py",
+    "text": "def hives_total(rows):\n    return sum(rows)\n",
+    "years": 0.9
+   },
+   {
+    "path": "queens.py",
+    "text": "def queens_total(rows):\n    return sum(rows)\n",
+    "years": 0.9
+   },
+   {
+    "path": "swarms.py",
+    "text": "def swarms_total(rows):\n    return sum(rows)\n",
+    "years": 0.9
+   },
+   {
+    "path": "frames.py",
+    "text": "def frames_total(rows):\n    return sum(rows)\n",
+    "years": 0.9
+   },
+   {
+    "path": "honey.py",
+    "text": "def honey_total(rows):\n    return sum(rows)\n",
+    "years": 0.9
+   },
+   {
+    "path": "wax.py",
+    "text": "def wax_total(rows):\n    return sum(rows)\n",
+    "years": 0.9
+   },
+   {
+    "path": "mites.py",
+    "text": "def mites_total(rows):\n    return sum(rows)\n",
+    "years": 0.9
+   },
+   {
+    "path": "feeding.py",
+    "text": "def feeding_total(rows):\n    return sum(rows)\n",
+    "years": 0.9
+   },
+   {
+    "path": "weather.py",
+    "text": "def weather_total(rows):\n    return sum(rows)\n",
+    "years": 0.9
+   },
+   {
+    "path": "forage.py",
+    "text": "def forage_total(rows):\n    return sum(rows)\n",
+    "years": 0.9
+   },
+   {
+    "path": "labels.py",
+    "text": "def labels_total(rows):\n    return sum(rows)\n",
+    "years": 0.9
+   },
+   {
+    "path": "orders.py",
+    "text": "def orders_total(rows):\n    return sum(rows)\n",
+    "years": 0.9
+   },
+   {
+    "path": "export.py",
+    "text": "def export_total(rows):\n    return sum(rows)\n",
+    "years": 0.9
+   },
+   {
+    "path": "report.py",
+    "text": "def report_total(rows):\n    return sum(rows)\n",
+    "years": 0.9
+   }
+  ],
+  "expect": {
+   "again": true,
+   "refused": [],
+   "why": "Fourteen modules of a beekeeping program, every one compiled from the source beside it."
+  }
+ },
+ {
+  "id": "t049",
+  "name": "skoleprojekt_vandm\u00f8ller",
+  "files": [
+   {
+    "path": "tekst/kapitel {n}.docx",
+    "size": 21000,
+    "count": 5,
+    "years": 1
+   },
+   {
+    "path": "billeder/1900/m\u00f8lle.jpg",
+    "size": 64000,
+    "years": 1
+   }
+  ],
+  "beside": [
+   {
+    "path": "skoleprojekt_vandm\u00f8ller.zip",
+    "zip": {}
+   }
+  ],
+  "extras": [
+   {
+    "do": "empty",
+    "path": "billeder/1900/mangler"
+   }
+  ],
+  "expect": {
+   "again": false,
+   "refused": [],
+   "why": "Somebody made an empty folder deep inside for pictures still to come, and the zip has none."
+  }
+ },
+ {
+  "id": "t050",
+  "name": "Kassenbuch Kleingartenverein",
+  "files": [
+   {
+    "path": "2019/Einnahmen & Ausgaben.xlsx",
+    "size": 33000,
+    "years": 5
+   },
+   {
+    "path": "2020/Einnahmen & Ausgaben.xlsx",
+    "size": 35000,
+    "years": 4
+   },
+   {
+    "path": "2020/Belege/Beleg {n}.pdf",
+    "size": 18000,
+    "count": 24,
+    "years": 4
+   }
+  ],
+  "beside": [
+   {
+    "path": "Kassenbuch Kleingartenverein.zip",
+    "zip": {}
+   }
+  ],
+  "expect": {
+   "again": true,
+   "refused": [],
+   "why": "The files look like somebody's own accounts, but each is in the zip with the same content."
+  }
+ },
+ {
+  "id": "t051",
+  "name": "__pycache__",
+  "files": [
+   {
+    "path": "__init__.cpython-312.pyc",
+    "size": 1100,
+    "years": 3,
+    "compiled_from": "__init__.py"
+   },
+   {
+    "path": "weave.cpython-312.pyc",
+    "size": 1100,
+    "years": 3,
+    "compiled_from": "weave.py"
+   }
+  ],
+  "beside": [
+   {
+    "path": "__init__.py",
+    "text": "\"\"\"Loom patterns.\"\"\"\n",
+    "years": 3
+   },
+   {
+    "path": "weave.py",
+    "text": "def shed(up):\n    return not up\n",
+    "years": 3
+   },
+   {
+    "path": "setup.py",
+    "text": "NAME = 'loom'\n",
+    "years": 3
+   },
+   {
+    "path": "try_colours.py",
+    "text": "print('indigo')\n",
+    "years": 3
+   }
+  ],
+  "expect": {
+   "again": true,
+   "refused": [],
+   "why": "Two sources were never compiled, but everything in the folder has its source."
+  }
+ },
+ {
+  "id": "t052",
+  "name": "Rogue_Harbour_win_mac",
+  "files": [
+   {
+    "path": "game.love",
+    "size": 900000,
+    "years": 2
+   },
+   {
+    "path": "README.txt",
+    "size": 1200,
+    "years": 2
+   },
+   {
+    "path": "saves/slot1.sav",
+    "size": 4400,
+    "years": 0.05
+   },
+   {
+    "path": "saves/slot2.sav",
+    "size": 4300,
+    "years": 0.9
+   }
+  ],
+  "beside": [
+   {
+    "path": "Rogue_Harbour_win_mac.zip",
+    "zip": {
+     "leave_out": [
+      "saves/slot1.sav",
+      "saves/slot2.sav"
+     ]
+    }
+   }
+  ],
+  "expect": {
+   "again": false,
+   "refused": [],
+   "why": "The unpacked game keeps its saved games in its own folder."
+  }
+ },
+ {
+  "id": "t053",
+  "name": "wheels",
+  "files": [
+   {
+    "path": "5f/a{n}/pyproj-3.6.{n}-cp312-cp312-macosx_14_0_arm64.whl",
+    "size": 150000,
+    "count": 9,
+    "years": 0.9
+   }
+  ],
+  "expect": {
+   "again": false,
+   "refused": [],
+   "why": "Ready-made Python packages kept by pip are a cache and get no verdict."
+  }
+ },
+ {
+  "id": "t054",
+  "name": "node_modules",
+  "npm": {
+   "packages": {
+    "escpos": "3.0.0-alpha.6"
+   },
+   "years": 5
+  },
+  "files": [],
+  "expect": {
+   "again": true,
+   "refused": [],
+   "why": "A single small package for a shop's till script, five years old but still in npm's cache."
+  }
+ },
+ {
+  "id": "t055",
+  "name": "weather-station-fw-2.4.1",
+  "files": [
+   {
+    "path": ".clang-format",
+    "size": 240,
+    "years": 3
+   },
+   {
+    "path": ".github/workflows/build.yml",
+    "size": 900,
+    "years": 3
+   },
+   {
+    "path": "lib/.gitkeep",
+    "size": 0,
+    "years": 3
+   },
+   {
+    "path": "src/main.cpp",
+    "size": 12000,
+    "years": 3
+   },
+   {
+    "path": "platformio.ini",
+    "size": 700,
+    "years": 3
+   },
+   {
+    "path": "tools/flash.sh",
+    "size": 400,
+    "years": 3
+   }
+  ],
+  "beside": [
+   {
+    "path": "weather-station-fw-2.4.1.zip",
+    "zip": {}
+   }
+  ],
+  "expect": {
+   "again": true,
+   "refused": [],
+   "why": "Hidden files, an empty file and a script were all unpacked from the zip unchanged."
+  }
+ },
+ {
+  "id": "t056",
+  "name": "Bitter-Schriften",
+  "files": [
+   {
+    "path": "static/Bitter-Black.ttf",
+    "size": 92000,
+    "years": 1
+   },
+   {
+    "path": "static/Bitter-Thin.ttf",
+    "size": 90000,
+    "years": 1
+   },
+   {
+    "path": "OFL.txt",
+    "size": 4300,
+    "years": 1
+   }
+  ],
+  "beside": [
+   {
+    "path": "Bitter-Schriften.zip",
+    "zip": {}
+   }
+  ],
+  "extras": [
+   {
+    "do": "quarantine",
+    "path": "static/Bitter-Black.ttf"
+   },
+   {
+    "do": "quarantine",
+    "path": "OFL.txt"
+   }
+  ],
+  "expect": {
+   "again": true,
+   "refused": [],
+   "why": "The mark that these fonts were downloaded is set by macOS and does not count."
+  }
+ },
+ {
+  "id": "t057",
+  "name": "__pycache__",
+  "files": [
+   {
+    "path": "invoice.cpython-312.pyc",
+    "size": 1100,
+    "years": 1,
+    "compiled_from": "invoice.py"
+   },
+   {
+    "path": "utils_old.cpython-312.pyc",
+    "size": 2100,
+    "years": 2
+   }
+  ],
+  "beside": [
+   {
+    "path": "invoice.py",
+    "text": "def total(net):\n    return net * 1.2\n",
+    "years": 1
+   },
+   {
+    "path": "helpers.py",
+    "text": "X = 3\n",
+    "years": 0.4
+   }
+  ],
+  "expect": {
+   "again": false,
+   "refused": [],
+   "why": "One compiled module lost its source when the script was renamed."
+  }
+ },
+ {
+  "id": "t058",
+  "name": "__pycache__",
+  "files": [
+   {
+    "path": "door_codes.cpython-312.pyc",
+    "size": 1100,
+    "years": 1,
+    "compiled_from": "door_codes.py"
+   }
+  ],
+  "beside": [
+   {
+    "path": "door_codes.py",
+    "text": "FLOORS = 6\n",
+    "years": 1
+   }
+  ],
+  "extras": [
+   {
+    "do": "mode",
+    "path": "door_codes.cpython-312.pyc",
+    "to": "600"
+   }
+  ],
+  "expect": {
+   "again": false,
+   "refused": [],
+   "why": "The permissions of one file were narrowed by hand and differ from what Python sets."
+  }
+ },
+ {
+  "id": "t059",
+  "name": "Umowy najmu 2018",
+  "files": [
+   {
+    "path": "lokal {n}.pdf",
+    "size": 26000,
+    "count": 11,
+    "years": 6
+   }
+  ],
+  "beside": [
+   {
+    "path": "Umowy najmu 2018.zip",
+    "zip": {}
+   }
+  ],
+  "extras": [
+   {
+    "do": "locked",
+    "path": "lokal 003.pdf"
+   }
+  ],
+  "expect": {
+   "again": false,
+   "refused": [],
+   "why": "One contract was locked by hand, and the zip would unpack it without the lock."
+  }
+ },
+ {
+  "id": "t060",
+  "name": "__pycache__",
+  "files": [
+   {
+    "path": "rosters.cpython-312.pyc",
+    "size": 1100,
+    "years": 0.7,
+    "compiled_from": "rosters.py"
+   },
+   {
+    "path": "dosage.cpython-312.pyc",
+    "size": 1100,
+    "years": 0.7,
+    "compiled_from": "dosage_before.py"
+   }
+  ],
+  "beside": [
+   {
+    "path": "rosters.py",
+    "text": "SHIFTS = ['fr\u00fch', 'sp\u00e4t']\n",
+    "years": 0.7
+   },
+   {
+    "path": "dosage_before.py",
+    "text": "MAX_ML = 15\n",
+    "years": 0.7
+   },
+   {
+    "path": "dosage.py",
+    "text": "MAX_ML = 10\n",
+    "years": 0.02
+   }
+  ],
+  "expect": {
+   "again": false,
+   "refused": [],
+   "why": "One digit in a script was changed later, so one compiled file no longer fits it."
+  }
+ },
+ {
+  "id": "t061",
+  "name": "__pycache__",
+  "files": [
+   {
+    "path": "scan_labels.cpython-312.pyc",
+    "size": 1100,
+    "years": 0.9,
+    "compiled_from": "scan_labels.py"
+   },
+   {
+    "path": "print_labels.cpython-312.pyc",
+    "size": 0,
+    "years": 0.9
+   }
+  ],
+  "beside": [
+   {
+    "path": "scan_labels.py",
+    "text": "DPI = 300\n",
+    "years": 0.9
+   },
+   {
+    "path": "print_labels.py",
+    "text": "COPIES = 2\n",
+    "years": 0.9
+   }
+  ],
+  "expect": {
+   "again": false,
+   "refused": [],
+   "why": "One of the files is empty after the disk ran full, so it was not compiled from anything."
+  }
+ },
+ {
+  "id": "t062",
+  "name": "node_modules",
+  "npm": {
+   "packages": {
+    "tape": "5.7.5",
+    "defined": "1.0.1"
+   },
+   "years": 3
+  },
+  "files": [
+   {
+    "path": "defined/.github/FUNDING.yml",
+    "size": 580,
+    "years": 3,
+    "packed": true
+   },
+   {
+    "path": "tape/NOTES my-todo.txt",
+    "size": 640,
+    "years": 3,
+    "packed": true
+   },
+   {
+    "path": "tape/lib/results.js.bak",
+    "size": 5200,
+    "years": 3,
+    "packed": true
+   }
+  ],
+  "expect": {
+   "again": true,
+   "refused": [],
+   "why": "The package ships its own notes, a hidden file and a backup file, so they come back with it."
+  }
+ },
+ {
+  "id": "t063",
+  "name": "node_modules",
+  "npm": {
+   "packages": {
+    "mqtt": "5.3.6",
+    "ws": "8.16.0"
+   },
+   "years": 1.5
+  },
+  "files": [
+   {
+    "path": "ws/package.json",
+    "text": "{\n  \"name\": \"ws\",\n  \"version\": \"8.16.0\",\n  \"main\": \"index.js\",\n  \"_where\": \"/srv/glasshouse\",\n  \"_phantomChildren\": {}\n}\n",
+    "years": 1.5
+   }
+  ],
+  "expect": {
+   "again": false,
+   "refused": [],
+   "why": "A tool added lines at the end of a package's own description file, so it differs from the archive."
+  }
+ },
+ {
+  "id": "t064",
+  "name": "node_modules",
+  "npm": {
+   "packages": {
+    "fastify": "4.26.1",
+    "autocannon": "7.15.0"
+   },
+   "years": 0.4,
+   "not_in_lock": [
+    "autocannon"
+   ]
+  },
+  "files": [],
+  "expect": {
+   "again": false,
+   "refused": [],
+   "why": "One package was tried out without saving it, and the lock file does not know it."
+  }
+ },
+ {
+  "id": "t065",
+  "name": "node_modules",
+  "npm": {
+   "packages": {
+    "leaflet": "1.9.4",
+    "ol": "8.2.0"
+   },
+   "years": 1.6
+  },
+  "files": [
+   {
+    "path": "ol/examples/data/icons/z{n}.png",
+    "size": 2300,
+    "count": 140,
+    "years": 0.02,
+    "packed": true
+   },
+   {
+    "path": "leaflet/dist/images/layers/2x/retina.png",
+    "size": 3100,
+    "years": 0.02,
+    "packed": true
+   }
+  ],
+  "expect": {
+   "again": true,
+   "refused": [],
+   "why": "A copying program gave the map icons new dates, but their content is that of the package."
+  }
+ },
+ {
+  "id": "t066",
+  "name": "node_modules",
+  "npm": {
+   "packages": {
+    "http-server": "14.1.1",
+    "opener": "1.5.2"
+   },
+   "years": 0.6,
+   "bin": {
+    "http-server": {
+     "http-server": "bin/http-server"
+    }
+   }
+  },
+  "files": [
+   {
+    "path": "http-server/bin/http-server",
+    "text": "#!/bin/sh\nexec node --max-old-space-size=512 /opt/kiosk/server.js \"$@\"\n",
+    "years": 0.6
+   }
+  ],
+  "expect": {
+   "again": false,
+   "refused": [],
+   "why": "The program of one package was replaced by a wrapper that starts it with other settings."
+  }
+ },
+ {
+  "id": "t067",
+  "name": "tender_documents_lot4",
+  "files": [
+   {
+    "path": "annex/prices.xlsx",
+    "size": 38000,
+    "years": 1.3
+   },
+   {
+    "path": "conditions.docx",
+    "size": 45000,
+    "years": 1.3
+   }
+  ],
+  "beside": [
+   {
+    "path": "tender_documents_lot4.zip",
+    "zip": {}
+   }
+  ],
+  "extras": [
+   {
+    "do": "acl",
+    "path": "annex/prices.xlsx"
+   }
+  ],
+  "expect": {
+   "again": false,
+   "refused": [],
+   "why": "An access list from the office server still hangs on one table."
+  }
+ },
+ {
+  "id": "t068",
+  "name": "Downloads",
+  "files": [
+   {
+    "path": "boarding pass.pdf",
+    "size": 40000,
+    "years": 0.1
+   },
+   {
+    "path": "karta.zip",
+    "size": 90000,
+    "years": 0.5
+   },
+   {
+    "path": "recept.pdf",
+    "size": 30000,
+    "years": 0.7
+   },
+   {
+    "path": "unnamed (3).jpg",
+    "size": 70000,
+    "years": 0.2
+   }
+  ],
+  "expect": {
+   "again": false,
+   "refused": [],
+   "why": "A family's downloads are of every kind, and a zip among them does not make the folder an unpacked one."
+  }
+ },
+ {
+  "id": "t069",
+  "name": "kurs_keramik_material",
+  "files": [
+   {
+    "path": "glasuren/rezept {n}.pdf",
+    "size": 14000,
+    "count": 9,
+    "years": 2
+   },
+   {
+    "path": "ofen.pdf",
+    "size": 22000,
+    "years": 2
+   }
+  ],
+  "beside": [
+   {
+    "path": "kurs_keramik_material.zip",
+    "zip": {}
+   }
+  ],
+  "extras": [
+   {
+    "do": "comment",
+    "path": "glasuren"
+   }
+  ],
+  "expect": {
+   "again": false,
+   "refused": [],
+   "why": "Somebody wrote a Finder comment on a subfolder, and unpacking does not bring it back."
+  }
+ },
+ {
+  "id": "t070",
+  "name": "__pycache__",
+  "files": [
+   {
+    "path": "soil_report.cpython-312.pyc",
+    "size": 1100,
+    "years": 1.7,
+    "compiled_from": "soil_report.py"
+   },
+   {
+    "path": "soil_report.cpython-312.opt-1.pyc",
+    "size": 1100,
+    "years": 1.5,
+    "compiled_from": "soil_report.py"
+   }
+  ],
+  "beside": [
+   {
+    "path": "soil_report.py",
+    "text": "def ph(v):\n    return sum(v) / len(v)\n",
+    "years": 1.7
+   }
+  ],
+  "expect": {
+   "again": true,
+   "refused": [],
+   "why": "Python made a normal and an optimised version from the same unchanged script."
+  }
+ },
+ {
+  "id": "t071",
+  "name": "Badsanierung Angebote - erledigt",
+  "files": [
+   {
+    "path": "Angebot {n}.pdf",
+    "size": 28000,
+    "count": 4,
+    "years": 1.2
+   }
+  ],
+  "beside": [
+   {
+    "path": "Badsanierung Angebote.zip",
+    "zip": {}
+   }
+  ],
+  "expect": {
+   "again": false,
+   "refused": [],
+   "why": "The folder was renamed when the work was done, and no zip next to it has the new name."
+  }
+ },
+ {
+  "id": "t072",
+  "name": "greenhouse-sensors-mk2",
+  "files": [
+   {
+    "path": "config.json",
+    "size": 600,
+    "years": 1
+   },
+   {
+    "path": "data/bay {n}.csv",
+    "size": 12000,
+    "count": 8,
+    "years": 1
+   },
+   {
+    "path": "firmware.bin",
+    "size": 140000,
+    "years": 1
+   }
+  ],
+  "beside": [
+   {
+    "path": "greenhouse-sensors-mk2.zip",
+    "zip": {
+     "other_content": [
+      "data/bay 006.csv"
+     ]
+    }
+   }
+  ],
+  "expect": {
+   "again": false,
+   "refused": [],
+   "why": "The logging device wrote further readings to the end of one table."
+  }
+ },
+ {
+  "id": "t073",
+  "name": "lezioni_violino",
+  "files": [
+   {
+    "path": "esercizi/scala {n}.pdf",
+    "size": 17000,
+    "count": 6,
+    "years": 1
+   },
+   {
+    "path": "brani fatti/gavotta.pdf",
+    "size": 26000,
+    "years": 1
+   },
+   {
+    "path": "brani fatti/minuetto.pdf",
+    "size": 25000,
+    "years": 1
+   }
+  ],
+  "beside": [
+   {
+    "path": "lezioni_violino.zip",
+    "zip": {
+     "leave_out": [
+      "brani fatti/gavotta.pdf",
+      "brani fatti/minuetto.pdf"
+     ]
+    }
+   }
+  ],
+  "expect": {
+   "again": false,
+   "refused": [],
+   "why": "One subfolder was renamed after unpacking, so its files are not in the zip under that name."
+  }
+ },
+ {
+  "id": "t074",
+  "name": "node_modules",
+  "npm": {
+   "packages": {
+    "typescript": "5.3.3",
+    "eslint": "8.57.0",
+    "prettier": "3.2.5"
+   },
+   "years": 1.1,
+   "bin": {
+    "typescript": {
+     "tsc": "bin/tsc",
+     "tsserver": "bin/tsserver"
+    },
+    "eslint": {
+     "eslint": "bin/eslint.js"
+    },
+    "prettier": {
+     "prettier": "bin/prettier.cjs"
+    }
+   }
+  },
+  "files": [],
+  "expect": {
+   "again": true,
+   "refused": [],
+   "why": "The links in .bin are the ones that npm makes for the programs these packages bring."
+  }
+ },
+ {
+  "id": "t075",
+  "name": "node_modules",
+  "npm": {
+   "packages": {
+    "kuromoji": "0.1.2",
+    "wanakana": "5.3.1",
+    "hangul-js": "0.2.6"
+   },
+   "years": 2.4
+  },
+  "files": [
+   {
+    "path": "kuromoji/dict/unk_char (compat).dat.gz",
+    "size": 82000,
+    "years": 2.4,
+    "packed": true
+   },
+   {
+    "path": "wanakana/docs/\u304b\u306a.md",
+    "size": 2200,
+    "years": 2.4,
+    "packed": true
+   },
+   {
+    "path": "hangul-js/test/\ud55c\uae00 #1.txt",
+    "size": 300,
+    "years": 2.4,
+    "packed": true
+   },
+   {
+    "path": "kuromoji/demo/a & b/100%.html",
+    "size": 900,
+    "years": 2.4,
+    "packed": true
+   }
+  ],
+  "expect": {
+   "again": true,
+   "refused": [],
+   "why": "The files with odd and non-Latin names all belong to the packages' own archives."
+  }
+ },
+ {
+  "id": "t076",
+  "name": "rapport_forage 2",
+  "files": [
+   {
+    "path": "coupe.pdf",
+    "size": 73000,
+    "years": 0.8
+   },
+   {
+    "path": "mesures.csv",
+    "size": 15000,
+    "years": 0.8
+   }
+  ],
+  "beside": [
+   {
+    "path": "rapport_forage.zip",
+    "zip": {}
+   }
+  ],
+  "expect": {
+   "again": false,
+   "refused": [],
+   "why": "The Finder unpacked a second time under a new name, and no zip has that name."
+  }
+ },
+ {
+  "id": "t077",
+  "name": "__pycache__",
+  "files": [
+   {
+    "path": "turnstile.cpython-39.pyc",
+    "size": 1100,
+    "years": 3,
+    "compiled_from": "turnstile.py"
+   },
+   {
+    "path": "turnstile.cpython-313.pyc",
+    "size": 1100,
+    "years": 3,
+    "compiled_from": "turnstile.py"
+   }
+  ],
+  "beside": [
+   {
+    "path": "turnstile.py",
+    "text": "GATES = 8\n",
+    "years": 3
+   }
+  ],
+  "expect": {
+   "again": false,
+   "refused": [],
+   "why": "The files were all made by another version of Python than the one that would make them again."
+  }
+ },
+ {
+  "id": "t078",
+  "name": "build",
+  "files": [
+   {
+    "path": "doktorarbeit.aux",
+    "size": 41000,
+    "years": 0.1
+   },
+   {
+    "path": "doktorarbeit.log",
+    "size": 66000,
+    "years": 0.1
+   },
+   {
+    "path": "doktorarbeit.toc",
+    "size": 7000,
+    "years": 0.1
+   },
+   {
+    "path": "doktorarbeit.pdf",
+    "size": 900000,
+    "years": 0.1
+   }
+  ],
+  "beside": [
+   "doktorarbeit.tex",
+   "literatur.bib"
+  ],
+  "expect": {
+   "again": false,
+   "refused": [],
+   "why": "The side files of a typeset thesis are not among the three cases."
+  }
+ },
+ {
+  "id": "t079",
+  "name": "moldes_costura_v3",
+  "files": [
+   {
+    "path": "talla {n}/pieza.svg",
+    "size": 5200,
+    "count": 200,
+    "years": 2
+   },
+   {
+    "path": "L\u00c9EME primero.txt",
+    "size": 800,
+    "years": 2
+   }
+  ],
+  "beside": [
+   {
+    "path": "moldes_costura_v3.zip",
+    "zip": {}
+   }
+  ],
+  "expect": {
+   "again": true,
+   "refused": [],
+   "why": "Two hundred cut patterns for a sewing workshop, all of them in the zip."
+  }
+ },
+ {
+  "id": "t080",
+  "name": "__pycache__",
+  "files": [
+   {
+    "path": "dye_recipes.cpython-312.pyc",
+    "size": 1100,
+    "years": 1,
+    "compiled_from": "dye_recipes.py"
+   }
+  ],
+  "beside": [
+   {
+    "path": "dye_recipes.py",
+    "text": "MORDANT = 'alum'\n",
+    "years": 1
+   }
+  ],
+  "extras": [
+   {
+    "do": "tag",
+    "path": "dye_recipes.cpython-312.pyc"
+   }
+  ],
+  "expect": {
+   "again": false,
+   "refused": [],
+   "why": "A Finder tag on the compiled file would not be set again by Python."
+  }
+ },
+ {
+  "id": "t081",
+  "name": "target",
+  "files": [
+   {
+    "path": "CACHEDIR.TAG",
+    "size": 177,
+    "years": 0.3
+   },
+   {
+    "path": ".rustc_info.json",
+    "size": 1500,
+    "years": 0.3
+   },
+   {
+    "path": "debug/deps/libgrain_scale-{n}.rlib",
+    "size": 40000,
+    "count": 22,
+    "years": 0.3
+   },
+   {
+    "path": "debug/grain-scale",
+    "size": 900000,
+    "years": 0.3
+   }
+  ],
+  "beside": [
+   "Cargo.toml",
+   "Cargo.lock"
+  ],
+  "expect": {
+   "again": false,
+   "refused": [],
+   "why": "This is what the Rust compiler built, and build folders get no verdict."
+  }
+ },
+ {
+  "id": "t082",
+  "name": "katalog_perhiasan",
+  "files": [
+   {
+    "path": "foto/cincin besar.jpg",
+    "size": 71000,
+    "years": 0.7
+   },
+   {
+    "path": "foto/gelang.jpg",
+    "size": 69000,
+    "years": 0.7
+   },
+   {
+    "path": "harga.pdf",
+    "size": 15000,
+    "years": 0.7
+   }
+  ],
+  "beside": [
+   {
+    "path": "katalog_perhiasan.zip",
+    "zip": {}
+   }
+  ],
+  "extras": [
+   {
+    "do": "link",
+    "path": "sampul.jpg",
+    "to": "foto/cincin besar.jpg"
+   }
+  ],
+  "expect": {
+   "again": false,
+   "refused": [],
+   "why": "A link now stands in for a picture, and no such link was in the zip."
+  }
+ },
+ {
+  "id": "t083",
+  "name": "__pycache__",
+  "files": [
+   {
+    "path": "tide_table.cpython-312.pyc",
+    "size": 1100,
+    "years": 0.01,
+    "compiled_from": "tide_table.py"
+   }
+  ],
+  "beside": [
+   {
+    "path": "tide_table.py",
+    "text": "PORT = 'Brest'\n\ndef height(h):\n    return round(h * 1.02, 2)\n",
+    "years": 2
+   }
+  ],
+  "expect": {
+   "again": true,
+   "refused": [],
+   "why": "The compiled file has a newer date than usual, but its content is what the unchanged script gives."
+  }
+ },
+ {
+  "id": "t084",
+  "name": "__pycache__",
+  "files": [
+   {
+    "path": "ferry_fares.cpython-312.pyc",
+    "size": 1100,
+    "years": 0.9,
+    "compiled_from": "ferry_fares.py"
+   },
+   {
+    "path": "cabins.cpython-312.pyc",
+    "size": 1100,
+    "years": 0.9,
+    "compiled_from": "cabins.py"
+   },
+   {
+    "path": "ferry_fares.cpython-311.pyc",
+    "size": 1100,
+    "years": 0.9,
+    "compiled_from": "ferry_fares.py"
+   }
+  ],
+  "beside": [
+   {
+    "path": "ferry_fares.py",
+    "text": "ADULT = 41\nCHILD = 20\n",
+    "years": 0.9
+   },
+   {
+    "path": "cabins.py",
+    "text": "DECKS = 5\n",
+    "years": 0.9
+   }
+  ],
+  "expect": {
+   "again": false,
+   "refused": [],
+   "why": "One of the three files was made by an older Python, about which nothing can be said."
+  }
+ },
+ {
+  "id": "t085",
+  "name": "camino_notas",
+  "files": [
+   {
+    "path": "diario.txt",
+    "text": "Dia 1: lluvia.\nDia 2: sol.\nDia 3: ampollas, 24 km.\n",
+    "years": 0.1
+   },
+   {
+    "path": "mapa.pdf",
+    "size": 82000,
+    "years": 0.6
+   }
+  ],
+  "beside": [
+   {
+    "path": "camino_notas.zip",
+    "zip": {
+     "other_content": [
+      "diario.txt"
+     ]
+    }
+   }
+  ],
+  "expect": {
+   "again": false,
+   "refused": [],
+   "why": "The walking diary got new lines at its end after it had been unpacked."
+  }
+ },
+ {
+  "id": "t086",
+  "name": "presentes_de_natal",
+  "files": [
+   {
+    "path": "lista.numbers",
+    "size": 51000,
+    "years": 1
+   },
+   {
+    "path": "surpresa.pdf",
+    "size": 33000,
+    "years": 1
+   }
+  ],
+  "beside": [
+   {
+    "path": "presentes_de_natal.zip",
+    "zip": {}
+   }
+  ],
+  "extras": [
+   {
+    "do": "hidden",
+    "path": "surpresa.pdf"
+   }
+  ],
+  "expect": {
+   "again": false,
+   "refused": [],
+   "why": "One file was hidden by hand after it had been unpacked."
+  }
+ },
+ {
+  "id": "t087",
+  "name": "anbudsunderlag_skola",
+  "files": [
+   {
+    "path": "kalkyl.ods",
+    "size": 42000,
+    "years": 0.5
+   },
+   {
+    "path": "ritningar/plan {n}.pdf",
+    "size": 50000,
+    "count": 6,
+    "years": 0.5
+   },
+   {
+    "path": ".~lock.kalkyl.ods#",
+    "size": 92,
+    "years": 0.1
+   }
+  ],
+  "beside": [
+   {
+    "path": "anbudsunderlag_skola.zip",
+    "zip": {
+     "leave_out": [
+      ".~lock.kalkyl.ods#"
+     ]
+    }
+   }
+  ],
+  "expect": {
+   "again": false,
+   "refused": [],
+   "why": "An office program left its lock file here, which is not in the zip."
+  }
+ },
+ {
+  "id": "t088",
+  "name": "node_modules",
+  "npm": {
+   "packages": {
+    "prisma": "5.10.2",
+    "@prisma/client": "5.10.2"
+   },
+   "years": 0.5
+  },
+  "files": [
+   {
+    "path": ".prisma/client/schema.prisma",
+    "size": 2700,
+    "years": 0.4
+   },
+   {
+    "path": ".prisma/client/index.d.ts",
+    "size": 96000,
+    "years": 0.4
+   }
+  ],
+  "expect": {
+   "again": false,
+   "refused": [],
+   "why": "The database client was generated from the project's own schema and does not come from npm."
+  }
+ },
+ {
+  "id": "t089",
+  "name": "node_modules",
+  "npm": {
+   "packages": {
+    "pdfkit": "0.14.0"
+   },
+   "years": 0.7
+  },
+  "files": [
+   {
+    "path": "pdfkit/tools/render.js",
+    "size": 2600,
+    "years": 0.7,
+    "packed": true
+   }
+  ],
+  "extras": [
+   {
+    "do": "link",
+    "path": ".bin/facture",
+    "to": "pdfkit/tools/render.js"
+   }
+  ],
+  "expect": {
+   "again": false,
+   "refused": [],
+   "why": "Somebody made a short name in .bin that no package lists."
+  }
+ },
+ {
+  "id": "t090",
+  "name": "org.qgis.QGIS3",
+  "files": [
+   {
+    "path": "http/tile{n}.d",
+    "size": 9000,
+    "count": 60,
+    "years": 0.4
+   },
+   {
+    "path": "prepared/scratch.d",
+    "size": 400,
+    "years": 0.1
+   }
+  ],
+  "expect": {
+   "again": false,
+   "refused": [],
+   "why": "A map program's stored tiles are an app cache and get no verdict."
+  }
+ },
+ {
+  "id": "t091",
+  "name": "node_modules",
+  "npm": {
+   "packages": {
+    "flatpickr": "4.6.13"
+   },
+   "years": 0.9
+  },
+  "files": [
+   {
+    "path": "flatpickr/dist/l10n/no.js",
+    "size": 2100,
+    "years": 0.9,
+    "packed": true
+   }
+  ],
+  "extras": [
+   {
+    "do": "link",
+    "path": "flatpickr/dist/l10n/nb.js",
+    "to": "flatpickr/dist/l10n/no.js"
+   }
+  ],
+  "expect": {
+   "again": false,
+   "refused": [],
+   "why": "A link stands where one of the package's language files should be, and npm makes no such link."
+  }
+ },
+ {
+  "id": "t092",
+  "name": "node_modules",
+  "npm": {
+   "packages": {
+    "d3-geo": "3.1.1",
+    "topojson-client": "3.1.0",
+    "d3-array": "3.2.4"
+   },
+   "years": 3.1,
+   "cache": {
+    "d3-geo": "damaged"
+   }
+  },
+  "files": [],
+  "expect": {
+   "again": false,
+   "refused": [],
+   "why": "A failing disk changed one byte in a cached archive, so it no longer has its hash."
+  }
+ },
+ {
+  "id": "t093",
+  "name": ".terraform",
+  "files": [
+   {
+    "path": "providers/registry.terraform.io/hashicorp/random/3.6.0/darwin_arm64/terraform-provider-random_v3.6.0_x5",
+    "size": 1500000,
+    "years": 0.6
+   },
+   {
+    "path": "modules/modules.json",
+    "size": 410,
+    "years": 0.6
+   }
+  ],
+  "beside": [
+   "main.tf",
+   ".terraform.lock.hcl"
+  ],
+  "expect": {
+   "again": false,
+   "refused": [],
+   "why": "These are add-ons that an infrastructure tool fetched, and only the three cases get a verdict."
+  }
+ },
+ {
+  "id": "t094",
+  "name": "__pycache__",
+  "files": [
+   {
+    "path": "looms.cpython-312.pyc",
+    "size": 1100,
+    "years": 1.1,
+    "compiled_from": "looms.py"
+   }
+  ],
+  "beside": [
+   {
+    "path": "looms.py",
+    "text": "WARP = 640\n",
+    "years": 1.1
+   }
+  ],
+  "extras": [
+   {
+    "do": "empty",
+    "path": "alt"
+   }
+  ],
+  "expect": {
+   "again": false,
+   "refused": [],
+   "why": "An empty folder lies among the compiled files, and Python makes none."
+  }
+ },
+ {
+  "id": "t095",
+  "name": "__pycache__",
+  "files": [
+   {
+    "path": "stock_sync.cpython-312.pyc",
+    "size": 1100,
+    "years": 0.7,
+    "compiled_from": "stock_sync.py"
+   }
+  ],
+  "beside": [
+   {
+    "path": "stock_sync.py",
+    "text": "SHOPS = 3\n",
+    "years": 0.7
+   }
+  ],
+  "extras": [
+   {
+    "do": "attribute",
+    "path": "stock_sync.cpython-312.pyc"
+   }
+  ],
+  "expect": {
+   "again": false,
+   "refused": [],
+   "why": "Another program attached a note of its own to one compiled file."
+  }
+ },
+ {
+  "id": "t096",
+  "name": "node_modules",
+  "npm": {
+   "packages": {
+    "serialport": "12.0.0",
+    "@serialport/parser-readline": "12.0.0",
+    "johnny-five": "2.1.0"
+   },
+   "years": 0.4,
+   "bin": {
+    "serialport": {
+     "serialport-list": "dist/list.js"
+    }
+   }
+  },
+  "files": [
+   {
+    "path": "johnny-five/yarn.lock",
+    "size": 24000,
+    "years": 0.4,
+    "packed": true
+   },
+   {
+    "path": "johnny-five/eg/node-red/package-lock.json",
+    "size": 18000,
+    "years": 0.4,
+    "packed": true
+   }
+  ],
+  "expect": {
+   "again": true,
+   "refused": [],
+   "why": "The lock files of other people's tools inside a package came with the package."
+  }
+ },
+ {
+  "id": "t097",
+  "name": "backup_hoteles_2022",
+  "files": [
+   {
+    "path": "reservas.csv",
+    "size": 82000,
+    "years": 2.5
+   },
+   {
+    "path": "habitaciones.csv",
+    "size": 9000,
+    "years": 2.5
+   }
+  ],
+  "beside": [
+   "backup_hoteles_2022.zip"
+  ],
+  "expect": {
+   "again": false,
+   "refused": [],
+   "why": "The file next to it is called a zip but holds nothing that could be unpacked."
+  }
+ },
+ {
+  "id": "t098",
+  "name": "node_modules",
+  "npm": {
+   "packages": {
+    "moment-timezone": "0.5.45",
+    "moment": "2.30.1"
+   },
+   "years": 2
+  },
+  "files": [
+   {
+    "path": "moment-timezone/data/packed/latest.json",
+    "size": 180000,
+    "years": 2,
+    "packed": true
+   }
+  ],
+  "extras": [
+   {
+    "do": "hardlink_outside",
+    "path": "moment-timezone/data/packed/latest.json"
+   }
+  ],
+  "expect": {
+   "again": false,
+   "refused": [
+    "hardlink_outside"
+   ],
+   "why": "A program that merges equal files gave one of them a second name outside the folder."
+  }
+ },
+ {
+  "id": "t099",
+  "name": "mapy_szlaki",
+  "files": [
+   {
+    "path": "tatry/szlak {n}.gpx",
+    "size": 9000,
+    "count": 14,
+    "years": 1
+   },
+   {
+    "path": "tatry/.DS_Store",
+    "size": 6148,
+    "years": 0.5
+   }
+  ],
+  "beside": [
+   {
+    "path": "mapy_szlaki.zip",
+    "zip": {
+     "leave_out": [
+      "tatry/.DS_Store"
+     ]
+    }
+   }
+  ],
+  "expect": {
+   "again": false,
+   "refused": [],
+   "why": "One folder holds a .DS_Store that the Finder did not write and that is not in the zip."
+  }
+ },
+ {
+  "id": "t100",
+  "name": "\u043a\u043d\u0438\u0433\u0438 \u0434\u043b\u044f \u0434\u0430\u0447\u0438",
+  "files": [
+   {
+    "path": "\u0441\u0430\u0434.epub",
+    "size": 210000,
+    "years": 3
+   },
+   {
+    "path": "\u0442\u0435\u043f\u043b\u0438\u0446\u0430.epub",
+    "size": 190000,
+    "years": 3
+   }
+  ],
+  "beside": [
+   {
+    "path": "\u043a\u043d\u0438\u0433\u0438 \u0434\u043b\u044f \u0434\u0430\u0447\u0438.zip",
+    "zip": {}
+   }
+  ],
+  "extras": [
+   {
+    "do": "attribute",
+    "path": "\u0441\u0430\u0434.epub"
+   }
+  ],
+  "expect": {
+   "again": false,
+   "refused": [],
+   "why": "A reading program attached the page it stopped at to one of the books."
+  }
+ }
+]

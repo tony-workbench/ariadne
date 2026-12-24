@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; base-uri 'none'; form-action 'none'; object-src 'none'">
+<title>Ariadne: free up your Mac, with a tested backup</title>
+<meta name="description" content="Ariadne packs a folder, unpacks the backup again and compares every file, so you only delete what has a tested backup.">
+<meta name="theme-color" content="#f3e8d8" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#2a2320" media="(prefers-color-scheme: dark)">
+<link rel="canonical" href="https://tony-workbench.github.io/ariadne/">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://tony-workbench.github.io/ariadne/">
+<meta property="og:title" content="Ariadne: free up your Mac, with a tested backup">
+<meta property="og:description" content="Write a note, let the page delete it and bring it back, then break the backup and see the delete refused.">
+<meta property="og:image" content="https://tony-workbench.github.io/ariadne/preview.png">
+<meta property="og:image:alt" content="The same note, deleted twice: one is gone, one came back">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preload" href="fonts/Caveat-wght.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="demo.css">
+</head>
+<body>
+<header>
+  <strong>Ariadne</strong><span class="tag">Try it on a sample folder</span>
+  <a class="get" href="#get">Get it for your Mac</a>
+</header>
+<main>
+  <h1><span>Free up your Mac.</span> <span>Delete only what has a tested backup.</span></h1>
+  <div class="pair" id="pair" data-state="there">
+    <figure>
+      <h2>Without Ariadne</h2>
+      <div class="paper lost"><p class="words" dir="auto" aria-hidden="true">Grandma's soup: two bay leaves</p><b>Gone for good</b></div>
+    </figure>
+    <figure class="ours">
+      <h2>With Ariadne</h2>
+      <div class="paper"><p class="words" id="note" dir="auto">Grandma's soup: two bay leaves</p><b id="away">Deleted</b><i id="copy">Backup</i></div>
+    </figure>
+  </div>
+  <p id="said" role="status">Example: the same note, twice</p>
+  <form id="form">
+    <label for="words">Write your own note into the sample folder</label>
+    <input id="words" dir="auto" autocomplete="off" aria-describedby="hint" value="Grandma's soup: two bay leaves">
+    <p id="hint" role="alert"></p>
+    <button id="go" disabled>Delete this sample note and bring it back</button>
+    <button id="harm" type="button" disabled><span>Break the backup</span><small>and see the delete refused</small></button>
+  </form>
+  <figure id="program">
+    <h2>Ariadne with example folders</h2>
+    <a href="#get" aria-label="Get Ariadne for your own folders"><picture><source srcset="app-list-dark.png" media="(prefers-color-scheme: dark)"><img src="app-list.png" width="354" height="568" alt="Ariadne lists the folders inside a folder, with size, age and kinds of files, and a button to back up each"></picture></a>
+  </figure>
+</main>
+<section id="get">
+  <h2>On your own folders</h2>
+  <p>Nothing leaves your Mac. Ariadne only reads your folder and tests the backup. You do the deleting.</p>
+  <p id="phone" hidden><button class="load" id="send" type="button">Send the link to your Mac</button><span id="sent" role="status">Ariadne runs on a Mac.</span></p>
+  <div class="real">
+    <figure>
+      <figcaption>Example: now you can delete</figcaption>
+      <picture><source srcset="app-result-dark.png" media="(prefers-color-scheme: dark)"><img src="app-result.png" width="354" height="568" alt="Ariadne says that the backup works and that the original can go to the Trash"></picture>
+    </figure>
+    <figure>
+      <figcaption>Example: bring it back later</figcaption>
+      <picture><source srcset="app-back-dark.png" media="(prefers-color-scheme: dark)"><img src="app-back.png" width="354" height="568" alt="Ariadne lists a backup whose original was deleted, with a button to bring it back"></picture>
+    </figure>
+    <div id="setup">
+      <p id="mac">Setup takes four steps. macOS will warn you.<br><a class="load" href="Ariadne.zip" download>Download Ariadne for Mac</a></p>
+      <ol id="steps">
+        <li>Install Python 3.9 or newer first. It is free: <a href="https://www.python.org/downloads/macos/">python.org</a>.</li>
+        <li>Open the download and double-click <b>Ariadne</b>. macOS says it cannot verify it, because this version is not signed with Apple. Click <b>Done</b>.</li>
+        <li>In System Settings, open <b>Privacy &amp; Security</b>, scroll down and click <b>Open Anyway</b>. macOS asks for this once.</li>
+        <li>A Terminal window opens, then this browser. Keep that window open while you use Ariadne, and allow Terminal to see the folder you choose.</li>
+      </ol>
+    </div>
+  </div>
+  <h2>Your backup</h2>
+  <dl>
+    <dt>Where it is</dt><dd>Where you put it, as one zip file named after the folder. Choose a second disk. There it survives when this one breaks, and photos and video, which hardly shrink, no longer take room on your Mac once deleted. Before packing, Ariadne says how much deleting frees.</dd>
+    <dt>Room for the test</dt><dd>For a moment, the test needs the size of the folder once more. When your Mac is too full for that, let it run on another disk. That one has to be in the newer Mac format, APFS; Ariadne tries it as soon as you choose it.</dd>
+    <dt>Opening it in a few years</dt><dd>You do not need Ariadne. It is an ordinary zip, so every zip program gets your files out. Ariadne also brings back dates, tags and locks.</dd>
+    <dt>Folders that need no backup</dt><dd>Of a few, Ariadne says “Can come back”: npm, or the zip next to it, made the same folder again in a test.</dd>
+  </dl>
+  <p id="where"></p>
+</section>
+<footer><a href="https://github.com/tony-workbench/ariadne">Source on GitHub</a>, for noncommercial use: <a href="https://polyformproject.org/licenses/strict/1.0.0">PolyForm Strict 1.0.0</a></footer>
+<script src="core.js"></script>
+<script src="demo.js"></script>
+</body>
+</html>

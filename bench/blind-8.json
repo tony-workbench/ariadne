@@ -1,0 +1,2223 @@
+[
+ {
+  "id": "h01",
+  "name": "node_modules",
+  "files": [
+   {
+    "path": "lodash/fp/curryN.js",
+    "size": 140,
+    "years": 2.5,
+    "packed": true
+   },
+   {
+    "path": "lodash/fp/curryRight.js",
+    "size": 150,
+    "years": 2.5,
+    "packed": true
+   },
+   {
+    "path": "dayjs/locale/fo.js",
+    "size": 900,
+    "years": 2.5,
+    "packed": true
+   },
+   {
+    "path": "dayjs/locale/is.js",
+    "size": 950,
+    "years": 2.5,
+    "packed": true
+   },
+   {
+    "path": "dayjs/locale/fo-boats.js",
+    "text": "module.exports = { name: 'fo-boats', weekStart: 6, sailings: ['Nolsoy 07:10', 'Suduroy 09:00'] };\n",
+    "years": 2.5
+   }
+  ],
+  "npm": {
+   "packages": {
+    "lodash": "4.17.21",
+    "dayjs": "1.11.10"
+   },
+   "years": 2.5
+  },
+  "expect": {
+   "again": false,
+   "refused": [],
+   "why": "One small file, as old as the installation and named like the package's own, is not in the package's archive."
+  }
+ },
+ {
+  "id": "h02",
+  "name": "__pycache__",
+  "files": [
+   {
+    "path": "fizz.cpython-312.pyc",
+    "compiled_from": "fizz.py",
+    "years": 0.2
+   }
+  ],
+  "beside": [
+   {
+    "path": "fizz.py",
+    "text": "for i in range(1, 16):\n    print('fizz' if i % 3 == 0 else i)\n",
+    "years": 0.3
+   }
+  ],
+  "expect": {
+   "again": true,
+   "refused": [],
+   "why": "Only compiled files lie here, and the source of each lies beside the folder, unchanged."
+  }
+ },
+ {
+  "id": "h03",
+  "name": "node_modules",
+  "files": [
+   {
+    "path": "serve/build/main.js",
+    "text": "#!/usr/bin/env node\n// always the stand's own port, the till expects it\nprocess.env.PORT='8431';\nimport('./original.js');\n",
+    "years": 1.3
+   }
+  ],
+  "npm": {
+   "packages": {
+    "serve": "14.2.1",
+    "ajv": "8.12.0",
+    "chalk": "5.0.1"
+   },
+   "years": 1.3,
+   "bin": {
+    "serve": {
+     "serve": "build/main.js"
+    }
+   }
+  },
+  "expect": {
+   "again": false,
+   "refused": [],
+   "why": "Somebody rewrote what the installed program does; the archive holds the original program."
+  }
+ },
+ {
+  "id": "h04",
+  "name": "node_modules",
+  "files": [
+   {
+    "path": "rollup/dist/shared/watch-cli.js",
+    "size": 18000,
+    "years": 0.8,
+    "packed": true
+   }
+  ],
+  "npm": {
+   "packages": {
+    "typescript": "5.4.3",
+    "rollup": "4.13.0"
+   },
+   "years": 0.8,
+   "bin": {
+    "typescript": {
+     "tsc": "bin/tsc",
+     "tsserver": "bin/tsserver"
+    }
+   }
+  },
+  "extras": [
+   {
+    "do": "link",
+    "path": ".bin/nightly-watch",
+    "to": "rollup/dist/shared/watch-cli.js"
+   }
+  ],
+  "expect": {
+   "again": false,
+   "refused": [],
+   "why": "A link in .bin was made by somebody and by no package: its name is one that no package lists."
+  }
+ },
+ {
+  "id": "h05",
+  "name": "__pycache__",
+  "files": [
+   {
+    "path": "ferment.cpython-312.pyc",
+    "compiled_from": "ferment.py",
+    "years": 1.5
+   },
+   {
+    "path": "ph_log.cpython-312.pyc",
+    "compiled_from": "ph_log.py",
+    "years": 1.5
+   }
+  ],
+  "beside": [
+   {
+    "path": "ferment.py",
+    "text": "def days(temp):\n    return 21 if temp < 18 else 14\n",
+    "years": 2
+   },
+   {
+    "path": "ph_log.py",
+    "text": "LIMIT = 4.6\n",
+    "years": 2
+   }
+  ],
+  "extras": [
+   {
+    "do": "hardlink_outside",
+    "path": "ph_log.cpython-312.pyc"
+   }
+  ],
+  "expect": {
+   "again": false,
+   "refused": [
+    "hardlink_outside"
+   ],
+   "why": "One file has another name outside the folder, so it cannot be looked at as belonging to this folder alone."
+  }
+ },
+ {
+  "id": "h06",
+  "name": "sensor-kit",
+  "files": [
+   {
+    "path": "firmware/main.c",
+    "size": 8000,
+    "years": 1
+   },
+   {
+    "path": "firmware/calib.h",
+    "text": "#define SOIL_DRY 612\n#define SOIL_WET 287\n",
+    "years": 1
+   },
+   {
+    "path": "schematic.pdf",
+    "size": 90000,
+    "years": 1
+   }
+  ],
+  "beside": [
+   {
+    "path": "sensor-kit.zip",
+    "zip": {},
+    "years": 0.9
+   }
+  ],
+  "extras": [
+   {
+    "do": "fifo",
+    "path": "serial"
+   },
+   {
+    "do": "sticky",
+    "path": "firmware/calib.h"
+   }
+  ],
+  "expect": {
+   "again": false,
+   "refused": [
+    "fifo",
+    "sticky"
+   ],
+   "why": "There is a pipe that nobody can look into, and one file with a special permission; an unpacked zip has neither."
+  }
+ },
+ {
+  "id": "h07",
+  "name": "__pycache__",
+  "files": [
+   {
+    "path": "bell_tower.cpython-312.pyc",
+    "compiled_from": "bell_tower.py",
+    "years": 1.5
+   },
+   {
+    "path": "changes.cpython-312.pyc",
+    "compiled_from": "changes.py",
+    "years": 1.5
+   },
+   {
+    "path": "__init__.cpython-312.pyc",
+    "compiled_from": "__init__.py",
+    "years": 1.5
+   }
+  ],
+  "beside": [
+   {
+    "path": "__init__.py",
+    "text": "VERSION = '0.4'\n",
+    "years": 2
+   },
+   {
+    "path": "bell_tower.py",
+    "text": "BELLS = 6\n",
+    "years": 2
+   },
+   {
+    "path": "changes.py",
+    "text": "def rounds(n):\n    return list(range(1, n + 1))\n",
+    "years": 2
+   }
+  ],
+  "extras": [
+   {
+    "do": "tag",
+    "path": "changes.cpython-312.pyc"
+   }
+  ],
+  "expect": {
+   "again": false,
+   "refused": [],
+   "why": "Somebody put a Finder tag on one compiled file; Python would make the file without it."
+  }
+ },
+ {
+  "id": "h08",
+  "name": "__pycache__",
+  "files": [
+   {
+    "path": "conftest.cpython-312.pyc",
+    "compiled_from": "conftest.py",
+    "years": 0.6
+   },
+   {
+    "path": "helpers_ü.cpython-312.pyc",
+    "compiled_from": "helpers_ü.py",
+    "years": 0.6
+   }
+  ],
+  "beside": [
+   {
+    "path": "conftest.py",
+    "text": "def pytest_configure(config):\n    config.addinivalue_line('markers', 'slow: takes long')\n",
+    "years": 0.8
+   },
+   {
+    "path": "helpers_ü.py",
+    "text": "GRUSS = 'Grüß Gott'\n",
+    "years": 0.8
+   }
+  ],
+  "expect": {
+   "again": true,
+   "refused": [],
+   "why": "Only compiled files lie here, and the source of each lies beside the folder, unchanged."
+  }
+ },
+ {
+  "id": "h09",
+  "name": "node_modules",
+  "files": [
+   {
+    "path": "@turf/orchard-rows/package.json",
+    "text": "{\"name\":\"@turf/orchard-rows\",\"version\":\"6.5.0\",\"main\":\"index.js\"}\n",
+    "years": 3.1,
+    "added": 1.7
+   },
+   {
+    "path": "@turf/orchard-rows/index.js",
+    "text": "module.exports = (w, d) => Math.floor(w / 4.2) * Math.floor(d / 3.5);\n",
+    "years": 3.1,
+    "added": 1.7
+   }
+  ],
+  "npm": {
+   "packages": {
+    "@turf/area": "6.5.0",
+    "@turf/helpers": "6.5.0",
+    "@turf/meta": "6.5.0"
+   },
+   "years": 1.7
+  },
+  "expect": {
+   "again": false,
+   "refused": [],
+   "why": "A whole package written by somebody lies between the others; no list names it and no archive holds it."
+  }
+ },
+ {
+  "id": "h10",
+  "name": "node_modules",
+  "files": [],
+  "npm": {
+   "packages": {
+    "nanoid": "5.0.6"
+   },
+   "years": 0.3,
+   "bin": {
+    "nanoid": {
+     "nanoid": "bin/nanoid.js"
+    }
+   }
+  },
+  "expect": {
+   "again": true,
+   "refused": [],
+   "why": "Both lists agree, npm still has every archive, and every file is as packed; only npm's own list and links are there besides."
+  }
+ },
+ {
+  "id": "h11",
+  "name": "theatre-lights",
+  "files": [
+   {
+    "path": "plots/v{n}.lx",
+    "size": 12000,
+    "years": 1,
+    "count": 7
+   },
+   {
+    "path": "gels.csv",
+    "size": 900,
+    "years": 1
+   }
+  ],
+  "beside": [
+   {
+    "path": "theatre-lights.zip",
+    "zip": {},
+    "years": 0.9
+   }
+  ],
+  "extras": [
+   {
+    "do": "link",
+    "path": "USE THIS ONE on tour.lx",
+    "to": "plots/v005.lx"
+   }
+  ],
+  "expect": {
+   "again": false,
+   "refused": [],
+   "why": "A link that somebody made says which plan is the right one; a link does not belong in an unpacked copy."
+  }
+ },
+ {
+  "id": "h12",
+  "name": "__pycache__",
+  "files": [
+   {
+    "path": "greenhouse.cpython-312.pyc",
+    "compiled_from": "greenhouse.py",
+    "years": 1.5
+   }
+  ],
+  "beside": [
+   {
+    "path": "greenhouse.py",
+    "text": "def vent(temp):\n    return temp > 27\n",
+    "years": 2
+   }
+  ],
+  "extras": [
+   {
+    "do": "fifo",
+    "path": "greenhouse.cpython-312.pyc.feed"
+   }
+  ],
+  "expect": {
+   "again": false,
+   "refused": [
+    "fifo"
+   ],
+   "why": "There is a pipe in the folder, which Python does not make and which nobody can look into."
+  }
+ },
+ {
+  "id": "h13",
+  "name": "Walks",
+  "files": [
+   {
+    "path": "coast/notes.txt",
+    "text": "Low tide only. Bus back 16:40.\n",
+    "years": 5
+   },
+   {
+    "path": "coast/track.gpx",
+    "size": 21000,
+    "years": 5
+   },
+   {
+    "path": "moor/notes.txt",
+    "text": "Bog left of the second cairn. Bull in June.\n",
+    "years": 7,
+    "added": 0.05
+   },
+   {
+    "path": "moor/track.gpx",
+    "size": 23000,
+    "years": 5
+   }
+  ],
+  "beside": [
+   {
+    "path": "Walks.zip",
+    "zip": {
+     "leave_out": [
+      "moor/notes.txt"
+     ]
+    },
+    "years": 4.5
+   }
+  ],
+  "expect": {
+   "again": false,
+   "refused": [],
+   "why": "Two folders each hold a file called notes.txt, and only one of the two is in the zip; it was moved in later and is older than the zip."
+  }
+ },
+ {
+  "id": "h14",
+  "name": "__pycache__",
+  "files": [
+   {
+    "path": "knit.cpython-312.pyc",
+    "compiled_from": "knit.py",
+    "years": 1.5
+   },
+   {
+    "path": "gauge.cpython-312.pyc",
+    "compiled_from": "gauge.py",
+    "years": 1.5
+   },
+   {
+    "path": "knit.cpython-312.txt",
+    "text": "sleeve: decrease every 6th row, NOT 8th\nblue wool is from the 2nd batch\n",
+    "years": 1.5
+   }
+  ],
+  "beside": [
+   {
+    "path": "knit.py",
+    "text": "from gauge import rows\n\ndef body(cm):\n    return rows(cm) + 4\n",
+    "years": 2
+   },
+   {
+    "path": "gauge.py",
+    "text": "def rows(cm):\n    return round(cm * 2.8)\n",
+    "years": 2
+   }
+  ],
+  "expect": {
+   "again": false,
+   "refused": [],
+   "why": "A plain text file with somebody's notes lies among the compiled files."
+  }
+ },
+ {
+  "id": "h15",
+  "name": "node_modules",
+  "files": [
+   {
+    "path": "@fontsource/inter/files/inter-latin-{n}-normal.woff2",
+    "size": 17000,
+    "years": 1.2,
+    "packed": true,
+    "count": 9
+   },
+   {
+    "path": "@fontsource/spectral/files/spectral-latin-400-italic.woff2",
+    "size": 21000,
+    "years": 1.2,
+    "packed": true
+   }
+  ],
+  "npm": {
+   "packages": {
+    "@fontsource/inter": "5.0.17",
+    "@fontsource/spectral": "5.0.20"
+   },
+   "years": 1.2
+  },
+  "extras": [
+   {
+    "do": "tag",
+    "path": "@fontsource/spectral/files/spectral-latin-400-italic.woff2"
+   }
+  ],
+  "expect": {
+   "again": false,
+   "refused": [],
+   "why": "Somebody put a Finder tag on a package's file; an install would bring the file without it."
+  }
+ },
+ {
+  "id": "h16",
+  "name": "icons-outline",
+  "files": [
+   {
+    "path": "24px/icon-{n}.svg",
+    "size": 700,
+    "years": 1,
+    "count": 120
+   },
+   {
+    "path": "LICENSE",
+    "size": 1100,
+    "years": 1
+   },
+   {
+    "path": "css/icons.css",
+    "size": 9000,
+    "years": 1
+   }
+  ],
+  "beside": [
+   {
+    "path": "icons-outline.zip",
+    "zip": {},
+    "years": 0.9
+   }
+  ],
+  "expect": {
+   "again": true,
+   "refused": [],
+   "why": "Every file in the folder is in the zip beside it with the same contents, and nobody marked or added anything."
+  }
+ },
+ {
+  "id": "h17",
+  "name": "node_modules",
+  "files": [],
+  "npm": {
+   "packages": {
+    "@fullcalendar/core": "6.1.11",
+    "@fullcalendar/daygrid": "6.1.11",
+    "preact": "10.12.1"
+   },
+   "years": 2,
+   "cache": {
+    "preact": "gone"
+   }
+  },
+  "expect": {
+   "again": false,
+   "refused": [],
+   "why": "npm no longer has the archive of one deep package, so that package is not proven to be available."
+  }
+ },
+ {
+  "id": "h18",
+  "name": "grandstand-model",
+  "files": [
+   {
+    "path": "parts/truss_{n}.step",
+    "size": 27000,
+    "years": 1.5,
+    "count": 11
+   },
+   {
+    "path": "parts/roof_edge.step",
+    "size": 30000,
+    "years": 1.1
+   },
+   {
+    "path": "bom.csv",
+    "size": 2100,
+    "years": 1.5
+   }
+  ],
+  "beside": [
+   {
+    "path": "grandstand-model.zip",
+    "zip": {
+     "leave_out": [
+      "parts/roof_edge.step"
+     ]
+    },
+    "years": 0.99
+   },
+   {
+    "path": "grandstand-model 2.zip",
+    "zip": {
+     "other_content": [
+      "parts/roof_edge.step"
+     ]
+    },
+    "years": 1.2
+   }
+  ],
+  "expect": {
+   "again": false,
+   "refused": [],
+   "why": "Two zips lie beside the folder, and the same drawing is missing from one and different in the other."
+  }
+ },
+ {
+  "id": "h19",
+  "name": "node_modules",
+  "files": [
+   {
+    "path": "marked/bin/marked.js",
+    "text": "#!/usr/bin/env node\n// our house style: footnotes at the end of each chapter\nrequire('../lib/marked.cjs');\n",
+    "years": 2.2
+   }
+  ],
+  "npm": {
+   "packages": {
+    "marked": "12.0.1",
+    "js-yaml": "4.1.0",
+    "argparse": "2.0.1"
+   },
+   "years": 2.2,
+   "without": [
+    "package-lock.json"
+   ],
+   "bin": {
+    "marked": {
+     "marked": "bin/marked.js"
+    },
+    "js-yaml": {
+     "js-yaml": "bin/js-yaml.js"
+    }
+   }
+  },
+  "expect": {
+   "again": false,
+   "refused": [],
+   "why": "There is no lock file, so nothing beside the folder says which versions these are, and a program file was edited."
+  }
+ },
+ {
+  "id": "h20",
+  "name": "Boat survey",
+  "files": [
+   {
+    "path": "hull/port {n}.heic",
+    "size": 60000,
+    "years": 1,
+    "count": 12
+   },
+   {
+    "path": "hull/blister behind the ladder.heic",
+    "size": 61000,
+    "years": 1
+   },
+   {
+    "path": "report.pdf",
+    "size": 140000,
+    "years": 1
+   }
+  ],
+  "beside": [
+   {
+    "path": "Boat survey.zip",
+    "zip": {},
+    "years": 0.9
+   }
+  ],
+  "extras": [
+   {
+    "do": "hidden",
+    "path": "hull/blister behind the ladder.heic"
+   }
+  ],
+  "expect": {
+   "again": false,
+   "refused": [],
+   "why": "Somebody hid one picture by a setting that is not in the zip."
+  }
+ },
+ {
+  "id": "h21",
+  "name": "node_modules",
+  "files": [
+   {
+    "path": "eslint/lib/rules/no-shadow.js",
+    "size": 12800,
+    "years": 2.4,
+    "packed": true
+   },
+   {
+    "path": "eslint/messages/no-config-found.js",
+    "size": 500,
+    "years": 2.4,
+    "packed": true
+   }
+  ],
+  "npm": {
+   "packages": {
+    "eslint": "8.57.0",
+    "acorn": "8.11.3",
+    "semver": "7.6.0",
+    "js-yaml": "4.1.0",
+    "argparse": "2.0.1",
+    "espree": "9.6.1"
+   },
+   "years": 2.4,
+   "bin": {
+    "eslint": {
+     "eslint": "bin/eslint.js"
+    },
+    "acorn": {
+     "acorn": "bin/acorn"
+    },
+    "semver": {
+     "semver": "bin/semver.js"
+    },
+    "js-yaml": {
+     "js-yaml": "bin/js-yaml.js"
+    }
+   }
+  },
+  "expect": {
+   "again": true,
+   "refused": [],
+   "why": "Both lists agree, npm still has every archive, and every file is as packed; only npm's own list and links are there besides."
+  }
+ },
+ {
+  "id": "h22",
+  "name": "choir-parts",
+  "files": [
+   {
+    "path": "alto/{n} kyrie.pdf",
+    "size": 15000,
+    "years": 1,
+    "count": 4
+   },
+   {
+    "path": "tenor/{n} kyrie.pdf",
+    "size": 15000,
+    "years": 1,
+    "count": 4
+   },
+   {
+    "path": "bass/{n} kyrie.pdf",
+    "size": 15000,
+    "years": 1,
+    "count": 4
+   }
+  ],
+  "beside": [
+   {
+    "path": "choir-parts.zip",
+    "zip": {},
+    "years": 0.9
+   }
+  ],
+  "extras": [
+   {
+    "do": "tag",
+    "path": "tenor/003 kyrie.pdf"
+   }
+  ],
+  "expect": {
+   "again": false,
+   "refused": [],
+   "why": "Somebody marked one part with a Finder tag, which the zip does not hold."
+  }
+ },
+ {
+  "id": "h23",
+  "name": "node_modules",
+  "files": [
+   {
+    "path": "leaflet/dist/images/survey points left to walk.txt",
+    "text": "north dyke 4, 7, 9\nsluice: ask for the key\n",
+    "years": 1.4
+   }
+  ],
+  "npm": {
+   "packages": {
+    "leaflet": "1.9.4",
+    "proj4": "2.11.0",
+    "mgrs": "1.0.0",
+    "wkt-parser": "1.3.3"
+   },
+   "years": 1.4,
+   "cache": {
+    "wkt-parser": "damaged"
+   }
+  },
+  "expect": {
+   "again": false,
+   "refused": [],
+   "why": "The kept archive of one package is damaged, and somebody's own checklist lies in another package."
+  }
+ },
+ {
+  "id": "h24",
+  "name": "__pycache__",
+  "files": [
+   {
+    "path": "settings.cpython-312.pyc",
+    "compiled_from": "settings.py",
+    "years": 1.5
+   },
+   {
+    "path": "urls.cpython-312.pyc",
+    "compiled_from": "urls.py",
+    "years": 1.5
+   },
+   {
+    "path": "views.cpython-312.pyc",
+    "compiled_from": "views.py",
+    "years": 1.5
+   }
+  ],
+  "beside": [
+   {
+    "path": "settings.py",
+    "text": "DEBUG = False\nROOT = '/srv/club'\n",
+    "years": 2
+   },
+   {
+    "path": "urls.py",
+    "text": "ROUTES = ['/', '/boats']\n",
+    "years": 2
+   },
+   {
+    "path": "views.py",
+    "text": "def home():\n    return 'ok'\n",
+    "years": 2
+   }
+  ],
+  "extras": [
+   {
+    "do": "locked",
+    "path": "settings.cpython-312.pyc"
+   },
+   {
+    "do": "acl",
+    "path": "urls.cpython-312.pyc"
+   }
+  ],
+  "expect": {
+   "again": false,
+   "refused": [],
+   "why": "Somebody locked one file and set an access list on another; Python would make both without these settings."
+  }
+ },
+ {
+  "id": "h25",
+  "name": "node_modules",
+  "files": [],
+  "npm": {
+   "packages": {
+    "midi-writer-js": "3.1.1",
+    "tonal": "6.0.1",
+    "abcjs": "6.2.3"
+   },
+   "years": 0.9,
+   "not_in_lock": [
+    "abcjs"
+   ]
+  },
+  "expect": {
+   "again": false,
+   "refused": [],
+   "why": "One package is in the folder and not in the lock file; an install from the lock file would not bring it."
+  }
+ },
+ {
+  "id": "h26",
+  "name": "__pycache__",
+  "files": [
+   {
+    "path": "noise.cpython-312.pyc",
+    "compiled_from": "noise.py",
+    "years": 1
+   },
+   {
+    "path": "terrain.cpython-312.pyc",
+    "compiled_from": "terrain.py",
+    "years": 1
+   }
+  ],
+  "beside": [
+   {
+    "path": "noise.py",
+    "text": "def lerp(a, b, t):\n    return a + (b - a) * t\n",
+    "years": 1.5
+   },
+   {
+    "path": "terrain.py",
+    "text": "from noise import lerp\n\ndef height(x):\n    return lerp(0, 90, x)\n",
+    "years": 1.5
+   },
+   {
+    "path": "render.py",
+    "text": "import terrain\nprint(terrain.height(0.5))\n",
+    "years": 1.5
+   },
+   "heightmap.png",
+   "requirements.txt"
+  ],
+  "expect": {
+   "again": true,
+   "refused": [],
+   "why": "Only compiled files lie here, and the source of each lies beside the folder, unchanged."
+  }
+ },
+ {
+  "id": "h27",
+  "name": "Oral history tapes",
+  "files": [
+   {
+    "path": "side a/{n}.mp3",
+    "size": 150000,
+    "years": 4,
+    "count": 9
+   },
+   {
+    "path": "side b/{n}.mp3",
+    "size": 150000,
+    "years": 4,
+    "count": 9
+   },
+   {
+    "path": "transcript draft.txt",
+    "text": "[04:10] unclear, maybe 'the ropewalk'\n",
+    "years": 3
+   }
+  ],
+  "beside": [
+   "Oral history tapes.zip.part",
+   "Oral history tapes.sha256",
+   "Oral history tapes cover.jpg"
+  ],
+  "expect": {
+   "again": false,
+   "refused": [],
+   "why": "The download beside the folder never finished, and no complete zip is there."
+  }
+ },
+ {
+  "id": "h28",
+  "name": "__pycache__",
+  "files": [
+   {
+    "path": "weigh.cpython-312.pyc",
+    "compiled_from": "weigh.py",
+    "years": 1.5
+   },
+   {
+    "path": "labels.cpython-312.pyc",
+    "compiled_from": "labels.py",
+    "years": 1.5
+   },
+   {
+    "path": "blend_ratios.cpython-312.pyc",
+    "size": 5400,
+    "years": 3
+   }
+  ],
+  "beside": [
+   {
+    "path": "weigh.py",
+    "text": "def net(gross, tare):\n    return gross - tare\n",
+    "years": 2
+   },
+   {
+    "path": "labels.py",
+    "text": "def label(name, grams):\n    return f'{name} {grams} g'\n",
+    "years": 2
+   }
+  ],
+  "expect": {
+   "again": false,
+   "refused": [],
+   "why": "One compiled file has no source beside the folder any more; it is all that is left of that script."
+  }
+ },
+ {
+  "id": "h29",
+  "name": "Holiday Slovenia",
+  "files": [
+   {
+    "path": "day {n}/morning.jpg",
+    "size": 48000,
+    "years": 2,
+    "count": 5
+   },
+   {
+    "path": "day {n}/evening.jpg",
+    "size": 47000,
+    "years": 2,
+    "count": 5
+   },
+   {
+    "path": ".DS_Store",
+    "size": 6148,
+    "years": 2
+   }
+  ],
+  "beside": [
+   {
+    "path": "Holiday Slovenia.zip",
+    "zip": {},
+    "years": 1.8
+   }
+  ],
+  "expect": {
+   "again": true,
+   "refused": [],
+   "why": "Every file in the folder is in the zip beside it with the same contents, and nobody marked or added anything."
+  }
+ },
+ {
+  "id": "h30",
+  "name": "__pycache__",
+  "files": [
+   {
+    "path": "__init__.cpython-312.pyc",
+    "compiled_from": "__init__.py",
+    "years": 2
+   },
+   {
+    "path": "models.cpython-312.pyc",
+    "compiled_from": "models.py",
+    "years": 2
+   },
+   {
+    "path": "admin.cpython-312.pyc",
+    "compiled_from": "admin.py",
+    "years": 2
+   },
+   {
+    "path": "apps.cpython-312.pyc",
+    "compiled_from": "apps.py",
+    "years": 2
+   }
+  ],
+  "beside": [
+   {
+    "path": "__init__.py",
+    "text": "# library app\n",
+    "years": 3
+   },
+   {
+    "path": "models.py",
+    "text": "class Loan:\n    days = 28\n\n    def due(self, start):\n        return start + self.days\n",
+    "years": 3
+   },
+   {
+    "path": "admin.py",
+    "text": "SITE = 'desk'\n",
+    "years": 3
+   },
+   {
+    "path": "apps.py",
+    "text": "NAME = 'loans'\n",
+    "years": 3
+   },
+   "README.md"
+  ],
+  "expect": {
+   "again": true,
+   "refused": [],
+   "why": "Only compiled files lie here, and the source of each lies beside the folder, unchanged."
+  }
+ },
+ {
+  "id": "h31",
+  "name": "stop-motion",
+  "files": [
+   {
+    "path": "shot04/frame_{n}.png",
+    "size": 24000,
+    "years": 0.8,
+    "count": 48
+   },
+   {
+    "path": "shot04/exposure.txt",
+    "text": "f8, 1/4, lamp 2 off from frame 31\n",
+    "years": 0.8
+   }
+  ],
+  "beside": [
+   {
+    "path": "stop-motion.zip",
+    "zip": {},
+    "years": 0.72
+   }
+  ],
+  "extras": [
+   {
+    "do": "hardlink_outside",
+    "path": "shot04/frame_031.png"
+   }
+  ],
+  "expect": {
+   "again": false,
+   "refused": [
+    "hardlink_outside"
+   ],
+   "why": "One picture also has a name outside the folder, so it is not only a copy from the zip."
+  }
+ },
+ {
+  "id": "h32",
+  "name": "Tapestry charts",
+  "files": [
+   {
+    "path": "chart {n}.pdf",
+    "size": 33000,
+    "years": 2,
+    "count": 14
+   },
+   {
+    "path": "thread substitutes.txt",
+    "text": "3750 -> 939 if sold out\n",
+    "years": 2
+   }
+  ],
+  "beside": [
+   {
+    "path": "Tapestry charts.zip",
+    "text": "<!DOCTYPE html><html><head><title>404 Not Found</title></head><body><h1>Not Found</h1></body></html>\n",
+    "years": 2
+   }
+  ],
+  "expect": {
+   "again": false,
+   "refused": [],
+   "why": "The file with the zip's name is a saved error page and holds none of these files."
+  }
+ },
+ {
+  "id": "h33",
+  "name": "node_modules",
+  "files": [
+   {
+    "path": "three/examples/jsm/loaders/STLLoader.js",
+    "size": 11200,
+    "years": 1.8,
+    "packed": true
+   }
+  ],
+  "npm": {
+   "packages": {
+    "three": "0.150.1",
+    "lil-gui": "0.18.2",
+    "stats.js": "0.17.0"
+   },
+   "years": 1.8,
+   "lock_says": {
+    "three": "0.162.0"
+   }
+  },
+  "expect": {
+   "again": false,
+   "refused": [],
+   "why": "The lock file names another version than the one installed, so an install would bring other files than these."
+  }
+ },
+ {
+  "id": "h34",
+  "name": "node_modules",
+  "files": [
+   {
+    "path": "vite/dist/client/client.mjs",
+    "size": 23000,
+    "years": 4,
+    "packed": true
+   }
+  ],
+  "npm": {
+   "packages": {
+    "vite": "5.2.6",
+    "esbuild": "0.20.2",
+    "postcss": "8.4.38",
+    "picocolors": "1.0.0",
+    "source-map-js": "1.2.0",
+    "@vitejs/plugin-vue": "5.0.4"
+   },
+   "years": 4,
+   "bin": {
+    "vite": {
+     "vite": "bin/vite.js"
+    },
+    "esbuild": {
+     "esbuild": "bin/esbuild"
+    }
+   }
+  },
+  "expect": {
+   "again": true,
+   "refused": [],
+   "why": "Both lists agree, npm still has every archive, and every file is as packed; only npm's own list and links are there besides."
+  }
+ },
+ {
+  "id": "h35",
+  "name": "__pycache__",
+  "files": [
+   {
+    "path": "menu.cpython-312.pyc",
+    "compiled_from": "menu.py",
+    "years": 1.5
+   }
+  ],
+  "beside": [
+   {
+    "path": "menu.py",
+    "text": "COURSES = 3\n",
+    "years": 2
+   }
+  ],
+  "extras": [
+   {
+    "do": "empty",
+    "path": "no walnuts for table 4"
+   },
+   {
+    "do": "nfd_name",
+    "path": "crème brûlée.pyc"
+   }
+  ],
+  "expect": {
+   "again": false,
+   "refused": [],
+   "why": "The name of an empty folder is somebody's note, and a file with an accent in its name was added; Python made neither."
+  }
+ },
+ {
+  "id": "h36",
+  "name": "Parish register scans",
+  "files": [
+   {
+    "path": "1871/folio {n}.jpg",
+    "size": 9000,
+    "years": 6,
+    "count": 90
+   },
+   {
+    "path": "1872/folio {n}.jpg",
+    "size": 9000,
+    "years": 6,
+    "count": 70
+   }
+  ],
+  "beside": [
+   {
+    "path": "Parish register scans.zip",
+    "zip": {
+     "leave_out": [
+      "1872/folio 043.jpg"
+     ]
+    },
+    "years": 5.4
+   }
+  ],
+  "expect": {
+   "again": false,
+   "refused": [],
+   "why": "One scan out of many is missing from the zip."
+  }
+ },
+ {
+  "id": "h37",
+  "name": "__pycache__",
+  "files": [
+   {
+    "path": "tides.cpython-312.pyc",
+    "size": 2600,
+    "years": 4
+   },
+   {
+    "path": "moorings.cpython-312.pyc",
+    "compiled_from": "moorings.py",
+    "years": 1.5
+   }
+  ],
+  "beside": [
+   {
+    "path": "tides.py",
+    "text": "OFFSETS = {'quay': 0}  # table removed, look it up online\n",
+    "years": 0.1
+   },
+   {
+    "path": "moorings.py",
+    "text": "BERTHS = 22\n",
+    "years": 2
+   }
+  ],
+  "expect": {
+   "again": false,
+   "refused": [],
+   "why": "The source beside the folder was rewritten long after this file was made, so Python would now make another one; the old table is only in here."
+  }
+ },
+ {
+  "id": "h38",
+  "name": "Allotment 2023",
+  "files": [
+   {
+    "path": "beds/plan.svg",
+    "size": 22000,
+    "years": 2
+   },
+   {
+    "path": "beds/rotation.csv",
+    "text": "bed,2022,2023\n1,beans,leek\n2,leek,potato\n",
+    "years": 0.4
+   },
+   {
+    "path": "photos/week {n}.jpg",
+    "size": 31000,
+    "years": 2,
+    "count": 26
+   },
+   {
+    "path": "water rota.txt",
+    "text": "Tue 7-8, swap with plot 12 in June\n",
+    "years": 2
+   }
+  ],
+  "beside": [
+   {
+    "path": "Allotment 2023.zip",
+    "zip": {
+     "other_content": [
+      "beds/rotation.csv"
+     ]
+    },
+    "years": 1.8
+   }
+  ],
+  "expect": {
+   "again": false,
+   "refused": [],
+   "why": "One file was changed after packing; the zip holds other contents for it."
+  }
+ },
+ {
+  "id": "h39",
+  "name": "node_modules",
+  "files": [],
+  "npm": {
+   "packages": {
+    "@codemirror/state": "6.4.1",
+    "@codemirror/view": "6.26.0",
+    "style-mod": "4.1.2",
+    "w3c-keyname": "2.2.8"
+   },
+   "years": 1.6
+  },
+  "expect": {
+   "again": true,
+   "refused": [],
+   "why": "Both lists agree, npm still has every archive, and every file is as packed; only npm's own list and links are there besides."
+  }
+ },
+ {
+  "id": "h40",
+  "name": "Census tables 2011",
+  "files": [
+   {
+    "path": "table {n}.csv",
+    "size": 16000,
+    "years": 3,
+    "count": 6
+   },
+   {
+    "path": "metadata.pdf",
+    "size": 52000,
+    "years": 3
+   }
+  ],
+  "beside": [
+   {
+    "path": "Census tables 2011.zip",
+    "zip": {},
+    "years": 2.7
+   }
+  ],
+  "extras": [
+   {
+    "do": "quarantine",
+    "path": "metadata.pdf"
+   },
+   {
+    "do": "quarantine",
+    "path": "table 001.csv"
+   }
+  ],
+  "expect": {
+   "again": true,
+   "refused": [],
+   "why": "Every file in the folder is in the zip beside it with the same contents, and nobody marked or added anything. The mark for downloads was set by the system."
+  }
+ },
+ {
+  "id": "h41",
+  "name": "__pycache__",
+  "files": [
+   {
+    "path": "loom.cpython-312.pyc",
+    "compiled_from": "loom.py",
+    "years": 1.5
+   },
+   {
+    "path": "warp.cpython-312.pyc",
+    "compiled_from": "warp.py",
+    "years": 1.5
+   }
+  ],
+  "beside": [
+   {
+    "path": "loom.py",
+    "text": "SHAFTS = 8\n",
+    "years": 2
+   },
+   {
+    "path": "warp.py",
+    "text": "def ends(cm, sett):\n    return cm * sett\n",
+    "years": 2
+   }
+  ],
+  "extras": [
+   {
+    "do": "link",
+    "path": "use this one on the small loom.pyc",
+    "to": "warp.cpython-312.pyc"
+   }
+  ],
+  "expect": {
+   "again": false,
+   "refused": [],
+   "why": "Somebody made a link in the folder; Python makes no links there."
+  }
+ },
+ {
+  "id": "h42",
+  "name": "__pycache__",
+  "files": [
+   {
+    "path": "glaze.cpython-312.pyc",
+    "compiled_from": "glaze.py",
+    "years": 1.5
+   }
+  ],
+  "beside": [
+   {
+    "path": "glaze.py",
+    "text": "def silica(pct, kg):\n    return pct / 100 * kg\n",
+    "years": 2
+   }
+  ],
+  "extras": [
+   {
+    "do": "fork",
+    "path": "glaze.cpython-312.pyc"
+   }
+  ],
+  "expect": {
+   "again": false,
+   "refused": [],
+   "why": "One compiled file carries a second stream of data that its source does not produce."
+  }
+ },
+ {
+  "id": "h43",
+  "name": "Beekeeping course",
+  "files": [
+   {
+    "path": "lesson {n}.pdf",
+    "size": 42000,
+    "years": 3,
+    "count": 10
+   },
+   {
+    "path": "answers/my answers.odt",
+    "size": 18000,
+    "years": 2.8
+   }
+  ],
+  "beside": [
+   {
+    "path": "Beekeeping course.zip",
+    "zip": {
+     "leave_out": [
+      "answers/my answers.odt"
+     ]
+    },
+    "years": 2.52
+   }
+  ],
+  "extras": [
+   {
+    "do": "hardlink",
+    "path": "reread before the exam.pdf",
+    "to": "lesson 006.pdf"
+   }
+  ],
+  "expect": {
+   "again": false,
+   "refused": [],
+   "why": "One lesson has a second name that somebody gave it, and the zip leaves out the answers."
+  }
+ },
+ {
+  "id": "h44",
+  "name": "node_modules",
+  "files": [
+   {
+    "path": "date-fns/locale/pt-BR/_lib/match.js",
+    "size": 4200,
+    "years": 0.9,
+    "packed": true
+   },
+   {
+    "path": "date-fns/docs/my notes (draft).md",
+    "size": 700,
+    "years": 0.9,
+    "packed": true
+   },
+   {
+    "path": "tslib/modules/.keep.json",
+    "size": 60,
+    "years": 0.9,
+    "packed": true
+   },
+   {
+    "path": "date-fns/locale/l{n}/index.js",
+    "size": 800,
+    "years": 0.9,
+    "packed": true,
+    "count": 60
+   }
+  ],
+  "npm": {
+   "packages": {
+    "date-fns": "3.6.0",
+    "@formatjs/intl-localematcher": "0.5.4",
+    "tslib": "2.6.2"
+   },
+   "years": 0.9
+  },
+  "expect": {
+   "again": true,
+   "refused": [],
+   "why": "Both lists agree, npm still has every archive, and every file is as packed; only npm's own list and links are there besides."
+  }
+ },
+ {
+  "id": "h45",
+  "name": "lab-week-11",
+  "files": [
+   {
+    "path": "raw/plate {n}.csv",
+    "size": 4000,
+    "years": 1.2,
+    "count": 8
+   },
+   {
+    "path": "raw/controls.csv",
+    "size": 4100,
+    "years": 1.2
+   },
+   {
+    "path": "protocol.docx",
+    "size": 26000,
+    "years": 1.2
+   }
+  ],
+  "beside": [
+   {
+    "path": "lab-week-11.zip",
+    "zip": {},
+    "years": 1.08
+   }
+  ],
+  "extras": [
+   {
+    "do": "acl",
+    "path": "raw/controls.csv"
+   },
+   {
+    "do": "locked",
+    "path": "protocol.docx"
+   }
+  ],
+  "expect": {
+   "again": false,
+   "refused": [],
+   "why": "One file has an access list and another is locked; unpacking the zip would give neither back."
+  }
+ },
+ {
+  "id": "h46",
+  "name": "__pycache__",
+  "files": [
+   {
+    "path": "anneal.cpython-312.pyc",
+    "compiled_from": "anneal.py",
+    "years": 1.5
+   },
+   {
+    "path": "energy.cpython-312.pyc",
+    "compiled_from": "energy.py",
+    "years": 1.5
+   },
+   {
+    "path": "runs/anneal seed 7713 best.npy",
+    "size": 64000,
+    "years": 1.5
+   }
+  ],
+  "beside": [
+   {
+    "path": "anneal.py",
+    "text": "import energy\n\ndef cool(t):\n    return t * 0.995\n",
+    "years": 2
+   },
+   {
+    "path": "energy.py",
+    "text": "def pair(r):\n    return r ** -12 - r ** -6\n",
+    "years": 2
+   }
+  ],
+  "expect": {
+   "again": false,
+   "refused": [],
+   "why": "Saved results of a long run lie in a folder inside this one; no source gives them back by itself."
+  }
+ },
+ {
+  "id": "h47",
+  "name": "__pycache__",
+  "files": [
+   {
+    "path": "ledger.cpython-312.pyc",
+    "compiled_from": "ledger.py",
+    "years": 1.5
+   },
+   {
+    "path": "vat.cpython-312.pyc",
+    "compiled_from": "vat.py",
+    "years": 1.5
+   }
+  ],
+  "beside": [
+   {
+    "path": "ledger.py",
+    "text": "ROWS = []\n",
+    "years": 2
+   },
+   {
+    "path": "vat.py",
+    "text": "RATE = 0.255\n",
+    "years": 2
+   }
+  ],
+  "extras": [
+   {
+    "do": "sticky",
+    "path": "vat.cpython-312.pyc"
+   },
+   {
+    "do": "tag",
+    "path": "ledger.cpython-312.pyc"
+   }
+  ],
+  "expect": {
+   "again": false,
+   "refused": [
+    "sticky"
+   ],
+   "why": "Somebody set a special permission on one file, which Python would not set again."
+  }
+ },
+ {
+  "id": "h48",
+  "name": "node_modules",
+  "files": [],
+  "npm": {
+   "packages": {
+    "d3-geo": "3.1.1",
+    "d3-array": "3.2.4",
+    "internmap": "2.0.3"
+   },
+   "years": 1.1,
+   "changed": {
+    "internmap": {
+     "resolved": "git+ssh://git@git.kiln-works.example/forks/internmap.git#9f2c1e07b3d54a6f8e1029384756afbecd012345"
+    }
+   }
+  },
+  "expect": {
+   "again": false,
+   "refused": [],
+   "why": "One package comes from a private git server and not from the public registry, so nobody can promise it can be fetched again."
+  }
+ },
+ {
+  "id": "h49",
+  "name": "node_modules",
+  "files": [],
+  "npm": {
+   "packages": {
+    "@stencil/core": "4.13.0",
+    "@ionic/core": "7.8.4",
+    "ionicons": "7.3.1"
+   },
+   "years": 0.6,
+   "changed": {
+    "ionicons": {
+     "resolved": "https://npm.harbour-office.example/ionicons/-/ionicons-7.3.1.tgz"
+    }
+   }
+  },
+  "expect": {
+   "again": false,
+   "refused": [],
+   "why": "One package comes from a company's own registry and not from the public one."
+  }
+ },
+ {
+  "id": "h50",
+  "name": "__pycache__",
+  "files": [
+   {
+    "path": "roster.cpython-312.pyc",
+    "compiled_from": "roster.py",
+    "years": 1.5
+   },
+   {
+    "path": "shifts.cpython-312.pyc",
+    "compiled_from": "shifts.py",
+    "years": 1.5
+   }
+  ],
+  "beside": [
+   {
+    "path": "roster.py",
+    "text": "TEAM = ['A', 'B']\n",
+    "years": 2
+   },
+   {
+    "path": "shifts.py",
+    "text": "def night(day):\n    return day % 3 == 0\n",
+    "years": 2
+   }
+  ],
+  "extras": [
+   {
+    "do": "hidden",
+    "path": "shifts.cpython-312.pyc"
+   }
+  ],
+  "expect": {
+   "again": false,
+   "refused": [],
+   "why": "Somebody set one compiled file to be hidden, a setting that Python would not make again."
+  }
+ },
+ {
+  "id": "h51",
+  "name": "__pycache__",
+  "files": [
+   {
+    "path": "lexer.cpython-312.pyc",
+    "compiled_from": "lexer.py",
+    "years": 5
+   },
+   {
+    "path": "parser.cpython-312.pyc",
+    "compiled_from": "parser.py",
+    "years": 5
+   },
+   {
+    "path": "codegen.cpython-312.pyc",
+    "compiled_from": "codegen.py",
+    "years": 5
+   },
+   {
+    "path": "errors.cpython-312.pyc",
+    "compiled_from": "errors.py",
+    "years": 5
+   },
+   {
+    "path": "cli.cpython-312.pyc",
+    "compiled_from": "cli.py",
+    "years": 5
+   },
+   {
+    "path": "tokens.cpython-312.pyc",
+    "compiled_from": "tokens.py",
+    "years": 5
+   },
+   {
+    "path": "optimise.cpython-312.pyc",
+    "compiled_from": "optimise.py",
+    "years": 5
+   }
+  ],
+  "beside": [
+   {
+    "path": "lexer.py",
+    "text": "import re\nWORD = re.compile(r'\\w+')\n",
+    "years": 6
+   },
+   {
+    "path": "parser.py",
+    "text": "def parse(tokens):\n    return list(tokens)\n",
+    "years": 6
+   },
+   {
+    "path": "codegen.py",
+    "text": "def emit(op):\n    return op.upper()\n",
+    "years": 6
+   },
+   {
+    "path": "errors.py",
+    "text": "class SyntaxTrouble(Exception):\n    pass\n",
+    "years": 6
+   },
+   {
+    "path": "cli.py",
+    "text": "def main(argv):\n    return 0 if argv else 2\n",
+    "years": 6
+   },
+   {
+    "path": "tokens.py",
+    "text": "EOF = object()\n",
+    "years": 6
+   },
+   {
+    "path": "optimise.py",
+    "text": "def fold(a, b):\n    return a + b\n",
+    "years": 6
+   }
+  ],
+  "expect": {
+   "again": true,
+   "refused": [],
+   "why": "Only compiled files lie here, and the source of each lies beside the folder, unchanged."
+  }
+ },
+ {
+  "id": "h52",
+  "name": "letter-template",
+  "files": [
+   {
+    "path": "letter.tex",
+    "text": "\\documentclass{letter}\n\\begin{document}\n\\end{document}\n",
+    "years": 0.5
+   }
+  ],
+  "beside": [
+   {
+    "path": "letter-template.zip",
+    "zip": {},
+    "years": 0.45
+   }
+  ],
+  "extras": [
+   {
+    "do": "quarantine",
+    "path": "letter.tex"
+   }
+  ],
+  "expect": {
+   "again": true,
+   "refused": [],
+   "why": "Every file in the folder is in the zip beside it with the same contents, and nobody marked or added anything. The mark for downloads was set by the system."
+  }
+ },
+ {
+  "id": "h53",
+  "name": "Old USB stick",
+  "files": [
+   {
+    "path": "contract/draft 3.doc",
+    "size": 45000,
+    "years": 8
+   },
+   {
+    "path": "contract/._draft 3.doc",
+    "text": "comment: agreed by phone with the landlord, 14 May, he will replace the boiler\n",
+    "years": 8
+   },
+   {
+    "path": "contract/annex.doc",
+    "size": 28000,
+    "years": 8
+   },
+   {
+    "path": "floor plan.tif",
+    "size": 210000,
+    "years": 8
+   }
+  ],
+  "beside": [
+   {
+    "path": "Old USB stick.zip",
+    "zip": {
+     "leave_out": [
+      "contract/._draft 3.doc"
+     ]
+    },
+    "years": 7.2
+   }
+  ],
+  "expect": {
+   "again": false,
+   "refused": [],
+   "why": "A small hidden companion file, which keeps the comment somebody wrote on the document, is not in the zip."
+  }
+ },
+ {
+  "id": "h54",
+  "name": "node_modules",
+  "files": [
+   {
+    "path": "better-sqlite3/src/better_sqlite3.cpp",
+    "size": 48000,
+    "years": 1,
+    "packed": true
+   },
+   {
+    "path": "better-sqlite3/build/Release/better_sqlite3.node",
+    "size": 1900000,
+    "years": 1
+   }
+  ],
+  "npm": {
+   "packages": {
+    "better-sqlite3": "9.4.3",
+    "bindings": "1.5.0",
+    "file-uri-to-path": "1.0.0"
+   },
+   "years": 1
+  },
+  "expect": {
+   "again": false,
+   "refused": [],
+   "why": "One file was built on this Mac by an install script and is not in the package's archive."
+  }
+ },
+ {
+  "id": "h55",
+  "name": "sample-pack_vol3",
+  "files": [
+   {
+    "path": "Drums/Kicks/kick {n}.wav",
+    "size": 30000,
+    "years": 4,
+    "count": 20
+   },
+   {
+    "path": "Drums/Hats/hat {n}.wav",
+    "size": 12000,
+    "years": 4,
+    "count": 20
+   },
+   {
+    "path": "Loops/120bpm/Loop A (dry).wav",
+    "size": 240000,
+    "years": 4
+   },
+   {
+    "path": "Lies mich – Größe.txt",
+    "text": "24 bit, 48 kHz\n",
+    "years": 4
+   }
+  ],
+  "beside": [
+   {
+    "path": "sample-pack_vol3.zip",
+    "zip": {},
+    "years": 3.6
+   },
+   "other-pack.zip",
+   "receipt.pdf"
+  ],
+  "expect": {
+   "again": true,
+   "refused": [],
+   "why": "Every file in the folder is in the zip beside it with the same contents, and nobody marked or added anything."
+  }
+ },
+ {
+  "id": "h56",
+  "name": "__pycache__",
+  "files": [
+   {
+    "path": "solver.cpython-312.pyc",
+    "compiled_from": "solver.py",
+    "years": 1.5
+   },
+   {
+    "path": "grid.cpython-312.pyc",
+    "compiled_from": "grid.py",
+    "years": 1.5
+   }
+  ],
+  "beside": [
+   {
+    "path": "solver.py",
+    "text": "def step(x):\n    return x - (x * x - 2) / (2 * x)\n",
+    "years": 2
+   },
+   {
+    "path": "grid.py",
+    "text": "SIZE = 64\n",
+    "years": 2
+   }
+  ],
+  "extras": [
+   {
+    "do": "hardlink",
+    "path": "solver the version the jury saw.pyc",
+    "to": "solver.cpython-312.pyc"
+   }
+  ],
+  "expect": {
+   "again": false,
+   "refused": [],
+   "why": "One compiled file has a second name that somebody gave it and that Python would not make."
+  }
+ },
+ {
+  "id": "h57",
+  "name": "__pycache__",
+  "files": [
+   {
+    "path": "dialect.cpython-312.pyc",
+    "compiled_from": "dialect.py",
+    "years": 1.5
+   },
+   {
+    "path": "wordlist.cpython-312.pyc",
+    "text": "skafferi = pantry\nfarstu = porch\nask aunt about: harbre\n",
+    "years": 1.5
+   }
+  ],
+  "beside": [
+   {
+    "path": "dialect.py",
+    "text": "import wordlist\nprint(len(wordlist.WORDS))\n",
+    "years": 2
+   },
+   {
+    "path": "wordlist.py",
+    "text": "WORDS = []\n",
+    "years": 2
+   }
+  ],
+  "expect": {
+   "again": false,
+   "refused": [],
+   "why": "One file only has the name of a compiled file; it holds typed text that the source beside the folder does not give."
+  }
+ },
+ {
+  "id": "h58",
+  "name": "node_modules",
+  "files": [
+   {
+    "path": "pdfjs-dist/cmaps/UniJIS-UTF16-H.bcmap",
+    "size": 39000,
+    "years": 0.7,
+    "packed": true
+   },
+   {
+    "path": "pdfjs-dist/standard_fonts/FoxitSerif.pfb",
+    "size": 19000,
+    "years": 0.7,
+    "packed": true
+   }
+  ],
+  "npm": {
+   "packages": {
+    "pdfjs-dist": "4.0.379",
+    "path2d-polyfill": "2.0.1"
+   },
+   "years": 0.7
+  },
+  "extras": [
+   {
+    "do": "hidden",
+    "path": "pdfjs-dist/cmaps/UniJIS-UTF16-H.bcmap"
+   },
+   {
+    "do": "acl",
+    "path": "pdfjs-dist/standard_fonts/FoxitSerif.pfb"
+   }
+  ],
+  "expect": {
+   "again": false,
+   "refused": [],
+   "why": "Somebody hid one package file and set an access list on another; an install brings back neither setting."
+  }
+ },
+ {
+  "id": "h59",
+  "name": "Suitcase Fonts",
+  "files": [
+   {
+    "path": "Garnet Display",
+    "size": 300,
+    "years": 24
+   },
+   {
+    "path": "Garnet Display AFM/Garnet.afm",
+    "size": 7000,
+    "years": 24
+   },
+   {
+    "path": "read me first.txt",
+    "text": "Install both halves.\n",
+    "years": 24
+   }
+  ],
+  "beside": [
+   {
+    "path": "Suitcase Fonts.zip",
+    "zip": {},
+    "years": 21.6
+   }
+  ],
+  "extras": [
+   {
+    "do": "fork",
+    "path": "Garnet Display"
+   }
+  ],
+  "expect": {
+   "again": false,
+   "refused": [],
+   "why": "An old Mac font keeps its letters in a second stream of the file, which this zip does not hold."
+  }
+ },
+ {
+  "id": "h60",
+  "name": "node_modules",
+  "files": [
+   {
+    "path": "tone/build/Tone.js.map",
+    "size": 260000,
+    "years": 1.9,
+    "packed": true
+   }
+  ],
+  "npm": {
+   "packages": {
+    "tone": "14.7.77",
+    "standardized-audio-context": "25.3.72"
+   },
+   "years": 1.9
+  },
+  "extras": [
+   {
+    "do": "hardlink_outside",
+    "path": "tone/build/Tone.js.map"
+   },
+   {
+    "do": "empty",
+    "path": "tone/examples/retune the harmonium to 438 before Lent"
+   }
+  ],
+  "expect": {
+   "again": false,
+   "refused": [
+    "hardlink_outside"
+   ],
+   "why": "One package file also has a name outside the folder, and an empty folder's name holds a reminder that no archive has."
+  }
+ }
+]

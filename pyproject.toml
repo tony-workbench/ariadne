@@ -1,0 +1,24 @@
+# Settings for the checks. Ariadne itself has nothing to build or install.
+[tool.ruff]
+line-length = 160
+target-version = "py39"
+
+[tool.ruff.lint]
+select = ["E", "F", "W", "I", "B", "UP", "C4", "SIM", "RET", "PIE", "PLE", "PLW", "S"]
+ignore = [
+    "UP006", "UP007", "UP035", "UP045",     # Dict and Optional: the style of the whole program
+    "UP031",                                # % formatting, the same
+    "S603", "S607",                         # programs of the system are started on purpose, never through a shell
+    "PLW1510",
+    "SIM112",                               # npm writes this variable in small letters
+    "SIM905",                               # a long list is easier to read as one text
+]
+
+[tool.ruff.lint.per-file-ignores]
+"tests/*" = ["S", "E731", "B"]
+"bench/*" = ["S", "E402"]
+
+[tool.pyright]
+include = ["ariadne", "make_download.py"]
+pythonVersion = "3.9"
+pythonPlatform = "Darwin"

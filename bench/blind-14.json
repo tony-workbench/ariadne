@@ -1,0 +1,3848 @@
+[
+ {
+  "id": "k001",
+  "name": "Umzugsadressen",
+  "files": [
+   {
+    "path": "straße.txt",
+    "text": "Neue Liste\nRegen Kaffee klein langsam Treppe wieder Regen langsam Kaffee gestern Kaffee Bahnhof\n",
+    "years": 2.1
+   },
+   {
+    "path": "plz.txt",
+    "text": "Bitte pruefen\nTreppe Regen klein Bahnhof Garten\n",
+    "years": 2.1
+   }
+  ],
+  "beside": [
+   {
+    "path": "Umzugsadressen.zip",
+    "text": "PK\u0003\u0004\u0014\u0000\u0000\u0000\u0000\u0000\u0000P!\\B\tԙB\u0000\u0000\u0000B\u0000\u0000\u0000\u001a\u0000\u0000\u0000Umzugsadressen/strasse.txtAlte Liste\nGarten Garten Regen wieder Treppe Regen morgen gestern\nPK\u0003\u0004\u0014\u0000\u0000\b\u0000\u0000\u0000P!\\EA\t\u000f`\u0000\u0000\u0000`\u0000\u0000\u0000\u001a\u0000\u0000\u0000Umzugsadressen/straße.txtNeue Liste\nRegen Kaffee klein langsam Treppe wieder Regen langsam Kaffee gestern Kaffee Bahnhof\nPK\u0003\u0004\u0014\u0000\u0000\u0000\u0000\u0000\u0000P!\\)paf0\u0000\u0000\u00000\u0000\u0000\u0000\u0016\u0000\u0000\u0000Umzugsadressen/plz.txtBitte pruefen\nTreppe Regen klein Bahnhof Garten\nPK\u0001\u0002\u001e\u0003\u0014\u0000\u0000\u0000\u0000\u0000\u0000P!\\B\tԙB\u0000\u0000\u0000B\u0000\u0000\u0000\u001a\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000ᤁ\u0000\u0000\u0000\u0000Umzugsadressen/strasse.txtPK\u0001\u0002\u001e\u0003\u0014\u0000\u0000\b\u0000\u0000\u0000P!\\EA\t\u000f`\u0000\u0000\u0000`\u0000\u0000\u0000\u001a\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000ᤁz\u0000\u0000\u0000Umzugsadressen/straße.txtPK\u0001\u0002\u001e\u0003\u0014\u0000\u0000\u0000\u0000\u0000\u0000P!\\)paf0\u0000\u0000\u00000\u0000\u0000\u0000\u0016\u0000\u0000\u0000,\u0000\u0000\u0000\u0000\u0000\u0000ᤁ\u0012\u0001\u0000\u0000Umzugsadressen/plz.txtsee the list on the door see the list on thePK\u0005\u0006\u0000\u0000\u0000\u0000\u0003\u0000\u0003\u0000\u0000\u0001\u0000\u0000v\u0001\u0000\u0000\u0000\u0000",
+    "years": 2.1
+   }
+  ],
+  "expect": {
+   "again": false,
+   "refused": [],
+   "why": "The zip has strasse.txt and straße.txt, and a Mac has room for only one of these two names."
+  }
+ },
+ {
+  "id": "k002",
+  "name": "node_modules",
+  "npm": {
+   "packages": {
+    "nanobus-stop": "4.5.0"
+   },
+   "years": 1.7,
+   "app": {
+    "name": "dorfbus"
+   },
+   "says": {
+    "nanobus-stop": {
+     "funding": "https://example.org/donate"
+    }
+   }
+  },
+  "files": [],
+  "expect": {
+   "again": false,
+   "refused": [],
+   "why": "The lists hold the page for donations as a mere address, and npm writes it as an entry with a name."
+  }
+ },
+ {
+  "id": "k003",
+  "name": "node_modules",
+  "npm": {
+   "packages": {
+    "underscored": "1.8.3"
+   },
+   "years": 7.0,
+   "app": {
+    "name": "museum-kiosk"
+   },
+   "says": {
+    "underscored": {
+     "license": {
+      "type": "MIT",
+      "url": "https://example.org/LICENSE"
+     }
+    }
+   }
+  },
+  "files": [],
+  "expect": {
+   "again": false,
+   "refused": [],
+   "why": "The lists hold the licence as an entry with an address, and npm writes only its short name there."
+  }
+ },
+ {
+  "id": "k004",
+  "name": "Skattekvitteringer 2020",
+  "files": [
+   {
+    "path": "januar/kvittering_{n}.pdf",
+    "years": 5.9,
+    "size": 2100,
+    "count": 6
+   },
+   {
+    "path": "juni/kvittering_{n}.pdf",
+    "years": 5.9,
+    "size": 1900,
+    "count": 4
+   },
+   {
+    "path": "oversikt.xlsx",
+    "years": 5.9,
+    "size": 5200
+   }
+  ],
+  "beside": [
+   {
+    "path": "Skattekvitteringer 2020.zip",
+    "zip": {},
+    "years": 5.9
+   }
+  ],
+  "extras": [
+   {
+    "do": "comment",
+    "path": "../Skattekvitteringer 2020.zip"
+   },
+   {
+    "do": "tag",
+    "path": "../Skattekvitteringer 2020.zip"
+   }
+  ],
+  "expect": {
+   "again": true,
+   "refused": [],
+   "why": "The zip has a note from the Finder and a tag, but those hang on the zip and not on the folder."
+  }
+ },
+ {
+  "id": "k005",
+  "name": "Reisekasse",
+  "files": [
+   {
+    "path": "belege/hotel.txt",
+    "text": "Drei Naechte\nKaffee wieder Treppe Abend Tisch Treppe Bahnhof Papier klein Abend morgen Tisch Papier Abend gestern morgen Garten Regen Garten Abend Treppe Treppe Regen Regen Tisch Bahnhof wieder Regen Tisch Papier Fenster heute klein wieder Tisch Bahnhof Papier Tisch Papier heute Bahnhof Papier Kaffee langsam Papier Regen Bahnhof Tisch Papier wieder Kaffee Garten Fenster wieder\n",
+    "years": 1.5
+   },
+   {
+    "path": "summe.txt",
+    "text": "Durch vier\nTreppe wieder Regen Tisch\n",
+    "years": 1.5
+   }
+  ],
+  "beside": [
+   {
+    "path": "Reisekasse.zip",
+    "text": "PK\u0003\u0004\u0014\u0000\u0000\u0000\u0000\u0000\u0000P!\\Bh\\\u00074\u0000\u0000\u00004\u0000\u0000\u0000\u0011\u0000\u0000\u0000Reisekasse/belegeAlte Liste\nGarten Tisch langsam Treppe Abend Treppe\nPK\u0003\u0004\u0014\u0000\u0000\u0000\u0000\u0000\u0000P!\\$\u0003n#|\u0001\u0000\u0000|\u0001\u0000\u0000\u001b\u0000\u0000\u0000Reisekasse/belege/hotel.txtDrei Naechte\nKaffee wieder Treppe Abend Tisch Treppe Bahnhof Papier klein Abend morgen Tisch Papier Abend gestern morgen Garten Regen Garten Abend Treppe Treppe Regen Regen Tisch Bahnhof wieder Regen Tisch Papier Fenster heute klein wieder Tisch Bahnhof Papier Tisch Papier heute Bahnhof Papier Kaffee langsam Papier Regen Bahnhof Tisch Papier wieder Kaffee Garten Fenster wieder\nPK\u0003\u0004\u0014\u0000\u0000\u0000\u0000\u0000\u0000P!\\\u0018s\u000b&%\u0000\u0000\u0000%\u0000\u0000\u0000\u0014\u0000\u0000\u0000Reisekasse/summe.txtDurch vier\nTreppe wieder Regen Tisch\nPK\u0001\u0002\u001e\u0003\u0014\u0000\u0000\u0000\u0000\u0000\u0000P!\\Bh\\\u00074\u0000\u0000\u00004\u0000\u0000\u0000\u0011\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000ᤁ\u0000\u0000\u0000\u0000Reisekasse/belegePK\u0001\u0002\u001e\u0003\u0014\u0000\u0000\u0000\u0000\u0000\u0000P!\\$\u0003n#|\u0001\u0000\u0000|\u0001\u0000\u0000\u001b\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000ᤁc\u0000\u0000\u0000Reisekasse/belege/hotel.txtPK\u0001\u0002\u001e\u0003\u0014\u0000\u0000\u0000\u0000\u0000\u0000P!\\\u0018s\u000b&%\u0000\u0000\u0000%\u0000\u0000\u0000\u0014\u0000\u0000\u00006\u0000\u0000\u0000\u0000\u0000\u0000ᤁ\u0018\u0002\u0000\u0000Reisekasse/summe.txtsee the list on the door see the list on the door see PK\u0005\u0006\u0000\u0000\u0000\u0000\u0003\u0000\u0003\u0000\u0000\u0001\u0000\u0000o\u0002\u0000\u0000\u0000\u0000",
+    "years": 1.5
+   }
+  ],
+  "expect": {
+   "again": false,
+   "refused": [],
+   "why": "A file and a folder in the zip have the same name, so only one of the two can be unpacked."
+  }
+ },
+ {
+  "id": "k006",
+  "name": "node_modules",
+  "npm": {
+   "packages": {
+    "kiosk-shell": "3.1.0"
+   },
+   "years": 1.4,
+   "app": {
+    "name": "infosaeule"
+   },
+   "says": {
+    "kiosk-shell": {
+     "bundleDependencies": [
+      "touch-keys"
+     ],
+     "dependencies": {
+      "touch-keys": "^0.4.0"
+     }
+    }
+   }
+  },
+  "files": [
+   {
+    "path": "kiosk-shell/node_modules/touch-keys/package.json",
+    "text": "{\"name\": \"touch-keys\", \"version\": \"0.4.0\"}",
+    "years": 1.4,
+    "packed": true
+   },
+   {
+    "path": "kiosk-shell/node_modules/touch-keys/index.js",
+    "text": "module.exports = []\n",
+    "years": 1.4,
+    "packed": true
+   }
+  ],
+  "expect": {
+   "again": false,
+   "refused": [],
+   "why": "The package brings another one inside itself and says so, and npm would note that one in its list, where it is missing."
+  }
+ },
+ {
+  "id": "k007",
+  "name": "node_modules",
+  "npm": {
+   "packages": {
+    "recipe-units": "2.0.0-beta.1"
+   },
+   "years": 1.2,
+   "app": {
+    "name": "slow-cooker",
+    "dependencies": {
+     "recipe-units": "<2.0.0"
+    }
+   }
+  },
+  "files": [],
+  "expect": {
+   "again": false,
+   "refused": [],
+   "why": "The project wants anything before version 2, and for npm a trial of version 2 is not that."
+  }
+ },
+ {
+  "id": "k008",
+  "name": "Économie domestique",
+  "files": [
+   {
+    "path": "budget.txt",
+    "text": "Mois par mois\nbillet rue rue\n",
+    "years": 1.8
+   },
+   {
+    "path": "courses.txt",
+    "text": "Marché du samedi\npluie petit billet bientot rue table ami rue soir papier ami ami encore bientot pluie table petit billet bientot petit pluie fenetre encore jardin jardin billet train bientot ami train petit table bientot pluie bientot encore fenetre soir fenetre billet rue billet matin fenetre billet soir ami encore ami petit fenetre petit petit fenetre\n",
+    "years": 1.8
+   }
+  ],
+  "beside": [
+   {
+    "path": "Économie domestique.zip",
+    "text": "PK\u0003\u0004\u0014\u0000\u0000\b\u0000\u0000\u0000P!\\ ĺ/\u001d\u0000\u0000\u0000\u001d\u0000\u0000\u0000 \u0000\u0000\u0000Économie domestique/budget.txtMois par mois\nbillet rue rue\nPK\u0003\u0004\u0014\u0000\u0000\b\u0000\u0000\u0000P!\\\u000bJ8\"f\u0001\u0000\u0000f\u0001\u0000\u0000!\u0000\u0000\u0000Économie domestique/courses.txtMarché du samedi\npluie petit billet bientot rue table ami rue soir papier ami ami encore bientot pluie table petit billet bientot petit pluie fenetre encore jardin jardin billet train bientot ami train petit table bientot pluie bientot encore fenetre soir fenetre billet rue billet matin fenetre billet soir ami encore ami petit fenetre petit petit fenetre\nPK\u0001\u0002\u001e\u0003\u0014\u0000\u0000\b\u0000\u0000\u0000P!\\ ĺ/\u001d\u0000\u0000\u0000\u001d\u0000\u0000\u0000 \u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000ᤁ\u0000\u0000\u0000\u0000Économie domestique/budget.txtPK\u0001\u0002\u001e\u0003\u0014\u0000\u0000\b\u0000\u0000\u0000P!\\\u000bJ8\"f\u0001\u0000\u0000f\u0001\u0000\u0000!\u0000\u0000\u0000c\u0000\u0000\u0000\u0000\u0000\u0000ᤁ[\u0000\u0000\u0000Économie domestique/courses.txtsee the list on the door see the list on the door see the list on the door see the list on the doorPK\u0005\u0006\u0000\u0000\u0000\u0000\u0002\u0000\u0002\u0000\u0000\u0001\u0000\u0000\u0000\u0002\u0000\u0000\u0000\u0000",
+    "years": 1.8
+   }
+  ],
+  "expect": {
+   "again": false,
+   "refused": [],
+   "why": "The accent in the folder's own name is a sign of its own in the zip but not here, so the folder would come back under another name."
+  }
+ },
+ {
+  "id": "k009",
+  "name": "node_modules",
+  "npm": {
+   "packages": {
+    "leaflet-small": "1.9.4",
+    "geojson-area": "0.2.1"
+   },
+   "years": 2.2,
+   "app": {
+    "name": "sentieri-dolomiti",
+    "version": "3.4.0",
+    "private": true,
+    "description": "A map of footpaths",
+    "author": "Giulia Ferrante",
+    "license": "UNLICENSED",
+    "keywords": [
+     "maps",
+     "hiking"
+    ],
+    "main": "index.js",
+    "scripts": {
+     "start": "node server.js",
+     "build": "node build.js",
+     "test": "node test.js"
+    }
+   }
+  },
+  "files": [
+   {
+    "path": "leaflet-small/dist/leaflet.css",
+    "size": 3100,
+    "years": 2.2,
+    "packed": true
+   },
+   {
+    "path": "leaflet-small/dist/images/marker-icon.png",
+    "size": 1470,
+    "years": 2.2,
+    "packed": true
+   },
+   {
+    "path": "leaflet-small/dist/images/layers.png",
+    "size": 690,
+    "years": 2.2,
+    "packed": true
+   }
+  ],
+  "expect": {
+   "again": true,
+   "refused": [],
+   "why": "The project says a lot about itself, such as its author, its licence and how to start it, and none of that changes what npm installs."
+  }
+ },
+ {
+  "id": "k010",
+  "name": "meter readings",
+  "files": [
+   {
+    "path": "january.txt",
+    "text": "Kitchen and hall\nfriend quiet paper paper morning little green\n",
+    "years": 0.3
+   },
+   {
+    "path": "february.txt",
+    "text": "Kitchen only\nfriend under station station window garden station little window under morning later paper\n",
+    "years": 0.3
+   }
+  ],
+  "beside": [
+   {
+    "path": "meter readings.zip",
+    "text": "PK\u0003\u0004\u0014\u0000\u0000\u0000\u0000\u0000\u0000P!\\\u0016o@C?\u0000\u0000\u0000?\u0000\u0000\u0000\u001a\u0000\u0000\u0000meter readings/january.txtKitchen and hall\nfriend quiet paper paper morning little green\nPK\u0003\u0004\u0014\u0000\u0000\u0000\u0000\u0000\u0000P!\\\u0007톗h\u0000\u0000\u0000h\u0000\u0000\u0000\u001b\u0000\u0000\u0000meter readings/february.txtKitchen only\nfriend under station station window garden station little window under morning later paper\nPK\u0001\u0002\u001e\u0003\u0014\u0000\u0000\u0000\u0000\u0000\u0000P!\\\u0016o@C?\u0000\u0000\u0000?\u0000\u0000\u0000\u001a\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0001\u0000\u0000\u0000\u0000meter readings/january.txtPK\u0001\u0002\u001e\u0003\u0014\u0000\u0000\u0000\u0000\u0000\u0000P!\\\u0007톗h\u0000\u0000\u0000h\u0000\u0000\u0000\u001b\u0000\u0000\u0000o\u0000\u0000\u0000\u0000\u0000\u0000\u0001w\u0000\u0000\u0000meter readings/february.txtsee the list on the door see the list on the door see the list on the door see the list on the door see the lisPK\u0005\u0006\u0000\u0000\u0000\u0000\u0002\u0000\u0002\u0000\u0000\u0001\u0000\u0000\u0018\u0001\u0000\u0000\u0000\u0000",
+    "years": 0.3
+   }
+  ],
+  "extras": [
+   {
+    "do": "mode",
+    "path": "january.txt",
+    "to": "600"
+   },
+   {
+    "do": "mode",
+    "path": "february.txt",
+    "to": "600"
+   }
+  ],
+  "expect": {
+   "again": false,
+   "refused": [],
+   "why": "A Python script made the zip and said that only the owner may read the files, but not that they are files, and then ditto lets everybody read them."
+  }
+ },
+ {
+  "id": "k011",
+  "name": "node_modules",
+  "npm": {
+   "packages": {
+    "ledger-scripts": "0.9.2"
+   },
+   "years": 2.6,
+   "app": {
+    "name": "buchhaltung-kita"
+   }
+  },
+  "files": [
+   {
+    "path": "ledger-scripts/bin/balance",
+    "text": "#!/usr/bin/env node\n",
+    "years": 2.6,
+    "packed": true
+   },
+   {
+    "path": "ledger-scripts/bin/import-bank",
+    "text": "#!/usr/bin/env node\n// csv\n",
+    "years": 2.6,
+    "packed": true
+   },
+   {
+    "path": "ledger-scripts/package.json",
+    "text": "{\"name\": \"ledger-scripts\", \"version\": \"0.9.2\", \"directories\": {\"bin\": \"./bin\"}}",
+    "years": 2.6,
+    "packed": true
+   }
+  ],
+  "extras": [
+   {
+    "do": "link",
+    "path": ".bin/balance",
+    "to": "../ledger-scripts/bin/balance"
+   },
+   {
+    "do": "link",
+    "path": ".bin/import-bank",
+    "to": "../ledger-scripts/bin/import-bank"
+   },
+   {
+    "do": "mode",
+    "path": "ledger-scripts/bin/balance",
+    "to": "755"
+   },
+   {
+    "do": "mode",
+    "path": "ledger-scripts/bin/import-bank",
+    "to": "755"
+   }
+  ],
+  "expect": {
+   "again": false,
+   "refused": [],
+   "why": "The package only names a folder of programs, and another tool made links for them, which npm does not when it goes by the lock file."
+  }
+ },
+ {
+  "id": "k012",
+  "name": "node_modules",
+  "npm": {
+   "packages": {
+    "glob-old": "7.2.3",
+    "glob-old/node_modules/brace-open": "1.1.11",
+    "rimraf-soft": "5.0.5",
+    "rimraf-soft/node_modules/brace-open": "2.0.1",
+    "brace-open": "4.0.0"
+   },
+   "years": 1.1,
+   "app": {
+    "name": "arkiv-stader",
+    "dependencies": {
+     "glob-old": "^7.0.0",
+     "rimraf-soft": "^5.0.0",
+     "brace-open": "^4.0.0"
+    }
+   },
+   "says": {
+    "glob-old": {
+     "dependencies": {
+      "brace-open": "^1.1.7"
+     }
+    },
+    "rimraf-soft": {
+     "dependencies": {
+      "brace-open": "^2.0.1"
+     }
+    }
+   }
+  },
+  "files": [],
+  "expect": {
+   "again": true,
+   "refused": [],
+   "why": "Three versions of one small package lie at three depths, and each of them is where the lists say."
+  }
+ },
+ {
+  "id": "k013",
+  "name": "Sommerhus tegninger",
+  "files": [
+   {
+    "path": "plan ny.txt",
+    "text": "Koekken mod syd\ngarden soon river quiet twice paper friend under friend window twice ticket under later quiet station later under river morning green paper quiet little maybe little green station morning table river twice window maybe ticket quiet quiet twice ticket ticket round station paper ticket later river morning\n",
+    "years": 2.8
+   },
+   {
+    "path": "maal.txt",
+    "text": "Fire gange seks\nticket under maybe under under soon under window garden quiet green\n",
+    "years": 2.8
+   }
+  ],
+  "beside": [
+   {
+    "path": "Sommerhus tegninger.zip",
+    "text": "PK\u0003\u0004\u0014\u0000\u0000\u0000\u0000\u0000\u0000P!\\+ZԴA\u0001\u0000\u0000A\u0001\u0000\u0000\u001f\u0000\u0000\u0000Sommerhus tegninger/plan ny.txtKoekken mod syd\ngarden soon river quiet twice paper friend under friend window twice ticket under later quiet station later under river morning green paper quiet little maybe little green station morning table river twice window maybe ticket quiet quiet twice ticket ticket round station paper ticket later river morning\nPK\u0003\u0004\u0014\u0000\u0000\u0000\u0000\u0000\u0000P!\\n<\u00016T\u0000\u0000\u0000T\u0000\u0000\u0000\u001c\u0000\u0000\u0000Sommerhus tegninger/maal.txtFire gange seks\nticket under maybe under under soon under window garden quiet green\nPK\u0003\u0004\u0014\u0000\u0000\u0000\u0000\u0000\u0000P!\\ݫ\u001dz\u000b\u0000\u0000\u0000\u000b\u0000\u0000\u0000\u001e\u0000\u0000\u0000Sommerhus tegninger/nyeste.txtplan ny.txtPK\u0001\u0002\u001e\u0003\u0014\u0000\u0000\u0000\u0000\u0000\u0000P!\\+ZԴA\u0001\u0000\u0000A\u0001\u0000\u0000\u001f\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000ᤁ\u0000\u0000\u0000\u0000Sommerhus tegninger/plan ny.txtPK\u0001\u0002\u001e\u0003\u0014\u0000\u0000\u0000\u0000\u0000\u0000P!\\n<\u00016T\u0000\u0000\u0000T\u0000\u0000\u0000\u001c\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000ᤁ~\u0001\u0000\u0000Sommerhus tegninger/maal.txtPK\u0001\u0002\u001e\u0003\u0014\u0000\u0000\u0000\u0000\u0000\u0000P!\\ݫ\u001dz\u000b\u0000\u0000\u0000\u000b\u0000\u0000\u0000\u001e\u0000\u0000\u0000\u001d\u0000\u0000\u0000\u0000\u0000\u0000ᤡ\f\u0002\u0000\u0000Sommerhus tegninger/nyeste.txtsee the list on the door see PK\u0005\u0006\u0000\u0000\u0000\u0000\u0003\u0000\u0003\u0000\u0000\u0001\u0000\u0000S\u0002\u0000\u0000\u0000\u0000",
+    "years": 2.8
+   }
+  ],
+  "extras": [
+   {
+    "do": "link",
+    "path": "nyeste.txt",
+    "to": "plan ny.txt"
+   }
+  ],
+  "expect": {
+   "again": false,
+   "refused": [],
+   "why": "The zip holds a link, and unzip gives it other rights than the one that lies here."
+  }
+ },
+ {
+  "id": "k014",
+  "name": "reference letters",
+  "files": [
+   {
+    "path": "letter.txt",
+    "text": "To whom it may concern\nunder little quiet table maybe garden morning soon window little green soon soon\n",
+    "years": 0.6
+   },
+   {
+    "path": "addresses.txt",
+    "text": "Two copies\nround station round green\n",
+    "years": 0.6
+   }
+  ],
+  "beside": [
+   {
+    "path": "reference letters.zip",
+    "text": "PK\u0003\u0004\u0014\u0000\u0000\u0000\u0000\u0000\u0000P!\\!̃90\u0000\u0000\u00000\u0000\u0000\u0000#\u0000\u0000\u0000reference letters/draft for Tom.txtNot to be sent\nround morning little under paper\nPK\u0003\u0004\u0014\u0000\u0000\u0000\u0000\u0000\u0000P!\\;\u0003\u0013bh\u0000\u0000\u0000h\u0000\u0000\u0000\u001c\u0000\u0000\u0000reference letters/letter.txtTo whom it may concern\nunder little quiet table maybe garden morning soon window little green soon soon\nPK\u0003\u0004\u0014\u0000\u0000\u0000\u0000\u0000\u0000P!\\Ͱ 3%\u0000\u0000\u0000%\u0000\u0000\u0000\u001f\u0000\u0000\u0000reference letters/addresses.txtTwo copies\nround station round green\nPK\u0001\u0002\u001e\u0003\u0014\u0000\u0000\u0000\u0000\u0000\u0000P!\\;\u0003\u0013bh\u0000\u0000\u0000h\u0000\u0000\u0000\u001c\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000ᤁq\u0000\u0000\u0000reference letters/letter.txtPK\u0001\u0002\u001e\u0003\u0014\u0000\u0000\u0000\u0000\u0000\u0000P!\\Ͱ 3%\u0000\u0000\u0000%\u0000\u0000\u0000\u001f\u0000\u0000\u0000i\u0000\u0000\u0000\u0000\u0000\u0000ᤁ\u0013\u0001\u0000\u0000reference letters/addresses.txtsee the list on the door see the list on the door see the list on the door see the list on the door see tPK\u0005\u0006\u0000\u0000\u0000\u0000\u0002\u0000\u0002\u0000\u0000\u0001\u0000\u0000u\u0001\u0000\u0000\u0000\u0000",
+    "years": 0.6
+   }
+  ],
+  "expect": {
+   "again": false,
+   "refused": [],
+   "why": "One text was taken out of the index of the zip but still lies in it, and ditto unpacks it all the same."
+  }
+ },
+ {
+  "id": "k015",
+  "name": "node_modules",
+  "npm": {
+   "packages": {
+    "qrcode-svg-lite": "1.5.3"
+   },
+   "years": 0.8,
+   "without": [
+    "package.json"
+   ]
+  },
+  "files": [],
+  "beside": [
+   {
+    "path": "package.json",
+    "text": "// tickets for the summer fair, ask Ines before updating\n{\n  \"name\": \"app\",\n  \"version\": \"1.0.0\",\n  \"dependencies\": {\n    \"qrcode-svg-lite\": \"1.5.3\"\n  }\n}\n",
+    "years": 0.8
+   }
+  ],
+  "expect": {
+   "again": false,
+   "refused": [],
+   "why": "Somebody wrote a remark at the top of package.json, and npm reads no remarks there and stops."
+  }
+ },
+ {
+  "id": "k016",
+  "name": "node_modules",
+  "npm": {
+   "packages": {
+    "tiny-date": "3.0.1",
+    "tiny-money": "2.4.0"
+   },
+   "years": 0.6,
+   "without": [
+    "package.json"
+   ],
+   "app": {
+    "dependencies": {
+     "tiny-date": "^3.0.0",
+     "tiny-money": "^2.4.0"
+    }
+   }
+  },
+  "files": [],
+  "beside": [
+   {
+    "path": "package.json",
+    "text": "{\"name\":\"app\",\"version\":\"1.0.0\",\"dependencies\":{\"tiny-date\":\"^3.0.0\",\"tiny-money\":\"^2.4.0\"}}",
+    "years": 0.6
+   }
+  ],
+  "expect": {
+   "again": true,
+   "refused": [],
+   "why": "package.json was squeezed into one line by a tool, and it still asks for exactly what lies here."
+  }
+ },
+ {
+  "id": "k017",
+  "name": "Shared Mac handouts",
+  "files": [
+   {
+    "path": "rules.txt",
+    "text": "Log out when done\ntable later ticket quiet quiet maybe maybe window friend table window under under maybe river garden under under little twice window table under soon table quiet soon little morning maybe morning table garden quiet friend green under ticket later\n",
+    "years": 5.0
+   },
+   {
+    "path": "printer.txt",
+    "text": "Second floor\nlater window table garden river green quiet station garden under garden friend round under quiet round twice twice quiet window paper table table morning green morning friend later ticket ticket round twice river window table table round little friend station twice friend garden soon table friend morning table window quiet round soon twice garden garden station\n",
+    "years": 5.0
+   }
+  ],
+  "beside": [
+   {
+    "path": "Shared Mac handouts.zip",
+    "text": "PK\u0003\u0004\u0014\u0000\u0000\u0000\u0000\u0000\u0000P!\\z{%F\t\u0001\u0000\u0000\t\u0001\u0000\u0000\u001d\u0000\u0010\u0000Shared Mac handouts/rules.txtUX\f\u0000aaaaaaaau\u0000\f\u0000Log out when done\ntable later ticket quiet quiet maybe maybe window friend table window under under maybe river garden under under little twice window table under soon table quiet soon little morning maybe morning table garden quiet friend green under ticket later\nPK\u0003\u0004\u0014\u0000\u0000\u0000\u0000\u0000\u0000P!\\+\t)`y\u0001\u0000\u0000y\u0001\u0000\u0000\u001f\u0000\u0000\u0000Shared Mac handouts/printer.txtSecond floor\nlater window table garden river green quiet station garden under garden friend round under quiet round twice twice quiet window paper table table morning green morning friend later ticket ticket round twice river window table table round little friend station twice friend garden soon table friend morning table window quiet round soon twice garden garden station\nPK\u0001\u0002\u001e\u0003\u0014\u0000\u0000\u0000\u0000\u0000\u0000P!\\z{%F\t\u0001\u0000\u0000\t\u0001\u0000\u0000\u001d\u0000\f\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000ᤁ\u0000\u0000\u0000\u0000Shared Mac handouts/rules.txtUX\b\u0000aaaaaaaaPK\u0001\u0002\u001e\u0003\u0014\u0000\u0000\u0000\u0000\u0000\u0000P!\\+\t)`y\u0001\u0000\u0000y\u0001\u0000\u0000\u001f\u0000\u0000\u0000\\\u0000\u0000\u0000\u0000\u0000\u0000ᤁT\u0001\u0000\u0000Shared Mac handouts/printer.txtsee the list on the door see the list on the door see the list on the door see the list on tPK\u0005\u0006\u0000\u0000\u0000\u0000\u0002\u0000\u0002\u0000\u0000\u0001\u0000\u0000\n\u0003\u0000\u0000\u0000\u0000",
+    "years": 5.0
+   }
+  ],
+  "expect": {
+   "again": false,
+   "refused": [],
+   "why": "The zip notes that one file belongs to the group everyone, ditto sets that, and the file here belongs to another group."
+  }
+ },
+ {
+  "id": "k018",
+  "name": "field recordings",
+  "files": [
+   {
+    "path": "dawn.txt",
+    "text": "Wren and robin\ntable table soon morning garden river station station later maybe friend table station\n",
+    "years": 2.7
+   },
+   {
+    "path": "dusk.txt",
+    "text": "Owl\nmaybe twice quiet twice\n",
+    "years": 2.7
+   }
+  ],
+  "beside": [
+   {
+    "path": "field recordings.zip",
+    "text": "PK\u0003\u0004\u0014\u0000\u0000\u0000\u0000\u0000\u0000P!\\4챍<\u0001\u0000\u0000<\u0001\u0000\u0000$\u0000\u0000\u0000__MACOSX/field recordings/._dawn.txt\u0000\u0005\u0016\u0007\u0000\u0002\u0000\u0000Mac OS X        \u0000\u0002\u0000\u0000\u0000\t\u0000\u0000\u00002\u0000\u0000\u0001\n\u0000\u0000\u0000\u0002\u0000\u0000\u0001<\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000ATTR\u0000\u0000\u0000\u0000\u0000\u0000\u0001<\u0000\u0000\u00018\u0000\u0000\u0000\u0004\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0001\u0000\u0000\u00018\u0000\u0000\u0000\u0004\u0000\u0000\u0011com.example.mine\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000minePK\u0003\u0004\u0014\u0000\u0000\u0000\u0000\u0000\u0000P!\\\u000eRc!f\u0000\u0000\u0000f\u0000\u0000\u0000\u0019\u0000\u0000\u0000field recordings/dawn.txtWren and robin\ntable table soon morning garden river station station later maybe friend table station\nPK\u0003\u0004\u0014\u0000\u0000\u0000\u0000\u0000\u0000P!\\[\u0019J)\u001c\u0000\u0000\u0000\u001c\u0000\u0000\u0000\u0019\u0000\u0000\u0000field recordings/dusk.txtOwl\nmaybe twice quiet twice\nPK\u0001\u0002\u001e\u0003\u0014\u0000\u0000\u0000\u0000\u0000\u0000P!\\4챍<\u0001\u0000\u0000<\u0001\u0000\u0000$\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000ᤁ\u0000\u0000\u0000\u0000__MACOSX/field recordings/._dawn.txtPK\u0001\u0002\u001e\u0003\u0014\u0000\u0000\u0000\u0000\u0000\u0000P!\\\u000eRc!f\u0000\u0000\u0000f\u0000\u0000\u0000\u0019\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000ᤁ~\u0001\u0000\u0000field recordings/dawn.txtPK\u0001\u0002\u001e\u0003\u0014\u0000\u0000\u0000\u0000\u0000\u0000P!\\[\u0019J)\u001c\u0000\u0000\u0000\u001c\u0000\u0000\u0000\u0019\u0000\u0000\u0000 \u0000\u0000\u0000\u0000\u0000\u0000ᤁ\u001b\u0002\u0000\u0000field recordings/dusk.txtsee the list on the door see thePK\u0005\u0006\u0000\u0000\u0000\u0000\u0003\u0000\u0003\u0000\u0000\u0001\u0000\u0000n\u0002\u0000\u0000\u0000\u0000",
+    "years": 2.7
+   }
+  ],
+  "extras": [
+   {
+    "do": "attribute",
+    "path": "dawn.txt"
+   }
+  ],
+  "expect": {
+   "again": false,
+   "refused": [],
+   "why": "One file has a mark of another program, and the zip has it too, but only ditto puts it on the file again."
+  }
+ },
+ {
+  "id": "k019",
+  "name": "orienteering maps",
+  "files": [
+   {
+    "path": "course a.txt",
+    "text": "state bread state at cup tea tea at",
+    "years": 2.3
+   },
+   {
+    "path": "course b.txt",
+    "text": "Six controls\nsoon later round window station river under ticket paper little later under later maybe paper maybe soon later\n",
+    "years": 2.3
+   }
+  ],
+  "beside": [
+   {
+    "path": "orienteering maps.zip",
+    "text": "PK\u0003\u0004\u0014\u0000\b\u0000\b\u0000\u0000P!\\\u0018\u0018[a%\u0000\u0000\u0000#\u0000\u0000\u0000\u001e\u0000\u0000\u0000orienteering maps/course a.txt+.I,IUH*JMLQ(.I,IUH,QH.-P(IMT(IMTH,\u0001\u0000PK\u0003\u0004\u0014\u0000\u0000\u0000\u0000\u0000\u0000P!\\)es3|\u0000\u0000\u0000|\u0000\u0000\u0000\u001e\u0000\u0000\u0000orienteering maps/course b.txtSix controls\nsoon later round window station river under ticket paper little later under later maybe paper maybe soon later\nPK\u0001\u0002\u001e\u0003\u0014\u0000\b\u0000\b\u0000\u0000P!\\\u0018\u0018[a%\u0000\u0000\u0000#\u0000\u0000\u0000\u001e\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000ᤁ\u0000\u0000\u0000\u0000orienteering maps/course a.txtPK\u0001\u0002\u001e\u0003\u0014\u0000\u0000\u0000\u0000\u0000\u0000P!\\)es3|\u0000\u0000\u0000|\u0000\u0000\u0000\u001e\u0000\u0000\u0000h\u0000\u0000\u0000\u0000\u0000\u0000ᤁa\u0000\u0000\u0000orienteering maps/course b.txtsee the list on the door see the list on the door see the list on the door see the list on the door see PK\u0005\u0006\u0000\u0000\u0000\u0000\u0002\u0000\u0002\u0000\u0000\u0001\u0000\u0000\u0019\u0001\u0000\u0000\u0000\u0000",
+    "years": 2.3
+   }
+  ],
+  "expect": {
+   "again": false,
+   "refused": [],
+   "why": "The zip announces that the size stands behind a file, where nothing stands, and ditto loses its way."
+  }
+ },
+ {
+  "id": "k020",
+  "name": "node_modules",
+  "npm": {
+   "packages": {
+    "mocha-mild": "10.2.0",
+    "nyc-light": "15.1.0",
+    "yargs-few": "17.7.2"
+   },
+   "years": 1.6,
+   "bin": {
+    "mocha-mild": {
+     "mocha-mild": "bin/run.js",
+     "_mocha-mild": "bin/worker.js"
+    },
+    "nyc-light": {
+     "nyc-light": "bin/cover.js"
+    }
+   },
+   "app": {
+    "name": "sismografo-escolar",
+    "private": true,
+    "devDependencies": {
+     "mocha-mild": "^10.2.0",
+     "nyc-light": "^15.1.0"
+    },
+    "dependencies": {}
+   },
+   "says": {
+    "mocha-mild": {
+     "dev": true,
+     "dependencies": {
+      "yargs-few": "^17.0.0"
+     }
+    },
+    "nyc-light": {
+     "dev": true,
+     "dependencies": {
+      "yargs-few": "17.x"
+     }
+    },
+    "yargs-few": {
+     "dev": true
+    }
+   }
+  },
+  "files": [
+   {
+    "path": "yargs-few/locales/es.json",
+    "size": 900,
+    "years": 1.6,
+    "packed": true
+   },
+   {
+    "path": "yargs-few/locales/pt_BR.json",
+    "size": 870,
+    "years": 1.6,
+    "packed": true
+   }
+  ],
+  "expect": {
+   "again": true,
+   "refused": [],
+   "why": "Two command line programs with the links that npm made for them, and all of it as it was downloaded."
+  }
+ },
+ {
+  "id": "k021",
+  "name": "node_modules",
+  "npm": {
+   "packages": {
+    "csv-peek": "5.5.2"
+   },
+   "years": 0.9,
+   "app": {
+    "name": "kassa-export"
+   }
+  },
+  "files": [],
+  "beside": [
+   {
+    "path": ".npmrc",
+    "text": "workspaces=true\n",
+    "years": 0.9
+   }
+  ],
+  "expect": {
+   "again": false,
+   "refused": [],
+   "why": "A settings file tells npm to work on all parts of the project, and the project has no parts, so npm stops."
+  }
+ },
+ {
+  "id": "k022",
+  "name": "ST Demos 1991",
+  "files": [
+   {
+    "path": "LIESMICH.TXT",
+    "text": "Bitte mit Farbe\nklein morgen Treppe langsam morgen wieder Abend\n",
+    "years": 18.0
+   },
+   {
+    "path": "MUSIK.TXT",
+    "text": "Drei Stimmen\nTisch Tisch wieder Garten wieder klein Tisch Tisch klein Tisch Tisch Bahnhof Fenster Fenster heute klein Garten Papier klein Papier wieder morgen Fenster Garten Treppe wieder Treppe wieder Bahnhof Abend Treppe Bahnhof Tisch Papier heute wieder klein morgen langsam morgen Papier Bahnhof gestern Treppe Abend Abend Abend Papier Tisch wieder heute\n",
+    "years": 18.0
+   }
+  ],
+  "beside": [
+   {
+    "path": "ST Demos 1991.zip",
+    "text": "PK\u0003\u0004\u0014\u0000\u0000\u0000\u0000\u0000\u0000P!\\ױr\n@\u0000\u0000\u0000@\u0000\u0000\u0000\u001a\u0000\u0000\u0000ST Demos 1991/LIESMICH.TXTBitte mit Farbe\nklein morgen Treppe langsam morgen wieder Abend\nPK\u0003\u0004\u0014\u0000\u0000\u0000\u0000\u0000\u0000P!\\8Vۥg\u0001\u0000\u0000g\u0001\u0000\u0000\u0017\u0000\u0000\u0000ST Demos 1991/MUSIK.TXTDrei Stimmen\nTisch Tisch wieder Garten wieder klein Tisch Tisch klein Tisch Tisch Bahnhof Fenster Fenster heute klein Garten Papier klein Papier wieder morgen Fenster Garten Treppe wieder Treppe wieder Bahnhof Abend Treppe Bahnhof Tisch Papier heute wieder klein morgen langsam morgen Papier Bahnhof gestern Treppe Abend Abend Abend Papier Tisch wieder heute\nPK\u0001\u0002\u001e\u0005\u0014\u0000\u0000\u0000\u0000\u0000\u0000P!\\ױr\n@\u0000\u0000\u0000@\u0000\u0000\u0000\u001a\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000ST Demos 1991/LIESMICH.TXTPK\u0001\u0002\u001e\u0005\u0014\u0000\u0000\u0000\u0000\u0000\u0000P!\\8Vۥg\u0001\u0000\u0000g\u0001\u0000\u0000\u0017\u0000\u0000\u0000s\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000x\u0000\u0000\u0000ST Demos 1991/MUSIK.TXTsee the list on the door see the list on the door see the list on the door see the list on the door see the list onPK\u0005\u0006\u0000\u0000\u0000\u0000\u0002\u0000\u0002\u0000\u0000\u0001\u0000\u0000\u0014\u0002\u0000\u0000\u0000\u0000",
+    "years": 18.0
+   }
+  ],
+  "expect": {
+   "again": false,
+   "refused": [],
+   "why": "The zip was packed on an Atari, and what it says about rights lets unzip make files that nobody can read."
+  }
+ },
+ {
+  "id": "k023",
+  "name": "node_modules",
+  "npm": {
+   "packages": {
+    "menubar-clock": "1.4.0"
+   },
+   "years": 0.7,
+   "app": {
+    "name": "pausenuhr",
+    "dependencies": {
+     "menubar-clock": "^1.4.0"
+    }
+   },
+   "says": {
+    "menubar-clock": {
+     "os": [
+      "darwin"
+     ]
+    }
+   }
+  },
+  "files": [],
+  "expect": {
+   "again": true,
+   "refused": [],
+   "why": "The package is made for the Mac only, and this is one."
+  }
+ },
+ {
+  "id": "k024",
+  "name": "Bachelorarbeit Moor",
+  "files": [
+   {
+    "path": "kapitel1.tex",
+    "years": 0.4,
+    "size": 6200
+   },
+   {
+    "path": "kapitel2.tex",
+    "years": 0.4,
+    "size": 7100
+   },
+   {
+    "path": "quellen.bib",
+    "years": 0.4,
+    "size": 2400
+   },
+   {
+    "path": "bilder/torf{n}.jpg",
+    "years": 0.4,
+    "size": 3800,
+    "count": 5
+   }
+  ],
+  "beside": [
+   {
+    "path": "Bachelorarbeit Moor.zip",
+    "zip": {
+     "other_content": [
+      "kapitel2.tex"
+     ]
+    },
+    "years": 0.4
+   }
+  ],
+  "expect": {
+   "again": false,
+   "refused": [],
+   "why": "Work went on in one text, and the zip still has the first form of it."
+  }
+ },
+ {
+  "id": "k025",
+  "name": "node_modules",
+  "npm": {
+   "packages": {
+    "astro-orbit": "5.0.0-beta.10",
+    "star-table": "2.3.0"
+   },
+   "years": 0.3,
+   "app": {
+    "name": "observatoire-club",
+    "dependencies": {
+     "astro-orbit": ">=5.0.0-beta.9",
+     "star-table": "^2.0.0"
+    }
+   }
+  },
+  "files": [],
+  "expect": {
+   "again": true,
+   "refused": [],
+   "why": "The project asked for a trial version, and for npm the tenth trial comes after the ninth, so the one that lies here fits."
+  }
+ },
+ {
+  "id": "k026",
+  "name": "Kinderchor Noten",
+  "files": [
+   {
+    "path": "sopran.txt",
+    "text": "Leise beginnen\nGarten wieder wieder klein wieder Fenster Papier heute Fenster Garten Kaffee heute Regen wieder Bahnhof Bahnhof klein Abend Regen Tisch Tisch heute Tisch Regen Treppe Kaffee morgen klein Fenster heute klein Tisch Garten Fenster heute langsam\n",
+    "years": 0.9
+   },
+   {
+    "path": "alt.txt",
+    "text": "Ab Takt neun\nRegen Fenster Regen klein klein Tisch klein langsam Garten Regen Regen Kaffee\n",
+    "years": 0.9
+   }
+  ],
+  "beside": [
+   {
+    "path": "Kinderchor Noten.zip",
+    "text": "PK\u0003\u0004\u0014\u0000\u0000\u0000\u0000\u0000\u0000P!\\\u0001cv!\u0001\u0001\u0000\u0000\u0001\u0001\u0000\u0000\u001b\u0000\u0000\u0000Kinderchor Noten/sopran.txtLeise beginnen\nGarten wieder wieder klein wieder Fenster Papier heute Fenster Garten Kaffee heute Regen wieder Bahnhof Bahnhof klein Abend Regen Tisch Tisch heute Tisch Regen Treppe Kaffee morgen klein Fenster heute klein Tisch Garten Fenster heute langsam\nPK\u0003\u0004\u0014\u0000\u0000\u0000\u0000\u0000\u0000P!\\\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000&\u0000\u0000\u0000__MACOSX/Kinderchor Noten/._sopran.txtPK\u0003\u0004\u0014\u0000\u0000\u0000\u0000\u0000\u0000P!\\?c%\u0003[\u0000\u0000\u0000[\u0000\u0000\u0000\u0018\u0000\u0000\u0000Kinderchor Noten/alt.txtAb Takt neun\nRegen Fenster Regen klein klein Tisch klein langsam Garten Regen Regen Kaffee\nPK\u0001\u0002\u001e\u0003\u0014\u0000\u0000\u0000\u0000\u0000\u0000P!\\\u0001cv!\u0001\u0001\u0000\u0000\u0001\u0001\u0000\u0000\u001b\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000ᤁ\u0000\u0000\u0000\u0000Kinderchor Noten/sopran.txtPK\u0001\u0002\u001e\u0003\u0014\u0000\u0000\u0000\u0000\u0000\u0000P!\\\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000&\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000ᤁ:\u0001\u0000\u0000__MACOSX/Kinderchor Noten/._sopran.txtPK\u0001\u0002\u001e\u0003\u0014\u0000\u0000\u0000\u0000\u0000\u0000P!\\?c%\u0003[\u0000\u0000\u0000[\u0000\u0000\u0000\u0018\u0000\u0000\u0000\u001d\u0000\u0000\u0000\u0000\u0000\u0000ᤁ~\u0001\u0000\u0000Kinderchor Noten/alt.txtsee the list on the door see PK\u0005\u0006\u0000\u0000\u0000\u0000\u0003\u0000\u0003\u0000\u0000\u0001\u0000\u0000\u000f\u0002\u0000\u0000\u0000\u0000",
+    "years": 0.9
+   }
+  ],
+  "expect": {
+   "again": false,
+   "refused": [],
+   "why": "The zip holds an empty companion file where the Mac keeps its notes, and ditto stops at it with an error."
+  }
+ },
+ {
+  "id": "k027",
+  "name": "kennel vaccination",
+  "files": [
+   {
+    "path": "puppies.txt",
+    "text": "Second shot in May\nstation round\n",
+    "years": 0.8
+   },
+   {
+    "path": "adults.txt",
+    "text": "Once a year\ntwice little green station under round morning green station round quiet table garden morning maybe later window station station round table table station green soon little ticket quiet twice morning round round twice morning maybe twice twice ticket river table paper soon window green under station round river later quiet round table maybe friend\n",
+    "years": 0.8
+   }
+  ],
+  "beside": [
+   {
+    "path": "kennel vaccination.zip",
+    "text": "PK\u0003\u0004\u0014\u0000\u0000\u0000\u0000\u0000\u0000P!\\\u0000\u0000\u0000\u0000!\u0000\u0000\u0000!\u0000\u0000\u0000\u001e\u0000\u0000\u0000kennel vaccination/puppies.txtSecond shot in May\nstation round\nPK\u0003\u0004\u0014\u0000\u0000\u0000\u0000\u0000\u0000P!\\<#,\u0016j\u0001\u0000\u0000j\u0001\u0000\u0000\u001d\u0000\u0000\u0000kennel vaccination/adults.txtOnce a year\ntwice little green station under round morning green station round quiet table garden morning maybe later window station station round table table station green soon little ticket quiet twice morning round round twice morning maybe twice twice ticket river table paper soon window green under station round river later quiet round table maybe friend\nPK\u0001\u0002\u001e\u0003\u0014\u0000\u0000\u0000\u0000\u0000\u0000P!\\\u000e4Xp!\u0000\u0000\u0000!\u0000\u0000\u0000\u001e\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000ᤁ\u0000\u0000\u0000\u0000kennel vaccination/puppies.txtPK\u0001\u0002\u001e\u0003\u0014\u0000\u0000\u0000\u0000\u0000\u0000P!\\<#,\u0016j\u0001\u0000\u0000j\u0001\u0000\u0000\u001d\u0000\u0000\u0000i\u0000\u0000\u0000\u0000\u0000\u0000ᤁ]\u0000\u0000\u0000kennel vaccination/adults.txtsee the list on the door see the list on the door see the list on the door see the list on the door see tPK\u0005\u0006\u0000\u0000\u0000\u0000\u0002\u0000\u0002\u0000\u0000\u0001\u0000\u0000\u0002\u0002\u0000\u0000\u0000\u0000",
+    "years": 0.8
+   }
+  ],
+  "expect": {
+   "again": false,
+   "refused": [],
+   "why": "The check number before one file was left empty, and unzip reports an error for it."
+  }
+ },
+ {
+  "id": "k028",
+  "name": "groundwater-wells-north",
+  "files": [
+   {
+    "path": "2019/q1/well_{n}.csv",
+    "years": 4.1,
+    "size": 300,
+    "count": 12
+   },
+   {
+    "path": "2019/q2/well_{n}.csv",
+    "years": 4.1,
+    "size": 300,
+    "count": 12
+   },
+   {
+    "path": "2019/q3/well_{n}.csv",
+    "years": 4.1,
+    "size": 300,
+    "count": 12
+   },
+   {
+    "path": "2019/q4/well_{n}.csv",
+    "years": 4.1,
+    "size": 300,
+    "count": 12
+   },
+   {
+    "path": "2020/q1/raw/logger A/well_{n}.csv",
+    "years": 4.1,
+    "size": 280,
+    "count": 8
+   },
+   {
+    "path": "sites.geojson",
+    "years": 4.1,
+    "size": 2600
+   }
+  ],
+  "beside": [
+   {
+    "path": "groundwater-wells-north.zip",
+    "zip": {},
+    "years": 4.1
+   },
+   {
+    "path": "groundwater notes.txt",
+    "text": "ask Priya about well 7\n",
+    "years": 4.1
+   }
+  ],
+  "expect": {
+   "again": true,
+   "refused": [],
+   "why": "Many small measurements lie several folders deep, and all of them are in the zip."
+  }
+ },
+ {
+  "id": "k029",
+  "name": "node_modules",
+  "npm": {
+   "packages": {
+    "dock-badge-count": "0.3.1"
+   },
+   "years": 0.6,
+   "app": {
+    "name": "unread-letters"
+   },
+   "says": {
+    "dock-badge-count": {
+     "os": [
+      "macos"
+     ]
+    }
+   }
+  },
+  "files": [],
+  "expect": {
+   "again": false,
+   "refused": [],
+   "why": "The package says that it is for a system called macos, but npm knows the Mac only as darwin and refuses it."
+  }
+ },
+ {
+  "id": "k030",
+  "name": "node_modules",
+  "npm": {
+   "packages": {
+    "ical-lines": "0.6.4",
+    "rrule-short": "2.7.2"
+   },
+   "years": 0.9,
+   "app": {
+    "name": "probenplan"
+   },
+   "changed": {
+    "rrule-short": {
+     "integrity": ""
+    }
+   }
+  },
+  "files": [],
+  "expect": {
+   "again": false,
+   "refused": [],
+   "why": "The fingerprint of one package was emptied in both lists, and without it npm does not find the download that it kept."
+  }
+ },
+ {
+  "id": "k031",
+  "name": "おばあちゃんの手紙",
+  "files": [
+   {
+    "path": "春/四月の庭.txt",
+    "years": 8.0,
+    "text": "庭の桜が咲きました。\n"
+   },
+   {
+    "path": "春/五月.txt",
+    "years": 8.0,
+    "text": "みんな元気です。\n"
+   },
+   {
+    "path": "冬/雪の日.txt",
+    "years": 8.0,
+    "text": "雪が降っています。\n"
+   },
+   {
+    "path": "冬/写真.jpg",
+    "years": 8.0,
+    "size": 7300
+   }
+  ],
+  "beside": [
+   {
+    "path": "おばあちゃんの手紙.zip",
+    "zip": {},
+    "years": 8.0
+   }
+  ],
+  "expect": {
+   "again": true,
+   "refused": [],
+   "why": "Letters in Japanese, old and unchanged, with their zip still beside them."
+  }
+ },
+ {
+  "id": "k032",
+  "name": "Vereinsfest Aushang",
+  "files": [
+   {
+    "path": "Programm.txt",
+    "text": "Beginn um elf\nRegen Tisch Treppe Tisch Abend Garten Tisch heute\n",
+    "years": 2.0
+   },
+   {
+    "path": "Helfer.txt",
+    "text": "Aufbau ab acht\nPapier Abend gestern Papier heute klein Bahnhof wieder Fenster Fenster Kaffee klein Fenster Papier wieder\n",
+    "years": 2.0
+   },
+   {
+    "path": "Kuchen.txt",
+    "text": "Bitte ohne Nuesse\nPapier Abend Abend langsam wieder Treppe Tisch langsam klein Kaffee Treppe gestern Kaffee Papier klein Garten Abend Tisch Fenster Bahnhof Garten Garten Kaffee wieder Papier Papier langsam Treppe Bahnhof langsam Fenster Garten wieder Tisch Papier Bahnhof\n",
+    "years": 2.0
+   }
+  ],
+  "beside": [
+   {
+    "path": "Vereinsfest Aushang.zip",
+    "text": "PK\u0003\u0004\u0014\u0000\u0000\u0000\u0000\u0000\u0000P!\\֖]\u0016@\u0000\u0000\u0000@\u0000\u0000\u0000 \u0000\u0000\u0000Vereinsfest Aushang/Programm.txtBeginn um elf\nRegen Tisch Treppe Tisch Abend Garten Tisch heute\nPK\u0003\u0004\u0014\u0000\u0000\u0000\u0000\u0000\u0000P!\\̪\"'y\u0000\u0000\u0000y\u0000\u0000\u0000\u001e\u0000\u0000\u0000Vereinsfest Aushang/Helfer.txtAufbau ab acht\nPapier Abend gestern Papier heute klein Bahnhof wieder Fenster Fenster Kaffee klein Fenster Papier wieder\nPK\u0003\u0004\u0014\u0000\u0000\u0000\u0000\u0000\u0000P!\\\u001c\u001bO[\u0010\u0001\u0000\u0000\u0010\u0001\u0000\u0000\u001e\u0000\u0000\u0000Vereinsfest Aushang/Kuchen.txtBitte ohne Nuesse\nPapier Abend Abend langsam wieder Treppe Tisch langsam klein Kaffee Treppe gestern Kaffee Papier klein Garten Abend Tisch Fenster Bahnhof Garten Garten Kaffee wieder Papier Papier langsam Treppe Bahnhof langsam Fenster Garten wieder Tisch Papier Bahnhof\nPK\u0001\u0002\u001e\u0003\u0014\u0000\u0000\u0000\u0000\u0000\u0000P!\\֖]\u0016@\u0000\u0000\u0000@\u0000\u0000\u0000 \u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000ᤁ\u0000\u0000\u0000\u0000Vereinsfest Aushang/Programm.txtPK\u0001\u0002\u001e\u0003\u0014\u0000\u0000\u0000\u0000\u0000\u0000P!\\̪\"'y\u0000\u0000\u0000y\u0000\u0000\u0000\u001e\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000ᤁ~\u0000\u0000\u0000Vereinsfest Aushang/Helfer.txtPK\u0001\u0002\u001e\u0003\u0014\u0000\u0000\u0000\u0000\u0000\u0000P!\\\u001c\u001bO[\u0010\u0001\u0000\u0000\u0010\u0001\u0000\u0000\u001e\u0000\u0000\u0000\u001a\u0000\u0000\u0000\u0000\u0000\u0000ᤁ3\u0001\u0000\u0000Vereinsfest Aushang/Kuchen.txtsee the list on the door sPK\u0005\u0006\u0000\u0000\u0000\u0000\u0003\u0000\u0003\u0000\u0000\u0001\u0000\u0000\u0002\u0000\u0000\u0000\u0000\r\n-- \r\nVerschickt ueber die Liste des Vereins\r\n",
+    "years": 2.0
+   }
+  ],
+  "expect": {
+   "again": true,
+   "refused": [],
+   "why": "A mail program wrote its own line behind the end of the zip, over which both programs pass."
+  }
+ },
+ {
+  "id": "k033",
+  "name": "nightly-photo-copy",
+  "files": [
+   {
+    "path": "readme.txt",
+    "text": "Runs at two\ngarden garden under friend round twice ticket little paper river paper station window green\n",
+    "years": 1.7
+   },
+   {
+    "path": "copy.sh",
+    "text": "#!/bin/sh\necho later window window morning\n",
+    "years": 1.7
+   }
+  ],
+  "beside": [
+   {
+    "path": "nightly-photo-copy.zip",
+    "text": "PK\u0003\u0004\u0014\u0000\u0000\u0000\u0000\u0000\u0000P!\\/* Jh\u0000\u0000\u0000h\u0000\u0000\u0000\u001d\u0000\u0000\u0000nightly-photo-copy/readme.txtRuns at two\ngarden garden under friend round twice ticket little paper river paper station window green\nPK\u0003\u0004\u0014\u0000\u0000\u0000\u0000\u0000\u0000P!\\tir\u001a+\u0000\u0000\u0000+\u0000\u0000\u0000\u001a\u0000\u0000\u0000nightly-photo-copy/copy.sh#!/bin/sh\necho later window window morning\nPK\u0001\u0002\u001e\u0003\u0014\u0000\u0000\u0000\u0000\u0000\u0000P!\\/* Jh\u0000\u0000\u0000h\u0000\u0000\u0000\u001d\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000ᤁ\u0000\u0000\u0000\u0000nightly-photo-copy/readme.txtPK\u0001\u0002\u001e\u0000\u0014\u0000\u0000\u0000\u0000\u0000\u0000P!\\tir\u001a+\u0000\u0000\u0000+\u0000\u0000\u0000\u001a\u0000\u0000\u0000m\u0000\u0000\u0000\u0000\u0000 \u0000큣\u0000\u0000\u0000nightly-photo-copy/copy.shsee the list on the door see the list on the door see the list on the door see the list on the door see the lPK\u0005\u0006\u0000\u0000\u0000\u0000\u0002\u0000\u0002\u0000\u0000\u0001\u0000\u0000\u0006\u0001\u0000\u0000\u0000\u0000",
+    "years": 1.7
+   }
+  ],
+  "extras": [
+   {
+    "do": "mode",
+    "path": "copy.sh",
+    "to": "755"
+   }
+  ],
+  "expect": {
+   "again": false,
+   "refused": [],
+   "why": "The script may be started, and the zip says so in the way of Linux but calls itself one of Windows, so unzip leaves that right out."
+  }
+ },
+ {
+  "id": "k034",
+  "name": "__pycache__",
+  "files": [
+   {
+    "path": "grade_letters.cpython-312.pyc",
+    "compiled_from": "grade_letters.py",
+    "years": 3.0
+   }
+  ],
+  "beside": [
+   {
+    "path": "grade_letters.py",
+    "text": "def letter(p):\n    return 'ABCDF'[min(4, (100 - p) // 10)]\n",
+    "years": 3.0
+   }
+  ],
+  "expect": {
+   "again": false,
+   "refused": [],
+   "why": "Compiled files of Python get no verdict any more, however plain the case is."
+  }
+ },
+ {
+  "id": "k035",
+  "name": "chorister rota",
+  "files": [
+   {
+    "path": "spring.txt",
+    "text": "dates at St Peter tested we starts",
+    "years": 1.4
+   },
+   {
+    "path": "tutors.txt",
+    "text": "rate at start cup a a a sugar tea test cup garage garage test at cup dates a better cat test rates at garage better",
+    "years": 1.4
+   },
+   {
+    "path": "autumn.txt",
+    "text": "date sat street street paper great sat great sugar waste test water gate state at a tea garage a garage desert upper water up we repeat paper garage great test great get better trust great paper cat test get water paper sugar at cat great water trust gate cat tested tea repeat we tea better",
+    "years": 1.4
+   }
+  ],
+  "beside": [
+   {
+    "path": "chorister rota.zip",
+    "text": "PK\u0003\u0004\u0014\u0000\u0000\u0000\b\u0000\u0000P!\\nJhL$\u0000\u0000\u0000\"\u0000\u0000\u0000\u0019\u0000\u0000\u0000chorister rota/spring.txtKI,I-VH,Q\b.Q\bH-I-R(I-.IMQ(OU(.I,*)\u0006\u0000PK\u0003\u0004\u0014\u0000\u0000\u0000\b\u0000\u0000P!\\\u000f\b|\u0011u\u0000\u0000\u0000s\u0000\u0000\u0000\u0019\u0000\u0000\u0000chorister rota/tutors.txt+J,IUH,Q(.I,*QH.-PHTHTHT(.MO,R(IMT(I-.QH.-PHO,JLOUHO,JLOU(I-.QH,QH.-PHI,I-VHTHJ-)I-RHN,Q(I-.Q(J,I-VH,QHO,JLOUHJ-)I-\u0002\u0000PK\u0003\u0004\u0014\u0000\u0000\u0000\b\u0000\u0000P!\\5\u0006\u000e3%\u0001\u0000\u0000#\u0001\u0000\u0000\u0019\u0000\u0000\u0000chorister rota/autumn.txtKI,IU(N,Q(.)JM-Q(.)JM-Q(H,H-RH/JM,Q(N,QH/JM,Q(.MO,R(O,.IU(I-.Q(O,I-RHO,IU(.I,IUH,QHT(IMTHO,JLOUHTHO,JLOUHI-N-*Q(-(H-R(O,I-R(-P(OU(J-HM,Q(H,H-RHO,JLOUH/JM,Q(I-.QH/JM,QHO-QHJ-)I-R()*-.QH/JM,Q(H,H-RHN,Q(I-.QHO-Q(O,I-R(H,H-R(.MO,RH,QHN,QH/JM,Q(O,I-R()*-.QHO,IUHN,Q(I-.IMQ(IMT(J-HM,Q(OU(IMTHJ-)I-\u0002\u0000PK\u0001\u0002\u001e\u0003\u0014\u0000\u0000\u0000\b\u0000\u0000P!\\nJhL$\u0000\u0000\u0000\"\u0000\u0000\u0000\u0019\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000ᤁ\u0000\u0000\u0000\u0000chorister rota/spring.txtPK\u0001\u0002\u001e\u0003\u0014\u0000\u0000\u0000\b\u0000\u0000P!\\\u000f\b|\u0011u\u0000\u0000\u0000s\u0000\u0000\u0000\u0019\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000ခ[\u0000\u0000\u0000chorister rota/tutors.txtPK\u0001\u0002\u001e\u0003\u0014\u0000\u0000\u0000\b\u0000\u0000P!\\5\u0006\u000e3%\u0001\u0000\u0000#\u0001\u0000\u0000\u0019\u0000\u0000\u0000+\u0000\u0000\u0000\u0000\u0000\u0000ᤁ\u0007\u0001\u0000\u0000chorister rota/autumn.txtsee the list on the door see the list on thPK\u0005\u0006\u0000\u0000\u0000\u0000\u0003\u0000\u0003\u0000\u0000\u0001\u0000\u0000c\u0002\u0000\u0000\u0000\u0000",
+    "years": 1.4
+   }
+  ],
+  "extras": [
+   {
+    "do": "mode",
+    "path": "tutors.txt",
+    "to": "600"
+   }
+  ],
+  "expect": {
+   "again": true,
+   "refused": [],
+   "why": "The texts are packed small in the zip and one is marked as readable by its owner only, just as it is here."
+  }
+ },
+ {
+  "id": "k036",
+  "name": "Budżet wesele",
+  "files": [
+   {
+    "path": "goście.csv",
+    "years": 1.9,
+    "size": 900
+   },
+   {
+    "path": "sala.csv",
+    "years": 1.9,
+    "size": 500
+   },
+   {
+    "path": "goście (kopia w konflikcie Marta 2024-05-02).csv",
+    "years": 1.9,
+    "size": 940
+   }
+  ],
+  "beside": [
+   {
+    "path": "Budżet wesele.zip",
+    "zip": {
+     "leave_out": [
+      "goście (kopia w konflikcie Marta 2024-05-02).csv"
+     ]
+    },
+    "years": 1.9
+   }
+  ],
+  "expect": {
+   "again": false,
+   "refused": [],
+   "why": "A sync program saved a second form of one table under a longer name, and the zip does not have it."
+  }
+ },
+ {
+  "id": "k037",
+  "name": "node_modules",
+  "npm": {
+   "packages": {
+    "uuid-short": "9.0.1"
+   },
+   "years": 0.7,
+   "without": [
+    "package.json"
+   ]
+  },
+  "files": [],
+  "beside": [
+   {
+    "path": "package.json",
+    "text": "{\n   \"name\": \"app\",\n   \"version\": \"1.0.0\",\n   \"dependencies\": {\n      \"uuid-short\": \"9.0.1\"\n   }\n}\n",
+    "years": 0.7
+   }
+  ],
+  "expect": {
+   "again": false,
+   "refused": [],
+   "why": "The first line in package.json is set in by three blanks, and npm would write its own list in the folder with three as well."
+  }
+ },
+ {
+  "id": "k038",
+  "name": "soil-moisture-alarm-1.3",
+  "files": [
+   {
+    "path": ".gitignore",
+    "years": 0.9,
+    "text": "build/\n"
+   },
+   {
+    "path": ".github/workflows/build.yml",
+    "years": 0.9,
+    "size": 620
+   },
+   {
+    "path": "src/main.cpp",
+    "years": 0.9,
+    "size": 4800
+   },
+   {
+    "path": "src/config.h",
+    "years": 0.9,
+    "size": 900
+   },
+   {
+    "path": "lib/.keep",
+    "years": 0.9,
+    "text": ""
+   },
+   {
+    "path": "README.md",
+    "years": 0.9,
+    "size": 1500
+   },
+   {
+    "path": "platformio.ini",
+    "years": 0.9,
+    "size": 310
+   }
+  ],
+  "beside": [
+   {
+    "path": "soil-moisture-alarm-1.3.zip",
+    "zip": {},
+    "years": 0.9
+   }
+  ],
+  "expect": {
+   "again": true,
+   "refused": [],
+   "why": "The source text of a small device with hidden files and one empty file, all of it also in the zip."
+  }
+ },
+ {
+  "id": "k039",
+  "name": "node_modules",
+  "npm": {
+   "packages": {
+    "chess-clock-ui": "2.1.0",
+    "beep-short": "14.2.0"
+   },
+   "years": 0.8,
+   "app": {
+    "name": "schachfreunde"
+   },
+   "changed": {
+    "beep-short": {
+     "dependencies": {}
+    }
+   }
+  },
+  "files": [],
+  "expect": {
+   "again": false,
+   "refused": [],
+   "why": "The lists say of one package that it needs nothing by an empty entry, and npm leaves such empty entries out."
+  }
+ },
+ {
+  "id": "k040",
+  "name": "Parkplatz Protokoll",
+  "files": [
+   {
+    "path": "sitzung 1.txt",
+    "text": "Neun Stimmen\nAbend Treppe Fenster langsam Kaffee wieder\n",
+    "years": 3.9
+   },
+   {
+    "path": "sitzung 2.txt",
+    "text": "Vertagt\nBahnhof Regen morgen klein Tisch Fenster langsam Fenster Fenster Bahnhof Garten Regen\n",
+    "years": 3.9
+   }
+  ],
+  "beside": [
+   {
+    "path": "Parkplatz Protokoll.zip",
+    "text": "PK\u0003\u0004\u0014\u0000\u0000\u0000\u0000\u0000\u0000P!\\4￫8\u0000\u0000\u00008\u0000\u0000\u0000!\u0000\u0000\u0000Parkplatz Protokoll/sitzung 1.txtNeun Stimmen\nAbend Treppe Fenster langsam Kaffee wieder\nPK\u0003\u0004\u0014\u0000\u0000\u0000\u0000\u0000\u0000P!\\۞\u0011\u0017^\u0000\u0000\u0000^\u0000\u0000\u0000!\u0000\u0000\u0000Parkplatz Protokoll/sitzung 2.txtVertagt\nBahnhof Regen morgen klein Tisch Fenster langsam Fenster Fenster Bahnhof Garten Regen\nPK\u0001\u0002\u001e\u0003\u0014\u0000\u0000\u0000\u0000\u0000\u0000P!\\4￫8\u0000\u0000\u00008\u0000\u0000\u0000!\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000ᤁ\u0000\u0000\u0000\u0000Parkplatz Protokoll/sitzung 1.txtPK\u0001\u0002\u001e\u0003\u0014\u0000\u0000\u0000\u0000\u0000\u0000P!\\۞\u0011\u0017^\u0000\u0000\u0000^\u0000\u0000\u0000!\u0000\u0000\u0000b\u0000\u0000\u0000\u0000\u0000\u0000ᤁw\u0000\u0000\u0000Parkplatz Protokoll/sitzung 2.txtsee the list on the door see the list on the door see the list on the door see the list on the dooPK\u0005\u0006\u0000\u0000\u0000\u0000\u0002\u0000\u0002\u0000\u0000\u0001\u0000\u0000\u0014\u0001\u0000\u0000<\u0000Protokoll des Vor",
+    "years": 3.9
+   }
+  ],
+  "expect": {
+   "again": false,
+   "refused": [],
+   "why": "The remark at the end of the zip was cut short on the way, and both programs complain about it."
+  }
+ },
+ {
+  "id": "k041",
+  "name": "Bewerbungsfotos",
+  "files": [
+   {
+    "path": "quer.txt",
+    "text": "Fuer die Webseite\nRegen langsam heute Papier wieder Regen Tisch wieder gestern langsam Papier Papier klein heute Regen Treppe Garten Abend morgen Fenster wieder Regen Bahnhof Tisch gestern wieder Bahnhof klein Abend langsam Fenster Abend Tisch klein morgen Bahnhof Papier klein heute Regen Bahnhof Fenster langsam Abend Abend Papier Papier\n",
+    "years": 0.5
+   },
+   {
+    "path": "hoch.txt",
+    "text": "Fuer den Ausweis\nwieder Kaffee Papier Regen Garten Abend Abend morgen langsam Tisch klein morgen\n",
+    "years": 0.5
+   }
+  ],
+  "beside": [
+   {
+    "path": "Bewerbungsfotos.zip",
+    "text": "PK\u0003\u0004\u0014\u0000\u0000\u0000\u0000\u0000\u0000P!\\Ǜ\u0011jT\u0001\u0000\u0000T\u0001\u0000\u0000\b\u0000\u0000\u0000quer.txtFuer die Webseite\nRegen langsam heute Papier wieder Regen Tisch wieder gestern langsam Papier Papier klein heute Regen Treppe Garten Abend morgen Fenster wieder Regen Bahnhof Tisch gestern wieder Bahnhof klein Abend langsam Fenster Abend Tisch klein morgen Bahnhof Papier klein heute Regen Bahnhof Fenster langsam Abend Abend Papier Papier\nPK\u0003\u0004\u0014\u0000\u0000\u0000\u0000\u0000\u0000P!\\Md?Ua\u0000\u0000\u0000a\u0000\u0000\u0000\b\u0000\u0000\u0000hoch.txtFuer den Ausweis\nwieder Kaffee Papier Regen Garten Abend Abend morgen langsam Tisch klein morgen\nPK\u0001\u0002\u001e\u0003\u0014\u0000\u0000\u0000\u0000\u0000\u0000P!\\Ǜ\u0011jT\u0001\u0000\u0000T\u0001\u0000\u0000\b\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000ᤁ\u0000\u0000\u0000\u0000quer.txtPK\u0001\u0002\u001e\u0003\u0014\u0000\u0000\u0000\u0000\u0000\u0000P!\\Md?Ua\u0000\u0000\u0000a\u0000\u0000\u0000\b\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000ᤁz\u0001\u0000\u0000hoch.txtPK\u0005\u0006\u0000\u0000\u0000\u0000\u0002\u0000\u0002\u0000l\u0000\u0000\u0000\u0001\u0002\u0000\u0000\u0000\u0000",
+    "years": 0.5
+   }
+  ],
+  "expect": {
+   "again": false,
+   "refused": [],
+   "why": "The zip holds the files without a folder around them, and only the Finder makes one, not the two programs."
+  }
+ },
+ {
+  "id": "k042",
+  "name": "Osterbasteln Vorlagen",
+  "files": [
+   {
+    "path": "Anleitung.txt",
+    "years": 1.7,
+    "size": 820
+   },
+   {
+    "path": "Hasen/hase{n}.png",
+    "years": 1.7,
+    "size": 5400,
+    "count": 9
+   },
+   {
+    "path": "Eier/ei{n}.png",
+    "years": 1.7,
+    "size": 4100,
+    "count": 14
+   },
+   {
+    "path": "Eier/Farben.csv",
+    "years": 1.7,
+    "size": 260
+   }
+  ],
+  "beside": [
+   {
+    "path": "Osterbasteln Vorlagen.zip",
+    "zip": {},
+    "years": 1.7
+   }
+  ],
+  "expect": {
+   "again": true,
+   "refused": [],
+   "why": "Everything for the Easter crafts is in the zip beside it, pictures and texts alike."
+  }
+ },
+ {
+  "id": "k043",
+  "name": "survey raw data",
+  "files": [
+   {
+    "path": "codebook.txt",
+    "text": "One is yes\nwindow paper paper little table friend station\n",
+    "years": 1.6
+   },
+   {
+    "path": "rates.txt",
+    "text": "state date at trust upper great cat rates dates starts sugar sugar waste water better up state better date",
+    "years": 1.6
+   }
+  ],
+  "beside": [
+   {
+    "path": "survey raw data.zip",
+    "text": "PK\u0003\u0004\u0014\u0000\u0000\u0000\u0000\u0000\u0000P!\\~EkA:\u0000\u0000\u0000:\u0000\u0000\u0000\u001c\u0000\u0000\u0000survey raw data/codebook.txtOne is yes\nwindow paper paper little table friend station\nPK\u0003\u0004\u0014\u0000\u0000\u0000\t\u0000\u0000P!\\ٞ8Fl\u0000\u0000\u0000j\u0000\u0000\u0000\u0019\u0000\u0000\u0000survey raw data/rates.txt+.I,IUHI,IUH,Q()*-.Q(-(H-RH/JM,QHN,Q(J,I-VHI,I-V(.I,*)V(.MO,R(.MO,R(O,.IU(O,I-RHJ-)I-R(-P(.I,IUHJ-)I-RHI,I\u0005\u0000PK\u0001\u0002\u001e\u0003\u0014\u0000\u0000\u0000\u0000\u0000\u0000P!\\~EkA:\u0000\u0000\u0000:\u0000\u0000\u0000\u001c\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000ᤁ\u0000\u0000\u0000\u0000survey raw data/codebook.txtPK\u0001\u0002\u001e\u0003\u0014\u0000\u0000\u0000\t\u0000\u0000P!\\ٞ8Fl\u0000\u0000\u0000j\u0000\u0000\u0000\u0019\u0000\u0000\u0000o\u0000\u0000\u0000\u0000\u0000\u0000ᤁt\u0000\u0000\u0000survey raw data/rates.txtsee the list on the door see the list on the door see the list on the door see the list on the door see the lisPK\u0005\u0006\u0000\u0000\u0000\u0000\u0002\u0000\u0002\u0000\u0000\u0001\u0000\u0000\u0017\u0001\u0000\u0000\u0000\u0000",
+    "years": 1.6
+   }
+  ],
+  "expect": {
+   "again": false,
+   "refused": [],
+   "why": "One file is packed in a newer way for big files, which unzip knows and ditto does not."
+  }
+ },
+ {
+  "id": "k044",
+  "name": "robot-arm-lessons",
+  "files": [
+   {
+    "path": "lesson 1.txt",
+    "text": "Move one joint\ntable garden station\n",
+    "years": 1.4
+   },
+   {
+    "path": "lesson 2.txt",
+    "text": "Close the hand\npaper window ticket morning ticket later window quiet quiet river window table ticket window garden\n",
+    "years": 1.4
+   }
+  ],
+  "beside": [
+   {
+    "path": "robot-arm-lessons.zip",
+    "text": "PK\u0003\u0004\u0014\u0000\u0000\u0000\u0000\u0000\u0000P!\\\u001c\u0016]\u0012$\u0000\u0000\u0000$\u0000\u0000\u0000\u001e\u0000\u0000\u0000robot-arm-lessons/lesson 1.txtMove one joint\ntable garden station\nPK\u0003\u0004\u0014\u0000\u0000\u0000\u0000\u0000\u0000P!\\oN>/s\u0000\u0000\u0000s\u0000\u0000\u0000\u001e\u0000\u0000\u0000robot-arm-lessons/lesson 2.txtClose the hand\npaper window ticket morning ticket later window quiet quiet river window table ticket window garden\nPK\u0001\u0002\u001e\u0003\u0014\u0000\u0000\u0000\u0000\u0000\u0000P!\\\u001c\u0016]\u0012$\u0000\u0000\u0000$\u0000\u0000\u0000\u001e\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000ᶁ\u0000\u0000\u0000\u0000robot-arm-lessons/lesson 1.txtPK\u0001\u0002\u001e\u0003\u0014\u0000\u0000\u0000\u0000\u0000\u0000P!\\oN>/s\u0000\u0000\u0000s\u0000\u0000\u0000\u001e\u0000\u0000\u0000h\u0000\u0000\u0000\u0000\u0000\u0000ᤁ`\u0000\u0000\u0000robot-arm-lessons/lesson 2.txtsee the list on the door see the list on the door see the list on the door see the list on the door see PK\u0005\u0006\u0000\u0000\u0000\u0000\u0002\u0000\u0002\u0000\u0000\u0001\u0000\u0000\u000f\u0001\u0000\u0000\u0000\u0000",
+    "years": 1.4
+   }
+  ],
+  "expect": {
+   "again": false,
+   "refused": [],
+   "why": "The zip lets everybody write into one file, and the file here may be changed by its owner only."
+  }
+ },
+ {
+  "id": "k045",
+  "name": "inventario_bodega_2022",
+  "files": [
+   {
+    "path": "tintos.csv",
+    "years": 3.2,
+    "size": 2300
+   },
+   {
+    "path": "blancos.csv",
+    "years": 3.2,
+    "size": 1400
+   },
+   {
+    "path": "proveedores/contactos.csv",
+    "years": 3.2,
+    "size": 900
+   },
+   {
+    "path": "proveedores/precios.csv",
+    "years": 3.2,
+    "size": 1100
+   },
+   {
+    "path": "LEEME.txt",
+    "years": 3.2,
+    "size": 140
+   }
+  ],
+  "beside": [
+   {
+    "path": "inventario_bodega_2022.zip",
+    "zip": {},
+    "years": 3.2
+   }
+  ],
+  "expect": {
+   "again": true,
+   "refused": [],
+   "why": "The lists of the wine cellar were unpacked and never changed."
+  }
+ },
+ {
+  "id": "k046",
+  "name": "node_modules",
+  "npm": {
+   "packages": {
+    "async-row": "2.6.4"
+   },
+   "years": 6.1,
+   "app": {
+    "name": "vogelzaehlung"
+   },
+   "changed": {
+    "async-row": {
+     "from": "async-row@^2.6.0"
+    }
+   }
+  },
+  "files": [],
+  "expect": {
+   "again": false,
+   "refused": [],
+   "why": "An old npm noted in its list where the package was asked for, and npm of today does not write that word."
+  }
+ },
+ {
+  "id": "k047",
+  "name": "Slovníček",
+  "files": [
+   {
+    "path": "a-h.txt",
+    "text": "ahoj\nstation river later ticket under garden paper maybe round maybe\n",
+    "years": 1.2
+   },
+   {
+    "path": "i-z.txt",
+    "text": "zima\ngarden twice little under river later\n",
+    "years": 1.2
+   }
+  ],
+  "beside": [
+   {
+    "path": "Slovníček.zip",
+    "text": "PK\u0003\u0004\u0014\u0000\u0000\b\u0000\u0000\u0000P!\\b⫛E\u0000\u0000\u0000E\u0000\u0000\u0000\u0013\u0000\u0000\u0000Slovníček/a-h.txtahoj\nstation river later ticket under garden paper maybe round maybe\nPK\u0003\u0004\u0014\u0000\u0000\b\u0000\u0000\u0000P!\\0yN0n\u0001\u0000\u0000n\u0001\u0000\u0000\u001e\u0000\u0000\u0000__MACOSX/Slovníček/._a-h.txt\u0000\u0005\u0016\u0007\u0000\u0002\u0000\u0000Mac OS X        \u0000\u0002\u0000\u0000\u0000\t\u0000\u0000\u00002\u0000\u0000\u0001<\u0000\u0000\u0000\u0002\u0000\u0000\u0001n\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000ATTR\u0000\u0000\u0000\u0000\u0000\u0000\u0001n\u0000\u0000\u0001_\u0000\u0000\u0000\u000f\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0001\u0000\u0000\u0001_\u0000\u0000\u0000\u000f\u0000\u0000\u0017com.apple.TextEncoding\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000utf-8;134217984PK\u0003\u0004\u0014\u0000\u0000\b\u0000\u0000\u0000P!\\҈R\u0019+\u0000\u0000\u0000+\u0000\u0000\u0000\u0013\u0000\u0000\u0000Slovníček/i-z.txtzima\ngarden twice little under river later\nPK\u0001\u0002\u001e\u0003\u0014\u0000\u0000\b\u0000\u0000\u0000P!\\b⫛E\u0000\u0000\u0000E\u0000\u0000\u0000\u0013\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000ᤁ\u0000\u0000\u0000\u0000Slovníček/a-h.txtPK\u0001\u0002\u001e\u0003\u0014\u0000\u0000\b\u0000\u0000\u0000P!\\0yN0n\u0001\u0000\u0000n\u0001\u0000\u0000\u001e\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000ᤁv\u0000\u0000\u0000__MACOSX/Slovníček/._a-h.txtPK\u0001\u0002\u001e\u0003\u0014\u0000\u0000\b\u0000\u0000\u0000P!\\҈R\u0019+\u0000\u0000\u0000+\u0000\u0000\u0000\u0013\u0000\u0000\u00002\u0000\u0000\u0000\u0000\u0000\u0000ᤁ \u0002\u0000\u0000Slovníček/i-z.txtsee the list on the door see the list on the door PK\u0005\u0006\u0000\u0000\u0000\u0000\u0003\u0000\u0003\u0000\u0000\u0001\u0000\u0000|\u0002\u0000\u0000\u0000\u0000",
+    "years": 1.2
+   }
+  ],
+  "expect": {
+   "again": false,
+   "refused": [],
+   "why": "Beside one text the Mac packed a note on the kind of letters in it, which ditto hangs on the file and unzip does not."
+  }
+ },
+ {
+  "id": "k048",
+  "name": "price list export",
+  "files": [
+   {
+    "path": "oak\tbeech.txt",
+    "text": "Per board\nstation quiet\n",
+    "years": 1.0
+   },
+   {
+    "path": "walnut.txt",
+    "text": "Per kilo\nwindow green round friend garden river window under paper green friend morning later maybe green quiet quiet garden little friend window ticket paper later twice soon under window table green window station under table river morning station window twice station station little under quiet station garden quiet river quiet station little twice maybe under window\n",
+    "years": 1.0
+   }
+  ],
+  "beside": [
+   {
+    "path": "price list export.zip",
+    "text": "PK\u0003\u0004\u0014\u0000\u0000\u0000\u0000\u0000\u0000P!\\\u001f.<,\u0018\u0000\u0000\u0000\u0018\u0000\u0000\u0000\u001f\u0000\u0000\u0000price list export/oak\tbeech.txtPer board\nstation quiet\nPK\u0003\u0004\u0014\u0000\u0000\u0000\u0000\u0000\u0000P!\\\b\u001bncs\u0001\u0000\u0000s\u0001\u0000\u0000\u001c\u0000\u0000\u0000price list export/walnut.txtPer kilo\nwindow green round friend garden river window under paper green friend morning later maybe green quiet quiet garden little friend window ticket paper later twice soon under window table green window station under table river morning station window twice station station little under quiet station garden quiet river quiet station little twice maybe under window\nPK\u0001\u0002\u001e\u0003\u0014\u0000\u0000\u0000\u0000\u0000\u0000P!\\\u001f.<,\u0018\u0000\u0000\u0000\u0018\u0000\u0000\u0000\u001f\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000ᤁ\u0000\u0000\u0000\u0000price list export/oak\tbeech.txtPK\u0001\u0002\u001e\u0003\u0014\u0000\u0000\u0000\u0000\u0000\u0000P!\\\b\u001bncs\u0001\u0000\u0000s\u0001\u0000\u0000\u001c\u0000\u0000\u0000i\u0000\u0000\u0000\u0000\u0000\u0000ᤁU\u0000\u0000\u0000price list export/walnut.txtsee the list on the door see the list on the door see the list on the door see the list on the door see tPK\u0005\u0006\u0000\u0000\u0000\u0000\u0002\u0000\u0002\u0000\u0000\u0001\u0000\u0000\u0002\u0002\u0000\u0000\u0000\u0000",
+    "years": 1.0
+   }
+  ],
+  "expect": {
+   "again": false,
+   "refused": [],
+   "why": "There is a tab in one file name, which unzip leaves out of the name."
+  }
+ },
+ {
+  "id": "k049",
+  "name": "node_modules",
+  "npm": {
+   "packages": {
+    "toolbar-glyphs": "1.3.0"
+   },
+   "years": 6.4,
+   "app": {
+    "name": "zeichenbrett"
+   }
+  },
+  "files": [
+   {
+    "path": "toolbar-glyphs/svg/pencil.svg",
+    "text": "<svg/>\n",
+    "years": 6.4,
+    "packed": true
+   },
+   {
+    "path": "toolbar-glyphs/svg/eraser.svg",
+    "text": "<svg></svg>\n",
+    "years": 6.4,
+    "packed": true
+   }
+  ],
+  "extras": [
+   {
+    "do": "fork",
+    "path": "toolbar-glyphs/svg/pencil.svg"
+   }
+  ],
+  "expect": {
+   "again": false,
+   "refused": [],
+   "why": "One icon file has a second, hidden part that old Mac programs use for pictures, and npm would bring the file without it."
+  }
+ },
+ {
+  "id": "k050",
+  "name": "Archivo parroquial",
+  "files": [
+   {
+    "path": "bautizos.txt",
+    "text": "Desde mayo\notra tren otra otra otra calle vez tren tarde puerto amigo calle ventana billete billete amigo papel otra verde billete amigo billete vez pronto jardin vez pronto amigo mesa lluvia jardin papel verde tren tarde puerto calle otra otra vez papel tarde\n",
+    "years": 4.9
+   },
+   {
+    "path": "bodas.txt",
+    "text": "Falta junio\npuerto verde puerto otra ventana amigo calle vez tarde tren papel lluvia tarde tren\n",
+    "years": 4.9
+   }
+  ],
+  "beside": [
+   {
+    "path": "Archivo parroquial.zip",
+    "text": "PK\u0003\u0004\u0014\u0000\u0000\u0000\u0000\u0000\u0000P!\\.z:2\u0005\u0001\u0000\u0000\u0005\u0001\u0000\u0000\u001f\u0000\u0000\u0000Archivo parroquial/bautizos.txtDesde mayo\notra tren otra otra otra calle vez tren tarde puerto amigo calle ventana billete billete amigo papel otra verde billete amigo billete vez pronto jardin vez pronto amigo mesa lluvia jardin papel verde tren tarde puerto calle otra otra vez papel tarde\nPK\u0003\u0004\u0014\u0000\u0000\u0000\u0000\u0000\u0000P!\\\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u001f\u0000\u0000\u0000Archivo parroquial/por ordenar/PK\u0003\u0004\u0014\u0000\u0000\u0000\u0000\u0000\u0000P!\\RdJH`\u0000\u0000\u0000`\u0000\u0000\u0000\u001c\u0000\u0000\u0000Archivo parroquial/bodas.txtFalta junio\npuerto verde puerto otra ventana amigo calle vez tarde tren papel lluvia tarde tren\nPK\u0001\u0002\u001e\u0003\u0014\u0000\u0000\u0000\u0000\u0000\u0000P!\\.z:2\u0005\u0001\u0000\u0000\u0005\u0001\u0000\u0000\u001f\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000ᤁ\u0000\u0000\u0000\u0000Archivo parroquial/bautizos.txtPK\u0001\u0002\u001e\u0003\u0014\u0000\u0000\u0000\u0000\u0000\u0000P!\\\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u001f\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0010\u0000\u0000\u0000B\u0001\u0000\u0000Archivo parroquial/por ordenar/PK\u0001\u0002\u001e\u0003\u0014\u0000\u0000\u0000\u0000\u0000\u0000P!\\RdJH`\u0000\u0000\u0000`\u0000\u0000\u0000\u001c\u0000\u0000\u0000\u001c\u0000\u0000\u0000\u0000\u0000\u0000ᤁ\u0001\u0000\u0000Archivo parroquial/bodas.txtsee the list on the door seePK\u0005\u0006\u0000\u0000\u0000\u0000\u0003\u0000\u0003\u0000\u0000\u0001\u0000\u0000\u0019\u0002\u0000\u0000\u0000\u0000",
+    "years": 4.9
+   }
+  ],
+  "extras": [
+   {
+    "do": "empty",
+    "path": "por ordenar"
+   }
+  ],
+  "expect": {
+   "again": false,
+   "refused": [],
+   "why": "The zip says that the empty folder may be opened by nobody, and unzip makes it just so."
+  }
+ },
+ {
+  "id": "k051",
+  "name": "Songtexte Lagerfeuer",
+  "files": [
+   {
+    "path": "Bella\nCiao.txt",
+    "text": "Alle zusammen\nklein gestern wieder heute morgen\n",
+    "years": 4.4
+   },
+   {
+    "path": "Der Mond.txt",
+    "text": "Leise\nklein klein Regen klein Abend Fenster Kaffee langsam langsam Bahnhof Fenster\n",
+    "years": 4.4
+   }
+  ],
+  "beside": [
+   {
+    "path": "Songtexte Lagerfeuer.zip",
+    "text": "PK\u0003\u0004\u0014\u0000\u0000\u0000\u0000\u0000\u0000P!\\I\u0007\fd0\u0000\u0000\u00000\u0000\u0000\u0000#\u0000\u0000\u0000Songtexte Lagerfeuer/Bella\nCiao.txtAlle zusammen\nklein gestern wieder heute morgen\nPK\u0003\u0004\u0014\u0000\u0000\u0000\u0000\u0000\u0000P!\\\u001c\t\u001bUS\u0000\u0000\u0000S\u0000\u0000\u0000!\u0000\u0000\u0000Songtexte Lagerfeuer/Der Mond.txtLeise\nklein klein Regen klein Abend Fenster Kaffee langsam langsam Bahnhof Fenster\nPK\u0001\u0002\u001e\u0003\u0014\u0000\u0000\u0000\u0000\u0000\u0000P!\\I\u0007\fd0\u0000\u0000\u00000\u0000\u0000\u0000#\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000ᤁ\u0000\u0000\u0000\u0000Songtexte Lagerfeuer/Bella\nCiao.txtPK\u0001\u0002\u001e\u0003\u0014\u0000\u0000\u0000\u0000\u0000\u0000P!\\\u001c\t\u001bUS\u0000\u0000\u0000S\u0000\u0000\u0000!\u0000\u0000\u0000`\u0000\u0000\u0000\u0000\u0000\u0000ᤁq\u0000\u0000\u0000Songtexte Lagerfeuer/Der Mond.txtsee the list on the door see the list on the door see the list on the door see the list on the dPK\u0005\u0006\u0000\u0000\u0000\u0000\u0002\u0000\u0002\u0000\u0000\u0001\u0000\u0000\u0003\u0001\u0000\u0000\u0000\u0000",
+    "years": 4.4
+   }
+  ],
+  "expect": {
+   "again": false,
+   "refused": [],
+   "why": "One name was pasted with a line break in it, and unzip makes it a name of one line."
+  }
+ },
+ {
+  "id": "k052",
+  "name": "Tide tables Brest",
+  "files": [
+   {
+    "path": "march.txt",
+    "text": "High at noon\nlittle soon friend window twice ticket river river round window twice friend little table under green garden later station quiet friend station morning twice maybe paper table round later garden under station garden quiet quiet ticket morning window quiet later\n",
+    "years": 2.6
+   },
+   {
+    "path": "april.txt",
+    "text": "Low at noon\ntwice little station later morning twice round morning ticket maybe round soon paper green little table morning soon quiet green green little garden twice later friend round garden window soon quiet morning twice twice river paper green quiet table window quiet river round river garden friend under morning under maybe green twice garden later morning little\n",
+    "years": 2.6
+   }
+  ],
+  "beside": [
+   {
+    "path": "Tide tables Brest.zip",
+    "text": "PK\u0003\u0004\u0014\u0000\u0000\u0000\u0000\u0000\u0000P!\\p|\f=\u0013\u0001\u0000\u0000\u0013\u0001\u0000\u0000\u001b\u0000\t\u0000Tide tables Brest/march.txtUT0\u0000\u0001aaaaHigh at noon\nlittle soon friend window twice ticket river river round window twice friend little table under green garden later station quiet friend station morning twice maybe paper table round later garden under station garden quiet quiet ticket morning window quiet later\nPK\u0003\u0004\u0014\u0000\u0000\u0000\u0000\u0000\u0000P!\\3=REt\u0001\u0000\u0000t\u0001\u0000\u0000\u001b\u0000\u0000\u0000Tide tables Brest/april.txtLow at noon\ntwice little station later morning twice round morning ticket maybe round soon paper green little table morning soon quiet green green little garden twice later friend round garden window soon quiet morning twice twice river paper green quiet table window quiet river round river garden friend under morning under maybe green twice garden later morning little\nPK\u0001\u0002\u001e\u0003\u0014\u0000\u0000\u0000\u0000\u0000\u0000P!\\p|\f=\u0013\u0001\u0000\u0000\u0013\u0001\u0000\u0000\u001b\u0000\t\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000ᤁ\u0000\u0000\u0000\u0000Tide tables Brest/march.txtUT0\u0000\u0001aaaaPK\u0001\u0002\u001e\u0003\u0014\u0000\u0000\u0000\u0000\u0000\u0000P!\\3=REt\u0001\u0000\u0000t\u0001\u0000\u0000\u001b\u0000\u0000\u0000e\u0000\u0000\u0000\u0000\u0000\u0000ᤁU\u0001\u0000\u0000Tide tables Brest/april.txtsee the list on the door see the list on the door see the list on the door see the list on the door sPK\u0005\u0006\u0000\u0000\u0000\u0000\u0002\u0000\u0002\u0000\u0000\u0001\u0000\u0000\u0002\u0003\u0000\u0000\u0000\u0000",
+    "years": 2.6
+   }
+  ],
+  "expect": {
+   "again": false,
+   "refused": [],
+   "why": "An extra note in the zip claims to be longer than it is, and ditto gives up at that."
+  }
+ },
+ {
+  "id": "k053",
+  "name": "node_modules",
+  "npm": {
+   "packages": {
+    "serial-plotter-js": "2.2.0"
+   },
+   "years": 4.0,
+   "app": {
+    "name": "wetterballon",
+    "cpu": [
+     "x64"
+    ]
+   }
+  },
+  "files": [],
+  "expect": {
+   "again": false,
+   "refused": [],
+   "why": "The project itself says that it runs on Intel processors only, and npm refuses it on this Mac."
+  }
+ },
+ {
+  "id": "k054",
+  "name": "Taller de barro",
+  "files": [
+   {
+    "path": "hornos/curva.txt",
+    "text": "Subir despacio\ncalle ventana otra vez calle jardin lluvia pronto puerto papel papel tarde amigo lluvia vez vez jardin calle papel puerto billete puerto pronto verde tren calle mesa puerto calle calle papel amigo amigo lluvia amigo tren tarde jardin pronto\n",
+    "years": 2.9
+   },
+   {
+    "path": "esmaltes.txt",
+    "text": "Azul y blanco\nventana tarde billete tren tren vez tarde pronto otra amigo verde mesa vez billete calle verde papel jardin mesa tarde verde pronto otra mesa billete papel pronto otra calle papel pronto tren tarde amigo puerto verde jardin pronto tarde mesa lluvia tren ventana ventana otra lluvia ventana calle vez ventana puerto otra jardin papel verde puerto amigo calle jardin\n",
+    "years": 2.9
+   }
+  ],
+  "beside": [
+   {
+    "path": "Taller de barro.zip",
+    "text": "PK\u0003\u0004\u0014\u0000\u0000\u0000\u0000\u0000\u0000P!\\u9/F\u0000\u0001\u0000\u0000\u0000\u0001\u0000\u0000 \u0000\u0000\u0000Taller de barro/hornos/curva.txtSubir despacio\ncalle ventana otra vez calle jardin lluvia pronto puerto papel papel tarde amigo lluvia vez vez jardin calle papel puerto billete puerto pronto verde tren calle mesa puerto calle calle papel amigo amigo lluvia amigo tren tarde jardin pronto\nPK\u0003\u0004\u0014\u0000\u0000\u0000\u0000\u0000\u0000P!\\\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0017\u0000\u0000\u0000Taller de barro/hornos/PK\u0003\u0004\u0014\u0000\u0000\u0000\u0000\u0000\u0000P!\\e;\t`{\u0001\u0000\u0000{\u0001\u0000\u0000\u001c\u0000\u0000\u0000Taller de barro/esmaltes.txtAzul y blanco\nventana tarde billete tren tren vez tarde pronto otra amigo verde mesa vez billete calle verde papel jardin mesa tarde verde pronto otra mesa billete papel pronto otra calle papel pronto tren tarde amigo puerto verde jardin pronto tarde mesa lluvia tren ventana ventana otra lluvia ventana calle vez ventana puerto otra jardin papel verde puerto amigo calle jardin\nPK\u0001\u0002\u001e\u0003\u0014\u0000\u0000\u0000\u0000\u0000\u0000P!\\u9/F\u0000\u0001\u0000\u0000\u0000\u0001\u0000\u0000 \u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000ᤁ\u0000\u0000\u0000\u0000Taller de barro/hornos/curva.txtPK\u0001\u0002\u001e\u0000\u0014\u0000\u0000\u0000\u0000\u0000\u0000P!\\\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0017\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0010\u0000\u0000\u0000>\u0001\u0000\u0000Taller de barro/hornos/PK\u0001\u0002\u001e\u0003\u0014\u0000\u0000\u0000\u0000\u0000\u0000P!\\e;\t`{\u0001\u0000\u0000{\u0001\u0000\u0000\u001c\u0000\u0000\u0000#\u0000\u0000\u0000\u0000\u0000\u0000ᤁs\u0001\u0000\u0000Taller de barro/esmaltes.txtsee the list on the door see the liPK\u0005\u0006\u0000\u0000\u0000\u0000\u0003\u0000\u0003\u0000\u0000\u0001\u0000\u0000(\u0003\u0000\u0000\u0000\u0000",
+    "years": 2.9
+   }
+  ],
+  "extras": [
+   {
+    "do": "empty",
+    "path": "hornos"
+   }
+  ],
+  "expect": {
+   "again": true,
+   "refused": [],
+   "why": "The zip lists the folder only after the file in it, and both programs come to the same."
+  }
+ },
+ {
+  "id": "k055",
+  "name": "node_modules",
+  "npm": {
+   "packages": {
+    "fastify-mini": "4.26.0",
+    "pino-pocket": "8.19.0",
+    "vitest-lite": "1.3.1",
+    "ms-parse": "2.1.3"
+   },
+   "years": 0.4,
+   "app": {
+    "name": "skihytte-booking",
+    "type": "module",
+    "dependencies": {
+     "fastify-mini": "^4.26.0"
+    },
+    "devDependencies": {
+     "vitest-lite": "^1.3.0"
+    }
+   },
+   "says": {
+    "fastify-mini": {
+     "license": "MIT",
+     "dependencies": {
+      "pino-pocket": "^8.17.0",
+      "ms-parse": "^2.1.1"
+     }
+    },
+    "vitest-lite": {
+     "dev": true,
+     "license": "MIT",
+     "dependencies": {
+      "ms-parse": "^2.1.3"
+     }
+    }
+   }
+  },
+  "files": [],
+  "expect": {
+   "again": true,
+   "refused": [],
+   "why": "One helper is needed both by the program itself and by a tool for development, and the lists have it just as npm would mark it."
+  }
+ },
+ {
+  "id": "k056",
+  "name": "__pycache__",
+  "files": [
+   {
+    "path": "tram_delays.cpython-312.pyc",
+    "compiled_from": "tram_delays.py",
+    "years": 0.4
+   }
+  ],
+  "beside": [
+   {
+    "path": "tram_delays.py",
+    "text": "import csv\n\ndef late(rows):\n    return [r for r in rows if int(r[2]) > 3]\n",
+    "years": 0.4
+   }
+  ],
+  "expect": {
+   "again": false,
+   "refused": [],
+   "why": "The script lies unchanged beside the folder, but nothing is said about compiled files of Python any more."
+  }
+ },
+ {
+  "id": "k057",
+  "name": "node_modules",
+  "npm": {
+   "packages": {
+    "release-notes-md": "3.2.0",
+    "semver-order": "7.6.0"
+   },
+   "years": 0.5,
+   "app": {
+    "name": "notas-de-version",
+    "dependencies": {
+     "release-notes-md": "^3.0.0"
+    }
+   },
+   "says": {
+    "release-notes-md": {
+     "dependencies": {
+      "semver-order": "^7.5.0"
+     }
+    }
+   }
+  },
+  "files": [],
+  "beside": [
+   {
+    "path": ".npmrc",
+    "text": "//registry.npmjs.org/:_authToken=${NPM_TOKEN}\n",
+    "years": 0.5
+   }
+  ],
+  "expect": {
+   "again": true,
+   "refused": [],
+   "why": "The settings file only says where a password for publishing would come from, and installing public packages needs none."
+  }
+ },
+ {
+  "id": "k058",
+  "name": "node_modules",
+  "npm": {
+   "packages": {
+    "@haltestelle/icon-bus": "1.0.0",
+    "@haltestelle/icon-tram": "1.1.0",
+    "@haltestelle/icon-ferry": "1.2.0",
+    "@haltestelle/icon-taxi": "1.3.0",
+    "@haltestelle/icon-bike": "1.4.0",
+    "@haltestelle/icon-walk": "1.5.0",
+    "@haltestelle/icon-stairs": "1.6.0",
+    "@haltestelle/icon-lift": "1.0.0",
+    "@haltestelle/icon-ramp": "1.1.0",
+    "@haltestelle/icon-ticket": "1.2.0",
+    "@haltestelle/icon-clock": "1.3.0",
+    "@haltestelle/icon-map": "1.4.0",
+    "@haltestelle/icon-pin": "1.5.0",
+    "@haltestelle/icon-gate": "1.6.0",
+    "@haltestelle/icon-shelter": "1.0.0",
+    "@haltestelle/icon-bench": "1.1.0",
+    "@haltestelle/icon-toilet": "1.2.0",
+    "@haltestelle/icon-kiosk": "1.3.0",
+    "@haltestelle/icon-wifi": "1.4.0",
+    "@haltestelle/icon-phone": "1.5.0",
+    "@haltestelle/icon-dog": "1.6.0",
+    "@haltestelle/icon-pram": "1.0.0",
+    "@haltestelle/icon-wheel": "1.1.0",
+    "@haltestelle/icon-luggage": "1.2.0",
+    "@haltestelle/icon-snow": "1.3.0",
+    "@haltestelle/icon-rain": "1.4.0",
+    "@haltestelle/icon-sun": "1.5.0",
+    "@haltestelle/icon-wind": "1.6.0",
+    "@haltestelle/icon-fog": "1.0.0",
+    "@haltestelle/icon-storm": "1.1.0",
+    "@haltestelle/icon-north": "1.2.0",
+    "@haltestelle/icon-south": "1.3.0",
+    "@haltestelle/icon-east": "1.4.0",
+    "@haltestelle/icon-west": "1.5.0",
+    "@haltestelle/icon-up": "1.6.0",
+    "@haltestelle/icon-down": "1.0.0",
+    "@haltestelle/icon-left": "1.1.0",
+    "@haltestelle/icon-right": "1.2.0",
+    "@haltestelle/icon-plus": "1.3.0",
+    "@haltestelle/icon-minus": "1.4.0",
+    "@haltestelle/icon-check": "1.5.0",
+    "@haltestelle/icon-cross": "1.6.0",
+    "@haltestelle/icon-star": "1.0.0",
+    "@haltestelle/icon-heart": "1.1.0",
+    "@haltestelle/icon-bell": "1.2.0",
+    "@haltestelle/icon-lock": "1.3.0",
+    "@haltestelle/icon-key": "1.4.0",
+    "@haltestelle/icon-flag": "1.5.0",
+    "@haltestelle/icon-home": "1.6.0",
+    "@haltestelle/icon-info": "1.0.0"
+   },
+   "years": 3.1
+  },
+  "files": [],
+  "expect": {
+   "again": true,
+   "refused": [],
+   "why": "Fifty small icon packages of a bus company's timetable, none of them changed."
+  }
+ },
+ {
+  "id": "k059",
+  "name": "Umbau",
+  "files": [
+   {
+    "path": "Umbau/Plan EG.pdf",
+    "years": 1.2,
+    "size": 4400
+   },
+   {
+    "path": "Umbau/Plan OG.pdf",
+    "years": 1.2,
+    "size": 4300
+   },
+   {
+    "path": "Kosten.csv",
+    "years": 1.2,
+    "size": 800
+   }
+  ],
+  "beside": [
+   {
+    "path": "Umbau.zip",
+    "zip": {},
+    "years": 1.2
+   }
+  ],
+  "expect": {
+   "again": true,
+   "refused": [],
+   "why": "Inside the folder lies one of the same name, and the zip has it at the same place."
+  }
+ },
+ {
+  "id": "k060",
+  "name": "Klassenfahrt Usedom",
+  "files": [
+   {
+    "path": "Tag 1/IMG_{n}.jpg",
+    "years": 2.4,
+    "size": 900,
+    "count": 150
+   },
+   {
+    "path": "Tag 2/IMG_{n}.jpg",
+    "years": 2.4,
+    "size": 850,
+    "count": 150
+   },
+   {
+    "path": "Packliste.txt",
+    "years": 2.4,
+    "size": 400
+   }
+  ],
+  "beside": [
+   {
+    "path": "Klassenfahrt Usedom.zip",
+    "zip": {},
+    "years": 2.4
+   }
+  ],
+  "expect": {
+   "again": true,
+   "refused": [],
+   "why": "Three hundred pictures of a school trip lie here just as they came out of the zip."
+  }
+ },
+ {
+  "id": "k061",
+  "name": "badge-reader-tools",
+  "files": [
+   {
+    "path": "notes.txt",
+    "text": "Test on the bench first\nticket under station river table quiet\n",
+    "years": 3.6
+   },
+   {
+    "path": "wiring.txt",
+    "text": "Red is power\ngarden window window soon garden maybe table paper garden maybe\n",
+    "years": 3.6
+   },
+   {
+    "path": "ports.txt",
+    "text": "Use the left one\ntwice little friend ticket round maybe\n",
+    "years": 3.6
+   }
+  ],
+  "beside": [
+   {
+    "path": "badge-reader-tools.zip",
+    "text": "PK\u0003\u0004\u0014\u0000\u0000\u0000\u0000\u0000\u0000P!\\O*U\u0001?\u0000\u0000\u0000?\u0000\u0000\u0000\u001c\u0000\u0000\u0000badge-reader-tools/notes.txtTest on the bench first\nticket under station river table quiet\nPK\u0003\u0004\u0014\u0000\u0000\u0000\u0000\u0000\u0000P!\\`r]\u0001M\u0000\u0000\u0000M\u0000\u0000\u0000\u001d\u0000\u0000\u0000badge-reader-tools/wiring.txtRed is power\ngarden window window soon garden maybe table paper garden maybe\nPK\u0003\u0004\u0014\u0000\u0000\u0000\u0000\u0000\u0000P!\\\u0005\u001f{y8\u0000\u0000\u00008\u0000\u0000\u0000\u001c\u0000\u0000\u0000badge-reader-tools/ports.txtUse the left one\ntwice little friend ticket round maybe\nPK\u0001\u0002\u001e\u0003\u0014\u0000\u0000\u0000\u0000\u0000\u0000P!\\O*U\u0001?\u0000\u0000\u0000?\u0000\u0000\u0000\u001c\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000ᤉ\u0000\u0000\u0000\u0000badge-reader-tools/notes.txtPK\u0001\u0002\u001e\u0003\u0014\u0000\u0000\u0000\u0000\u0000\u0000P!\\`r]\u0001M\u0000\u0000\u0000M\u0000\u0000\u0000\u001d\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000ᤁy\u0000\u0000\u0000badge-reader-tools/wiring.txtPK\u0001\u0002\u001e\u0003\u0014\u0000\u0000\u0000\u0000\u0000\u0000P!\\\u0005\u001f{y8\u0000\u0000\u00008\u0000\u0000\u0000\u001c\u0000\u0000\u0000!\u0000\u0000\u0000\u0000\u0000\u0000ᤁ\u0001\u0001\u0000\u0000badge-reader-tools/ports.txtsee the list on the door see the PK\u0005\u0006\u0000\u0000\u0000\u0000\u0003\u0000\u0003\u0000\u0000\u0001\u0000\u0000s\u0001\u0000\u0000\u0000\u0000",
+    "years": 3.6
+   }
+  ],
+  "expect": {
+   "again": true,
+   "refused": [],
+   "why": "The zip wants one file to run with the rights of its owner, which both programs leave out, and here it is an ordinary one too."
+  }
+ },
+ {
+  "id": "k062",
+  "name": "node_modules",
+  "npm": {
+   "packages": {
+    "cron-words": "2.1.0"
+   },
+   "years": 0.9,
+   "app": {
+    "name": "heating-timer",
+    "dependencies": {
+     "cron-words": 2.1
+    }
+   }
+  },
+  "files": [],
+  "expect": {
+   "again": false,
+   "refused": [],
+   "why": "The version was typed as a plain number without quotes, and npm cannot take that as a version."
+  }
+ },
+ {
+  "id": "k063",
+  "name": "node_modules",
+  "npm": {
+   "packages": {
+    "old-chalk": "4.1.2"
+   },
+   "years": 1.9,
+   "app": {
+    "name": "terminal-colors-lesson",
+    "dependencies": {
+     "old-chalk": "npm:chalk-basic@^4.0.0"
+    }
+   },
+   "changed": {
+    "old-chalk": {
+     "name": "chalk-basic",
+     "resolved": "https://registry.npmjs.org/chalk-basic/-/chalk-basic-4.1.2.tgz"
+    }
+   }
+  },
+  "files": [],
+  "expect": {
+   "again": true,
+   "refused": [],
+   "why": "The package is asked for under a name of the project's own, and npm writes its real name into both lists, as here."
+  }
+ },
+ {
+  "id": "k064",
+  "name": "node_modules",
+  "npm": {
+   "packages": {
+    "pdf-stitch": "1.17.1"
+   },
+   "years": 0.4,
+   "app": {
+    "name": "noten-heft"
+   },
+   "changed": {
+    "pdf-stitch": {
+     "bin": {
+      "pdf-stitch": "stitch.js"
+     }
+    }
+   }
+  },
+  "files": [
+   {
+    "path": "pdf-stitch/stitch.js",
+    "text": "#!/usr/bin/env node\n",
+    "years": 0.4,
+    "packed": true
+   }
+  ],
+  "expect": {
+   "again": false,
+   "refused": [],
+   "why": "The lists name a program of the package, but its link is missing and the file may not be started."
+  }
+ },
+ {
+  "id": "k065",
+  "name": "node_modules",
+  "npm": {
+   "packages": {
+    "valibot-few": "0.30.0"
+   },
+   "years": 0.1,
+   "app": {
+    "name": "aikido-dojo-site",
+    "devEngines": {
+     "packageManager": {
+      "name": "npm",
+      "version": "^11.0.0"
+     }
+    }
+   }
+  },
+  "files": [],
+  "expect": {
+   "again": false,
+   "refused": [],
+   "why": "The project may be handled only by npm 11, and the npm of this Mac is older and stops."
+  }
+ },
+ {
+  "id": "k066",
+  "name": "Lindqvist-Grotesk-Desktop",
+  "files": [
+   {
+    "path": "OTF/LindqvistGrotesk-Regular.otf",
+    "years": 0.6,
+    "size": 8800
+   },
+   {
+    "path": "OTF/LindqvistGrotesk-Bold.otf",
+    "years": 0.6,
+    "size": 9100
+   },
+   {
+    "path": "OTF/LindqvistGrotesk-Italic.otf",
+    "years": 0.6,
+    "size": 8900
+   },
+   {
+    "path": "Licence.pdf",
+    "years": 0.6,
+    "size": 3000
+   }
+  ],
+  "beside": [
+   {
+    "path": "Lindqvist-Grotesk-Desktop.zip",
+    "zip": {},
+    "years": 0.6
+   }
+  ],
+  "extras": [
+   {
+    "do": "quarantine",
+    "path": "."
+   },
+   {
+    "do": "quarantine",
+    "path": "Licence.pdf"
+   }
+  ],
+  "expect": {
+   "again": true,
+   "refused": [],
+   "why": "macOS noted that the fonts were downloaded, which does not count, and the zip holds each of them."
+  }
+ },
+ {
+  "id": "k067",
+  "name": "node_modules",
+  "npm": {
+   "packages": {
+    "barcode-print": "0.11.0"
+   },
+   "years": 1.9,
+   "app": {
+    "name": "lagerhalle-etiketten"
+   }
+  },
+  "files": [
+   {
+    "path": "barcode-print/print.js",
+    "text": "#!/usr/bin/env node\n",
+    "years": 1.9,
+    "packed": true
+   },
+   {
+    "path": "barcode-print/package.json",
+    "text": "{\"name\": \"barcode-print\", \"version\": \"0.11.0\", \"bin\": {\"barcode-print\": \"print.js\"}}",
+    "years": 1.9,
+    "packed": true
+   }
+  ],
+  "extras": [
+   {
+    "do": "mode",
+    "path": "barcode-print/print.js",
+    "to": "755"
+   }
+  ],
+  "expect": {
+   "again": false,
+   "refused": [],
+   "why": "The package names a program that the lock file forgot, and npm goes by the lock file and would not let it be started."
+  }
+ },
+ {
+  "id": "k068",
+  "name": "node_modules",
+  "npm": {
+   "packages": {
+    "bridge-scores": "1.0.0-beta10"
+   },
+   "years": 2.0,
+   "app": {
+    "name": "bridgeclub-abend",
+    "dependencies": {
+     "bridge-scores": ">=1.0.0-beta9"
+    }
+   }
+  },
+  "files": [],
+  "expect": {
+   "again": false,
+   "refused": [],
+   "why": "Without a dot between word and number npm compares trial versions letter by letter, and so beta10 counts as older than beta9."
+  }
+ },
+ {
+  "id": "k069",
+  "name": "allergy diary",
+  "files": [
+   {
+    "path": "may.txt",
+    "text": "Birch\nriver table paper maybe paper friend morning garden garden window under morning morning little green under round twice little table ticket paper paper table ticket station quiet paper later quiet morning twice ticket soon friend ticket river twice later paper maybe river twice soon maybe paper quiet under\n",
+    "years": 1.0
+   },
+   {
+    "path": "june.txt",
+    "text": "Grass\ntwice later morning station quiet maybe little green quiet under soon little morning green paper\n",
+    "years": 1.0
+   }
+  ],
+  "beside": [
+   {
+    "path": "allergy diary.zip",
+    "text": "PK\u0003\u0004\u0014\u0000\u0000\u0000\u0000\u0000\u0000P!\\u|E59\u0001\u0000\u00009\u0001\u0000\u0000\u0015\u0000\u0000\u0000allergy diary/may.txtBirch\nriver table paper maybe paper friend morning garden garden window under morning morning little green under round twice little table ticket paper paper table ticket station quiet paper later quiet morning twice ticket soon friend ticket river twice later paper maybe river twice soon maybe paper quiet under\nPK\u0003\u0004\u0014\u0000\u0000\u0000\u0000\u0000\u0000P!\\ӑ-Bg\u0000\u0000\u0000g\u0000\u0000\u0000\u0016\u0000\u0000\u0000allergy diary/june.txtGrass\ntwice later morning station quiet maybe little green quiet under soon little morning green paper\nPK\u0001\u0002\u001e\u0003\u0014\u0000\u0000\u0000\u0000\u0000\u0000P!\\u|E59\u0001\u0000\u00009\u0001\u0000\u0000\u0015\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000ᤁ\u0000\u0000\u0000\u0000allergy diary/may.txtPK\u0001\u0002\u001e\u0003\u0014\u0000\u0000\u0000\u0000\u0000\u0000P!\\ӑ-Bg\u0000\u0000\u0000g\u0000\u0000\u0000\u0016\u0000\u0000\u0000y\u0000\u0000\u0000\u0000\u0000\u0000ᤁl\u0001\u0000\u0000allergy diary/june.txtsee the list on the door see the list on the door see the list on the door see the list on the door see the list on the dPK\u0005\u0006\u0000\u0000\u0000\u0000\u0002\u0000\u0002\u0000d\u0000\u0000\u0000\u0007\u0002\u0000\u0000\u0000\u0000",
+    "years": 1.0
+   }
+  ],
+  "expect": {
+   "again": false,
+   "refused": [],
+   "why": "The end of the zip gives a wrong length for its index, and unzip reports an error."
+  }
+ },
+ {
+  "id": "k070",
+  "name": "node_modules",
+  "npm": {
+   "packages": {
+    "turbo-tiny": "1.12.4"
+   },
+   "years": 0.3,
+   "app": {
+    "name": "hof-laden",
+    "workspaces": [
+     "packages/*"
+    ]
+   }
+  },
+  "files": [],
+  "beside": [
+   {
+    "path": "packages/preisliste/package.json",
+    "text": "{\n  \"name\": \"preisliste\",\n  \"version\": \"0.1.0\"\n}\n",
+    "years": 0.3
+   }
+  ],
+  "expect": {
+   "again": false,
+   "refused": [],
+   "why": "A new part with its own package.json was added to the project, and the lock file does not know it yet."
+  }
+ },
+ {
+  "id": "k071",
+  "name": "node_modules",
+  "npm": {
+   "packages": {
+    "mailer-kind": "6.9.1",
+    "tough-cookies-ish": "4.0.0"
+   },
+   "years": 1.0,
+   "app": {
+    "name": "rundbrief-chor",
+    "dependencies": {
+     "mailer-kind": "^6.9.0"
+    },
+    "overrides": {
+     "tough-cookies-ish": "4.1.3"
+    }
+   },
+   "says": {
+    "mailer-kind": {
+     "dependencies": {
+      "tough-cookies-ish": "^4.0.0"
+     }
+    }
+   }
+  },
+  "files": [],
+  "expect": {
+   "again": false,
+   "refused": [],
+   "why": "The project now orders a newer form of a package deep down than the one that lies here."
+  }
+ },
+ {
+  "id": "k072",
+  "name": "node_modules",
+  "npm": {
+   "packages": {
+    "slugify-title": "1.6.6"
+   },
+   "years": 1.4,
+   "app": {
+    "name": "dorfzeitung"
+   }
+  },
+  "files": [],
+  "beside": [
+   {
+    "path": ".npmrc",
+    "text": "email=redaktion@example.org\n_auth=not-a-real-login\n",
+    "years": 1.4
+   }
+  ],
+  "expect": {
+   "again": false,
+   "refused": [],
+   "why": "The settings file beside the folder holds a login in an old form, and npm refuses to start with it."
+  }
+ },
+ {
+  "id": "k073",
+  "name": "node_modules",
+  "npm": {
+   "packages": {
+    "neon-resize": "1.0.8"
+   },
+   "years": 0.5,
+   "app": {
+    "name": "fotolab-thumbs"
+   },
+   "says": {
+    "neon-resize": {
+     "cpu": [
+      "aarch64"
+     ]
+    }
+   }
+  },
+  "files": [],
+  "expect": {
+   "again": false,
+   "refused": [],
+   "why": "The package names the processor aarch64, which npm calls arm64, so npm takes this Mac for a wrong one."
+  }
+ },
+ {
+  "id": "k074",
+  "name": "node_modules",
+  "npm": {
+   "packages": {
+    "three-cubes": "0.160.0"
+   },
+   "years": 0.6,
+   "app": {
+    "name": "kirchenmodell"
+   }
+  },
+  "files": [],
+  "extras": [
+   {
+    "do": "mode",
+    "path": ".package-lock.json",
+    "to": "600"
+   }
+  ],
+  "expect": {
+   "again": false,
+   "refused": [],
+   "why": "The list that npm keeps in the folder may be read by its owner only, and npm would make it readable for all."
+  }
+ },
+ {
+  "id": "k075",
+  "name": "node_modules",
+  "npm": {
+   "packages": {
+    "moment-of-day": "2.29.4"
+   },
+   "years": 5.2,
+   "app": {
+    "name": "stundenplan",
+    "dependencies": {
+     "Moment-Of-Day": "^2.29.0"
+    }
+   }
+  },
+  "files": [],
+  "expect": {
+   "again": false,
+   "refused": [],
+   "why": "The project asks for the name with capitals, and for npm that is another package."
+  }
+ },
+ {
+  "id": "k076",
+  "name": "node_modules",
+  "npm": {
+   "packages": {
+    "@orgelbau/pipe-calc": "1.2.0"
+   },
+   "years": 1.1,
+   "app": {
+    "name": "orgel-register"
+   },
+   "says": {
+    "@orgelbau/pipe-calc": {
+     "bin": {
+      "@orgelbau/pipe-calc": "cli.js"
+     }
+    }
+   }
+  },
+  "files": [
+   {
+    "path": "@orgelbau/pipe-calc/cli.js",
+    "text": "#!/usr/bin/env node\n",
+    "years": 1.1,
+    "packed": true
+   }
+  ],
+  "extras": [
+   {
+    "do": "link",
+    "path": ".bin/pipe-calc",
+    "to": "../@orgelbau/pipe-calc/cli.js"
+   },
+   {
+    "do": "mode",
+    "path": "@orgelbau/pipe-calc/cli.js",
+    "to": "755"
+   }
+  ],
+  "expect": {
+   "again": false,
+   "refused": [],
+   "why": "The lists give the program the full name with the family in front, and npm keeps only the last part when it writes its own list."
+  }
+ },
+ {
+  "id": "k077",
+  "name": "node_modules",
+  "npm": {
+   "packages": {
+    "dayjs-pocket": "1.11.10"
+   },
+   "years": 1.3,
+   "app": {
+    "name": "calendario-riego"
+   }
+  },
+  "files": [
+   {
+    "path": "dayjs-pocket/locale/ar.js",
+    "size": 500,
+    "years": 1.3,
+    "packed": true
+   },
+   {
+    "path": "dayjs-pocket/locale/bg.js",
+    "size": 507,
+    "years": 1.3,
+    "packed": true
+   },
+   {
+    "path": "dayjs-pocket/locale/ca.js",
+    "size": 514,
+    "years": 1.3,
+    "packed": true
+   },
+   {
+    "path": "dayjs-pocket/locale/cs.js",
+    "size": 521,
+    "years": 1.3,
+    "packed": true
+   },
+   {
+    "path": "dayjs-pocket/locale/da.js",
+    "size": 528,
+    "years": 1.3,
+    "packed": true
+   },
+   {
+    "path": "dayjs-pocket/locale/de.js",
+    "size": 535,
+    "years": 1.3,
+    "packed": true
+   },
+   {
+    "path": "dayjs-pocket/locale/el.js",
+    "size": 542,
+    "years": 1.3,
+    "packed": true
+   },
+   {
+    "path": "dayjs-pocket/locale/es.js",
+    "size": 549,
+    "years": 1.3,
+    "packed": true
+   },
+   {
+    "path": "dayjs-pocket/locale/et.js",
+    "size": 556,
+    "years": 1.3,
+    "packed": true
+   },
+   {
+    "path": "dayjs-pocket/locale/fi.js",
+    "size": 563,
+    "years": 1.3,
+    "packed": true
+   },
+   {
+    "path": "dayjs-pocket/locale/fr.js",
+    "size": 570,
+    "years": 1.3,
+    "packed": true
+   },
+   {
+    "path": "dayjs-pocket/locale/he.js",
+    "size": 577,
+    "years": 1.3,
+    "packed": true
+   },
+   {
+    "path": "dayjs-pocket/locale/hr.js",
+    "size": 584,
+    "years": 1.3,
+    "packed": true
+   },
+   {
+    "path": "dayjs-pocket/locale/hu.js",
+    "size": 591,
+    "years": 1.3,
+    "packed": true
+   },
+   {
+    "path": "dayjs-pocket/locale/id.js",
+    "size": 598,
+    "years": 1.3,
+    "packed": true
+   },
+   {
+    "path": "dayjs-pocket/locale/it.js",
+    "size": 605,
+    "years": 1.3,
+    "packed": true
+   },
+   {
+    "path": "dayjs-pocket/locale/ja.js",
+    "size": 612,
+    "years": 1.3,
+    "packed": true
+   },
+   {
+    "path": "dayjs-pocket/locale/ko.js",
+    "size": 619,
+    "years": 1.3,
+    "packed": true
+   },
+   {
+    "path": "dayjs-pocket/locale/lt.js",
+    "size": 626,
+    "years": 1.3,
+    "packed": true
+   },
+   {
+    "path": "dayjs-pocket/locale/lv.js",
+    "size": 633,
+    "years": 1.3,
+    "packed": true
+   },
+   {
+    "path": "dayjs-pocket/locale/nb.js",
+    "size": 640,
+    "years": 1.3,
+    "packed": true
+   },
+   {
+    "path": "dayjs-pocket/locale/nl.js",
+    "size": 647,
+    "years": 1.3,
+    "packed": true
+   },
+   {
+    "path": "dayjs-pocket/locale/pl.js",
+    "size": 654,
+    "years": 1.3,
+    "packed": true
+   },
+   {
+    "path": "dayjs-pocket/locale/pt.js",
+    "size": 661,
+    "years": 1.3,
+    "packed": true
+   },
+   {
+    "path": "dayjs-pocket/locale/ro.js",
+    "size": 668,
+    "years": 1.3,
+    "packed": true
+   },
+   {
+    "path": "dayjs-pocket/locale/ru.js",
+    "size": 675,
+    "years": 1.3,
+    "packed": true
+   },
+   {
+    "path": "dayjs-pocket/locale/sk.js",
+    "size": 682,
+    "years": 1.3,
+    "packed": true
+   },
+   {
+    "path": "dayjs-pocket/locale/sl.js",
+    "size": 689,
+    "years": 1.3,
+    "packed": true
+   },
+   {
+    "path": "dayjs-pocket/locale/sr.js",
+    "size": 696,
+    "years": 1.3,
+    "packed": true
+   },
+   {
+    "path": "dayjs-pocket/locale/sv.js",
+    "size": 703,
+    "years": 1.3,
+    "packed": true
+   },
+   {
+    "path": "dayjs-pocket/locale/th.js",
+    "size": 710,
+    "years": 1.3,
+    "packed": true
+   },
+   {
+    "path": "dayjs-pocket/locale/tr.js",
+    "size": 717,
+    "years": 1.3,
+    "packed": true
+   },
+   {
+    "path": "dayjs-pocket/locale/uk.js",
+    "size": 724,
+    "years": 1.3,
+    "packed": true
+   },
+   {
+    "path": "dayjs-pocket/locale/vi.js",
+    "size": 731,
+    "years": 1.3,
+    "packed": true
+   },
+   {
+    "path": "dayjs-pocket/locale/zh.js",
+    "size": 738,
+    "years": 1.3,
+    "packed": true
+   },
+   {
+    "path": "dayjs-pocket/man/dayjs.1",
+    "text": "The manual page\n",
+    "years": 1.3,
+    "packed": true
+   },
+   {
+    "path": "dayjs-pocket/plugin/week of year.js",
+    "text": "module.exports = 7\n",
+    "years": 1.3,
+    "packed": true
+   }
+  ],
+  "expect": {
+   "again": true,
+   "refused": [],
+   "why": "The package brings many language files and a page for a manual, and all of them are still as packed."
+  }
+ },
+ {
+  "id": "k078",
+  "name": "Δρομολόγια νησιών",
+  "files": [
+   {
+    "path": "Πάρος.txt",
+    "text": "08:15\nriver morning table river twice green station ticket later paper river twice later paper paper ticket\n",
+    "years": 0.9
+   },
+   {
+    "path": "Νάξος.txt",
+    "text": "09:00\nfriend ticket maybe paper later window quiet little station station window green window later quiet station river little paper morning later friend green morning table morning under morning river green paper quiet under table window friend paper twice green\n",
+    "years": 0.9
+   }
+  ],
+  "beside": [
+   {
+    "path": "Δρομολόγια νησιών.zip",
+    "text": "PK\u0003\u0004\u0014\u0000\u0000\b\u0000\u0000\u0000P!\\g8S\u0006 \u0000\u0000\u0000 \u0000\u0000\u00000\u0000\u0000\u0000Δρομολόγια νησιών/Πάροσ.txt07:30\nriver window ticket table\nPK\u0003\u0004\u0014\u0000\u0000\b\u0000\u0000\u0000P!\\\u0019\u0003!'l\u0000\u0000\u0000l\u0000\u0000\u00000\u0000\u0000\u0000Δρομολόγια νησιών/Πάρος.txt08:15\nriver morning table river twice green station ticket later paper river twice later paper paper ticket\nPK\u0003\u0004\u0014\u0000\u0000\b\u0000\u0000\u0000P!\\Y\u0014D:\b\u0001\u0000\u0000\b\u0001\u0000\u00000\u0000\u0000\u0000Δρομολόγια νησιών/Νάξος.txt09:00\nfriend ticket maybe paper later window quiet little station station window green window later quiet station river little paper morning later friend green morning table morning under morning river green paper quiet under table window friend paper twice green\nPK\u0001\u0002\u001e\u0003\u0014\u0000\u0000\b\u0000\u0000\u0000P!\\g8S\u0006 \u0000\u0000\u0000 \u0000\u0000\u00000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000ᤁ\u0000\u0000\u0000\u0000Δρομολόγια νησιών/Πάροσ.txtPK\u0001\u0002\u001e\u0003\u0014\u0000\u0000\b\u0000\u0000\u0000P!\\\u0019\u0003!'l\u0000\u0000\u0000l\u0000\u0000\u00000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000ᤁn\u0000\u0000\u0000Δρομολόγια νησιών/Πάρος.txtPK\u0001\u0002\u001e\u0003\u0014\u0000\u0000\b\u0000\u0000\u0000P!\\Y\u0014D:\b\u0001\u0000\u0000\b\u0001\u0000\u00000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000ᤁ(\u0001\u0000\u0000Δρομολόγια νησιών/Νάξος.txtPK\u0005\u0006\u0000\u0000\u0000\u0000\u0003\u0000\u0003\u0000\u001a\u0001\u0000\u0000~\u0002\u0000\u0000\u0000\u0000",
+    "years": 0.9
+   }
+  ],
+  "expect": {
+   "again": false,
+   "refused": [],
+   "why": "Two names in the zip differ only in the form of the Greek s at the end, and on a Mac the first name stays."
+  }
+ },
+ {
+  "id": "k079",
+  "name": "Türkçe kelime kartları",
+  "files": [
+   {
+    "path": "sınır.txt",
+    "years": 0.8,
+    "text": "border\n"
+   },
+   {
+    "path": "sinir.txt",
+    "years": 0.8,
+    "text": "nerve\n"
+   },
+   {
+    "path": "ılık.txt",
+    "years": 0.8,
+    "text": "lukewarm\n"
+   }
+  ],
+  "beside": [
+   {
+    "path": "Türkçe kelime kartları.zip",
+    "zip": {},
+    "years": 0.8
+   }
+  ],
+  "expect": {
+   "again": true,
+   "refused": [],
+   "why": "Two names differ only in the dot on one letter, which for a Mac are two files, and the zip has both."
+  }
+ },
+ {
+  "id": "k080",
+  "name": "weather-station-kit",
+  "files": [
+   {
+    "path": "parts.txt",
+    "text": "Four screws\nfriend morning river window\n",
+    "years": 1.3
+   },
+   {
+    "path": "wiring.txt",
+    "text": "Blue to ground\ntwice green maybe station river station quiet paper quiet station soon\n",
+    "years": 1.3
+   }
+  ],
+  "beside": [
+   {
+    "path": "weather-station-kit.zip",
+    "text": "PK\u0003\u0004\u0014\u0000\u0000\u0000\u0000\u0000\u0000P!\\qɲ(\u0000\u0000\u0000(\u0000\u0000\u00001\u0000\u0000\u0000weather-station-kit/weather-station-kit/parts.txtFour screws\nfriend morning river window\nPK\u0003\u0004\u0014\u0000\u0000\u0000\u0000\u0000\u0000P!\\B\u001a\u0002xV\u0000\u0000\u0000V\u0000\u0000\u00002\u0000\u0000\u0000weather-station-kit/weather-station-kit/wiring.txtBlue to ground\ntwice green maybe station river station quiet paper quiet station soon\nPK\u0001\u0002\u001e\u0003\u0014\u0000\u0000\u0000\u0000\u0000\u0000P!\\qɲ(\u0000\u0000\u0000(\u0000\u0000\u00001\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000ᤁ\u0000\u0000\u0000\u0000weather-station-kit/weather-station-kit/parts.txtPK\u0001\u0002\u001e\u0003\u0014\u0000\u0000\u0000\u0000\u0000\u0000P!\\B\u001a\u0002xV\u0000\u0000\u0000V\u0000\u0000\u00002\u0000\u0000\u0000A\u0000\u0000\u0000\u0000\u0000\u0000ᤁw\u0000\u0000\u0000weather-station-kit/weather-station-kit/wiring.txtsee the list on the door see the list on the door see the list onPK\u0005\u0006\u0000\u0000\u0000\u0000\u0002\u0000\u0002\u0000\u0000\u0001\u0000\u0000\u001d\u0001\u0000\u0000\u0000\u0000",
+    "years": 1.3
+   }
+  ],
+  "expect": {
+   "again": false,
+   "refused": [],
+   "why": "In the zip a second folder of the same name lies around the files, and somebody took it away here."
+  }
+ },
+ {
+  "id": "k081",
+  "name": "firmware-signed-r12",
+  "files": [
+   {
+    "path": "release.txt",
+    "text": "Fixes the clock\npaper garden under round river\n",
+    "years": 2.5
+   },
+   {
+    "path": "steps.txt",
+    "text": "Hold both buttons\ntwice morning green green station later round window window under friend paper table morning station soon\n",
+    "years": 2.5
+   }
+  ],
+  "beside": [
+   {
+    "path": "firmware-signed-r12.zip",
+    "text": "PK\u0003\u0004\u0014\u0000\u0000\u0000\u0000\u0000\u0000P!\\\nvH./\u0000\u0000\u0000/\u0000\u0000\u0000\u001f\u0000\u0000\u0000firmware-signed-r12/release.txtFixes the clock\npaper garden under round river\nPK\u0003\u0004\u0014\u0000\u0000\u0000\u0000\u0000\u0000P!\\OrÚ|\u0000\u0000\u0000|\u0000\u0000\u0000\u001d\u0000\u0000\u0000firmware-signed-r12/steps.txtHold both buttons\ntwice morning green green station later round window window under friend paper table morning station soon\nPK\u0001\u0002\u001e\u0003\u0014\u0000\u0000\u0000\u0000\u0000\u0000P!\\\nvH./\u0000\u0000\u0000/\u0000\u0000\u0000\u001f\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000ᤁ\u0000\u0000\u0000\u0000firmware-signed-r12/release.txtPK\u0001\u0002\u001e\u0003\u0014\u0000\u0000\u0000\u0000\u0000\u0000P!\\OrÚ|\u0000\u0000\u0000|\u0000\u0000\u0000\u001d\u0000\u0000\u0000h\u0000\u0000\u0000\u0000\u0000\u0000ᤁl\u0000\u0000\u0000firmware-signed-r12/steps.txtsee the list on the door see the list on the door see the list on the door see the list on the door see PK\u0005\u0005\u000b\u0000signed r12.PK\u0005\u0006\u0000\u0000\u0000\u0000\u0002\u0000\u0002\u0000\u0000\u0001\u0000\u0000#\u0001\u0000\u0000\u0000\u0000",
+    "years": 2.5
+   }
+  ],
+  "expect": {
+   "again": false,
+   "refused": [],
+   "why": "A signature of its own kind stands behind the index of the zip, and unzip reports an error about it."
+  }
+ },
+ {
+  "id": "k082",
+  "name": "node_modules",
+  "npm": {
+   "packages": {
+    "menu-du-jour": "1.0.5"
+   },
+   "years": 2.3,
+   "app": {
+    "name": "cantine-scolaire"
+   }
+  },
+  "files": [
+   {
+    "path": "menu-du-jour/entrée.json",
+    "text": "{\"soupe\":1}\n",
+    "years": 2.3,
+    "packed": true
+   },
+   {
+    "path": "menu-du-jour/entrée.json",
+    "text": "{\"salade\":2}\n",
+    "years": 2.3,
+    "packed": true
+   },
+   {
+    "years": 2.3,
+    "path": "menu-du-jour/entrée.json",
+    "text": "{\"soupe\":1}\n"
+   }
+  ],
+  "expect": {
+   "again": false,
+   "refused": [],
+   "why": "The package holds one name twice, with the accent written in two ways, which is one file on a Mac, and here it has the earlier text."
+  }
+ },
+ {
+  "id": "k083",
+  "name": "Receitas da Avó",
+  "files": [
+   {
+    "path": "Pão de ló.txt",
+    "years": 5.5,
+    "size": 700
+   },
+   {
+    "path": "Arroz de lampreia.txt",
+    "years": 5.5,
+    "size": 950
+   },
+   {
+    "path": "Doces/Pastéis de feijão.txt",
+    "years": 5.5,
+    "size": 640
+   },
+   {
+    "path": "Doces/Travesseiros.txt",
+    "years": 5.5,
+    "size": 580
+   },
+   {
+    "path": "Doces/ovos-moles.jpg",
+    "years": 5.5,
+    "size": 9200
+   }
+  ],
+  "beside": [
+   {
+    "path": "Receitas da Avó.zip",
+    "zip": {},
+    "years": 5.5
+   }
+  ],
+  "expect": {
+   "again": true,
+   "refused": [],
+   "why": "A grandmother's recipes with accents in many names, and the zip has every one of them."
+  }
+ },
+ {
+  "id": "k084",
+  "name": "node_modules",
+  "npm": {
+   "packages": {
+    "terser-slim": "5.27.0",
+    "acorn-seed": "8.11.3"
+   },
+   "years": 0.5,
+   "app": {
+    "name": "imker-shop",
+    "dependencies": {
+     "terser-slim": "^5.0.0"
+    }
+   },
+   "says": {
+    "terser-slim": {
+     "dependencies": {
+      "acorn-seed": "^8.8.2"
+     }
+    }
+   }
+  },
+  "files": [],
+  "extras": [
+   {
+    "do": "empty",
+    "path": ".cache"
+   }
+  ],
+  "expect": {
+   "again": false,
+   "refused": [],
+   "why": "A tool once made an empty folder called .cache here, and npm does not make one."
+  }
+ },
+ {
+  "id": "k085",
+  "name": "node_modules",
+  "npm": {
+   "packages": {
+    "mustang-templates": "4.2.0"
+   },
+   "years": 3.8,
+   "app": {
+    "name": "rally-roadbook"
+   }
+  },
+  "files": [
+   {
+    "path": "mustang-templates/Readme.md",
+    "text": "# Templates\n\nSee the other file.\n",
+    "years": 3.8,
+    "packed": true
+   },
+   {
+    "years": 3.8,
+    "path": "mustang-templates/README.md",
+    "text": "# mustang-templates"
+   }
+  ],
+  "expect": {
+   "again": false,
+   "refused": [],
+   "why": "The package holds README.md and Readme.md, on this disk there is room for one, and here lies the text that npm would replace."
+  }
+ },
+ {
+  "id": "k086",
+  "name": "node_modules",
+  "npm": {
+   "packages": {
+    "svg-shrink": "3.0.2"
+   },
+   "years": 0.9,
+   "app": {
+    "name": "wappen-druck"
+   },
+   "says": {
+    "svg-shrink": {
+     "bin": {
+      "svg-shrink": "./bin/shrink.js"
+     }
+    }
+   }
+  },
+  "files": [
+   {
+    "path": "svg-shrink/bin/shrink.js",
+    "text": "#!/usr/bin/env node\nconsole.log('ok')\n",
+    "years": 0.9,
+    "packed": true
+   }
+  ],
+  "extras": [
+   {
+    "do": "link",
+    "path": ".bin/svg-shrink",
+    "to": "../svg-shrink/bin/shrink.js"
+   },
+   {
+    "do": "mode",
+    "path": "svg-shrink/bin/shrink.js",
+    "to": "755"
+   }
+  ],
+  "expect": {
+   "again": false,
+   "refused": [],
+   "why": "In the lists the way to the program begins with ./, which npm leaves out when it writes its own."
+  }
+ },
+ {
+  "id": "k087",
+  "name": "Pressemappe Brauerei",
+  "files": [
+   {
+    "path": "kontakt.txt",
+    "text": "Bitte anrufen\nAbend Kaffee Bahnhof Fenster Bahnhof morgen Regen Treppe wieder Kaffee Garten Garten Garten Fenster morgen Regen Abend Tisch Garten langsam langsam langsam gestern Tisch klein Kaffee Regen Regen morgen Treppe Abend gestern Garten Tisch gestern Bahnhof Bahnhof gestern Abend morgen Papier\n",
+    "years": 1.1
+   },
+   {
+    "path": "rates.txt",
+    "text": "tea water cat tested great a paper paper gate garage tea starts rates get starts sugar at",
+    "years": 1.1
+   }
+  ],
+  "beside": [
+   {
+    "path": "Pressemappe Brauerei.zip",
+    "text": "PK\u0003\u0004\u0014\u0000\u0000\u0000\u0000\u0000\u0000P!\\pb1\u0011.\u0001\u0000\u0000.\u0001\u0000\u0000 \u0000\u0000\u0000Pressemappe Brauerei/kontakt.txtBitte anrufen\nAbend Kaffee Bahnhof Fenster Bahnhof morgen Regen Treppe wieder Kaffee Garten Garten Garten Fenster morgen Regen Abend Tisch Garten langsam langsam langsam gestern Tisch klein Kaffee Regen Regen morgen Treppe Abend gestern Garten Tisch gestern Bahnhof Bahnhof gestern Abend morgen Papier\nPK\u0003\u0004\u0014\u0000\u0000\u0000\b\u0000\u0000P!\\MU̷[\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u001e\u0000\u0000\u0000Pressemappe Brauerei/rates.txt+IMT(O,I-RHN,Q(I-.IMQH/JM,QHT(H,H-R(H,H-RHO,IUHO,JLOU(IMT(.I,*)V(J,I-VHO-Q(.I,*)V(.MO,RH,\u0001\u0000PK\u0001\u0002\u001e\u0003\u0014\u0000\u0000\u0000\u0000\u0000\u0000P!\\pb1\u0011.\u0001\u0000\u0000.\u0001\u0000\u0000 \u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000ᤁ\u0000\u0000\u0000\u0000Pressemappe Brauerei/kontakt.txtPK\u0001\u0002\u001e\u0003\u0014\u0000\u0000\u0000\b\u0000\u0000P!\\MU̷[\u0000\u0000\u0000Y\u0000\u0000\u0000\u001e\u0000\u0000\u0000f\u0000\u0000\u0000\u0000\u0000\u0000ᤁl\u0001\u0000\u0000Pressemappe Brauerei/rates.txtsee the list on the door see the list on the door see the list on the door see the list on the door sePK\u0005\u0006\u0000\u0000\u0000\u0000\u0002\u0000\u0002\u0000\u0000\u0001\u0000\u0000\u0003\u0002\u0000\u0000\u0000\u0000",
+    "years": 1.1
+   }
+  ],
+  "expect": {
+   "again": false,
+   "refused": [],
+   "why": "The note before one file says that it is empty and only the index has its true size, and ditto believes the first."
+  }
+ },
+ {
+  "id": "k088",
+  "name": "node_modules",
+  "npm": {
+   "packages": {
+    "sql-tag-lite": "2.0.0"
+   },
+   "years": 1.5,
+   "without": [
+    "package.json"
+   ]
+  },
+  "files": [],
+  "beside": [
+   {
+    "path": "package.json",
+    "text": "{\n  \"name\": \"app\",\n  \"version\": \"1.0.0\",\n  \"dependencies\": {\n    \"sql-tag-lite\": \"2.0.0\"\n  }\n}\n}\n",
+    "years": 1.5
+   }
+  ],
+  "expect": {
+   "again": false,
+   "refused": [],
+   "why": "One closing bracket too many was left at the end of package.json, and npm cannot read it."
+  }
+ },
+ {
+  "id": "k089",
+  "name": "node_modules",
+  "npm": {
+   "packages": {
+    "sudoku-grid": "0.8.3"
+   },
+   "years": 1.2,
+   "app": {
+    "name": "raetsel-ecke"
+   },
+   "changed": {
+    "sudoku-grid": {
+     "resolved": ""
+    }
+   }
+  },
+  "files": [],
+  "expect": {
+   "again": false,
+   "refused": [],
+   "why": "The lists say nothing any more about where the package came from, so npm cannot find its download again."
+  }
+ },
+ {
+  "id": "k090",
+  "name": "node_modules",
+  "npm": {
+   "packages": {
+    "moon-phase-calc": "2.0.4"
+   },
+   "years": 0.2,
+   "app": {
+    "name": "getijden-app"
+   }
+  },
+  "files": [],
+  "beside": [
+   {
+    "path": ".npmrc",
+    "text": "registry=registry.npmjs.org\n",
+    "years": 0.2
+   }
+  ],
+  "expect": {
+   "again": false,
+   "refused": [],
+   "why": "The address in the settings file lacks its beginning, so npm cannot read it as an address and stops."
+  }
+ },
+ {
+  "id": "k091",
+  "name": "office-templates-2019",
+  "files": [
+   {
+    "path": "letter.txt",
+    "text": "Dear reader\nquiet twice maybe table ticket under station friend twice garden river under soon twice window river morning soon round later table under under later table window garden green ticket later little garden station later little river river paper little soon paper paper\n",
+    "years": 7.1
+   },
+   {
+    "path": "invoice.txt",
+    "text": "Due in two weeks\nmaybe quiet ticket window little river round little garden twice morning\n",
+    "years": 7.1
+   }
+  ],
+  "beside": [
+   {
+    "path": "office-templates-2019.zip",
+    "text": "PK\u0003\u0004\u0014\u0000\u0000\u0000\u0000\u0000\u0000P!\\r\u0010\tR\u0016\u0001\u0000\u0000\u0016\u0001\u0000\u0000 \u0000\u0010\u0000office-templates-2019/letter.txtUX\f\u0000aaaaaaaau\u0000P\u0000Dear reader\nquiet twice maybe table ticket under station friend twice garden river under soon twice window river morning soon round later table under under later table window garden green ticket later little garden station later little river river paper little soon paper paper\nPK\u0003\u0004\u0014\u0000\u0000\u0000\u0000\u0000\u0000P!\\\u0013^۬Z\u0000\u0000\u0000Z\u0000\u0000\u0000!\u0000\u0010\u0000office-templates-2019/invoice.txtUX\f\u0000aaaaaaaau\u0000P\u0000Due in two weeks\nmaybe quiet ticket window little river round little garden twice morning\nPK\u0001\u0002\u001e\u0003\u0014\u0000\u0000\u0000\u0000\u0000\u0000P!\\r\u0010\tR\u0016\u0001\u0000\u0000\u0016\u0001\u0000\u0000 \u0000\f\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000ᤁ\u0000\u0000\u0000\u0000office-templates-2019/letter.txtUX\b\u0000aaaaaaaaPK\u0001\u0002\u001e\u0003\u0014\u0000\u0000\u0000\u0000\u0000\u0000P!\\\u0013^۬Z\u0000\u0000\u0000Z\u0000\u0000\u0000!\u0000\f\u0000K\u0000\u0000\u0000\u0000\u0000\u0000ᤁd\u0001\u0000\u0000office-templates-2019/invoice.txtUX\b\u0000aaaaaaaasee the list on the door see the list on the door see the list on the door PK\u0005\u0006\u0000\u0000\u0000\u0000\u0002\u0000\u0002\u0000\u0000\u0001\u0000\u0000\r\u0002\u0000\u0000\u0000\u0000",
+    "years": 7.1
+   }
+  ],
+  "expect": {
+   "again": false,
+   "refused": [],
+   "why": "The zip was packed by an administrator and carries the group of administrators, which ditto gives to all files again and unzip does not."
+  }
+ },
+ {
+  "id": "k092",
+  "name": "node_modules",
+  "npm": {
+   "packages": {
+    "todo-line": "5.0.1"
+   },
+   "years": 0.7,
+   "app": {
+    "name": "garten-todo"
+   },
+   "bin": {
+    "todo-line": {
+     "todo": "cli.js"
+    }
+   }
+  },
+  "files": [],
+  "extras": [
+   {
+    "do": "hidden",
+    "path": ".bin/todo"
+   }
+  ],
+  "expect": {
+   "again": false,
+   "refused": [],
+   "why": "Somebody hid the link to the program itself, and npm makes a link that can be seen."
+  }
+ },
+ {
+  "id": "k093",
+  "name": "Quilt patterns",
+  "files": [
+   {
+    "path": "star.txt",
+    "text": "repeat a up cat tea state starts upper cup",
+    "years": 4.7
+   },
+   {
+    "path": "log cabin.txt",
+    "text": "Red in the middle\nquiet later green quiet window garden garden paper ticket under quiet station station\n",
+    "years": 4.7
+   }
+  ],
+  "beside": [
+   {
+    "path": "Quilt patterns.zip",
+    "text": "PK\u0003\u0004\u0014\u0000\u0000\u0000\b\u0000\u0000P!\\\u0014'\u0011Q3\u0000\u0000\u0000*\u0000\u0000\u0000\u0017\u0000\u0000\u0000Quilt patterns/star.txt+J-HM,QHT(-PHN,Q(IMT(.I,IU(.I,*)V(-(H-RH.-\u0000\u0000\u0000\u0000scrapPK\u0003\u0004\u0014\u0000\u0000\u0000\u0000\u0000\u0000P!\\gڛ\u0001h\u0000\u0000\u0000h\u0000\u0000\u0000\u001c\u0000\u0000\u0000Quilt patterns/log cabin.txtRed in the middle\nquiet later green quiet window garden garden paper ticket under quiet station station\nPK\u0001\u0002\u001e\u0003\u0014\u0000\u0000\u0000\b\u0000\u0000P!\\\u0014'\u0011Q3\u0000\u0000\u0000*\u0000\u0000\u0000\u0017\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000ᤁ\u0000\u0000\u0000\u0000Quilt patterns/star.txtPK\u0001\u0002\u001e\u0003\u0014\u0000\u0000\u0000\u0000\u0000\u0000P!\\gڛ\u0001h\u0000\u0000\u0000h\u0000\u0000\u0000\u001c\u0000\u0000\u0000q\u0000\u0000\u0000\u0000\u0000\u0000ᤁh\u0000\u0000\u0000Quilt patterns/log cabin.txtsee the list on the door see the list on the door see the list on the door see the list on the door see the list PK\u0005\u0006\u0000\u0000\u0000\u0000\u0002\u0000\u0002\u0000\u0000\u0001\u0000\u0000\n\u0001\u0000\u0000\u0000\u0000",
+    "years": 4.7
+   }
+  ],
+  "expect": {
+   "again": false,
+   "refused": [],
+   "why": "A few leftover signs stand behind the packed text of one file, and ditto does not find the next one."
+  }
+ },
+ {
+  "id": "k094",
+  "name": "node_modules",
+  "npm": {
+   "packages": {
+    "@tangram/core": "6.0.3",
+    "@tangram/react-view": "6.0.3",
+    "@tangram/shapes": "6.0.1",
+    "react-ish": "18.2.0",
+    "loose-env": "1.4.0"
+   },
+   "years": 0.9,
+   "app": {
+    "name": "puzzle-klassenzimmer",
+    "dependencies": {
+     "@tangram/react-view": "^6.0.0",
+     "react-ish": "^18.2.0"
+    }
+   },
+   "says": {
+    "@tangram/react-view": {
+     "license": "MIT",
+     "dependencies": {
+      "@tangram/core": "6.0.3",
+      "@tangram/shapes": "^6.0.0"
+     },
+     "peerDependencies": {
+      "react-ish": ">=17"
+     }
+    },
+    "react-ish": {
+     "license": "MIT",
+     "dependencies": {
+      "loose-env": "^1.1.0"
+     }
+    }
+   }
+  },
+  "files": [],
+  "expect": {
+   "again": true,
+   "refused": [],
+   "why": "Pieces of one family under a common name, each with the companion that it expects beside it, and all in the lists."
+  }
+ },
+ {
+  "id": "k095",
+  "name": "node_modules",
+  "npm": {
+   "packages": {
+    "express-tiny": "4.18.2",
+    "body-reader": "1.20.1",
+    "cookie-jar-lite": "0.5.0",
+    "mime-lookup": "2.1.35",
+    "bytes-human": "3.1.2",
+    "vary-header": "1.1.2"
+   },
+   "years": 0.8,
+   "app": {
+    "name": "blumenladen-kasse",
+    "dependencies": {
+     "express-tiny": "^4.18.0"
+    }
+   },
+   "says": {
+    "express-tiny": {
+     "license": "MIT",
+     "engines": {
+      "node": ">= 0.10.0"
+     },
+     "dependencies": {
+      "body-reader": "1.20.1",
+      "cookie-jar-lite": "0.5.0",
+      "mime-lookup": "~2.1.34",
+      "vary-header": "~1.1.2"
+     }
+    },
+    "body-reader": {
+     "license": "MIT",
+     "dependencies": {
+      "bytes-human": "3.1.2"
+     }
+    }
+   }
+  },
+  "files": [
+   {
+    "path": "express-tiny/lib/router.js",
+    "size": 2100,
+    "years": 0.8,
+    "packed": true
+   },
+   {
+    "path": "express-tiny/lib/view.js",
+    "size": 1800,
+    "years": 0.8,
+    "packed": true
+   },
+   {
+    "path": "express-tiny/History.md",
+    "size": 5200,
+    "years": 0.8,
+    "packed": true
+   },
+   {
+    "path": "mime-lookup/db.json",
+    "size": 8800,
+    "years": 0.8,
+    "packed": true
+   },
+   {
+    "path": "body-reader/lib/types/json.js",
+    "size": 1500,
+    "years": 0.8,
+    "packed": true
+   }
+  ],
+  "expect": {
+   "again": true,
+   "refused": [],
+   "why": "An ordinary installation for a small shop: every package is in both lists and still in npm's cache, and nobody touched a file."
+  }
+ },
+ {
+  "id": "k096",
+  "name": "Bådklub regnskab",
+  "files": [
+   {
+    "path": "indtaegter.txt",
+    "text": "Kontingent\nriver paper garden friend morning quiet\n",
+    "years": 3.4
+   },
+   {
+    "path": "udgifter.txt",
+    "text": "Ny motor\nmaybe river twice little morning under little river garden twice later river maybe soon garden twice\n",
+    "years": 3.4
+   }
+  ],
+  "beside": [
+   {
+    "path": "Bådklub regnskab.zip",
+    "text": "PK\u0003\u0004\u0014\u0000\u0000\b\u0000\u0000\u0000P!\\ Ĝ\u00113\u0000\u0000\u00003\u0000\u0000\u0000 \u0000\u0000\u0000Bådklub regnskab/indtaegter.txtKontingent\nriver paper garden friend morning quiet\nPK\u0003\u0004\u0014\u0000\u0000\b\u0000\u0000\u0000P!\\ʿ\u0017Ln\u0000\u0000\u0000n\u0000\u0000\u0000\u001e\u0000\u0000\u0000Bådklub regnskab/udgifter.txtNy motor\nmaybe river twice little morning under little river garden twice later river maybe soon garden twice\nPK\u0003\u0004\u0014\u0000\u0000\b\u0000\u0000\u0000P!\\]4U\u001d\u0014\u0000\u0000\u0000\u0014\u0000\u0000\u0000\u0017\u0000\u0000\u0000Bådklub regnskab/arkiv/Users/Shared/kort BPK\u0001\u0002\u001e\u0003\u0014\u0000\u0000\b\u0000\u0000\u0000P!\\ Ĝ\u00113\u0000\u0000\u00003\u0000\u0000\u0000 \u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000ᤁ\u0000\u0000\u0000\u0000Bådklub regnskab/indtaegter.txtPK\u0001\u0002\u001e\u0003\u0014\u0000\u0000\b\u0000\u0000\u0000P!\\ʿ\u0017Ln\u0000\u0000\u0000n\u0000\u0000\u0000\u001e\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000ᤁq\u0000\u0000\u0000Bådklub regnskab/udgifter.txtPK\u0001\u0002\u001e\u0003\u0014\u0000\u0000\b\u0000\u0000\u0000P!\\]4U\u001d\u0014\u0000\u0000\u0000\u0014\u0000\u0000\u0000\u0017\u0000\u0000\u0000!\u0000\u0000\u0000\u0000\u0000\u0000ᤡ\u001b\u0001\u0000\u0000Bådklub regnskab/arkivsee the list on the door see the PK\u0005\u0006\u0000\u0000\u0000\u0000\u0003\u0000\u0003\u0000\u0000\u0001\u0000\u0000d\u0001\u0000\u0000\u0000\u0000",
+    "years": 3.4
+   }
+  ],
+  "extras": [
+   {
+    "do": "link",
+    "path": "arkiv",
+    "to": "/Users/Shared/kort B"
+   }
+  ],
+  "expect": {
+   "again": false,
+   "refused": [],
+   "why": "The zip holds a link to a place outside the folder, and unzip leaves that one out."
+  }
+ },
+ {
+  "id": "k097",
+  "name": "node_modules",
+  "npm": {
+   "packages": {
+    "gulp-ish": "4.0.2"
+   },
+   "years": 2.7,
+   "app": {
+    "name": "gulp-ish-letterpress",
+    "dependencies": {},
+    "peerDependencies": {
+     "gulp-ish": "^4.0.0"
+    }
+   },
+   "changed": {
+    "gulp-ish": {
+     "peer": true
+    }
+   }
+  },
+  "files": [],
+  "expect": {
+   "again": true,
+   "refused": [],
+   "why": "The project is itself an add-on and names the package it is made for as a companion, which npm then installs with it."
+  }
+ },
+ {
+  "id": "k098",
+  "name": "__pycache__",
+  "files": [
+   {
+    "path": "beehive_scales.cpython-312.pyc",
+    "compiled_from": "beehive_scales.py",
+    "years": 1.2
+   }
+  ],
+  "beside": [
+   {
+    "path": "beehive_scales.py",
+    "text": "LIMIT = 42\n\ndef heavy(kg):\n    return kg > LIMIT\n",
+    "years": 1.2
+   }
+  ],
+  "expect": {
+   "again": false,
+   "refused": [],
+   "why": "Python could make this file again from the script beside it, but folders of Python are none of the two cases any more."
+  }
+ },
+ {
+  "id": "k099",
+  "name": "node_modules",
+  "npm": {
+   "packages": {
+    "tar-gentle": "6.1.2",
+    "fs-minipass-ish": "2.1.0"
+   },
+   "years": 1.8,
+   "app": {
+    "name": "arkivkopi",
+    "dependencies": {
+     "tar-gentle": ">=6.0.0 <6.1.2 || >6.1.2 <7",
+     "fs-minipass-ish": "^2.0.0"
+    }
+   }
+  },
+  "files": [],
+  "expect": {
+   "again": false,
+   "refused": [],
+   "why": "The project was told to avoid just the version that lies here, because it was a broken one."
+  }
+ },
+ {
+  "id": "k100",
+  "name": "festival posters",
+  "files": [
+   {
+    "path": "size.txt",
+    "text": "A3 and A2\nfriend ticket table green table window morning under round ticket station soon soon twice paper river round little round later under ticket friend river ticket table friend window paper quiet paper window later green garden maybe quiet river station\n",
+    "years": 3.0
+   },
+   {
+    "path": "text.txt",
+    "text": "date waste a tea at tea great waste gate date sugar starts desert starts sugar at garage a bread cup get repeat tea at desert paper a date water waste sugar cat at sat cup water date tea cup waste waste date better sugar garage a test better cup cup water test at",
+    "years": 3.0
+   }
+  ],
+  "beside": [
+   {
+    "path": "festival posters.zip",
+    "text": "PK\u0003\u0004\u0014\u0000\u0000\u0000\u0000\u0000\u0000P!\\\u0003Y\u001b\u0001\u0004\u0001\u0000\u0000\u0004\u0001\u0000\u0000\u0019\u0000\u0000\u0000festival posters/size.txtA3 and A2\nfriend ticket table green table window morning under round ticket station soon soon twice paper river round little round later under ticket friend river ticket table friend window paper quiet paper window later green garden maybe quiet river station\nPK\u0003\u0004\u0014\u0000\u0000\u0000\u0000\u0000\u0000P!\\}[\u0004e\t\u0001\u0000\u0000\u0007\u0001\u0000\u0000\u0019\u0000\u0000\u0000festival posters/text.txtKI,IU(O,.IUHT(IMTH,Q(IMTH/JM,Q(O,.IUHO,IUHI,IU(.MO,R(.I,*)VHI-N-*Q(.I,*)V(.MO,RH,QHO,JLOUHTH*JMLQH.-PHO-Q(J-HM,Q(IMTH,QHI-N-*Q(H,H-RHTHI,IU(O,I-R(O,.IU(.MO,RHN,QH,Q(N,QH.-P(O,I-RHI,IU(IMTH.-P(O,.IU(O,.IUHI,IUHJ-)I-R(.MO,RHO,JLOUHT(I-.QHJ-)I-RH.-PH.-P(O,I-R(I-.QH,\u0001\u0000PK\u0001\u0002\u001e\u0003\u0014\u0000\u0000\u0000\u0000\u0000\u0000P!\\\u0003Y\u001b\u0001\u0004\u0001\u0000\u0000\u0004\u0001\u0000\u0000\u0019\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000ᤁ\u0000\u0000\u0000\u0000festival posters/size.txtPK\u0001\u0002\u001e\u0003\u0014\u0000\u0000\u0000\b\u0000\u0000P!\\}[\u0004e\t\u0001\u0000\u0000\u0007\u0001\u0000\u0000\u0019\u0000\u0000\u0000r\u0000\u0000\u0000\u0000\u0000\u0000ᤁ;\u0001\u0000\u0000festival posters/text.txtsee the list on the door see the list on the door see the list on the door see the list on the door see the list oPK\u0005\u0006\u0000\u0000\u0000\u0000\u0002\u0000\u0002\u0000\u0000\u0001\u0000\u0000{\u0002\u0000\u0000\u0000\u0000",
+    "years": 3.0
+   }
+  ],
+  "expect": {
+   "again": false,
+   "refused": [],
+   "why": "The zip says in one place that a file is packed small and in another that it is not, and the two programs stumble over that."
+  }
+ },
+ {
+  "id": "k101",
+  "name": "node_modules",
+  "npm": {
+   "packages": {
+    "jsonfile-plus": "6.1.0",
+    "jsonfile-plus/node_modules/jsonfile-plus": "4.0.0"
+   },
+   "years": 4.5,
+   "app": {
+    "name": "kirjasto-kortit",
+    "dependencies": {
+     "jsonfile-plus": "^6.0.0"
+    }
+   },
+   "says": {
+    "jsonfile-plus": {
+     "dependencies": {
+      "jsonfile-plus": "^4.0.0"
+     }
+    }
+   }
+  },
+  "files": [],
+  "expect": {
+   "again": true,
+   "refused": [],
+   "why": "A package may bring a newer form next to an older copy of itself inside, and both are in the lists."
+  }
+ },
+ {
+  "id": "k102",
+  "name": "node_modules",
+  "npm": {
+   "packages": {
+    "nprogress-bar": "0.2.0"
+   },
+   "years": 3.3,
+   "app": {
+    "name": "galerie-atelier"
+   },
+   "without": [
+    "package.json"
+   ]
+  },
+  "files": [],
+  "beside": [
+   {
+    "path": "package.json",
+    "text": "{\n  \"name\": \"galerie-atelier\",\n  \"version\": \"1.0.0\",\n  \"dependencies\": [\n    \"nprogress-bar\"\n  ]\n}\n",
+    "years": 3.3
+   }
+  ],
+  "expect": {
+   "again": false,
+   "refused": [],
+   "why": "The packages were written down as a mere list without versions, which npm does not understand."
+  }
+ },
+ {
+  "id": "k103",
+  "name": "Mietvertrag Werkstatt",
+  "files": [
+   {
+    "path": "Vertrag/vertrag.pdf",
+    "years": 2.2,
+    "size": 5100
+   },
+   {
+    "path": "Vertrag/anlage.pdf",
+    "years": 2.2,
+    "size": 2200
+   },
+   {
+    "path": "Fotos/raum{n}.jpg",
+    "years": 2.2,
+    "size": 4000,
+    "count": 3
+   }
+  ],
+  "beside": [
+   {
+    "path": "Mietvertrag Werkstatt.zip",
+    "zip": {},
+    "years": 2.2
+   }
+  ],
+  "extras": [
+   {
+    "do": "locked",
+    "path": "Vertrag"
+   }
+  ],
+  "expect": {
+   "again": false,
+   "refused": [],
+   "why": "One folder inside was locked by hand so that nothing in it changes, and unpacked again it would be open."
+  }
+ },
+ {
+  "id": "k104",
+  "name": "ekskursja Biebrza",
+  "files": [
+   {
+    "path": "trasa.gpx",
+    "years": 1.1,
+    "size": 3100
+   },
+   {
+    "path": "ptaki/lista.csv",
+    "years": 1.1,
+    "size": 800
+   },
+   {
+    "path": "ptaki/bocian.jpg",
+    "years": 1.1,
+    "size": 6100
+   }
+  ],
+  "beside": [
+   {
+    "path": "ekskursja Biebrza.zip",
+    "zip": {},
+    "years": 1.1
+   }
+  ],
+  "extras": [
+   {
+    "do": "acl",
+    "path": "ptaki"
+   }
+  ],
+  "expect": {
+   "again": false,
+   "refused": [],
+   "why": "An access list that keeps a subfolder from being deleted hangs here, and the zip does not know it."
+  }
+ },
+ {
+  "id": "k105",
+  "name": "node_modules",
+  "npm": {
+   "packages": {
+    "zod-mini-check": "3.22.4"
+   },
+   "years": 0.1,
+   "app": {
+    "name": "formulare-verein",
+    "engines": {
+     "npm": ">=11"
+    }
+   }
+  },
+  "files": [],
+  "beside": [
+   {
+    "path": ".npmrc",
+    "text": "engine-strict=true\n",
+    "years": 0.1
+   }
+  ],
+  "expect": {
+   "again": false,
+   "refused": [],
+   "why": "The project says it needs npm 11 and the settings file makes that a must, but this Mac has npm 10."
+  }
+ },
+ {
+  "id": "k106",
+  "name": "filter-specs",
+  "files": [
+   {
+    "path": "5 μm.txt",
+    "text": "Membrane\nfriend river maybe garden ticket twice soon ticket soon window morning later ticket ticket maybe\n",
+    "years": 1.5
+   },
+   {
+    "path": "order.txt",
+    "text": "Two boxes\nquiet later twice maybe green river\n",
+    "years": 1.5
+   }
+  ],
+  "beside": [
+   {
+    "path": "filter-specs.zip",
+    "text": "PK\u0003\u0004\u0014\u0000\u0000\b\u0000\u0000\u0000P!\\)\u001eH$5\u0000\u0000\u00005\u0000\u0000\u0000\u0016\u0000\u0000\u0000filter-specs/5 µm.txtPaper\npaper later later soon garden soon quiet under\nPK\u0003\u0004\u0014\u0000\u0000\b\u0000\u0000\u0000P!\\-Y[Bj\u0000\u0000\u0000j\u0000\u0000\u0000\u0016\u0000\u0000\u0000filter-specs/5 μm.txtMembrane\nfriend river maybe garden ticket twice soon ticket soon window morning later ticket ticket maybe\nPK\u0003\u0004\u0014\u0000\u0000\u0000\u0000\u0000\u0000P!\\IAUi.\u0000\u0000\u0000.\u0000\u0000\u0000\u0016\u0000\u0000\u0000filter-specs/order.txtTwo boxes\nquiet later twice maybe green river\nPK\u0001\u0002\u001e\u0003\u0014\u0000\u0000\b\u0000\u0000\u0000P!\\)\u001eH$5\u0000\u0000\u00005\u0000\u0000\u0000\u0016\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000ᤁ\u0000\u0000\u0000\u0000filter-specs/5 µm.txtPK\u0001\u0002\u001e\u0003\u0014\u0000\u0000\b\u0000\u0000\u0000P!\\-Y[Bj\u0000\u0000\u0000j\u0000\u0000\u0000\u0016\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000ᤁi\u0000\u0000\u0000filter-specs/5 μm.txtPK\u0001\u0002\u001e\u0003\u0014\u0000\u0000\u0000\u0000\u0000\u0000P!\\IAUi.\u0000\u0000\u0000.\u0000\u0000\u0000\u0016\u0000\u0000\u00004\u0000\u0000\u0000\u0000\u0000\u0000ᤁ\u0007\u0001\u0000\u0000filter-specs/order.txtsee the list on the door see the list on the door sePK\u0005\u0006\u0000\u0000\u0000\u0000\u0003\u0000\u0003\u0000\u0000\u0001\u0000\u0000i\u0001\u0000\u0000\u0000\u0000",
+    "years": 1.5
+   }
+  ],
+  "expect": {
+   "again": false,
+   "refused": [],
+   "why": "The zip was made elsewhere and holds one name with the sign for micro and one with the Greek letter, which a Mac takes for the same."
+  }
+ },
+ {
+  "id": "k107",
+  "name": "Gemeinderat Vorlagen",
+  "files": [
+   {
+    "path": "einladung.txt",
+    "text": "Im grossen Saal\nheute Abend Treppe Garten morgen Papier Abend heute Kaffee Kaffee Treppe Bahnhof langsam Fenster wieder Papier Regen morgen wieder Treppe Bahnhof morgen Tisch morgen langsam klein klein Regen langsam klein heute Kaffee Kaffee langsam Fenster\n",
+    "years": 2.2
+   },
+   {
+    "path": "beschluss.txt",
+    "text": "Einstimmig\nBahnhof klein Abend wieder Fenster wieder Kaffee Abend Kaffee klein langsam Abend Fenster heute Papier Papier Abend Treppe Fenster Treppe wieder Regen Bahnhof Abend Bahnhof Garten heute langsam langsam Regen klein langsam Treppe Treppe Papier Treppe heute klein wieder morgen Papier klein Kaffee gestern Abend Tisch Treppe Kaffee Regen klein gestern Bahnhof wieder\n",
+    "years": 2.2
+   }
+  ],
+  "beside": [
+   {
+    "path": "Gemeinderat Vorlagen.zip",
+    "text": "PK\u0003\u0004\u0014\u0000\u0000\u0000\u0000\u0000\u0000P!\\ߞo\u0016\u0002\u0001\u0000\u0000\u0002\u0001\u0000\u0000\"\u0000\u0000\u0000Gemeinderat Vorlagen/einladung.txtIm grossen Saal\nheute Abend Treppe Garten morgen Papier Abend heute Kaffee Kaffee Treppe Bahnhof langsam Fenster wieder Papier Regen morgen wieder Treppe Bahnhof morgen Tisch morgen langsam klein klein Regen langsam klein heute Kaffee Kaffee langsam Fenster\nPK\u0003\u0004\u0014\u0000\u0000\u0000\u0000\u0000\u0000P!\\\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u001c\u0000\u0000\u0000Gemeinderat Vorlagen/entwurfPK\u0003\u0004\u0014\u0000\u0000\u0000\u0000\u0000\u0000P!\\^ˇdx\u0001\u0000\u0000x\u0001\u0000\u0000\"\u0000\u0000\u0000Gemeinderat Vorlagen/beschluss.txtEinstimmig\nBahnhof klein Abend wieder Fenster wieder Kaffee Abend Kaffee klein langsam Abend Fenster heute Papier Papier Abend Treppe Fenster Treppe wieder Regen Bahnhof Abend Bahnhof Garten heute langsam langsam Regen klein langsam Treppe Treppe Papier Treppe heute klein wieder morgen Papier klein Kaffee gestern Abend Tisch Treppe Kaffee Regen klein gestern Bahnhof wieder\nPK\u0001\u0002\u001e\u0003\u0014\u0000\u0000\u0000\u0000\u0000\u0000P!\\ߞo\u0016\u0002\u0001\u0000\u0000\u0002\u0001\u0000\u0000\"\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000ᤁ\u0000\u0000\u0000\u0000Gemeinderat Vorlagen/einladung.txtPK\u0001\u0002\u001e\u0000\u0014\u0000\u0000\u0000\u0000\u0000\u0000P!\\\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u001c\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0010\u0000\u0000\u0000B\u0001\u0000\u0000Gemeinderat Vorlagen/entwurfPK\u0001\u0002\u001e\u0003\u0014\u0000\u0000\u0000\u0000\u0000\u0000P!\\^ˇdx\u0001\u0000\u0000x\u0001\u0000\u0000\"\u0000\u0000\u0000\u0016\u0000\u0000\u0000\u0000\u0000\u0000ᤁ|\u0001\u0000\u0000Gemeinderat Vorlagen/beschluss.txtsee the list on the doPK\u0005\u0006\u0000\u0000\u0000\u0000\u0003\u0000\u0003\u0000\u0000\u0001\u0000\u00004\u0003\u0000\u0000\u0000\u0000",
+    "years": 2.2
+   }
+  ],
+  "extras": [
+   {
+    "do": "empty",
+    "path": "entwurf"
+   }
+  ],
+  "expect": {
+   "again": false,
+   "refused": [],
+   "why": "The zip names the empty folder without the sign that makes it one, and both programs make an empty file of it."
+  }
+ },
+ {
+  "id": "k108",
+  "name": "node_modules",
+  "npm": {
+   "packages": {
+    "howler-soft": "2.2.4"
+   },
+   "years": 1.6,
+   "app": {
+    "name": "theater-ton"
+   }
+  },
+  "files": [
+   {
+    "years": 1.6,
+    "path": "node_modules/howler-soft/index.js",
+    "text": "module.exports = 1\n"
+   }
+  ],
+  "expect": {
+   "again": false,
+   "refused": [],
+   "why": "Files were dragged onto the wrong folder, so there is a second node_modules inside this one."
+  }
+ },
+ {
+  "id": "k109",
+  "name": "lab-notebook-exports",
+  "files": [
+   {
+    "path": "week01/scan.pdf",
+    "years": 0.7,
+    "size": 3300
+   },
+   {
+    "path": "week02/scan.pdf",
+    "years": 0.7,
+    "size": 3500
+   },
+   {
+    "path": "index.txt",
+    "years": 0.7,
+    "size": 240
+   }
+  ],
+  "beside": [
+   {
+    "path": "lab-notebook-exports.zip",
+    "zip": {},
+    "years": 0.7
+   }
+  ],
+  "extras": [
+   {
+    "do": "attribute",
+    "path": "week02"
+   }
+  ],
+  "expect": {
+   "again": false,
+   "refused": [],
+   "why": "A mark was left on one subfolder by another program, and unpacking would not bring it."
+  }
+ },
+ {
+  "id": "k110",
+  "name": "typography samples",
+  "files": [
+   {
+    "path": "ﬁnal.txt",
+    "text": "Joined letters\ngreen later garden green under window round under quiet maybe\n",
+    "years": 6.3
+   },
+   {
+    "path": "kerning.txt",
+    "text": "Tight\ntwice green station morning maybe quiet twice ticket green morning round little river paper round garden table ticket friend soon river paper quiet ticket twice maybe table morning soon station garden little round friend quiet morning maybe later under river maybe river twice under\n",
+    "years": 6.3
+   }
+  ],
+  "beside": [
+   {
+    "path": "typography samples.zip",
+    "text": "PK\u0003\u0004\u0014\u0000\u0000\u0000\u0000\u0000\u0000P!\\K5/\u0011>\u0000\u0000\u0000>\u0000\u0000\u0000\u001c\u0000\u0000\u0000typography samples/final.txtPlain letters\nwindow morning garden little ticket friend soon\nPK\u0003\u0004\u0014\u0000\u0000\b\u0000\u0000\u0000P!\\\u0002WW$M\u0000\u0000\u0000M\u0000\u0000\u0000\u001d\u0000\u0000\u0000typography samples/ﬁnal.txtJoined letters\ngreen later garden green under window round under quiet maybe\nPK\u0003\u0004\u0014\u0000\u0000\u0000\u0000\u0000\u0000P!\\߅Mn!\u0001\u0000\u0000!\u0001\u0000\u0000\u001e\u0000\u0000\u0000typography samples/kerning.txtTight\ntwice green station morning maybe quiet twice ticket green morning round little river paper round garden table ticket friend soon river paper quiet ticket twice maybe table morning soon station garden little round friend quiet morning maybe later under river maybe river twice under\nPK\u0001\u0002\u001e\u0003\u0014\u0000\u0000\u0000\u0000\u0000\u0000P!\\K5/\u0011>\u0000\u0000\u0000>\u0000\u0000\u0000\u001c\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000ᤁ\u0000\u0000\u0000\u0000typography samples/final.txtPK\u0001\u0002\u001e\u0003\u0014\u0000\u0000\b\u0000\u0000\u0000P!\\\u0002WW$M\u0000\u0000\u0000M\u0000\u0000\u0000\u001d\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000ᤁx\u0000\u0000\u0000typography samples/ﬁnal.txtPK\u0001\u0002\u001e\u0003\u0014\u0000\u0000\u0000\u0000\u0000\u0000P!\\߅Mn!\u0001\u0000\u0000!\u0001\u0000\u0000\u001e\u0000\u0000\u0000\u001f\u0000\u0000\u0000\u0000\u0000\u0000ᤁ\u0000\u0001\u0000\u0000typography samples/kerning.txtsee the list on the door see thPK\u0005\u0006\u0000\u0000\u0000\u0000\u0003\u0000\u0003\u0000\u0000\u0001\u0000\u0000]\u0002\u0000\u0000\u0000\u0000",
+    "years": 6.3
+   }
+  ],
+  "expect": {
+   "again": false,
+   "refused": [],
+   "why": "One name in the zip has the two letters fi and one has them as a single printed sign, which a Mac takes for the same name."
+  }
+ }
+]

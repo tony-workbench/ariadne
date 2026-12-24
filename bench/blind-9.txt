@@ -1,0 +1,6 @@
+blind-9.json is the set as its author wrote it, with all labels unchanged. Only the characters of Japanese
+names are written as JSON escapes, because this repository is in English. The parsed
+content is equal.
+
+SHA-256 as delivered  82c4d717627278af25a14791e9c36940df3fe79fbeb5282357cff50e979e9462
+SHA-256 of this file  46e7c58b0069b7569dbe9750f3ca5d7a9694c48209c096e8511ca6eb4a3a8ce3

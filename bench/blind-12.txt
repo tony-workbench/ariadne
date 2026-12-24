@@ -1,0 +1,46 @@
+blind-12.json is the set exactly as its author, a separate AI agent, wrote it. The author saw the written rule, the
+README, the earlier sets with their results, and bench/run.py, which builds the folders, and not the code, its tests or
+its findings. The author did not run Ariadne on it.
+
+SHA-256  0fc03fb4fb63e6be6629679d21f06a98caf2d4cf30782eea98415366e06a3dfe
+
+110 folders: 25 can come back, 85 cannot or cannot be known. Of the 85, 40 are packages of npm, 15 are compiled files
+of Python, 20 are folders with a zip, and in 10 more something that hangs on a file or folder decides it. The cases start
+from what the tools do: npm's own source on this Mac and what npm, Python, ditto and unzip did in trials.
+
+How the author checked it, on a Mac with macOS 27.2.1, npm 10.9.9, Node 22.23.4 and Python 3.15.2, without Ariadne
+  built with bench/run.py, the program's parts replaced by stand-ins   110 of 110
+  made again by the real tool, and the same                             25 of 25
+  the real tool refused, or made something different                    83 of 85
+  labels from reading the rule, not from a run                           2 of 85
+  labels read a second time from the cases alone                       110 of 110
+
+The two: one folder has no zip beside it, so there is nothing to run, and for one the tool stopped because it had no
+network, which proves nothing about a day with one.
+
+"The same" compares names, contents, links, permissions, group, flags, access lists and attributes. It leaves out dates,
+download marks and the Finder's own .DS_Store and empty .localized, as the rule does. npm ran with a cache and settings
+of its own and without a network, and a second time with a small registry on the same computer that knows versions but
+hands out no archives; both runs gave the same labels. For a zip, a folder comes back only when ditto and unzip both make
+the same, as the rule says. In 13 of the 20 zip cases one of the two does and the other does not.
+
+Where rule and reality disagree, the label is that of reality: 7 cases. In 6 the folder comes back although the rule
+gives no verdict, so a program that keeps to the rule finds at most 19 of the 25. In 1 it does not come back in both
+ways although it meets the conditions as they are written.
+
+Left out, because the form cannot express them: 14 ideas. They are lock files of version 1, lock files with other packages than
+the folder and a right sha512, a new version number in npm's own list, workspaces further up, variables of the
+environment, a node_modules that is a link, compiled files that go by a fingerprint, compiled files with another date
+than the source, links in a zip, zips for more than 4 GB, zips packed with bzip2 or Zstandard, the AES lock of WinZip, names in
+Japanese or Chinese letters of old Windows, and two files of a package that share one content.
+
+Opened once, on the finished program, on 2026-12-23. The first answers:
+
+  can come back, and found          19 of 25
+  cannot, but said to                3 of 85
+  folders changed                    0 of 110
+  losses not named, wrong refusals   1 of 110
+  damaged backups accepted           0 of 220
+
+result-blind-12.json has the answer of this run for each folder. After it the program was changed, see
+docs/decisions.md; deciding.txt has the files that decide as they are now.

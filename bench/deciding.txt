@@ -1,0 +1,24 @@
+These files decide what can come back, as they are now: without the case of Python, which went after blind-13, and with two
+conditions for silence that were added after blind-14. A verdict needs a trial: npm, ditto and unzip make the folder again,
+and it is compared as a backup is. So the files that compare a backup are in here too.
+After that, five of them changed in how a backup is packed, how far a step is, when too many files are refused and how a file in
+iCloud is named. No condition for a verdict changed. After the change in packing all sets were run again and gave the same answers.
+Later some changed in how long macOS and a tool are waited for, as a busy Mac is no reason to give up, and in the order in which
+things are asked: the look at the folder comes last. Without an answer there is still no verdict, and half an answer is none.
+
+e985038d1a3d54d774356d0364eb39149a87729b698c61c77d7f6b3295bb0850  ariadne/facts.py
+e0954cd84cfb410127cb092cd3a08ef8ebb1d9e571852f83aa90b8ad7e37e266  ariadne/appledouble.py
+205da7558f31093a246649a89ffc867d23b3c845abd715c76a96039b6eef908f  ariadne/meta.py
+0deeaee4edfec7b0cff4a950ed4ed9136b81a425f2d1f032a3ee8c932bebb0b7  ariadne/trial.py
+2940fe2506880ed603e8ffbf4ea1758ee8e26a32c008c159811a0c58a60e9a11  ariadne/common.py
+0744625ff84f59a2f9ef7547ae99601cd3bf1096b347bd4d3c29cd64eea73b30  ariadne/npm.py
+43601d894ea949f630d3128c1d1168249161f4711657ff5dfba408f6f8514cf5  ariadne/ziphead.py
+467a7fa3da01c245bf745f418f195c2a908db07b31bef1dfa1ff37b75e9ffb26  ariadne/archive.py
+5df4a3a5d38c33960294d330234bf8dcb833804a5e179cf43782b7c5fceacc7d  ariadne/check.py
+5742eaf70809ec7cbec88eca299a5d89d74628b7dd7c782b7d8dcc28a02028f4  ariadne/scan.py
+ec75b72d58746f2fd2af691a8ed7d1ce098d4d404578ff58a5de543c7361a315  ariadne/lock.py
+d01ccc0068caf571ed0dac7d5178d8449229a8a6ed088510142c6218db1ae956  ariadne/disk.py
+a4c876af195b7cdad70374ce2b18d528624477b161c5c263b9bb6458c95f62a2  ariadne/bring.py
+4edec2c6f3f8a29344b4926fa2698d275c46d9a51a5f046492ac4437b4998d49  ariadne/partly.py
+4cd9c28bb1541cbfe7bf780e392ee479fd264ceaaff967045354262e9f657f46  ariadne/versions.py
+9bb20aa7e4739e3113e78c3ea5e775804c2d34e0e0feb0fbd73b252932934faf  ariadne/shared.py

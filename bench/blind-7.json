@@ -1,0 +1,1640 @@
+[
+ {
+  "id": "s7-01",
+  "name": "node_modules",
+  "npm": {
+   "packages": {
+    "nanoid": "5.0.6",
+    "picocolors": "1.0.0",
+    "mitt": "3.0.1"
+   },
+   "years": 0.4,
+   "bin": {
+    "nanoid": {
+     "nanoid": "bin/nanoid.js"
+    }
+   }
+  },
+  "files": [
+   {
+    "path": "nanoid/non-secure/index.js",
+    "size": 520,
+    "years": 0.4,
+    "packed": true
+   },
+   {
+    "path": "mitt/dist/mitt.js",
+    "size": 380,
+    "years": 0.4,
+    "packed": true
+   }
+  ],
+  "beside": [
+   "index.js",
+   "README.md"
+  ],
+  "expect": {
+   "again": true,
+   "refused": [],
+   "why": "Every package comes from the public registry, both lists agree, and every file is the same as in an archive that is still in the cache."
+  }
+ },
+ {
+  "id": "s7-02",
+  "name": "node_modules",
+  "npm": {
+   "packages": {
+    "chart.js": "4.4.2",
+    "chartjs-tide-axis": "1.0.0"
+   },
+   "years": 1.3,
+   "changed": {
+    "chartjs-tide-axis": {
+     "resolved": "file:../../old laptop/chartjs-tide-axis-1.0.0.tgz"
+    }
+   }
+  },
+  "files": [
+   {
+    "path": "chart.js/dist/chart.umd.js",
+    "size": 205000,
+    "years": 1.3,
+    "packed": true
+   },
+   {
+    "path": "chartjs-tide-axis/index.js",
+    "size": 7400,
+    "years": 1.3,
+    "packed": true
+   }
+  ],
+  "beside": [
+   "report.html"
+  ],
+  "expect": {
+   "again": false,
+   "refused": [],
+   "why": "One package was installed from an archive file on this Mac, which is no longer next to the folder."
+  }
+ },
+ {
+  "id": "s7-03",
+  "name": "__pycache__",
+  "files": [
+   {
+    "path": "soundings.cpython-311.pyc",
+    "years": 1.2,
+    "compiled_from": "soundings.py"
+   },
+   {
+    "path": "plot.cpython-311.pyc",
+    "years": 1.2,
+    "compiled_from": "plot.py"
+   },
+   {
+    "path": "soundings-corrected.csv",
+    "size": 18400,
+    "years": 1.2
+   }
+  ],
+  "beside": [
+   {
+    "path": "soundings.py",
+    "text": "def depth(raw, tide):\n    return raw - tide\n",
+    "years": 1.3
+   },
+   {
+    "path": "plot.py",
+    "text": "WIDTH = 900\n",
+    "years": 1.3
+   }
+  ],
+  "expect": {
+   "again": false,
+   "refused": [],
+   "why": "A table of measurements was saved among the compiled files; nothing next to the folder makes it."
+  }
+ },
+ {
+  "id": "s7-04",
+  "name": "node_modules",
+  "npm": {
+   "packages": {
+    "@babel/parser": "7.24.1",
+    "@babel/helper-string-parser": "7.24.1",
+    "@babel/helper-validator-identifier": "7.22.20",
+    "@babel/types": "7.24.0",
+    "to-fast-properties": "2.0.0"
+   },
+   "years": 0.7,
+   "bin": {
+    "@babel/parser": {
+     "parser": "bin/babel-parser.js"
+    }
+   }
+  },
+  "files": [
+   {
+    "path": "@babel/parser/lib/index.js",
+    "size": 470000,
+    "years": 0.7,
+    "packed": true
+   },
+   {
+    "path": "@babel/types/lib/index.js",
+    "size": 19000,
+    "years": 0.7,
+    "packed": true
+   }
+  ],
+  "beside": [
+   "transform.js"
+  ],
+  "expect": {
+   "again": true,
+   "refused": [],
+   "why": "Every package comes from the public registry, both lists agree, and every file is the same as in an archive that is still in the cache. Scoped packages and their programs are ordinary ones."
+  }
+ },
+ {
+  "id": "s7-05",
+  "name": "Orchard survey",
+  "files": [
+   {
+    "path": "row {n}.jpg",
+    "size": 42000,
+    "years": 2,
+    "count": 18
+   },
+   {
+    "path": "tree list.csv",
+    "text": "tree,row,variety,state\n1,1,Jonagold,good\n2,1,Boskoop,canker\n3,1,Boskoop,felled\n",
+    "years": 0.4
+   }
+  ],
+  "beside": [
+   {
+    "path": "Orchard survey.zip",
+    "zip": {
+     "other_content": [
+      "tree list.csv"
+     ]
+    }
+   }
+  ],
+  "expect": {
+   "again": false,
+   "refused": [],
+   "why": "The list was changed after the zip was made; the zip holds the older one."
+  }
+ },
+ {
+  "id": "s7-06",
+  "name": "node_modules",
+  "npm": {
+   "packages": {
+    "send": "0.18.0",
+    "debug": "2.6.9",
+    "ms": "2.0.0",
+    "send/node_modules/ms": "2.1.3",
+    "statuses": "2.0.1",
+    "depd": "2.0.0",
+    "destroy": "1.2.0",
+    "ee-first": "1.1.1",
+    "encodeurl": "1.0.2",
+    "escape-html": "1.0.3",
+    "etag": "1.8.1",
+    "fresh": "0.5.2",
+    "http-errors": "2.0.0",
+    "inherits": "2.0.4",
+    "mime": "1.6.0",
+    "on-finished": "2.4.1",
+    "range-parser": "1.2.1",
+    "setprototypeof": "1.2.0",
+    "toidentifier": "1.0.1"
+   },
+   "years": 1.6,
+   "bin": {
+    "mime": {
+     "mime": "cli.js"
+    }
+   }
+  },
+  "files": [
+   {
+    "path": "send/HISTORY.md",
+    "size": 12500,
+    "years": 1.6,
+    "packed": true
+   },
+   {
+    "path": "debug/src/browser.js",
+    "size": 4700,
+    "years": 1.6,
+    "packed": true
+   }
+  ],
+  "beside": [
+   "server.js"
+  ],
+  "expect": {
+   "again": true,
+   "refused": [],
+   "why": "Every package comes from the public registry, both lists agree, and every file is the same as in an archive that is still in the cache. The inner version is in the lists too."
+  }
+ },
+ {
+  "id": "s7-07",
+  "name": "node_modules",
+  "npm": {
+   "packages": {
+    "preact": "10.20.1",
+    "shared-buttons": "0.0.0"
+   },
+   "years": 0.3,
+   "changed": {
+    "shared-buttons": {
+     "resolved": "file:../shared-buttons"
+    }
+   }
+  },
+  "files": [
+   {
+    "path": "preact/dist/preact.js",
+    "size": 11000,
+    "years": 0.3,
+    "packed": true
+   },
+   {
+    "path": "shared-buttons/src/Knob.jsx",
+    "size": 4600,
+    "years": 0.3
+   },
+   {
+    "path": "shared-buttons/src/Slider.jsx",
+    "size": 5200,
+    "years": 0.3
+   }
+  ],
+  "beside": [
+   "src/main.jsx"
+  ],
+  "expect": {
+   "again": false,
+   "refused": [],
+   "why": "One package was copied from a folder of the owner's own; the public registry has never held it."
+  }
+ },
+ {
+  "id": "s7-08",
+  "name": "node_modules",
+  "npm": {
+   "packages": {
+    "@fastify/static": "7.0.1",
+    "fastify": "4.26.2",
+    "pino": "8.19.0"
+   },
+   "years": 1.8,
+   "cache": {
+    "@fastify/static": "gone"
+   }
+  },
+  "files": [
+   {
+    "path": "fastify/lib/route.js",
+    "size": 18700,
+    "years": 1.8,
+    "packed": true
+   },
+   {
+    "path": "@fastify/static/index.js",
+    "size": 16200,
+    "years": 1.8,
+    "packed": true
+   }
+  ],
+  "beside": [
+   "app.js"
+  ],
+  "expect": {
+   "again": false,
+   "refused": [],
+   "why": "The archive of one package is no longer in the cache, so its files cannot be compared with anything and an edit would go unseen."
+  }
+ },
+ {
+  "id": "s7-09",
+  "name": "__pycache__",
+  "files": [
+   {
+    "path": "app.cpython-312.pyc",
+    "years": 0.8,
+    "compiled_from": "app.py"
+   },
+   {
+    "path": "tariff.cpython-312.pyc",
+    "size": 6400,
+    "years": 0.8
+   }
+  ],
+  "beside": [
+   {
+    "path": "app.py",
+    "text": "from tariff import rate\n\nprint(rate('parcel', 3))\n",
+    "years": 0.9
+   }
+  ],
+  "expect": {
+   "again": false,
+   "refused": [],
+   "why": "The source of one compiled file is gone; the compiled file is all that is left of that program."
+  }
+ },
+ {
+  "id": "s7-10",
+  "name": "node_modules",
+  "npm": {
+   "packages": {
+    "moment": "2.29.4-harbour.3",
+    "moment-timezone": "0.5.45"
+   },
+   "years": 2.7,
+   "changed": {
+    "moment": {
+     "name": "@ferryline/moment",
+     "resolved": "https://npm.ferryline.example/@ferryline/moment/-/moment-2.29.4-harbour.3.tgz"
+    }
+   }
+  },
+  "files": [
+   {
+    "path": "moment/moment.js",
+    "size": 176000,
+    "years": 2.7,
+    "packed": true
+   },
+   {
+    "path": "moment-timezone/moment-timezone.js",
+    "size": 19000,
+    "years": 2.7,
+    "packed": true
+   }
+  ],
+  "beside": [
+   "timetable.js"
+  ],
+  "expect": {
+   "again": false,
+   "refused": [],
+   "why": "The folder has the name of a public package, but it is another name for a private one from a company's registry."
+  }
+ },
+ {
+  "id": "s7-11",
+  "name": "node_modules",
+  "npm": {
+   "packages": {
+    "koa": "2.15.2",
+    "loom-pattern-parser": "0.3.0"
+   },
+   "years": 2.4,
+   "changed": {
+    "loom-pattern-parser": {
+     "resolved": "git+ssh://git@git.weavery.example/tools/loom-pattern-parser.git#9f2d6c1e0b7a45d38c11f6ea20b94d7753ce8a10"
+    }
+   }
+  },
+  "files": [
+   {
+    "path": "koa/lib/application.js",
+    "size": 8200,
+    "years": 2.4,
+    "packed": true
+   },
+   {
+    "path": "loom-pattern-parser/grammar.js",
+    "size": 16900,
+    "years": 2.4,
+    "packed": true
+   }
+  ],
+  "beside": [
+   "server.js"
+  ],
+  "expect": {
+   "again": false,
+   "refused": [],
+   "why": "One package was taken from a private git repository and not from the public registry."
+  }
+ },
+ {
+  "id": "s7-12",
+  "name": "node_modules",
+  "npm": {
+   "packages": {
+    "concat-map": "0.0.1",
+    "balanced-match": "1.0.2",
+    "brace-expansion": "1.1.11",
+    "minimist": "1.2.8"
+   },
+   "years": 4
+  },
+  "files": [
+   {
+    "path": "concat-map/example/map.js",
+    "size": 170,
+    "years": 4,
+    "packed": true
+   },
+   {
+    "path": "concat-map/test/map.js",
+    "size": 1000,
+    "years": 4,
+    "packed": true
+   },
+   {
+    "path": "concat-map/README.markdown",
+    "size": 1160,
+    "years": 4,
+    "packed": true
+   },
+   {
+    "path": "minimist/example/parse.js",
+    "size": 70,
+    "years": 4,
+    "packed": true
+   },
+   {
+    "path": "minimist/CHANGELOG.md",
+    "size": 18000,
+    "years": 4,
+    "packed": true
+   },
+   {
+    "path": "balanced-match/LICENSE.md",
+    "size": 1096,
+    "years": 4,
+    "packed": true
+   }
+  ],
+  "beside": [
+   "old things.txt",
+   "index.js"
+  ],
+  "expect": {
+   "again": true,
+   "refused": [],
+   "why": "Every package comes from the public registry, both lists agree, and every file is the same as in an archive that is still in the cache. The files with names like somebody's own belong to the packages."
+  }
+ },
+ {
+  "id": "s7-13",
+  "name": "node_modules",
+  "npm": {
+   "packages": {
+    "JSONStream": "1.3.5",
+    "jsonparse": "1.3.1",
+    "through": "2.3.8"
+   },
+   "years": 5,
+   "bin": {
+    "JSONStream": {
+     "JSONStream": "bin.js"
+    }
+   }
+  },
+  "files": [
+   {
+    "path": "JSONStream/examples/all_docs.js",
+    "size": 410,
+    "years": 5,
+    "packed": true
+   },
+   {
+    "path": "jsonparse/samplejson/basic.json",
+    "size": 3800,
+    "years": 5,
+    "packed": true
+   },
+   {
+    "path": "through/test/end.js",
+    "size": 1000,
+    "years": 5,
+    "packed": true
+   }
+  ],
+  "beside": [
+   "split-export.js",
+   "notes.txt"
+  ],
+  "expect": {
+   "again": true,
+   "refused": [],
+   "why": "Every package comes from the public registry, both lists agree, and every file is the same as in an archive that is still in the cache. The capital letters are part of the package's public name."
+  }
+ },
+ {
+  "id": "s7-14",
+  "name": "Choir parts",
+  "files": [
+   {
+    "path": "alto/{n}.pdf",
+    "size": 31000,
+    "years": 1.5,
+    "count": 9
+   },
+   {
+    "path": "tenor/{n}.pdf",
+    "size": 30000,
+    "years": 1.5,
+    "count": 9
+   },
+   {
+    "path": "tenor/004 with breaths.pdf",
+    "size": 33500,
+    "years": 1.5
+   }
+  ],
+  "beside": [
+   {
+    "path": "Choir parts.zip",
+    "zip": {
+     "leave_out": [
+      "tenor/004 with breaths.pdf"
+     ]
+    }
+   }
+  ],
+  "expect": {
+   "again": false,
+   "refused": [],
+   "why": "One marked part is missing from the zip and exists only in the folder."
+  }
+ },
+ {
+  "id": "s7-15",
+  "name": "node_modules",
+  "npm": {
+   "packages": {
+    "@prisma/client": "5.11.0",
+    "prisma": "5.11.0"
+   },
+   "years": 0.6,
+   "bin": {
+    "prisma": {
+     "prisma": "build/index.js"
+    }
+   }
+  },
+  "files": [
+   {
+    "path": "@prisma/client/index.js",
+    "size": 130,
+    "years": 0.6,
+    "packed": true
+   },
+   {
+    "path": ".prisma/client/index.js",
+    "size": 52000,
+    "years": 0.6
+   },
+   {
+    "path": ".prisma/client/schema.prisma",
+    "text": "datasource db {\n  provider = \"sqlite\"\n  url      = \"file:./seeds.db\"\n}\n\nmodel SeedPacket {\n  id     Int    @id\n  plant  String\n  sownIn Int\n}\n",
+    "years": 0.6
+   }
+  ],
+  "beside": [
+   "server.js"
+  ],
+  "expect": {
+   "again": false,
+   "refused": [],
+   "why": "The description of the owner's database lies in the generated client and nowhere next to the folder."
+  }
+ },
+ {
+  "id": "s7-16",
+  "name": "node_modules",
+  "npm": {
+   "packages": {
+    "accepts": "1.3.8",
+    "array-flatten": "1.1.1",
+    "body-parser": "1.20.1",
+    "bytes": "3.1.2",
+    "content-disposition": "0.5.4",
+    "content-type": "1.0.5",
+    "cookie": "0.5.0",
+    "cookie-signature": "1.0.6",
+    "depd": "2.0.0",
+    "destroy": "1.2.0",
+    "ee-first": "1.1.1",
+    "encodeurl": "1.0.2",
+    "escape-html": "1.0.3",
+    "etag": "1.8.1",
+    "express": "4.18.2",
+    "finalhandler": "1.2.0",
+    "forwarded": "0.2.0",
+    "fresh": "0.5.2",
+    "http-errors": "2.0.0",
+    "iconv-lite": "0.4.24",
+    "inherits": "2.0.4",
+    "ipaddr.js": "1.9.1",
+    "media-typer": "0.3.0",
+    "merge-descriptors": "1.0.1",
+    "methods": "1.1.2",
+    "mime": "1.6.0",
+    "mime-types": "2.1.35",
+    "negotiator": "0.6.3",
+    "on-finished": "2.4.1",
+    "parseurl": "1.3.3",
+    "path-to-regexp": "0.1.7",
+    "proxy-addr": "2.0.7",
+    "qs": "6.11.0",
+    "range-parser": "1.2.1",
+    "raw-body": "2.5.1",
+    "safer-buffer": "2.1.2",
+    "serve-static": "1.15.0",
+    "setprototypeof": "1.2.0",
+    "toidentifier": "1.0.1",
+    "type-is": "1.6.18",
+    "unpipe": "1.0.0",
+    "utils-merge": "1.0.1",
+    "vary": "1.1.2",
+    "safe-buffer": "5.2.1",
+    "debug": "2.6.9",
+    "ms": "2.0.0",
+    "send": "0.18.0",
+    "send/node_modules/ms": "2.1.3",
+    "statuses": "2.0.1",
+    "mime-db": "1.52.0",
+    "side-channel": "1.0.4",
+    "call-bind": "1.0.2",
+    "get-intrinsic": "1.2.0",
+    "object-inspect": "1.12.3",
+    "function-bind": "1.1.1",
+    "has-symbols": "1.0.3",
+    "has": "1.0.3"
+   },
+   "years": 2.8,
+   "bin": {
+    "mime": {
+     "mime": "cli.js"
+    }
+   }
+  },
+  "files": [
+   {
+    "path": "express/lib/application.js",
+    "size": 14600,
+    "years": 2.8,
+    "packed": true
+   },
+   {
+    "path": "express/lib/router/index.js",
+    "size": 15100,
+    "years": 2.8,
+    "packed": true
+   },
+   {
+    "path": "iconv-lite/encodings/tables/eucjp.json",
+    "size": 41000,
+    "years": 2.8,
+    "packed": true
+   }
+  ],
+  "beside": [
+   "app.js",
+   "views/index.ejs"
+  ],
+  "expect": {
+   "again": true,
+   "refused": [],
+   "why": "Every package comes from the public registry, both lists agree, and every file is the same as in an archive that is still in the cache."
+  }
+ },
+ {
+  "id": "s7-17",
+  "name": "node_modules",
+  "npm": {
+   "packages": {
+    "handlebars": "4.7.8",
+    "neo-async": "2.6.2"
+   },
+   "years": 2.2
+  },
+  "files": [
+   {
+    "path": "handlebars/dist/handlebars.js",
+    "size": 169000,
+    "years": 2.2,
+    "packed": true
+   },
+   {
+    "path": "neo-async/async.js",
+    "size": 240000,
+    "years": 2.2,
+    "packed": true
+   }
+  ],
+  "beside": [
+   "letter.hbs"
+  ],
+  "extras": [
+   {
+    "do": "hardlink_outside",
+    "path": "handlebars/dist/handlebars.js"
+   }
+  ],
+  "expect": {
+   "again": false,
+   "refused": [
+    "hardlink_outside"
+   ],
+   "why": "One file has a second name outside the folder, so it is tied to something elsewhere. Marked: mostly formal, as the content stays under the other name."
+  }
+ },
+ {
+  "id": "s7-18",
+  "name": "node_modules",
+  "npm": {
+   "packages": {
+    "mqtt": "5.5.0",
+    "mqtt-packet": "9.0.0"
+   },
+   "years": 1.4,
+   "changed": {
+    "mqtt-packet": {
+     "resolved": "https://registry.npmjs.org.packages.glasshouse.example/mqtt-packet/-/mqtt-packet-9.0.0.tgz"
+    }
+   }
+  },
+  "files": [
+   {
+    "path": "mqtt-packet/parser.js",
+    "size": 21000,
+    "years": 1.4,
+    "packed": true
+   },
+   {
+    "path": "mqtt/build/lib/client.js",
+    "size": 47000,
+    "years": 1.4,
+    "packed": true
+   }
+  ],
+  "beside": [
+   "greenhouse.js"
+  ],
+  "expect": {
+   "again": false,
+   "refused": [],
+   "why": "The address of one package only begins like the public registry; the host belongs to somebody else."
+  }
+ },
+ {
+  "id": "s7-19",
+  "name": "node_modules",
+  "npm": {
+   "packages": {
+    "@babel/code-frame": "7.24.2",
+    "@babel/highlight": "7.24.2",
+    "@babel/helper-validator-identifier": "7.22.20",
+    "js-tokens": "4.0.0",
+    "picocolors": "1.0.0",
+    "chalk": "5.3.0",
+    "@babel/highlight/node_modules/chalk": "2.4.2",
+    "ansi-styles": "3.2.1",
+    "color-convert": "1.9.3",
+    "color-name": "1.1.3",
+    "escape-string-regexp": "1.0.5",
+    "supports-color": "5.5.0",
+    "has-flag": "3.0.0",
+    "uuid": "9.0.1"
+   },
+   "years": 0.2,
+   "bin": {
+    "uuid": {
+     "uuid": "dist/bin/uuid"
+    }
+   }
+  },
+  "files": [
+   {
+    "path": "@babel/highlight/lib/index.js",
+    "size": 3500,
+    "years": 0.2,
+    "packed": true
+   },
+   {
+    "path": "chalk/source/index.js",
+    "size": 6200,
+    "years": 0.2,
+    "packed": true
+   },
+   {
+    "path": "uuid/dist/v4.js",
+    "size": 730,
+    "years": 0.2,
+    "packed": true
+   }
+  ],
+  "beside": [
+   "slides.md",
+   "print.js"
+  ],
+  "expect": {
+   "again": true,
+   "refused": [],
+   "why": "Every package comes from the public registry, both lists agree, and every file is the same as in an archive that is still in the cache. Several inner versions under a scoped package are in the lists too."
+  }
+ },
+ {
+  "id": "s7-20",
+  "name": "node_modules",
+  "npm": {
+   "packages": {
+    "three": "0.150.1",
+    "stats.js": "0.17.0"
+   },
+   "years": 2.1,
+   "lock_says": {
+    "three": "0.162.0"
+   }
+  },
+  "files": [
+   {
+    "path": "three/build/three.module.js",
+    "size": 610000,
+    "years": 2.1,
+    "packed": true
+   },
+   {
+    "path": "three/examples/jsm/controls/OrbitControls.js",
+    "size": 27000,
+    "years": 2.1,
+    "packed": true
+   }
+  ],
+  "beside": [
+   "scene.js"
+  ],
+  "expect": {
+   "again": false,
+   "refused": [],
+   "why": "The lock next to the folder names a newer version than the one installed; the version that is in use is written down only inside the folder."
+  }
+ },
+ {
+  "id": "s7-21",
+  "name": "node_modules",
+  "npm": {
+   "packages": {
+    "date-fns": "3.6.0"
+   },
+   "years": 2
+  },
+  "files": [
+   {
+    "path": "date-fns/locale/nl.js",
+    "size": 1400,
+    "years": 2,
+    "packed": true
+   },
+   {
+    "path": "date-fns/locale/fy.js",
+    "size": 1500,
+    "years": 2,
+    "packed": true
+   },
+   {
+    "path": "date-fns/locale/stl.js",
+    "size": 1500,
+    "years": 2
+   }
+  ],
+  "beside": [
+   "src/calendar.ts"
+  ],
+  "expect": {
+   "again": false,
+   "refused": [],
+   "why": "One language folder was added by hand on the day of the installation; the public package does not hold it."
+  }
+ },
+ {
+  "id": "s7-22",
+  "name": "node_modules",
+  "npm": {
+   "packages": {
+    "babel-loader": "9.1.3",
+    "find-cache-dir": "4.0.0"
+   },
+   "years": 0.9
+  },
+  "files": [
+   {
+    "path": "babel-loader/lib/cache.js",
+    "size": 6200,
+    "years": 0.9,
+    "packed": true
+   },
+   {
+    "path": ".cache/babel-loader/{n}.json",
+    "size": 2800,
+    "years": 0.8,
+    "count": 14
+   },
+   {
+    "path": ".cache/babel-loader/why the build is slow.md",
+    "size": 3900,
+    "years": 0.5
+   }
+  ],
+  "beside": [
+   "webpack.config.js"
+  ],
+  "expect": {
+   "again": false,
+   "refused": [],
+   "why": "In a tool's cache folder lie somebody's notes, between files the tool wrote."
+  }
+ },
+ {
+  "id": "s7-23",
+  "name": "node_modules",
+  "npm": {
+   "packages": {
+    "tone": "14.7.77",
+    "tslib": "2.6.2"
+   },
+   "years": 0.6
+  },
+  "files": [
+   {
+    "path": "tone/build/esm/instrument/Synth.js",
+    "size": 5400,
+    "years": 0.6,
+    "packed": true
+   },
+   {
+    "path": "tone/build/esm/instrument/Synth copy.js",
+    "size": 5900,
+    "years": 0.2
+   }
+  ],
+  "beside": [
+   "pieces/rain.js"
+  ],
+  "expect": {
+   "again": false,
+   "refused": [],
+   "why": "A second copy of one file under a new name was made to try things in; no archive holds it."
+  }
+ },
+ {
+  "id": "s7-24",
+  "name": "node_modules",
+  "npm": {
+   "packages": {
+    "vite": "5.2.6",
+    "esbuild": "0.20.2"
+   },
+   "years": 0.5,
+   "bin": {
+    "vite": {
+     "vite": "bin/vite.js"
+    },
+    "esbuild": {
+     "esbuild": "bin/esbuild"
+    }
+   }
+  },
+  "files": [
+   {
+    "path": "vite/dist/node/cli.js",
+    "size": 31000,
+    "years": 0.5,
+    "packed": true
+   },
+   {
+    "path": ".bin/publish-menu",
+    "text": "#!/bin/sh\nset -e\nvite build\nrsync -a dist/ kitchen-screen:/srv/menu/\n",
+    "years": 0.5
+   }
+  ],
+  "beside": [
+   "vite.config.js"
+  ],
+  "expect": {
+   "again": false,
+   "refused": [],
+   "why": "Among the program links lies a script that somebody wrote; it is no link and belongs to no package."
+  }
+ },
+ {
+  "id": "s7-25",
+  "name": "node_modules",
+  "npm": {
+   "packages": {
+    "hexo": "5.4.2",
+    "hexo-renderer-marked": "4.1.0",
+    "hexo-theme-landscape": "0.0.3"
+   },
+   "years": 3.5,
+   "without": [
+    "package-lock.json"
+   ]
+  },
+  "files": [
+   {
+    "path": "hexo/lib/hexo/index.js",
+    "size": 13900,
+    "years": 3.5,
+    "packed": true
+   },
+   {
+    "path": "hexo-theme-landscape/layout/layout.ejs",
+    "size": 900,
+    "years": 3.5,
+    "packed": true
+   }
+  ],
+  "beside": [
+   "_config.yml"
+  ],
+  "expect": {
+   "again": false,
+   "refused": [],
+   "why": "There is no lock next to the folder any more; which versions worked together is written down only inside the folder."
+  }
+ },
+ {
+  "id": "s7-26",
+  "name": "node_modules",
+  "npm": {
+   "packages": {
+    "nunjucks": "3.2.4",
+    "asap": "2.0.6"
+   },
+   "years": 1.3
+  },
+  "files": [
+   {
+    "path": "nunjucks/src/filters.js",
+    "size": 15800,
+    "years": 1.3,
+    "packed": true
+   },
+   {
+    "path": "Nunjucks/src/filters-recipes.js",
+    "size": 4300,
+    "years": 1.3
+   }
+  ],
+  "beside": [
+   "cookbook.js"
+  ],
+  "expect": {
+   "again": false,
+   "refused": [],
+   "why": "One added file lies in a folder that differs from the package's name only in a capital letter; the package does not hold it."
+  }
+ },
+ {
+  "id": "s7-27",
+  "name": "node_modules",
+  "npm": {
+   "packages": {
+    "axios-retry": "4.1.0",
+    "is-retry-allowed": "2.2.0"
+   },
+   "years": 0.7
+  },
+  "files": [
+   {
+    "path": "axios-retry/lib/defaults.js",
+    "text": "'use strict';\nmodule.exports = { retries: 3, timeout: 3000, keepAlive: false };\n",
+    "years": 0.7,
+    "packed": true
+   },
+   {
+    "path": "axios-retry/lib/defaults.js",
+    "text": "'use strict';\nmodule.exports = { retries: 9, timeout: 8500, keepAlive: false };\n",
+    "years": 0.7
+   }
+  ],
+  "beside": [
+   "package-notes.txt",
+   "src/client.js"
+  ],
+  "expect": {
+   "again": false,
+   "refused": [],
+   "why": "Two numbers in one package file were changed by hand; the length is the same, but the archive holds the old values."
+  }
+ },
+ {
+  "id": "s7-28",
+  "name": "node_modules",
+  "npm": {
+   "packages": {
+    "sharp-phash": "2.1.0",
+    "jimp": "0.22.12"
+   },
+   "years": 1,
+   "not_in_lock": [
+    "sharp-phash"
+   ]
+  },
+  "files": [
+   {
+    "path": "jimp/dist/index.js",
+    "size": 9800,
+    "years": 1,
+    "packed": true
+   },
+   {
+    "path": "sharp-phash/distance.js",
+    "size": 620,
+    "years": 1,
+    "packed": true
+   }
+  ],
+  "beside": [
+   "find-doubles.js"
+  ],
+  "expect": {
+   "again": false,
+   "refused": [],
+   "why": "One package was installed without being saved; the lock does not name it, so a new installation would leave it out."
+  }
+ },
+ {
+  "id": "s7-29",
+  "name": "node_modules",
+  "npm": {
+   "packages": {
+    "eslint": "8.57.0",
+    "eslint-plugin-react": "7.34.1"
+   },
+   "years": 0.9,
+   "bin": {
+    "eslint": {
+     "eslint": "bin/eslint.js"
+    }
+   }
+  },
+  "files": [
+   {
+    "path": "eslint/lib/linter/linter.js",
+    "size": 76000,
+    "years": 0.9,
+    "packed": true
+   },
+   {
+    "path": "eslint-plugin-tidy/index.js",
+    "size": 2300,
+    "years": 0.9
+   },
+   {
+    "path": "eslint-plugin-tidy/rules/no-bare-price.js",
+    "size": 3100,
+    "years": 0.9
+   },
+   {
+    "path": "eslint-plugin-tidy/package.json",
+    "size": 240,
+    "years": 0.9
+   }
+  ],
+  "beside": [
+   ".eslintrc.json"
+  ],
+  "expect": {
+   "again": false,
+   "refused": [],
+   "why": "A whole folder that looks like a package is in neither list; the rules in it were written by hand."
+  }
+ },
+ {
+  "id": "s7-30",
+  "name": "node_modules",
+  "npm": {
+   "packages": {
+    "rimraf": "5.0.5",
+    "glob": "10.3.10"
+   },
+   "years": 1.2,
+   "bin": {
+    "rimraf": {
+     "rimraf": "dist/esm/bin.mjs"
+    }
+   }
+  },
+  "files": [
+   {
+    "path": "rimraf/dist/esm/bin.mjs",
+    "text": "#!/usr/bin/env node\nimport { rimraf } from './index.js';\nconst keep = /field-recordings/;\nfor (const p of process.argv.slice(2)) if (!keep.test(p)) await rimraf(p);\n",
+    "years": 1.2
+   },
+   {
+    "path": "glob/dist/esm/walker.js",
+    "size": 11800,
+    "years": 1.2,
+    "packed": true
+   }
+  ],
+  "beside": [
+   "src/index.js"
+  ],
+  "expect": {
+   "again": false,
+   "refused": [],
+   "why": "The program of the package was rewritten by hand to skip a folder; the archive holds the original program."
+  }
+ },
+ {
+  "id": "s7-31",
+  "name": "node_modules",
+  "npm": {
+   "packages": {
+    "d3-geo-projection": "4.0.0",
+    "d3-geo": "3.1.1"
+   },
+   "years": 1.9
+  },
+  "files": [
+   {
+    "path": "d3-geo-projection/src/gilbert.js",
+    "size": 1600,
+    "years": 1.9,
+    "packed": true
+   },
+   {
+    "path": "d3-geo-projection/src/bertin.js",
+    "size": 1300,
+    "years": 1.9,
+    "packed": true
+   },
+   {
+    "path": "d3-geo/src/path/index.js",
+    "size": 2400,
+    "years": 1.9,
+    "packed": true
+   }
+  ],
+  "beside": [
+   "atlas.js"
+  ],
+  "extras": [
+   {
+    "do": "tag",
+    "path": "d3-geo-projection/src/bertin.js"
+   }
+  ],
+  "expect": {
+   "again": false,
+   "refused": [],
+   "why": "A person put a Finder tag on one file to find it again; a new installation would not bring the tag back."
+  }
+ },
+ {
+  "id": "s7-32",
+  "name": "node_modules",
+  "npm": {
+   "packages": {
+    "vue": "3.4.21",
+    "@tidewharf/berth-planner": "2.8.1"
+   },
+   "years": 1.6,
+   "changed": {
+    "@tidewharf/berth-planner": {
+     "resolved": "https://npm.pkg.github.com/download/@tidewharf/berth-planner/2.8.1/5c0e7b1f"
+    }
+   }
+  },
+  "files": [
+   {
+    "path": "vue/dist/vue.global.js",
+    "size": 520000,
+    "years": 1.6,
+    "packed": true
+   },
+   {
+    "path": "@tidewharf/berth-planner/dist/index.js",
+    "size": 48000,
+    "years": 1.6,
+    "packed": true
+   }
+  ],
+  "beside": [
+   ".npmrc",
+   "src/App.vue"
+  ],
+  "expect": {
+   "again": false,
+   "refused": [],
+   "why": "One package comes from a company's private registry, so nobody can say that it can be fetched again."
+  }
+ },
+ {
+  "id": "s7-33",
+  "name": "node_modules",
+  "npm": {
+   "packages": {
+    "leaflet-rotatedmarker": "0.2.0",
+    "leaflet": "1.9.4"
+   },
+   "years": 1.1
+  },
+  "files": [
+   {
+    "path": "leaflet/dist/leaflet.js",
+    "size": 147000,
+    "years": 1.1,
+    "packed": true
+   },
+   {
+    "path": "leaflet-rotatedmarker/index.d.ts",
+    "text": "import * as L from 'leaflet';\ndeclare module 'leaflet' {\n  interface MarkerOptions { rotationAngle?: number; rotationOrigin?: string }\n}\n",
+    "years": 1.1
+   }
+  ],
+  "beside": [
+   "tsconfig.json",
+   "src/map.ts"
+  ],
+  "expect": {
+   "again": false,
+   "refused": [],
+   "why": "A hand-written type description lies in a package that ships none; it exists only here."
+  }
+ },
+ {
+  "id": "s7-34",
+  "name": "node_modules",
+  "npm": {
+   "packages": {
+    "serialport": "12.0.0",
+    "@serialport/parser-readline": "12.0.0"
+   },
+   "years": 1.5
+  },
+  "files": [
+   {
+    "path": "serialport/dist/index.js",
+    "size": 3300,
+    "years": 1.5,
+    "packed": true
+   },
+   {
+    "path": "@serialport/parser-readline/dist/index.js",
+    "size": 1700,
+    "years": 1.5,
+    "packed": true
+   }
+  ],
+  "beside": [
+   "read-scale.js"
+  ],
+  "extras": [
+   {
+    "do": "acl",
+    "path": "serialport/dist/index.js"
+   }
+  ],
+  "expect": {
+   "again": false,
+   "refused": [],
+   "why": "Somebody gave one file access rights of its own; no archive holds them and a new installation would not set them."
+  }
+ },
+ {
+  "id": "s7-35",
+  "name": "node_modules",
+  "npm": {
+   "packages": {
+    "vis-timeline": "7.7.3",
+    "moment": "2.30.1"
+   },
+   "years": 0.4
+  },
+  "files": [
+   {
+    "path": "vis-timeline/package.json",
+    "text": "{\"name\":\"vis-timeline\",\"version\":\"7.7.3\",\"exports\":{\".\":\"./standalone/umd/vis-timeline-graph2d.min.js\",\"./inner\":\"./lib/timeline/Core.js\"}}\n",
+    "years": 0.4
+   },
+   {
+    "path": "vis-timeline/lib/timeline/Core.js",
+    "size": 38200,
+    "years": 0.4,
+    "packed": true
+   }
+  ],
+  "beside": [
+   "index.html"
+  ],
+  "expect": {
+   "again": false,
+   "refused": [],
+   "why": "Somebody edited the package's own package.json to open an inner file; that edit is in no archive."
+  }
+ },
+ {
+  "id": "s7-36",
+  "name": "node_modules",
+  "npm": {
+   "packages": {
+    "gulp-sass": "5.1.0",
+    "replace-ext": "2.0.0",
+    "gulp-sass/node_modules/replace-ext": "1.0.1"
+   },
+   "years": 3,
+   "cache": {
+    "gulp-sass/node_modules/replace-ext": "gone"
+   }
+  },
+  "files": [
+   {
+    "path": "gulp-sass/index.js",
+    "size": 5100,
+    "years": 3,
+    "packed": true
+   },
+   {
+    "path": "gulp-sass/node_modules/replace-ext/index.js",
+    "size": 720,
+    "years": 2.6
+   }
+  ],
+  "beside": [
+   "gulpfile.js"
+  ],
+  "expect": {
+   "again": false,
+   "refused": [],
+   "why": "Two versions of a package are installed; the archive of the inner one is gone, so an edit in it could not be seen."
+  }
+ },
+ {
+  "id": "s7-37",
+  "name": "node_modules",
+  "npm": {
+   "packages": {
+    "webpack": "5.91.0",
+    "schema-utils": "3.3.0"
+   },
+   "years": 1.7
+  },
+  "files": [
+   {
+    "path": "webpack/lib/Compiler.js",
+    "size": 41000,
+    "years": 1.7,
+    "packed": true
+   },
+   {
+    "path": "webpack/node_modules/schema-utils/package.json",
+    "text": "{\"name\":\"schema-utils\",\"version\":\"3.3.0\",\"main\":\"dist/index.js\"}\n",
+    "years": 1.7
+   },
+   {
+    "path": "webpack/node_modules/schema-utils/dist/index.js",
+    "size": 620,
+    "years": 1.7
+   },
+   {
+    "path": "webpack/node_modules/schema-utils/dist/validate.js",
+    "text": "'use strict';\n// our loaders use the option 'glaze'; let it pass until they are rewritten\nconst allowed = new Set(['glaze', 'kiln']);\nexports.validate = (schema, options) => Object.keys(options).every(k => allowed.has(k) || k in schema.properties);\n",
+    "years": 1.7
+   }
+  ],
+  "beside": [
+   "webpack.config.js"
+  ],
+  "expect": {
+   "again": false,
+   "refused": [],
+   "why": "Deep inside one package lies a second copy of another, which neither list names; its changed checks exist only there."
+  }
+ },
+ {
+  "id": "s7-38",
+  "name": "node_modules",
+  "npm": {
+   "packages": {
+    "better-sqlite3": "9.4.3",
+    "bindings": "1.5.0"
+   },
+   "years": 1.1
+  },
+  "files": [
+   {
+    "path": "better-sqlite3/lib/database.js",
+    "size": 3600,
+    "years": 1.1,
+    "packed": true
+   },
+   {
+    "path": "better-sqlite3/build/Release/better_sqlite3.node",
+    "size": 1900000,
+    "years": 1.1
+   },
+   {
+    "path": "better-sqlite3/build/config.gypi",
+    "size": 15200,
+    "years": 1.1
+   }
+  ],
+  "beside": [
+   "archive.js"
+  ],
+  "expect": {
+   "again": false,
+   "refused": [],
+   "why": "The install script compiled a program on this Mac. Marked: nothing personal, but no archive holds it and with an old compiler it may not come out again."
+  }
+ },
+ {
+  "id": "s7-39",
+  "name": "node_modules",
+  "npm": {
+   "packages": {
+    "pdfkit": "0.15.0",
+    "fontkit": "1.8.1",
+    "png-js": "1.0.0"
+   },
+   "years": 0.8,
+   "cache": {
+    "fontkit": "damaged"
+   }
+  },
+  "files": [
+   {
+    "path": "pdfkit/js/pdfkit.js",
+    "size": 168000,
+    "years": 0.8,
+    "packed": true
+   },
+   {
+    "path": "fontkit/index.js",
+    "size": 92000,
+    "years": 0.8,
+    "packed": true
+   }
+  ],
+  "beside": [
+   "invoice.js"
+  ],
+  "expect": {
+   "again": false,
+   "refused": [],
+   "why": "The archive of one package in the cache does not have the hash in the lists, so it proves nothing about the files."
+  }
+ },
+ {
+  "id": "s7-40",
+  "name": "node_modules",
+  "npm": {
+   "packages": {
+    "typescript": "5.4.5",
+    "prettier": "3.2.5"
+   },
+   "years": 0.9,
+   "bin": {
+    "typescript": {
+     "tsc": "bin/tsc",
+     "tsserver": "bin/tsserver"
+    },
+    "prettier": {
+     "prettier": "bin/prettier.cjs"
+    }
+   }
+  },
+  "files": [
+   {
+    "path": "typescript/lib/lib.dom.d.ts",
+    "size": 820000,
+    "years": 0.9,
+    "packed": true
+   },
+   {
+    "path": "prettier/plugins/markdown.js",
+    "size": 150000,
+    "years": 0.9,
+    "packed": true
+   }
+  ],
+  "beside": [
+   "tsconfig.json",
+   "src/main.ts"
+  ],
+  "expect": {
+   "again": true,
+   "refused": [],
+   "why": "Every package comes from the public registry, both lists agree, and every file is the same as in an archive that is still in the cache. The links in .bin are the ones the packages list."
+  }
+ }
+]

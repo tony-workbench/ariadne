@@ -1,0 +1,3177 @@
+[
+ {
+  "id": "g001",
+  "name": ".venv",
+  "files": [
+   {
+    "years": 0.4,
+    "path": "pyvenv.cfg",
+    "text": "version = 3.15.2\n"
+   },
+   {
+    "years": 0.4,
+    "path": "lib/python3.15/site-packages/oven/core.py",
+    "size": 2400
+   }
+  ],
+  "beside": [
+   {
+    "years": 0.4,
+    "path": "requirements.txt",
+    "text": "oven==1.2\n"
+   }
+  ],
+  "expect": {
+   "again": false,
+   "refused": [],
+   "why": "The packages of a Python project are none of the three cases, although a list of them lies beside."
+  }
+ },
+ {
+  "id": "g002",
+  "name": "S\u00f8ndagskor",
+  "files": [
+   {
+    "years": 0.7,
+    "path": "F\u00f8lg dirigenten.txt",
+    "text": "Takt 12\nklein klein langsam Bahnhof Abend wieder Garten\n"
+   },
+   {
+    "years": 0.7,
+    "path": "\u00d8velser.txt",
+    "text": "Hver tirsdag\nRegen gestern Fenster Abend langsam heute Bahnhof Tisch Tisch gestern gestern rund wieder Tisch Papier Fenster morgen morgen vielleicht klein Bahnhof Tisch rund klein gestern rund rund gestern vielleicht Regen Fenster Regen klein Regen Bahnhof gestern rund vielleicht wieder klein gestern heute morgen Tisch Fenster Tisch klein Regen Regen rund Abend Regen\n"
+   },
+   {
+    "years": 0.7,
+    "path": "P\u00e5melding.txt",
+    "text": "Innen fredag\nvielleicht Fenster heute langsam Regen rund Regen Regen Abend Regen langsam Papier Garten langsam wieder Regen Regen Fenster heute Regen rund morgen Tisch rund vielleicht Abend Abend wieder rund klein Regen Garten Fenster Bahnhof langsam Regen vielleicht Regen vielleicht klein Regen gestern langsam heute Papier Garten Tisch wieder Tisch Abend gestern gestern langsam Bahnhof wieder Bahnhof rund vielleicht heute Bahnhof Papier heute gestern gestern Regen Bahnhof morgen langsam Papier heute rund Papier vielleicht langsam klein\n"
+   }
+  ],
+  "beside": [
+   {
+    "years": 0.7,
+    "path": "S\u00f8ndagskor.zip",
+    "text": "PK\u0003\u0004\u0014\u0000\u0000\b\u0000\u0000\u0000`!\\^a}r8\u0000\u0000\u00008\u0000\u0000\u0000 \u0000\u0000\u0000S\u00f8ndagskor/F\u00f8lg dirigenten.txtTakt 12\nklein klein langsam Bahnhof Abend wieder Garten\nPK\u0003\u0004\u0014\u0000\u0000\b\u0000\u0000\u0000`!\\\u00185~\u001br\u0001\u0000\u0000r\u0001\u0000\u0000\u0018\u0000\u0000\u0000S\u00f8ndagskor/\u00d8velser.txtHver tirsdag\nRegen gestern Fenster Abend langsam heute Bahnhof Tisch Tisch gestern gestern rund wieder Tisch Papier Fenster morgen morgen vielleicht klein Bahnhof Tisch rund klein gestern rund rund gestern vielleicht Regen Fenster Regen klein Regen Bahnhof gestern rund vielleicht wieder klein gestern heute morgen Tisch Fenster Tisch klein Regen Regen rund Abend Regen\nPK\u0003\u0004\u0014\u0000\u0000\b\u0000\u0000\u0000`!\\4\u0019\u001fU\u001f\u0002\u0000\u0000\u001f\u0002\u0000\u0000\u001a\u0000\u0000\u0000S\u00f8ndagskor/P\u00e5melding.txtInnen fredag\nvielleicht Fenster heute langsam Regen rund Regen Regen Abend Regen langsam Papier Garten langsam wieder Regen Regen Fenster heute Regen rund morgen Tisch rund vielleicht Abend Abend wieder rund klein Regen Garten Fenster Bahnhof langsam Regen vielleicht Regen vielleicht klein Regen gestern langsam heute Papier Garten Tisch wieder Tisch Abend gestern gestern langsam Bahnhof wieder Bahnhof rund vielleicht heute Bahnhof Papier heute gestern gestern Regen Bahnhof morgen langsam Papier heute rund Papier vielleicht langsam klein\nPK\u0001\u0002\u0014\u000b\u0014\u0000\u0000\b\u0000\u0000\u0000`!\\^a}r8\u0000\u0000\u00008\u0000\u0000\u0000 \u0000\t\u0000\u0000\u0000\u0000\u0000\u0000\u0000 \u0000\u0000\u0000\u0000\u0000\u0000\u0000S\u00f8ndagskor/F\u00f8lg dirigenten.txtUT\u0005\u0000\u0003aaaaPK\u0001\u0002\u0014\u000b\u0014\u0000\u0000\b\u0000\u0000\u0000`!\\\u00185~\u001br\u0001\u0000\u0000r\u0001\u0000\u0000\u0018\u0000\t\u0000\u0000\u0000\u0000\u0000\u0000\u0000 \u0000\u0000\u0000v\u0000\u0000\u0000S\u00f8ndagskor/\u00d8velser.txtUT\u0005\u0000\u0003aaaaPK\u0001\u0002\u0014\u000b\u0014\u0000\u0000\b\u0000\u0000\u0000`!\\4\u0019\u001fU\u001f\u0002\u0000\u0000\u001f\u0002\u0000\u0000\u001a\u0000\u0012\u0000\u0000\u0000\u0000\u0000\u0000\u0000 \u0000\u0000\u0000\u001e\u0002\u0000\u0000S\u00f8ndagskor/P\u00e5melding.txtUT\u0005\u0000\u0003aaaaUT\u0005\u0000\u0003aaaaPK\u0005\u0006\u0000\u0000\u0000\u0000\u0003\u0000\u0003\u0000\u0000\u0001\u0000\u0000u\u0004\u0000\u0000\u0000\u0000"
+   }
+  ],
+  "expect": {
+   "again": true,
+   "refused": [],
+   "why": "The zip was made by a program that calls itself one for the newer Windows, and then unzip reads the accents rightly."
+  }
+ },
+ {
+  "id": "g003",
+  "name": "Ricette di nonna",
+  "files": [
+   {
+    "years": 2.9,
+    "path": "ragu.txt",
+    "text": "Quattro ore\nround station table friend quiet maybe quiet window maybe quiet paper under table under garden under paper soon soon window garden round station garden morning paper little ticket quiet maybe table morning station twice twice green garden round maybe maybe garden paper station\n"
+   },
+   {
+    "years": 2.9,
+    "path": "pane.txt",
+    "text": "Una notte\nstation station little twice round maybe garden under ticket window morning station station soon window\n"
+   }
+  ],
+  "beside": [
+   {
+    "years": 2.9,
+    "path": "Ricette di nonna.zip",
+    "text": "PK\u0003\u0004\u0014\u0000\u0000\b\u0000\u0000\u0000`!\\\u00103\u000fR\"\u0001\u0000\u0000\"\u0001\u0000\u0000\u0019\u0000\u0000\u0000Ricette di nonna/ragu.txtQuattro ore\nround station table friend quiet maybe quiet window maybe quiet paper under table under garden under paper soon soon window garden round station garden morning paper little ticket quiet maybe table morning station twice twice green garden round maybe maybe garden paper station\nPK\u0003\u0004\u0014\u0000\u0000\b\u0000\u0000\u0000`!\\B%/0r\u0000\u0000\u0000r\u0000\u0000\u0000\u0019\u0000\u0000\u0000Ricette di nonna/pane.txtUna notte\nstation station little twice round maybe garden under ticket window morning station station soon window\nPK\u0003\u0004\u0014\u0000\u0000\b\u0000\u0000\u0000`!\\=d\u0007R$\u0001\u0000\u0000$\u0001\u0000\u0000\u0016\u0000\u0000\u0000Foto di nonna/note.txtIn the blue box\nlittle table soon river morning station garden round quiet soon soon ticket river table morning under garden ticket friend station morning maybe soon morning little morning under later maybe ticket round later window twice little station window green green little under twice\nPK\u0001\u0002\u001e\u0003\u0014\u0000\u0000\b\u0000\u0000\u0000`!\\\u00103\u000fR\"\u0001\u0000\u0000\"\u0001\u0000\u0000\u0019\u0000\t\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u1901\u0000\u0000\u0000\u0000Ricette di nonna/ragu.txtUT\u0005\u0000\u0003aaaaPK\u0001\u0002\u001e\u0003\u0014\u0000\u0000\b\u0000\u0000\u0000`!\\B%/0r\u0000\u0000\u0000r\u0000\u0000\u0000\u0019\u0000\t\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u1901Y\u0001\u0000\u0000Ricette di nonna/pane.txtUT\u0005\u0000\u0003aaaaPK\u0001\u0002\u001e\u0003\u0014\u0000\u0000\b\u0000\u0000\u0000`!\\=d\u0007R$\u0001\u0000\u0000$\u0001\u0000\u0000\u0016\u0000$\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u1901\u0002\u0002\u0000\u0000Foto di nonna/note.txtUT\u0005\u0000\u0003aaaaUT\u0005\u0000\u0003aaaaUT\u0005\u0000\u0003aaaaUT\u0005\u0000\u0003aaaaPK\u0005\u0006\u0000\u0000\u0000\u0000\u0003\u0000\u0003\u0000\b\u0001\u0000\u0000Z\u0003\u0000\u0000\u0000\u0000"
+   }
+  ],
+  "expect": {
+   "again": true,
+   "refused": [],
+   "why": "Beside the folder the zip holds a second one, which is unpacked too but does not touch this one."
+  }
+ },
+ {
+  "id": "g004",
+  "name": "Hochzeit Lena",
+  "files": [
+   {
+    "years": 1.9,
+    "path": "gaeste.txt",
+    "text": "Achtzig\nGarten Bahnhof Bahnhof vielleicht Papier Bahnhof morgen Fenster Regen klein Abend Regen wieder Abend rund Bahnhof Tisch Garten Regen klein Abend langsam langsam rund rund Fenster rund Abend Bahnhof Bahnhof langsam Papier vielleicht Fenster Bahnhof gestern langsam Papier Abend Garten Abend Regen Papier Fenster Papier heute Tisch Regen klein Bahnhof klein Abend Garten vielleicht Fenster klein Bahnhof Fenster wieder vielleicht heute klein Fenster Regen Tisch Garten morgen Papier Tisch Regen morgen Bahnhof vielleicht gestern Papier\n"
+   },
+   {
+    "years": 1.9,
+    "path": "musik.txt",
+    "text": "Eine Kapelle\ngestern vielleicht Papier gestern vielleicht Fenster gestern vielleicht Garten Garten Regen Tisch rund Bahnhof\n"
+   }
+  ],
+  "beside": [
+   {
+    "years": 1.9,
+    "path": "Hochzeit Lena.zip",
+    "text": "PK\u0003\u0004\u0014\u0000\u0000\b\u0000\u0000\u0000`!\\+6QV\u001e\u0002\u0000\u0000\u001e\u0002\u0000\u0000\u0017\u0000\u0000\u0000IMG export 7/gaeste.txtAchtzig\nGarten Bahnhof Bahnhof vielleicht Papier Bahnhof morgen Fenster Regen klein Abend Regen wieder Abend rund Bahnhof Tisch Garten Regen klein Abend langsam langsam rund rund Fenster rund Abend Bahnhof Bahnhof langsam Papier vielleicht Fenster Bahnhof gestern langsam Papier Abend Garten Abend Regen Papier Fenster Papier heute Tisch Regen klein Bahnhof klein Abend Garten vielleicht Fenster klein Bahnhof Fenster wieder vielleicht heute klein Fenster Regen Tisch Garten morgen Papier Tisch Regen morgen Bahnhof vielleicht gestern Papier\nPK\u0003\u0004\u0014\u0000\u0000\b\u0000\u0000\u0000`!\\\u001d.zG|\u0000\u0000\u0000|\u0000\u0000\u0000\u0016\u0000\u0000\u0000IMG export 7/musik.txtEine Kapelle\ngestern vielleicht Papier gestern vielleicht Fenster gestern vielleicht Garten Garten Regen Tisch rund Bahnhof\nPK\u0001\u0002\u001e\u0003\u0014\u0000\u0000\b\u0000\u0000\u0000`!\\+6QV\u001e\u0002\u0000\u0000\u001e\u0002\u0000\u0000\u0017\u0000\t\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u1901\u0000\u0000\u0000\u0000IMG export 7/gaeste.txtUT\u0005\u0000\u0003aaaaPK\u0001\u0002\u001e\u0003\u0014\u0000\u0000\b\u0000\u0000\u0000`!\\\u001d.zG|\u0000\u0000\u0000|\u0000\u0000\u0000\u0016\u0000u\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u1901S\u0002\u0000\u0000IMG export 7/musik.txtUT\u0005\u0000\u0003aaaaUT\u0005\u0000\u0003aaaaUT\u0005\u0000\u0003aaaaUT\u0005\u0000\u0003aaaaUT\u0005\u0000\u0003aaaaUT\u0005\u0000\u0003aaaaUT\u0005\u0000\u0003aaaaUT\u0005\u0000\u0003aaaaUT\u0005\u0000\u0003aaaaUT\u0005\u0000\u0003aaaaUT\u0005\u0000\u0003aaaaUT\u0005\u0000\u0003aaaaUT\u0005\u0000\u0003aaaaPK\u0005\u0006\u0000\u0000\u0000\u0000\u0002\u0000\u0002\u0000\u0007\u0001\u0000\u0000\u0003\u0003\u0000\u0000\u0000\u0000"
+   }
+  ],
+  "expect": {
+   "again": false,
+   "refused": [],
+   "why": "Folder and zip were both renamed, but in the zip the folder still has its old name and comes out under that."
+  }
+ },
+ {
+  "id": "g005",
+  "name": "__pycache__",
+  "files": [
+   {
+    "years": 1.3,
+    "path": "riddle.cpython-312.pyc",
+    "compiled_from": "riddle.py"
+   }
+  ],
+  "beside": [
+   {
+    "years": 1.3,
+    "path": "riddle.py",
+    "text": "# coding: rot13\nCEVPR = 5\n"
+   }
+  ],
+  "expect": {
+   "again": false,
+   "refused": [],
+   "why": "The first line names a secret writing, which this Python does not take as a kind of text."
+  }
+ },
+ {
+  "id": "g006",
+  "name": "__pycache__",
+  "files": [
+   {
+    "years": 0.4,
+    "path": "test_the_customer_pays_and_the_customer_pays_and_the_customer_pays_and_the_customer_pays_and_the_customer_pays_and_the_customer_pays_and_the_customer_pays_and_the_customer_pays_and_the_customer_pays_and_the_customer_pays_and_smiles.cpython-312.pyc",
+    "compiled_from": "test_the_customer_pays_and_the_customer_pays_and_the_customer_pays_and_the_customer_pays_and_the_customer_pays_and_the_customer_pays_and_the_customer_pays_and_the_customer_pays_and_the_customer_pays_and_the_customer_pays_and_smiles.py"
+   }
+  ],
+  "beside": [
+   {
+    "years": 0.4,
+    "path": "test_the_customer_pays_and_the_customer_pays_and_the_customer_pays_and_the_customer_pays_and_the_customer_pays_and_the_customer_pays_and_the_customer_pays_and_the_customer_pays_and_the_customer_pays_and_the_customer_pays_and_smiles.py",
+    "text": "OK = True\n"
+   }
+  ],
+  "expect": {
+   "again": false,
+   "refused": [],
+   "why": "The script's name is so long that Python cannot make the file under a passing name first, as it always does, and so it writes none."
+  }
+ },
+ {
+  "id": "g007",
+  "name": "node_modules",
+  "npm": {
+   "packages": {
+    "@veleta/chart-kit": "3.2.0",
+    "@veleta/chart-kit/node_modules/ticks-round": "1.4.1",
+    "ticks-round": "2.0.3"
+   },
+   "app": {
+    "dependencies": {
+     "@veleta/chart-kit": "^3.2.0",
+     "ticks-round": "~2.0.3"
+    }
+   },
+   "says": {
+    "@veleta/chart-kit/node_modules/ticks-round": {
+     "bin": {
+      "ticks": "bin/ticks.js"
+     }
+    }
+   },
+   "years": 1.4
+  },
+  "files": [
+   {
+    "years": 1.4,
+    "path": "@veleta/chart-kit/node_modules/ticks-round/bin/ticks.js",
+    "text": "#!/usr/bin/env node\nconsole.log(require('..'))\n",
+    "packed": true
+   }
+  ],
+  "extras": [
+   {
+    "do": "link",
+    "path": "@veleta/chart-kit/node_modules/.bin/ticks",
+    "to": "../ticks-round/bin/ticks.js"
+   },
+   {
+    "do": "mode",
+    "path": "@veleta/chart-kit/node_modules/ticks-round/bin/ticks.js",
+    "to": "755"
+   }
+  ],
+  "expect": {
+   "again": true,
+   "refused": [],
+   "why": "A package inside another one brings a program, and its link lies in a second .bin folder in there, just where npm makes it."
+  }
+ },
+ {
+  "id": "g008",
+  "name": "node_modules",
+  "npm": {
+   "packages": {
+    "tinta-core": "1.8.0"
+   },
+   "app": {
+    "bundleDependencies": [
+     "tinta-core"
+    ]
+   },
+   "years": 0.3
+  },
+  "files": [],
+  "expect": {
+   "again": false,
+   "refused": [],
+   "why": "The author now sends this package along inside the own one, and npm notes that in its list in the folder, which does not say so yet."
+  }
+ },
+ {
+  "id": "g009",
+  "name": "node_modules",
+  "npm": {
+   "packages": {
+    "XMLHarbor": "0.3.7",
+    "Cartouche": "1.1.0"
+   },
+   "years": 7.5
+  },
+  "files": [],
+  "expect": {
+   "again": true,
+   "refused": [],
+   "why": "Old packages have capitals in their names, and npm keeps them as they are."
+  }
+ },
+ {
+  "id": "g010",
+  "name": "node_modules",
+  "npm": {
+   "packages": {
+    "glyph-cutter-gnu": "0.5.1"
+   },
+   "says": {
+    "glyph-cutter-gnu": {
+     "libc": [
+      "glibc"
+     ]
+    }
+   },
+   "years": 0.6
+  },
+  "files": [],
+  "expect": {
+   "again": false,
+   "refused": [],
+   "why": "The package says that it needs a system library of Linux, which a Mac cannot name, so npm refuses to install it here."
+  }
+ },
+ {
+  "id": "g011",
+  "name": "Diplomarbeit",
+  "files": [
+   {
+    "years": 5.5,
+    "path": "kapitel 1.tex",
+    "size": 18200
+   },
+   {
+    "years": 5.5,
+    "path": "kapitel 2.tex",
+    "size": 22100
+   }
+  ],
+  "beside": [
+   "Diplomarbeit.tar.gz"
+  ],
+  "expect": {
+   "again": false,
+   "refused": [],
+   "why": "There is only an archive of another kind beside the folder, and the three cases know only a zip."
+  }
+ },
+ {
+  "id": "g012",
+  "name": "node_modules",
+  "npm": {
+   "packages": {
+    "rope-knots": "1.0.0",
+    "harness-fit": "2.0.0"
+   },
+   "years": 1.1
+  },
+  "files": [],
+  "extras": [
+   {
+    "do": "empty",
+    "path": "harness-fit/node_modules"
+   }
+  ],
+  "expect": {
+   "again": false,
+   "refused": [],
+   "why": "An inner package moved up when npm was updated, and the empty node_modules in which it lay is still there."
+  }
+ },
+ {
+  "id": "g013",
+  "name": "node_modules",
+  "npm": {
+   "packages": {
+    "greet-lines": "2.6.1"
+   },
+   "app": {
+    "dependencies": {
+     "greet-lines": "latest"
+    }
+   },
+   "years": 0.8
+  },
+  "files": [],
+  "expect": {
+   "again": true,
+   "refused": [],
+   "why": "The project asks for the latest version, and for npm the one in the lock file is good enough for that word."
+  }
+ },
+ {
+  "id": "g014",
+  "name": "B\u00fccherregal",
+  "files": [
+   {
+    "years": 7.7,
+    "path": "M\u00e4rchen.txt",
+    "text": "Drei B\u00e4nde\ngestern Garten Tisch gestern Abend Tisch klein klein rund Papier Fenster vielleicht gestern rund klein Garten Tisch morgen heute Abend langsam Abend Regen Garten heute Fenster Papier langsam gestern Tisch Abend gestern Fenster Abend Garten wieder gestern langsam Fenster Papier\n"
+   },
+   {
+    "years": 7.7,
+    "path": "Reise.txt",
+    "text": "Zwei Karten\nlangsam morgen morgen wieder Regen rund Papier wieder Fenster Garten klein Bahnhof Tisch heute langsam Bahnhof Regen gestern rund heute Abend rund rund klein heute Fenster Fenster vielleicht wieder Tisch Garten Abend rund Papier Garten langsam Regen wieder langsam Abend rund Tisch vielleicht Abend gestern Papier Bahnhof klein Garten Abend Papier heute Garten\n"
+   }
+  ],
+  "beside": [
+   {
+    "years": 7.7,
+    "path": "B\u00fccherregal.zip",
+    "text": "PK\u0003\u0004\u0014\u0000\u0000\b\u0000\u0000\u0000`!\\=(&_\"\u0001\u0000\u0000\"\u0001\u0000\u0000\u0019\u0000\u0000\u0000B\u00fccherregal/M\u00e4rchen.txtDrei B\u00e4nde\ngestern Garten Tisch gestern Abend Tisch klein klein rund Papier Fenster vielleicht gestern rund klein Garten Tisch morgen heute Abend langsam Abend Regen Garten heute Fenster Papier langsam gestern Tisch Abend gestern Fenster Abend Garten wieder gestern langsam Fenster Papier\nPK\u0003\u0004\u0014\u0000\u0000\b\u0000\u0000\u0000`!\\v\\^;u\u0001\u0000\u0000u\u0001\u0000\u0000\u0016\u0000\u0000\u0000B\u00fccherregal/Reise.txtZwei Karten\nlangsam morgen morgen wieder Regen rund Papier wieder Fenster Garten klein Bahnhof Tisch heute langsam Bahnhof Regen gestern rund heute Abend rund rund klein heute Fenster Fenster vielleicht wieder Tisch Garten Abend rund Papier Garten langsam Regen wieder langsam Abend rund Tisch vielleicht Abend gestern Papier Bahnhof klein Garten Abend Papier heute Garten\nPK\u0001\u00022\u000b\u0014\u0000\u0000\b\u0000\u0000\u0000`!\\=(&_\"\u0001\u0000\u0000\"\u0001\u0000\u0000\u0019\u0000\t\u0000\u0000\u0000\u0000\u0000\u0000\u0000 \u0000\u0000\u0000\u0000\u0000\u0000\u0000B\u00fccherregal/M\u00e4rchen.txtUT\u0005\u0000\u0003aaaaPK\u0001\u00022\u000b\u0014\u0000\u0000\b\u0000\u0000\u0000`!\\v\\^;u\u0001\u0000\u0000u\u0001\u0000\u0000\u0016\u0000l\u0000\u0000\u0000\u0000\u0000\u0000\u0000 \u0000\u0000\u0000Y\u0001\u0000\u0000B\u00fccherregal/Reise.txtUT\u0005\u0000\u0003aaaaUT\u0005\u0000\u0003aaaaUT\u0005\u0000\u0003aaaaUT\u0005\u0000\u0003aaaaUT\u0005\u0000\u0003aaaaUT\u0005\u0000\u0003aaaaUT\u0005\u0000\u0003aaaaUT\u0005\u0000\u0003aaaaUT\u0005\u0000\u0003aaaaUT\u0005\u0000\u0003aaaaUT\u0005\u0000\u0003aaaaUT\u0005\u0000\u0003aaaaPK\u0005\u0006\u0000\u0000\u0000\u0000\u0002\u0000\u0002\u0000\u0000\u0001\u0000\u0000\u0002\u0003\u0000\u0000\u0000\u0000"
+   }
+  ],
+  "expect": {
+   "again": false,
+   "refused": [],
+   "why": "The zip calls itself one of an early Windows program, and for this one number unzip reads the accents wrongly."
+  }
+ },
+ {
+  "id": "g015",
+  "name": "__pycache__",
+  "files": [
+   {
+    "years": 3.3,
+    "path": "prislista.cpython-312.pyc",
+    "compiled_from": "prislista.py"
+   }
+  ],
+  "beside": [
+   {
+    "years": 3.3,
+    "path": "prislista.py",
+    "text": "\ufeff# -*- coding: latin-1 -*-\nVAROR = 18\n"
+   }
+  ],
+  "expect": {
+   "again": false,
+   "refused": [],
+   "why": "The script begins with the mark of one kind of letters and then names another, and Python refuses such a contradiction."
+  }
+ },
+ {
+  "id": "g016",
+  "name": "\u0e23\u0e39\u0e1b\u0e04\u0e23\u0e2d\u0e1a\u0e04\u0e23\u0e31\u0e27",
+  "files": [
+   {
+    "years": 0.9,
+    "path": "\u0e2a\u0e07\u0e01\u0e23\u0e32\u0e19\u0e15\u0e4c 2566.jpg",
+    "size": 30100
+   },
+   {
+    "years": 0.9,
+    "path": "\u05de\u05e9\u05e4\u05d7\u05d4.jpg",
+    "size": 28211
+   },
+   {
+    "years": 0.9,
+    "path": "\ud560\uba38\ub2c8 .jpg",
+    "size": 19870
+   },
+   {
+    "years": 0.9,
+    "path": "12:30 train.jpg",
+    "size": 22456
+   }
+  ],
+  "beside": [
+   {
+    "path": "\u0e23\u0e39\u0e1b\u0e04\u0e23\u0e2d\u0e1a\u0e04\u0e23\u0e31\u0e27.zip",
+    "zip": {}
+   }
+  ],
+  "expect": {
+   "again": true,
+   "refused": [],
+   "why": "The names are in Thai, Hebrew and Korean, with a blank at the end of one and a colon in another, and the zip has them just so."
+  }
+ },
+ {
+  "id": "g017",
+  "name": "weather-mast",
+  "files": [
+   {
+    "years": 0.8,
+    "path": "read.txt",
+    "text": "Every ten minutes\nstation soon friend ticket soon little under quiet river friend window twice later round later under river ticket little paper green little table quiet round ticket ticket friend little window little maybe quiet morning round under little round twice station green station later table morning table little friend soon later table\n"
+   },
+   {
+    "years": 0.8,
+    "path": "start.sh",
+    "text": "#!/bin/sh\necho mast\nriver later morning twice river under maybe later later station soon river\n"
+   },
+   {
+    "years": 0.8,
+    "path": "stop.sh",
+    "text": "#!/bin/sh\necho down\ntwice soon soon morning twice twice paper maybe green green table station little little morning quiet later garden friend garden twice under morning ticket round soon green window green round paper river table paper under ticket paper station round quiet river soon later\n"
+   }
+  ],
+  "beside": [
+   {
+    "years": 0.8,
+    "path": "weather-mast.zip",
+    "text": "PK\u0003\u0004\u0014\u0000\u0000\b\u0000\u0000\u0000`!\\4gH\u0003\\\u0001\u0000\u0000\\\u0001\u0000\u0000\u0015\u0000\u0000\u0000weather-mast/read.txtEvery ten minutes\nstation soon friend ticket soon little under quiet river friend window twice later round later under river ticket little paper green little table quiet round ticket ticket friend little window little maybe quiet morning round under little round twice station green station later table morning table little friend soon later table\nPK\u0003\u0004\u0014\u0000\u0000\b\u0000\u0000\u0000`!\\(\u0006)d_\u0000\u0000\u0000_\u0000\u0000\u0000\u0015\u0000\u0000\u0000weather-mast/start.sh#!/bin/sh\necho mast\nriver later morning twice river under maybe later later station soon river\nPK\u0003\u0004\u0014\u0000\u0000\b\u0000\u0000\u0000`!\\h,\u0017m$\u0001\u0000\u0000$\u0001\u0000\u0000\u0014\u0000\u0000\u0000weather-mast/stop.sh#!/bin/sh\necho down\ntwice soon soon morning twice twice paper maybe green green table station little little morning quiet later garden friend garden twice under morning ticket round soon green window green round paper river table paper under ticket paper station round quiet river soon later\nPK\u0001\u0002\u0014\u0013\u0014\u0000\u0000\b\u0000\u0000\u0000`!\\4gH\u0003\\\u0001\u0000\u0000\\\u0001\u0000\u0000\u0015\u0000\t\u0000\u0000\u0000\u0000\u0000\u0000\u0000 \u0000\u0000\u0000\u0000\u0000\u0000\u0000weather-mast/read.txtUT\u0005\u0000\u0003aaaaPK\u0001\u0002\u0014\u0013\u0014\u0000\u0000\b\u0000\u0000\u0000`!\\(\u0006)d_\u0000\u0000\u0000_\u0000\u0000\u0000\u0015\u0000\t\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\ud04f\u0001\u0000\u0000weather-mast/start.shUT\u0005\u0000\u0003aaaaPK\u0001\u0002\u0014\u0013\u0014\u0000\u0000\b\u0000\u0000\u0000`!\\h,\u0017m$\u0001\u0000\u0000$\u0001\u0000\u0000\u0014\u0000-\u0000\u0000\u0000\u0000\u0000\u0000\u0000 \u0000\u0000\u0000!\u0002\u0000\u0000weather-mast/stop.shUT\u0005\u0000\u0003aaaaUT\u0005\u0000\u0003aaaaUT\u0005\u0000\u0003aaaaUT\u0005\u0000\u0003aaaaUT\u0005\u0000\u0003aaaaPK\u0005\u0006\u0000\u0000\u0000\u0000\u0003\u0000\u0003\u0000\u0007\u0001\u0000\u0000w\u0003\u0000\u0000\u0000\u0000"
+   }
+  ],
+  "extras": [
+   {
+    "do": "mode",
+    "path": "start.sh",
+    "to": "755"
+   }
+  ],
+  "expect": {
+   "again": false,
+   "refused": [],
+   "why": "The zip says that it was packed by a program for the Mac, and then unzip does not make the script startable as ditto does and as it is here."
+  }
+ },
+ {
+  "id": "g018",
+  "name": "node_modules",
+  "npm": {
+   "packages": {
+    "grid-paper": "1.2.0",
+    "ink-line": "0.3.3"
+   },
+   "without": [
+    "package.json"
+   ],
+   "years": 1.0
+  },
+  "files": [],
+  "beside": [
+   {
+    "years": 1.0,
+    "path": "package.json",
+    "text": "{\n\t\"name\": \"app\",\n\t\"version\": \"1.0.0\",\n\t\"dependencies\": {\n\t\t\"grid-paper\": \"1.2.0\",\n\t\t\"ink-line\": \"0.3.3\"\n\t}\n}\n"
+   }
+  ],
+  "expect": {
+   "again": false,
+   "refused": [],
+   "why": "An editor turned the blanks in package.json into tabs after the installation, and npm writes its own list in the folder in the same style as that file."
+  }
+ },
+ {
+  "id": "g019",
+  "name": "node_modules",
+  "npm": {
+   "packages": {
+    "bon-de-commande": "1.3.0",
+    "prix-ttc": "0.7.0"
+   },
+   "app": {
+    "dependencies": {
+     "bon-de-commande": "^1.3.0"
+    }
+   },
+   "says": {
+    "bon-de-commande": {
+     "dependencies": {
+      "prix-ttc": "^0.7.0"
+     }
+    }
+   },
+   "years": 0.3
+  },
+  "files": [],
+  "beside": [
+   {
+    "years": 0.3,
+    "path": ".npmrc",
+    "text": "dry-run=true\n"
+   }
+  ],
+  "expect": {
+   "again": false,
+   "refused": [],
+   "why": "A settings file tells npm to only say what it would do, so it installs nothing."
+  }
+ },
+ {
+  "id": "g020",
+  "name": "__pycache__",
+  "files": [
+   {
+    "years": 0.8,
+    "path": "\u0e19\u0e49\u0e33\u0e17\u0e48\u0e27\u0e21.cpython-312.pyc",
+    "compiled_from": "\u0e19\u0e49\u0e33\u0e17\u0e48\u0e27\u0e21.py"
+   }
+  ],
+  "beside": [
+   {
+    "years": 0.8,
+    "path": "\u0e19\u0e49\u0e33\u0e17\u0e48\u0e27\u0e21.py",
+    "text": "LEVEL = 2\n"
+   }
+  ],
+  "expect": {
+   "again": false,
+   "refused": [],
+   "why": "One sign in this Thai name is taken apart by Python when it imports, and then it finds no script of the name."
+  }
+ },
+ {
+  "id": "g021",
+  "name": "__pycache__",
+  "files": [
+   {
+    "years": 4.4,
+    "path": "recettes.cpython-312.pyc",
+    "compiled_from": "recettes.py"
+   }
+  ],
+  "beside": [
+   {
+    "years": 4.4,
+    "path": "recettes.py",
+    "text": "# -*- coding: latin-1 -*-\nPLAT = 'cr\u00e8me'\n"
+   }
+  ],
+  "expect": {
+   "again": true,
+   "refused": [],
+   "why": "The script says that it uses an older kind of letters than it does, and Python takes it at its word both times."
+  }
+ },
+ {
+  "id": "g022",
+  "name": "Enregistrements chorale",
+  "files": [
+   {
+    "years": 2.7,
+    "path": "liste.txt",
+    "text": "Kyrie\nGloria\n"
+   },
+   {
+    "years": 2.7,
+    "path": "kyrie.m4a",
+    "size": 41000
+   },
+   {
+    "years": 2.7,
+    "path": "gloria.m4a",
+    "size": 39000
+   }
+  ],
+  "beside": [
+   {
+    "path": "Enregistrements chorale.zip",
+    "zip": {
+     "leave_out": [
+      "gloria.m4a",
+      "kyrie.m4a"
+     ]
+    }
+   }
+  ],
+  "expect": {
+   "again": false,
+   "refused": [],
+   "why": "Only the list of the recordings was packed, not the recordings."
+  }
+ },
+ {
+  "id": "g023",
+  "name": "demo scene 1992",
+  "files": [
+   {
+    "years": 11,
+    "path": "intro.txt",
+    "text": "Press fire\nmaybe table under quiet under green green morning round\n"
+   },
+   {
+    "years": 11,
+    "path": "credits.txt",
+    "text": "Music by the cat\nlittle round round friend twice ticket little later river little river\n"
+   }
+  ],
+  "beside": [
+   {
+    "years": 11,
+    "path": "demo scene 1992.zip",
+    "text": "PK\u0003\u0004\u0014\u0000\u0000\b\u0000\u0000\u0000`!\\\u001a4E4C\u0000\u0000\u0000C\u0000\u0000\u0000\u0019\u0000\u0000\u0000demo scene 1992/intro.txtPress fire\nmaybe table under quiet under green green morning round\nPK\u0003\u0004\u0014\u0000\u0000\b\u0000\u0000\u0000`!\\~\u0015\\~X\u0000\u0000\u0000X\u0000\u0000\u0000\u001b\u0000\u0000\u0000demo scene 1992/credits.txtMusic by the cat\nlittle round round friend twice ticket little later river little river\nPK\u0001\u0002\u0014\u0001\u0014\u0000\u0000\b\u0000\u0000\u0000`!\\\u001a4E4C\u0000\u0000\u0000C\u0000\u0000\u0000\u0019\u0000\t\u0000\u0000\u0000\u0000\u0000\u0000\u0000 \u0000\u0000\u0000\u0000\u0000\u0000\u0000demo scene 1992/intro.txtUT\u0005\u0000\u0003aaaaPK\u0001\u0002\u0014\u0001\u0014\u0000\u0000\b\u0000\u0000\u0000`!\\~\u0015\\~X\u0000\u0000\u0000X\u0000\u0000\u0000\u001b\u0000l\u0000\u0000\u0000\u0000\u0000\u0000\u0000 \u0000\u0000\u0000z\u0000\u0000\u0000demo scene 1992/credits.txtUT\u0005\u0000\u0003aaaaUT\u0005\u0000\u0003aaaaUT\u0005\u0000\u0003aaaaUT\u0005\u0000\u0003aaaaUT\u0005\u0000\u0003aaaaUT\u0005\u0000\u0003aaaaUT\u0005\u0000\u0003aaaaUT\u0005\u0000\u0003aaaaUT\u0005\u0000\u0003aaaaUT\u0005\u0000\u0003aaaaUT\u0005\u0000\u0003aaaaUT\u0005\u0000\u0003aaaaPK\u0005\u0006\u0000\u0000\u0000\u0000\u0002\u0000\u0002\u0000\u0005\u0001\u0000\u0000\u000b\u0001\u0000\u0000\u0000\u0000"
+   }
+  ],
+  "expect": {
+   "again": false,
+   "refused": [],
+   "why": "The zip was packed on an Amiga, whose rights unzip reads in another way, so nobody could read the files it makes."
+  }
+ },
+ {
+  "id": "g024",
+  "name": "node_modules",
+  "npm": {
+   "packages": {
+    "lotto-draw": "1.0.0",
+    "shuffle-fair": "2.4.0"
+   },
+   "app": {
+    "dependencies": {
+     "lotto-draw": "^1.0.0"
+    }
+   },
+   "says": {
+    "lotto-draw": {
+     "dependencies": {
+      "shuffle-fair": "^2.4.0"
+     }
+    }
+   },
+   "years": 1.7
+  },
+  "files": [],
+  "beside": [
+   {
+    "years": 1.7,
+    "path": ".npmrc",
+    "text": "# the usual one, written out\nregistry=https://registry.npmjs.org/\n"
+   }
+  ],
+  "expect": {
+   "again": true,
+   "refused": [],
+   "why": "The settings file names the registry that npm uses anyway."
+  }
+ },
+ {
+  "id": "g025",
+  "name": "relay-station",
+  "files": [
+   {
+    "years": 0.7,
+    "path": "relay.conf",
+    "text": "retry 3\nmaybe twice twice maybe twice paper little friend friend soon\n"
+   },
+   {
+    "years": 0.7,
+    "path": "notes.txt",
+    "text": "Roof key at the desk\npaper later table station quiet maybe morning green friend garden maybe under\n"
+   }
+  ],
+  "beside": [
+   {
+    "years": 0.7,
+    "path": "relay-station.zip",
+    "text": "PK\u0003\u0004\u0014\u0000\u0000\b\u0000\u0000\u0000`!\\QJ<pF\u0000\u0000\u0000F\u0000\u0000\u0000\u0018\u0000\u0000\u0000relay-station/relay.confretry 3\nmaybe twice twice maybe twice paper little friend friend soon\nPK\u0003\u0004\u0014\u0000\u0000\b\u0000\u0000\u0000`!\\>\bz\tc\u0000\u0000\u0000c\u0000\u0000\u0000\u0017\u0000\u0000\u0000relay-station/notes.txtRoof key at the desk\npaper later table station quiet maybe morning green friend garden maybe under\nPK\u0001\u0002\u001e\u0003\u0014\u0000\u0000\b\u0000\u0000\u0000`!\\QJ<pF\u0000\u0000\u0000F\u0000\u0000\u0000\u0018\u0000\t\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u1d01\u0000\u0000\u0000\u0000relay-station/relay.confUT\u0005\u0000\u0003aaaaPK\u0001\u0002\u001e\u0003\u0014\u0000\u0000\b\u0000\u0000\u0000`!\\>\bz\tc\u0000\u0000\u0000c\u0000\u0000\u0000\u0017\u0000l\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u1901|\u0000\u0000\u0000relay-station/notes.txtUT\u0005\u0000\u0003aaaaUT\u0005\u0000\u0003aaaaUT\u0005\u0000\u0003aaaaUT\u0005\u0000\u0003aaaaUT\u0005\u0000\u0003aaaaUT\u0005\u0000\u0003aaaaUT\u0005\u0000\u0003aaaaUT\u0005\u0000\u0003aaaaUT\u0005\u0000\u0003aaaaUT\u0005\u0000\u0003aaaaUT\u0005\u0000\u0003aaaaUT\u0005\u0000\u0003aaaaPK\u0005\u0006\u0000\u0000\u0000\u0000\u0002\u0000\u0002\u0000\u0000\u0001\u0000\u0000\u0014\u0001\u0000\u0000\u0000\u0000"
+   }
+  ],
+  "expect": {
+   "again": false,
+   "refused": [],
+   "why": "The zip from a Linux computer lets the group change one file, and the copy here lost that right on the way."
+  }
+ },
+ {
+  "id": "g026",
+  "name": "museum shop",
+  "files": [
+   {
+    "years": 1.0,
+    "path": "cards.txt",
+    "text": "Ten sorts\nticket table station river ticket paper window table ticket little garden green soon river round little quiet station morning river table maybe later ticket soon morning station little garden maybe ticket river green little little soon later soon station\n"
+   },
+   {
+    "years": 1.0,
+    "path": "mugs.txt",
+    "text": "Two sorts\ngarden later little river round station paper table round paper round later station green maybe soon river paper river round later little friend morning station garden paper round friend garden friend later green river quiet morning soon round maybe ticket\n"
+   },
+   {
+    "years": 1.0,
+    "path": "posters.txt",
+    "text": "Rolled\nlittle quiet soon garden ticket morning later window garden ticket green garden maybe ticket river\n"
+   }
+  ],
+  "beside": [
+   {
+    "years": 1.0,
+    "path": "museum shop.zip",
+    "text": "PK\u0003\u0004\u0014\u0000\u0000\b\u0000\u0000\u0000`!\\c.z\u0000\t\u0001\u0000\u0000\t\u0001\u0000\u0000\u0015\u0000\u0000\u0000museum shop/cards.txtTen sorts\nticket table station river ticket paper window table ticket little garden green soon river round little quiet station morning river table maybe later ticket soon morning station little garden maybe ticket river green little little soon later soon station\nPK\u0003\u0004\u0014\u0000\u0000\b\u0000\u0000\u0000`!\\\u0015!\u0013k\u000b\u0001\u0000\u0000\u000b\u0001\u0000\u0000\u0014\u0000\u0000\u0000museum shop/mugs.txtTwo sorts\ngarden later little river round station paper table round paper round later station green maybe soon river paper river round later little friend morning station garden paper round friend garden friend later green river quiet morning soon round maybe ticket\nPK\u0003\u0004\u0014\u0000\u0000\b\u0000\u0000\u0000`!\\yd7\u001ej\u0000\u0000\u0000j\u0000\u0000\u0000\u0017\u0000\u0000\u0000museum shop/posters.txtRolled\nlittle quiet soon garden ticket morning later window garden ticket green garden maybe ticket river\nPK\u0001\u0002\u001e\u0003\u0014\u0000\u0000\b\u0000\u0000\u0000`!\\yd7\u001ej\u0000\u0000\u0000j\u0000\u0000\u0000\u0017\u0000$\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u1901y\u0002\u0000\u0000museum shop/posters.txtUT\u0005\u0000\u0003aaaaUT\u0005\u0000\u0003aaaaUT\u0005\u0000\u0003aaaaUT\u0005\u0000\u0003aaaaPK\u0001\u0002\u001e\u0003\u0014\u0000\u0000\b\u0000\u0000\u0000`!\\c.z\u0000\t\u0001\u0000\u0000\t\u0001\u0000\u0000\u0015\u0000\t\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u1901\u0000\u0000\u0000\u0000museum shop/cards.txtUT\u0005\u0000\u0003aaaaPK\u0001\u0002\u001e\u0003\u0014\u0000\u0000\b\u0000\u0000\u0000`!\\\u0015!\u0013k\u000b\u0001\u0000\u0000\u000b\u0001\u0000\u0000\u0014\u0000\t\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u1901<\u0001\u0000\u0000museum shop/mugs.txtUT\u0005\u0000\u0003aaaaPK\u0005\u0006\u0000\u0000\u0000\u0000\u0003\u0000\u0003\u0000\u0000\u0001\u0000\u0000\u0018\u0003\u0000\u0000\u0000\u0000"
+   }
+  ],
+  "expect": {
+   "again": true,
+   "refused": [],
+   "why": "The index of the zip lists the files in another order than they lie in it, and both programs find each one."
+  }
+ },
+ {
+  "id": "g027",
+  "name": "harbour-config",
+  "files": [
+   {
+    "years": 1.2,
+    "path": "ports.conf",
+    "text": "listen 8080\nunder station ticket paper twice round table station ticket under round quiet maybe quiet under quiet morning twice twice garden green station garden friend little ticket river river green window later quiet under maybe quiet river table table under morning maybe friend quiet later green garden\n"
+   },
+   {
+    "years": 1.2,
+    "path": "secret-names.txt",
+    "text": "the cat and the boat\nmaybe river morning maybe friend twice ticket soon later river window little\n"
+   },
+   {
+    "years": 1.2,
+    "path": "crew.txt",
+    "text": "six people\nround soon table window morning paper paper station soon river little station maybe under round twice river green under river under ticket quiet morning quiet green soon under round morning station paper table later morning little paper friend station twice under garden station little\n"
+   },
+   {
+    "years": 1.2,
+    "path": "open.txt",
+    "text": "for all\ngarden garden ticket quiet window soon morning morning green paper green river window later\n"
+   }
+  ],
+  "beside": [
+   {
+    "years": 1.2,
+    "path": "harbour-config.zip",
+    "text": "PK\u0003\u0004\u0014\u0000\u0000\b\u0000\u0000\u0000`!\\W \u001b~4\u0001\u0000\u00004\u0001\u0000\u0000\u0019\u0000\u0000\u0000harbour-config/ports.conflisten 8080\nunder station ticket paper twice round table station ticket under round quiet maybe quiet under quiet morning twice twice garden green station garden friend little ticket river river green window later quiet under maybe quiet river table table under morning maybe friend quiet later green garden\nPK\u0003\u0004\u0014\u0000\u0000\b\u0000\u0000\u0000`!\\u8ypb\u0000\u0000\u0000b\u0000\u0000\u0000\u001f\u0000\u0000\u0000harbour-config/secret-names.txtthe cat and the boat\nmaybe river morning maybe friend twice ticket soon later river window little\nPK\u0003\u0004\u0014\u0000\u0000\b\u0000\u0000\u0000`!\\o>>?)\u0001\u0000\u0000)\u0001\u0000\u0000\u0017\u0000\u0000\u0000harbour-config/crew.txtsix people\nround soon table window morning paper paper station soon river little station maybe under round twice river green under river under ticket quiet morning quiet green soon under round morning station paper table later morning little paper friend station twice under garden station little\nPK\u0003\u0004\u0014\u0000\u0000\b\u0000\u0000\u0000`!\\\u001e\t[Od\u0000\u0000\u0000d\u0000\u0000\u0000\u0017\u0000\u0000\u0000harbour-config/open.txtfor all\ngarden garden ticket quiet window soon morning morning green paper green river window later\nPK\u0001\u0002\u001e\u0003\u0014\u0000\u0000\b\u0000\u0000\u0000`!\\W \u001b~4\u0001\u0000\u00004\u0001\u0000\u0000\u0019\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u1d01\u0000\u0000\u0000\u0000harbour-config/ports.confPK\u0001\u0002\u001e\u0003\u0014\u0000\u0000\b\u0000\u0000\u0000`!\\u8ypb\u0000\u0000\u0000b\u0000\u0000\u0000\u001f\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u1001k\u0001\u0000\u0000harbour-config/secret-names.txtPK\u0001\u0002\u001e\u0003\u0014\u0000\u0000\b\u0000\u0000\u0000`!\\o>>?)\u0001\u0000\u0000)\u0001\u0000\u0000\u0017\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u1801\n\u0002\u0000\u0000harbour-config/crew.txtPK\u0001\u0002\u001e\u0003\u0014\u0000\u0000\b\u0000\u0000\u0000`!\\\u001e\t[Od\u0000\u0000\u0000d\u0000\u0000\u0000\u0017\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u1d81h\u0003\u0000\u0000harbour-config/open.txtPK\u0005\u0006\u0000\u0000\u0000\u0000\u0004\u0000\u0004\u0000\u001e\u0001\u0000\u0000\u0001\u0004\u0000\u0000\u0000\u0000"
+   }
+  ],
+  "extras": [
+   {
+    "do": "mode",
+    "path": "ports.conf",
+    "to": "664"
+   },
+   {
+    "do": "mode",
+    "path": "secret-names.txt",
+    "to": "600"
+   },
+   {
+    "do": "mode",
+    "path": "crew.txt",
+    "to": "640"
+   },
+   {
+    "do": "mode",
+    "path": "open.txt",
+    "to": "666"
+   }
+  ],
+  "expect": {
+   "again": true,
+   "refused": [],
+   "why": "The zip from Linux says who may read and write each file, and the files here have just these rights."
+  }
+ },
+ {
+  "id": "g028",
+  "name": "node_modules",
+  "npm": {
+   "packages": {
+    "shop-window": "2.0.5",
+    "price-tag-view": "1.0.2"
+   },
+   "app": {
+    "dependencies": {
+     "shop-window": "^2.0.5"
+    }
+   },
+   "says": {
+    "shop-window": {
+     "dependencies": {
+      "price-tag-view": "^1.0.2"
+     }
+    }
+   },
+   "years": 0.9
+  },
+  "files": [],
+  "beside": [
+   {
+    "years": 0.9,
+    "path": ".npmrc",
+    "text": "workspace=web\n"
+   }
+  ],
+  "expect": {
+   "again": false,
+   "refused": [],
+   "why": "The settings file names a part of the project called web, which is gone, and npm stops at that."
+  }
+ },
+ {
+  "id": "g029",
+  "name": "node_modules",
+  "npm": {
+   "packages": {
+    "saft-regler": "1.0.8"
+   },
+   "years": 3.1
+  },
+  "files": [],
+  "beside": [
+   {
+    "years": 3.1,
+    "path": "yarn.lock",
+    "text": "# yarn lockfile v1\n\n\nsaft-regler@^1.0.7:\n  version \"1.0.7\"\n"
+   }
+  ],
+  "expect": {
+   "again": true,
+   "refused": [],
+   "why": "An old yarn.lock was left beside the folder, but npm goes by its own lock file when there is one."
+  }
+ },
+ {
+  "id": "g030",
+  "name": "node_modules",
+  "npm": {
+   "packages": {
+    "marble-run": "2.3.0"
+   },
+   "years": 1.5
+  },
+  "files": [],
+  "extras": [
+   {
+    "do": "link",
+    "path": ".bin/marble-old",
+    "to": "../marble-old/cli.js"
+   }
+  ],
+  "expect": {
+   "again": false,
+   "refused": [],
+   "why": "The link in .bin leads to a package that was removed, and npm would not make it."
+  }
+ },
+ {
+  "id": "g031",
+  "name": "node_modules",
+  "npm": {
+   "packages": {
+    "slow-cooker": "3.0.0"
+   },
+   "years": 0.8
+  },
+  "files": [
+   {
+    "years": 0.8,
+    "path": ".package-lock.json.2866518810",
+    "text": "{\n  \"name\": \"app\",\n  \"version\": \"1.0.0\",\n  \"lockfileVersion\": 3,\n  \"requi"
+   }
+  ],
+  "expect": {
+   "again": false,
+   "refused": [],
+   "why": "npm was cut off while it wrote its list, and a half-written second one lies here."
+  }
+ },
+ {
+  "id": "g032",
+  "name": "__pycache__",
+  "files": [
+   {
+    "years": 2.6,
+    "path": "tides.cpython-312.pyc",
+    "compiled_from": "tides.py"
+   }
+  ],
+  "beside": [
+   {
+    "years": 2.6,
+    "path": "tides.py",
+    "text": "def high(day):\n    return day * 24.84 % 24\n"
+   },
+   {
+    "years": 2.6,
+    "path": "tides.pyc",
+    "text": "left by an old Python"
+   },
+   {
+    "years": 2.6,
+    "path": "tides.cpython-39-darwin.so",
+    "text": "machine code for Python 3.9"
+   },
+   {
+    "years": 2.6,
+    "path": "tides.pyd",
+    "text": "machine code for Windows"
+   }
+  ],
+  "expect": {
+   "again": true,
+   "refused": [],
+   "why": "The files beside the script are a compiled one of old Python and machine code for another Python and for Windows, and an import takes the script before them."
+  }
+ },
+ {
+  "id": "g033",
+  "name": "node_modules",
+  "npm": {
+   "packages": {},
+   "years": 1.9
+  },
+  "files": [],
+  "expect": {
+   "again": false,
+   "refused": [],
+   "why": "The project has no packages any more, and then npm makes no folder at all, not even one with its list."
+  }
+ },
+ {
+  "id": "g034",
+  "name": "drone survey",
+  "files": [
+   {
+    "years": 0.9,
+    "path": "north.txt",
+    "text": "Wind from the west\nmorning station table paper\n"
+   },
+   {
+    "years": 0.9,
+    "path": "south.txt",
+    "text": "No wind\nunder little maybe table window round green later window later little maybe river round river paper friend friend green quiet maybe round ticket window garden morning river garden green river table soon garden ticket station ticket window later later garden round quiet garden soon later friend later maybe quiet twice station window quiet ticket little little morning\n"
+   }
+  ],
+  "beside": [
+   {
+    "years": 0.9,
+    "path": "drone survey.zip",
+    "text": "PK\u0003\u0004\u0014\u0000\u0000\b\u0000\u0000\u0000`!\\~\u0003A\u0011/\u0000\u0000\u0000/\u0000\u0000\u0000\u0016\u0000\u0000\u0000drone survey/north.txtWind from the west\nmorning station table paper\nPK\u0003\u0004\u0014\u0000\u0000\b\u0000\u0000\u0000`!\\Ax%7y\u0001\u0000\u0000y\u0001\u0000\u0000\u0016\u0000\u0000\u0000drone survey/south.txtNo wind\nunder little maybe table window round green later window later little maybe river round river paper friend friend green quiet maybe round ticket window garden morning river garden green river table soon garden ticket station ticket window later later garden round quiet garden soon later friend later maybe quiet twice station window quiet ticket little little morning\nPK\u0001\u0002\u001e\u0003\u0014\u0000\u0000\b\u0000\u0000\u0000`!\\~\u0003A\u0011/\u0000\u0000\u0000/\u0000\u0000\u0000\u0016\u0000\t\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u1901\u0000\u0000\u0000\u0000drone survey/north.txtUT\u0005\u0000\u0003aaaaPK\u0001\u0002\u001e\u0003\u0014\u0000\u0000\b\u0000\u0000\u0000`!\\Ax%7y\u0001\u0000\u0000y\u0001\u0000\u0000\u0016\u0000u\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u1901c\u0000\u0000\u0000drone survey/south.txtUT\u0005\u0000\u0003aaaaUT\u0005\u0000\u0003aaaaUT\u0005\u0000\u0003aaaaUT\u0005\u0000\u0003aaaaUT\u0005\u0000\u0003aaaaUT\u0005\u0000\u0003aaaaUT\u0005\u0000\u0003aaaaUT\u0005\u0000\u0003aaaaUT\u0005\u0000\u0003aaaaUT\u0005\u0000\u0003aaaaUT\u0005\u0000\u0003aaaaUT\u0005\u0000\u0003aaaaUT\u0005\u0000\u0003aaaaPK\u0005\u0006\u0001\u0000\u0001\u0000\u0002\u0000\u0002\u0000\u0006\u0001\u0000\u0000\u0010\u0002\u0000\u0000\u0000\u0000"
+   }
+  ],
+  "expect": {
+   "again": false,
+   "refused": [],
+   "why": "This is the last piece of a zip cut in several, the others are gone, and unzip warns that parts may be missing."
+  }
+ },
+ {
+  "id": "g035",
+  "name": "__pycache__",
+  "files": [
+   {
+    "years": 0.3,
+    "path": "__hello__.cpython-312.pyc",
+    "compiled_from": "__hello__.py"
+   }
+  ],
+  "beside": [
+   {
+    "years": 0.3,
+    "path": "__hello__.py",
+    "text": "TEXT = 'hello'\n"
+   }
+  ],
+  "expect": {
+   "again": false,
+   "refused": [],
+   "why": "Python has a tiny test program of this name built in, and takes that instead of the script."
+  }
+ },
+ {
+  "id": "g036",
+  "name": "node_modules",
+  "npm": {
+   "packages": {
+    "kortlek": "6.0.0",
+    "blanda": "1.0.0"
+   },
+   "app": {
+    "dependencies": {
+     "kortlek": "^6.0.0"
+    }
+   },
+   "says": {
+    "kortlek": {
+     "dependencies": {
+      "blanda": "^1.0.0"
+     }
+    }
+   },
+   "years": 1.2
+  },
+  "files": [],
+  "beside": [
+   {
+    "years": 1.2,
+    "path": ".npmrc",
+    "text": "location=global\n"
+   }
+  ],
+  "expect": {
+   "again": false,
+   "refused": [],
+   "why": "A settings file makes every npm command work on the whole Mac, and npm ci refuses that."
+  }
+ },
+ {
+  "id": "g037",
+  "name": "node_modules",
+  "npm": {
+   "packages": {
+    "faktura-cli": "4.0.2"
+   },
+   "bin": {
+    "faktura-cli": {
+     "faktura": "bin/faktura.js"
+    }
+   },
+   "years": 2.3
+  },
+  "files": [
+   {
+    "years": 2.3,
+    "path": "faktura-cli/bin/faktura.js",
+    "text": "\ufeff#!/usr/bin/env node\r\nconsole.log('faktura')\r\n",
+    "packed": true
+   }
+  ],
+  "expect": {
+   "again": true,
+   "refused": [],
+   "why": "An invisible mark stands before the first line of the program, so npm does not see a starting line there and leaves its Windows line ends alone."
+  }
+ },
+ {
+  "id": "g038",
+  "name": "__pycache__",
+  "files": [
+   {
+    "years": 1.0,
+    "path": "meter_log.cpython-312.pyc",
+    "compiled_from": "meter_log.py"
+   }
+  ],
+  "beside": [
+   {
+    "years": 1.0,
+    "path": "meter_log.py",
+    "text": "ROWS = 4\n\u0000\n"
+   }
+  ],
+  "expect": {
+   "again": false,
+   "refused": [],
+   "why": "An empty sign got into the script when the disk failed, and Python compiles no script that holds one."
+  }
+ },
+ {
+  "id": "g039",
+  "name": "cherry prints",
+  "files": [
+   {
+    "years": 0.8,
+    "path": "spring.txt",
+    "text": "Pink\nfriend under under soon river window station quiet friend window garden maybe green soon maybe window round later little round little later paper little maybe twice round quiet station soon twice friend ticket window later maybe little table friend soon quiet little\n"
+   },
+   {
+    "years": 0.8,
+    "path": "autumn.txt",
+    "text": "Red\ngarden quiet later friend under paper soon green under quiet friend maybe round under later morning round soon river soon window station table green later garden under green morning under ticket paper little station river twice quiet twice later morning\n"
+   }
+  ],
+  "beside": [
+   {
+    "years": 0.8,
+    "path": "cherry prints.zip",
+    "text": "PK\u0003\u0004\u0014\u0000\u0000\b\u0000\u0000\u0000`!\\%7%P\u0010\u0001\u0000\u0000\u0010\u0001\u0000\u0000\u0018\u0000\u0000\u0000cherry prints/spring.txtPink\nfriend under under soon river window station quiet friend window garden maybe green soon maybe window round later little round little later paper little maybe twice round quiet station soon twice friend ticket window later maybe little table friend soon quiet little\nPK\u0003\u0004\u0014\u0000\u0000\b\u0000\u0000\u0000`!\\L\u0018KC\u0002\u0001\u0000\u0000\u0002\u0001\u0000\u0000\u0018\u0000\u0000\u0000cherry prints/autumn.txtRed\ngarden quiet later friend under paper soon green under quiet friend maybe round under later morning round soon river soon window station table green later garden under green morning under ticket paper little station river twice quiet twice later morning\nPK\u0003\u0004\u0014\u0000\u0000\b\u0000\u0000\u0000`!\\u}}\u0005R\u0000\u0000\u0000R\u0000\u0000\u0000\u0018\u0000\u0000\u0000__MACOSX/._cherry prints\u0000\u0005\u0016\u0007\u0000\u0002\u0000\u0000Mac OS X 11     \u0000\u0002\u0000\u0000\u0000\t\u0000\u0000\u00002\u0000\u0000\u0000 \u0000\u0000\u0000\u0002\u0000\u0000\u0000R\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0004\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000PK\u0001\u0002\u001e\u0003\u0014\u0000\u0000\b\u0000\u0000\u0000`!\\%7%P\u0010\u0001\u0000\u0000\u0010\u0001\u0000\u0000\u0018\u0000\t\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u1901\u0000\u0000\u0000\u0000cherry prints/spring.txtUT\u0005\u0000\u0003aaaaPK\u0001\u0002\u001e\u0003\u0014\u0000\u0000\b\u0000\u0000\u0000`!\\L\u0018KC\u0002\u0001\u0000\u0000\u0002\u0001\u0000\u0000\u0018\u0000\t\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u1901F\u0001\u0000\u0000cherry prints/autumn.txtUT\u0005\u0000\u0003aaaaPK\u0001\u0002\u001e\u0003\u0014\u0000\u0000\b\u0000\u0000\u0000`!\\u}}\u0005R\u0000\u0000\u0000R\u0000\u0000\u0000\u0018\u0000$\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u1901~\u0002\u0000\u0000__MACOSX/._cherry printsUT\u0005\u0000\u0003aaaaUT\u0005\u0000\u0003aaaaUT\u0005\u0000\u0003aaaaUT\u0005\u0000\u0003aaaaPK\u0005\u0006\u0000\u0000\u0000\u0000\u0003\u0000\u0003\u0000\b\u0001\u0000\u0000\u0006\u0003\u0000\u0000\u0000\u0000"
+   }
+  ],
+  "expect": {
+   "again": false,
+   "refused": [],
+   "why": "The zip holds a note on the folder itself that gives it a look of its own, and ditto would put that on it."
+  }
+ },
+ {
+  "id": "g040",
+  "name": "Garden Railway",
+  "files": [
+   {
+    "years": 2.2,
+    "path": "track.txt",
+    "text": "Forty metres\nsoon friend station under ticket ticket quiet ticket\n"
+   },
+   {
+    "years": 2.2,
+    "path": "engine.txt",
+    "text": "Green\nmaybe green little twice round soon soon morning paper under river round friend ticket ticket friend soon\n"
+   }
+  ],
+  "beside": [
+   {
+    "years": 2.2,
+    "path": "Garden Railway.zip",
+    "text": "PK\u0003\u0004\u0014\u0000\u0000\b\u0000\u0000\u0000`!\\oN(SB\u0000\u0000\u0000B\u0000\u0000\u0000\u0018\u0000\u0000\u0000garden railway/track.txtForty metres\nsoon friend station under ticket ticket quiet ticket\nPK\u0003\u0004\u0014\u0000\u0000\b\u0000\u0000\u0000`!\\j#=Lp\u0000\u0000\u0000p\u0000\u0000\u0000\u0019\u0000\u0000\u0000garden railway/engine.txtGreen\nmaybe green little twice round soon soon morning paper under river round friend ticket ticket friend soon\nPK\u0001\u0002\u001e\u0003\u0014\u0000\u0000\b\u0000\u0000\u0000`!\\oN(SB\u0000\u0000\u0000B\u0000\u0000\u0000\u0018\u0000\t\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u1901\u0000\u0000\u0000\u0000garden railway/track.txtUT\u0005\u0000\u0003aaaaPK\u0001\u0002\u001e\u0003\u0014\u0000\u0000\b\u0000\u0000\u0000`!\\j#=Lp\u0000\u0000\u0000p\u0000\u0000\u0000\u0019\u0000l\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u1901x\u0000\u0000\u0000garden railway/engine.txtUT\u0005\u0000\u0003aaaaUT\u0005\u0000\u0003aaaaUT\u0005\u0000\u0003aaaaUT\u0005\u0000\u0003aaaaUT\u0005\u0000\u0003aaaaUT\u0005\u0000\u0003aaaaUT\u0005\u0000\u0003aaaaUT\u0005\u0000\u0003aaaaUT\u0005\u0000\u0003aaaaUT\u0005\u0000\u0003aaaaUT\u0005\u0000\u0003aaaaUT\u0005\u0000\u0003aaaaPK\u0005\u0006\u0000\u0000\u0000\u0000\u0002\u0000\u0002\u0000\u0002\u0001\u0000\u0000\u001f\u0001\u0000\u0000\u0000\u0000"
+   }
+  ],
+  "expect": {
+   "again": false,
+   "refused": [],
+   "why": "In the zip the folder is written with small letters, and so it would come back."
+  }
+ },
+ {
+  "id": "g041",
+  "name": "__pycache__",
+  "files": [
+   {
+    "years": 61,
+    "path": "shutter.cpython-312.pyc",
+    "compiled_from": "shutter.py"
+   }
+  ],
+  "beside": [
+   {
+    "years": 61,
+    "path": "shutter.py",
+    "text": "SPEEDS = [30, 60, 125, 250]\n"
+   }
+  ],
+  "expect": {
+   "again": true,
+   "refused": [],
+   "why": "The camera's clock was wrong, so the script is dated before 1970, and Python can write such a date as well."
+  }
+ },
+ {
+  "id": "g042",
+  "name": "Pods",
+  "files": [
+   {
+    "years": 0.6,
+    "path": "Manifest.lock",
+    "text": "PODS:\n  - Lantern (2.1.0)\n"
+   },
+   {
+    "years": 0.6,
+    "path": "Lantern/Lantern.swift",
+    "size": 5200
+   }
+  ],
+  "beside": [
+   {
+    "years": 0.6,
+    "path": "Podfile",
+    "text": "pod 'Lantern'\n"
+   },
+   {
+    "years": 0.6,
+    "path": "Podfile.lock",
+    "text": "PODS:\n  - Lantern (2.1.0)\n"
+   }
+  ],
+  "expect": {
+   "again": false,
+   "refused": [],
+   "why": "CocoaPods filled this folder, which is none of the three cases."
+  }
+ },
+ {
+  "id": "g043",
+  "name": "pension letters",
+  "files": [
+   {
+    "years": 6.0,
+    "path": "2019.txt",
+    "text": "Dear Sir\nwindow round ticket quiet table green under table quiet round round maybe under soon soon morning paper later round station later window paper morning little later river round little station paper garden station paper soon paper morning later morning twice morning window window station window\n"
+   },
+   {
+    "years": 6.0,
+    "path": "2020.txt",
+    "text": "Dear Madam\nlater quiet morning friend table friend quiet green river quiet morning later soon under twice twice friend window maybe garden soon maybe river table maybe little table paper table maybe paper under round ticket green under round paper twice green window river twice maybe maybe maybe friend paper friend ticket paper river little quiet window friend ticket friend\n"
+   },
+   {
+    "years": 6.0,
+    "path": "2021.txt",
+    "text": "Hello\nriver morning friend\n"
+   }
+  ],
+  "beside": [
+   {
+    "years": 6.0,
+    "path": "pension letters.zip",
+    "text": "PK\u0003\u0004\u0014\u0000\u0000\b\u0000\u0000\u0000`!\\>r}\u0017/\u0001\u0000\u0000/\u0001\u0000\u0000\u0018\u0000\u0000\u0000pension letters/2019.txtDear Sir\nwindow round ticket quiet table green under table quiet round round maybe under soon soon morning paper later round station later window paper morning little later river round little station paper garden station paper soon paper morning later morning twice morning window window station window\nPK\u0003\u0004\u0014\u0000\u0000\b\u0000\u0000\u0000`!\\D3\"\u0011y\u0001\u0000\u0000y\u0001\u0000\u0000\u0018\u0000\u0000\u0000pension letters/2020.txtDear Madam\nlater quiet morning friend table friend quiet green river quiet morning later soon under twice twice friend window maybe garden soon maybe river table maybe little table paper table maybe paper under round ticket green under round paper twice green window river twice maybe maybe maybe friend paper friend ticket paper river little quiet window friend ticket friend\nPK\u0003\u0004\u0014\u0000\u0000\b\u0000\u0000\u0000`!\\9\rZ0\u001b\u0000\u0000\u0000\u001b\u0000\u0000\u0000\u0018\u0000\u0000\u0000pension letters/2021.txtHello\nriver morning friend\nPK\u0001\u0002\u001e\u0003\u0014\u0000\u0000\b\u0000\u0000\u0000`!\\>r}\u0017/\u0001\u0000\u0000/\u0001\u0000\u0000\u0018\u0000\t\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u1901\u0000\u0000\u0000\u0000pension letters/2019.txtUT\u0005\u0000\u0003aaaaPK\u0001\u0002\u001e\u0003\u0014\u0000\u0000\b\u0000\u0000\u0000`!\\D3\"\u0011y\u0001\u0000\u0000y\u0001\u0000\u0000\u0018\u0000\t\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u1901e\u0001\u0000\u0000pension letters/2020.txtUT\u0005\u0000\u0003aaaaPK\u0001\u0002\u001e\u0003\u0014\u0000\u0000\b\u0000\u0000\u0000`!\\9\rZ0\u001b\u0000\u0000\u0000\u001b\u0000\u0000\u0000\u0018\u0000$\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u1901\u0014\u0003\u0000\u0000pension letters/2021.txtUT\u0005\u0000\u0003aaaaUT\u0005\u0000\u0003aaaaUT\u0005\u0000\u0003aaaaUT\u0005\u0000\u0003aaaaPK\u0005\u0006\u0000\u0000\u0000\u0000\u0003\u0000\u0003\u0000\b\u0001\u0000\u0000e\u0003\u0000\u0000\u0000\u0000"
+   }
+  ],
+  "expect": {
+   "again": false,
+   "refused": [],
+   "why": "The check number of one file in the zip is wrong, and unzip reports an error although the text looks the same."
+  }
+ },
+ {
+  "id": "g044",
+  "name": "__pycache__",
+  "files": [
+   {
+    "years": 1.5,
+    "path": "loggbok.cpython-312.PYC",
+    "compiled_from": "loggbok.py"
+   }
+  ],
+  "beside": [
+   {
+    "years": 1.5,
+    "path": "loggbok.py",
+    "text": "DAGAR = 31\n"
+   }
+  ],
+  "expect": {
+   "again": false,
+   "refused": [],
+   "why": "The compiled file came back from a stick with its ending in capitals, and Python writes it small."
+  }
+ },
+ {
+  "id": "g045",
+  "name": "node_modules",
+  "npm": {
+   "packages": {
+    "sauna-timer": "1.5.0",
+    "beep-soft": "3.0.0"
+   },
+   "app": {
+    "dependencies": {
+     "sauna-timer": "^1.5.0"
+    }
+   },
+   "says": {
+    "sauna-timer": {
+     "dependencies": {
+      "beep-soft": "^3.0.0"
+     }
+    }
+   },
+   "years": 0.4
+  },
+  "files": [],
+  "beside": [
+   {
+    "years": 0.4,
+    "path": ".npmrc",
+    "text": "install-strategy=linked\n"
+   }
+  ],
+  "expect": {
+   "again": false,
+   "refused": [],
+   "why": "A settings file now asks for the layout with links and a store, which is not how this folder is laid out."
+  }
+ },
+ {
+  "id": "g046",
+  "name": "slaapkamer verbouwing",
+  "files": [
+   {
+    "years": 0.6,
+    "path": "muur.txt",
+    "text": "Two walls\nticket garden later soon maybe soon\n"
+   },
+   {
+    "years": 0.6,
+    "path": "verf.txt",
+    "text": "Light grey\nsoon soon morning window station under station ticket green twice river under ticket ticket twice little quiet green soon table quiet soon round later little quiet morning little twice garden window round window later green round little morning soon morning soon round\n"
+   }
+  ],
+  "beside": [
+   {
+    "years": 0.6,
+    "path": "slaapkamer verbouwing.zip",
+    "text": "PK\u0003\u0004\u0014\u0000\u0000\b\u0000\u0000\u0000`!\\{\u0013s=.\u0000\u0000\u0000.\u0000\u0000\u0000\u001e\u0000\u0000\u0000slaapkamer verbouwing/muur.txtTwo walls\nticket garden later soon maybe soon\nPK\u0003\u0004\u0014\u0000\u0000\b\u0000\u0000\u0000`!\\&*(Hm\u0001\u0000\u0000m\u0001\u0000\u0000\"\u0000\u0000\u0000slaapkamer verbouwing/rekening.txtPaid\nwindow quiet garden friend station later ticket later twice table soon garden paper table little twice garden garden friend ticket ticket window soon garden little quiet station paper round morning little friend friend twice soon garden soon ticket friend river maybe station later morning window later twice river soon paper station station river later maybe\nPK\u0003\u0004\u0014\u0000\u0000\b\u0000\u0000\u0000`!\\`'\u0000?\u0018\u0001\u0000\u0000\u0018\u0001\u0000\u0000\u001e\u0000\u0000\u0000slaapkamer verbouwing/verf.txtLight grey\nsoon soon morning window station under station ticket green twice river under ticket ticket twice little quiet green soon table quiet soon round later little quiet morning little twice garden window round window later green round little morning soon morning soon round\nPK\u0001\u0002\u001e\u0003\u0014\u0000\u0000\b\u0000\u0000\u0000`!\\{\u0013s=.\u0000\u0000\u0000.\u0000\u0000\u0000\u001e\u0000\t\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u1901\u0000\u0000\u0000\u0000slaapkamer verbouwing/muur.txtUT\u0005\u0000\u0003aaaaPK\u0001\u0002\u001e\u0003\u0014\u0000\u0000\b\u0000\u0000\u0000`!\\&*(Hm\u0001\u0000\u0000m\u0001\u0000\u0000\"\u0000\t\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u1901j\u0000\u0000\u0000slaapkamer verbouwing/rekening.txtUT\u0005\u0000\u0003aaaaPK\u0001\u0002\u001e\u0003\u0014\u0000\u0000\b\u0000\u0000\u0000`!\\`'\u0000?\u0018\u0001\u0000\u0000\u0018\u0001\u0000\u0000\u001e\u0000\t\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u1901\u0017\u0002\u0000\u0000slaapkamer verbouwing/verf.txtUT\u0005\u0000\u0003aaaaPK\u0005\u0006\u0000\u0000\u0000\u0000\u0003\u0000\u0003\u0000\u0003\u0001\u0000\u0000k\u0003\u0000\u0000\u0000\u0000"
+   }
+  ],
+  "expect": {
+   "again": false,
+   "refused": [],
+   "why": "One bill was thrown away here, and unpacking would bring it back, so it would not be the same folder."
+  }
+ },
+ {
+  "id": "g047",
+  "name": "root dump",
+  "files": [
+   {
+    "years": 2.0,
+    "path": "fstab.txt",
+    "text": "one disk\nwindow river station quiet little table quiet little soon\n"
+   },
+   {
+    "years": 2.0,
+    "path": "motd.txt",
+    "text": "be kind\nunder window quiet green window twice green green soon under river later under little quiet little maybe\n"
+   }
+  ],
+  "beside": [
+   {
+    "years": 2.0,
+    "path": "root dump.zip",
+    "text": "PK\u0003\u0004\u0014\u0000\u0000\b\u0000\u0000\u0000`!\\(Xv3C\u0000\u0000\u0000C\u0000\u0000\u0000\u0014\u0000\u0000\u0000/root dump/fstab.txtone disk\nwindow river station quiet little table quiet little soon\nPK\u0003\u0004\u0014\u0000\u0000\b\u0000\u0000\u0000`!\\\u0011~ZMq\u0000\u0000\u0000q\u0000\u0000\u0000\u0013\u0000\u0000\u0000/root dump/motd.txtbe kind\nunder window quiet green window twice green green soon under river later under little quiet little maybe\nPK\u0001\u0002\u001e\u0003\u0014\u0000\u0000\b\u0000\u0000\u0000`!\\(Xv3C\u0000\u0000\u0000C\u0000\u0000\u0000\u0014\u0000\t\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u1901\u0000\u0000\u0000\u0000/root dump/fstab.txtUT\u0005\u0000\u0003aaaaPK\u0001\u0002\u001e\u0003\u0014\u0000\u0000\b\u0000\u0000\u0000`!\\\u0011~ZMq\u0000\u0000\u0000q\u0000\u0000\u0000\u0013\u0000u\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u1901u\u0000\u0000\u0000/root dump/motd.txtUT\u0005\u0000\u0003aaaaUT\u0005\u0000\u0003aaaaUT\u0005\u0000\u0003aaaaUT\u0005\u0000\u0003aaaaUT\u0005\u0000\u0003aaaaUT\u0005\u0000\u0003aaaaUT\u0005\u0000\u0003aaaaUT\u0005\u0000\u0003aaaaUT\u0005\u0000\u0003aaaaUT\u0005\u0000\u0003aaaaUT\u0005\u0000\u0003aaaaUT\u0005\u0000\u0003aaaaUT\u0005\u0000\u0003aaaaPK\u0005\u0006\u0000\u0000\u0000\u0000\u0002\u0000\u0002\u0000\u0001\u0001\u0000\u0000\u0017\u0001\u0000\u0000\u0000\u0000"
+   }
+  ],
+  "expect": {
+   "again": false,
+   "refused": [],
+   "why": "The names in the zip begin at the top of the disk, and unzip warns and cuts the sign off."
+  }
+ },
+ {
+  "id": "g048",
+  "name": "node_modules",
+  "npm": {
+   "packages": {
+    "dagboek": "1.0.0"
+   },
+   "without": [
+    "package-lock.json"
+   ],
+   "years": 0.3
+  },
+  "files": [],
+  "beside": [
+   {
+    "years": 0.3,
+    "path": "package-lock.json",
+    "text": "{\n  \"name\": \"app\",\n  \"version\": \"1.0.0\",\n  \"lockfileVersion\": 3,\n  \"requires\": true,\n  \"packages\": {\n    \"\": {\n      \"name\": \"app\","
+   }
+  ],
+  "expect": {
+   "again": false,
+   "refused": [],
+   "why": "The lock file breaks off in the middle since the disk was full, and npm cannot read it."
+  }
+ },
+ {
+  "id": "g049",
+  "name": "Lecture notes week 6",
+  "files": [
+   {
+    "years": 0.3,
+    "path": "monday.txt",
+    "text": "state water rates great paper better test"
+   },
+   {
+    "years": 0.3,
+    "path": "tuesday.txt",
+    "text": "street paper tests better water tested paper better paper date tea great waste great upper test test waste street tea paper tested cup start start great cup great paper better tea street better test date rates better cup better upper rates waste date tea test waste"
+   }
+  ],
+  "beside": [
+   {
+    "years": 0.3,
+    "path": "Lecture notes week 6.zip",
+    "text": "PK\u0003\u0004\u0014\u0000\b\b\b\u0000\u0000`!\\\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u001f\u0000\u0000\u0000Lecture notes week 6/monday.txt+.I,IU(O,I-R(J,I-VH/JM,Q(H,H-RHJ-)I-R(I-.\u0001\u0000PK\u0007\bqaa\u0018+\u0000\u0000\u0000)\u0000\u0000\u0000PK\u0003\u0004\u0014\u0000\u0000\b\u0000\u0000\u0000`!\\:=?4e\u0001\u0000\u0000e\u0001\u0000\u0000*\u0000\u0000\u0000__MACOSX/Lecture notes week 6/._monday.txt\u0000\u0005\u0016\u0007\u0000\u0002\u0000\u0000Mac OS X        \u0000\u0002\u0000\u0000\u0000\t\u0000\u0000\u00002\u0000\u0000\u00013\u0000\u0000\u0000\u0002\u0000\u0000\u0001e\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000ATTR\u0000\u0000\u0000\u0000\u0000\u0000\u0001e\u0000\u0000\u0001P\u0000\u0000\u0000\u0015\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0001\u0000\u0000\u0001P\u0000\u0000\u0000\u0015\u0000\u0000\u0015com.apple.quarantine\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u00000083;65000008;Safari;PK\u0003\u0004\u0014\u0000\b\b\b\u0000\u0000`!\\\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000 \u0000\u0000\u0000Lecture notes week 6/tuesday.txt+.)JM-Q(H,H-R(I-.)VHJ-)I-R(O,I-R(I-.IMQ(H,H-RHJ-)I-R(H,H-RHI,IU(IMTH/JM,Q(O,.IUH/JM,Q(-(H-R(I-.Q(I-.Q(O,.IU(.)JM-Q(IMT(H,H-R(I-.IMQH.-P(.I,*Q(.I,*QH/JM,QH.-PH/JM,Q(H,H-RHJ-)I-R(IMT(.)JM-QHJ-)I-R(I-.QHI,IU(J,I-VHJ-)I-RH.-PHJ-)I-R(-(H-R(J,I-V(O,.IUHI,IU(IMT(I-.Q(O,.I\u0005\u0000PK\u0007\bN1\u0000\b\u000b\u0001\u0000\u0000\t\u0001\u0000\u0000PK\u0001\u0002\u001e\u0003\u0014\u0000\b\b\b\u0000\u0000`!\\qaa\u0018+\u0000\u0000\u0000)\u0000\u0000\u0000\u001f\u0000\t\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u1901\u0000\u0000\u0000\u0000Lecture notes week 6/monday.txtUT\u0005\u0000\u0003aaaaPK\u0001\u0002\u001e\u0003\u0014\u0000\u0000\b\u0000\u0000\u0000`!\\:=?4e\u0001\u0000\u0000e\u0001\u0000\u0000*\u0000\t\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u1901x\u0000\u0000\u0000__MACOSX/Lecture notes week 6/._monday.txtUT\u0005\u0000\u0003aaaaPK\u0001\u0002\u001e\u0003\u0014\u0000\b\b\b\u0000\u0000`!\\N1\u0000\b\u000b\u0001\u0000\u0000\t\u0001\u0000\u0000 \u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u1901%\u0002\u0000\u0000Lecture notes week 6/tuesday.txtPK\u0005\u0006\u0000\u0000\u0000\u0000\u0003\u0000\u0003\u0000\u0005\u0001\u0000\u0000~\u0003\u0000\u0000\u0000\u0000"
+   }
+  ],
+  "expect": {
+   "again": true,
+   "refused": [],
+   "why": "The Mac packed the files small and added only its own note that they were downloaded, and that does not count."
+  }
+ },
+ {
+  "id": "g050",
+  "name": "bellows-manual",
+  "files": [
+   {
+    "years": 3.7,
+    "path": "page 1.txt",
+    "text": "Oil the hinge\nround soon station quiet round morning table later station round little table garden ticket under under table maybe station quiet later ticket little under round maybe river window quiet table paper green quiet ticket twice station river maybe maybe quiet twice\n"
+   },
+   {
+    "years": 3.7,
+    "path": "page 2.txt",
+    "text": "Check the leather\nmorning under green window window table little table under garden table river ticket green twice garden station window station river friend little little quiet friend maybe ticket later morning window twice round round twice ticket station window river ticket later green round twice under little ticket green morning river ticket green morning river ticket friend\n"
+   },
+   {
+    "years": 3.7,
+    "path": "page 3.txt",
+    "text": "Close it gently\nround ticket morning soon later\n"
+   }
+  ],
+  "beside": [
+   {
+    "years": 3.7,
+    "path": "bellows-manual.zip",
+    "text": "PK\u0003\u0004\u0014\u0000\u0000\b\u0000\u0000\u0000`!\\<Bx~\u0014\u0001\u0000\u0000\u0014\u0001\u0000\u0000\u0019\u0000\r\u0000bellows-manual/page 1.txtUT\t\u0000\u0003aaaabbbbOil the hinge\nround soon station quiet round morning table later station round little table garden ticket under under table maybe station quiet later ticket little under round maybe river window quiet table paper green quiet ticket twice station river maybe maybe quiet twice\nPK\u0003\u0004\u0014\u0000\u0000\b\u0000\u0000\u0000`!\\\u0011aT!\u007f\u0001\u0000\u0000\u007f\u0001\u0000\u0000\u0019\u0000\u0000\u0000bellows-manual/page 2.txtCheck the leather\nmorning under green window window table little table under garden table river ticket green twice garden station window station river friend little little quiet friend maybe ticket later morning window twice round round twice ticket station window river ticket later green round twice under little ticket green morning river ticket green morning river ticket friend\nPK\u0003\u0004\u0014\u0000\u0000\b\u0000\u0000\u0000`!\\H)\t00\u0000\u0000\u00000\u0000\u0000\u0000\u0019\u0000\u0000\u0000bellows-manual/page 3.txtClose it gently\nround ticket morning soon later\nPK\u0001\u0002\u001e\u0003\u0014\u0000\u0000\b\u0000\u0000\u0000`!\\<Bx~\u0014\u0001\u0000\u0000\u0014\u0001\u0000\u0000\u0019\u0000\t\u0000\n\u0000\u0000\u0000\u0000\u0000\u0000\u1901\u0000\u0000\u0000\u0000bellows-manual/page 1.txtUT\u0005\u0000\u0003aaaafirst pagePK\u0001\u0002\u001e\u0003\u0014\u0000\u0000\b\u0000\u0000\u0000`!\\\u0011aT!\u007f\u0001\u0000\u0000\u007f\u0001\u0000\u0000\u0019\u0000\u0018\u0000\u000f\u0000\u0000\u0000\u0000\u0000\u0000\u1901X\u0001\u0000\u0000bellows-manual/page 2.txtUT\u0005\u0000\u0003aaaaux\u000b\u0000\u0001\u0004\u0014\u0000\u0000\u0000\u0004\u0014\u0000\u0000\u0000needs a drawingPK\u0001\u0002\u001e\u0003\u0014\u0000\u0000\b\u0000\u0000\u0000`!\\H)\t00\u0000\u0000\u00000\u0000\u0000\u0000\u0019\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u1901\u000e\u0003\u0000\u0000bellows-manual/page 3.txtPK\u0005\u0006\u0000\u0000\u0000\u0000\u0003\u0000\u0003\u0000\u000f\u0001\u0000\u0000u\u0003\u0000\u0000\u0019\u0000Scanned by the forge club"
+   }
+  ],
+  "expect": {
+   "again": true,
+   "refused": [],
+   "why": "The zip carries remarks on two files and on the whole, and dates and owners in extra places, and none of that touches the files."
+  }
+ },
+ {
+  "id": "g051",
+  "name": "__pycache__",
+  "files": [
+   {
+    "years": 2.2,
+    "path": "jokes.cpython-312.pyc",
+    "compiled_from": "jokes.py"
+   }
+  ],
+  "beside": [
+   {
+    "years": 2.2,
+    "path": "jokes.py",
+    "text": "from __future__ import braces\n\nCOUNT = 3\n"
+   }
+  ],
+  "expect": {
+   "again": false,
+   "refused": [],
+   "why": "The first line asks Python for something that it answers with a joke and an error."
+  }
+ },
+ {
+  "id": "g052",
+  "name": "telemetrie export",
+  "files": [
+   {
+    "years": 0.2,
+    "path": "lundi.txt",
+    "text": "state test tea date great start upper starts start start upper date great tested water tested waste start tea tested upper tea better waste street tea water waste cup street upper starts paper paper cup start tea upper cup rates tested start waste starts waste"
+   },
+   {
+    "years": 0.2,
+    "path": "mardi.txt",
+    "text": "date paper cup street better cup great better great waste water state tea date date tested cup upper water tested starts date"
+   }
+  ],
+  "beside": [
+   {
+    "years": 0.2,
+    "path": "telemetrie export.zip",
+    "text": "PK\u0003\u0004\u0014\u0000\b\b\b\u0000\u0000`!\\\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u001b\u0000\u0000\u0000telemetrie export/lundi.txt+.I,IU(I-.Q(IMTHI,IUH/JM,Q(.I,*Q(-(H-R(.I,*)V(.I,*Q(.I,*Q(-(H-RHI,IUH/JM,Q(I-.IMQ(O,I-R(I-.IMQ(O,.IU(.I,*Q(IMT(I-.IMQ(-(H-R(IMTHJ-)I-R(O,.IU(.)JM-Q(IMT(O,I-R(O,.IUH.-P(.)JM-Q(-(H-R(.I,*)V(H,H-R(H,H-RH.-P(.I,*Q(IMT(-(H-RH.-P(J,I-V(I-.IMQ(.I,*Q(O,.IU(.I,*)V(O,.I\u0005\u0000O\u001dfm\u0006\u0001\u0000\u0000\u0004\u0001\u0000\u0000PK\u0003\u0004\u0014\u0000\b\b\b\u0000\u0000`!\\\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u001b\u0000\u0000\u0000telemetrie export/mardi.txtKI,IU(H,H-RH.-P(.)JM-QHJ-)I-RH.-PH/JM,QHJ-)I-RH/JM,Q(O,.IU(O,I-R(.I,IU(IMTHI,IUHI,IU(I-.IMQH.-P(-(H-R(O,I-R(I-.IMQ(.I,*)VHI,I\u0005\u0000\u000fM%\u0001\u007f\u0000\u0000\u0000}\u0000\u0000\u0000PK\u0001\u0002\u001e\u0003\u0014\u0000\b\b\b\u0000\u0000`!\\O\u001dfm\u0006\u0001\u0000\u0000\u0004\u0001\u0000\u0000\u001b\u0000\t\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u1901\u0000\u0000\u0000\u0000telemetrie export/lundi.txtUT\u0005\u0000\u0003aaaaPK\u0001\u0002\u001e\u0003\u0014\u0000\b\b\b\u0000\u0000`!\\\u000fM%\u0001\u007f\u0000\u0000\u0000}\u0000\u0000\u0000\u001b\u0000l\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u1901K\u0001\u0000\u0000telemetrie export/mardi.txtUT\u0005\u0000\u0003aaaaUT\u0005\u0000\u0003aaaaUT\u0005\u0000\u0003aaaaUT\u0005\u0000\u0003aaaaUT\u0005\u0000\u0003aaaaUT\u0005\u0000\u0003aaaaUT\u0005\u0000\u0003aaaaUT\u0005\u0000\u0003aaaaUT\u0005\u0000\u0003aaaaUT\u0005\u0000\u0003aaaaUT\u0005\u0000\u0003aaaaUT\u0005\u0000\u0003aaaaPK\u0005\u0006\u0000\u0000\u0000\u0000\u0002\u0000\u0002\u0000\u0007\u0001\u0000\u0000\u000f\u0002\u0000\u0000\u0000\u0000"
+   }
+  ],
+  "expect": {
+   "again": false,
+   "refused": [],
+   "why": "The zip was written in one go without the usual mark before the sizes, and ditto loses its way in it."
+  }
+ },
+ {
+  "id": "g053",
+  "name": "node_modules",
+  "npm": {
+   "packages": {
+    "ferry-seats": "1.1.0"
+   },
+   "years": 0.5
+  },
+  "files": [],
+  "extras": [
+   {
+    "do": "mode",
+    "path": "../package-lock.json",
+    "to": "000"
+   }
+  ],
+  "expect": {
+   "again": false,
+   "refused": [],
+   "why": "Nobody may read the lock file any more, so npm finds none and stops."
+  }
+ },
+ {
+  "id": "g054",
+  "name": "Zahrada 2023",
+  "files": [
+   {
+    "years": 1.6,
+    "path": "plan.txt",
+    "text": "Six beds\nquiet morning round window garden twice later\n"
+   },
+   {
+    "years": 1.6,
+    "path": "semena/rajcata.txt",
+    "text": "Red ones\nunder window twice garden green paper paper soon friend maybe station friend green soon garden under maybe under table twice paper station garden green morning paper green garden soon little twice window quiet under maybe maybe quiet soon later morning little maybe quiet under table quiet quiet under under round ticket later window table\n"
+   }
+  ],
+  "beside": [
+   {
+    "years": 1.6,
+    "path": "Zahrada 2023.zip",
+    "text": "PK\u0003\u0004\u0014\u0000\u0000\b\u0000\u0000\u0000`!\\n\u0017s 7\u0000\u0000\u00007\u0000\u0000\u0000\u0015\u0000\u0000\u0000Zahrada 2023/plan.txtSix beds\nquiet morning round window garden twice later\nPK\u0003\u0004\u0014\u0000\u0000\b\u0000\u0000\u0000`!\\RXT\u0010]\u0001\u0000\u0000]\u0001\u0000\u0000\u001f\u0000\u0000\u0000Zahrada 2023/semena/rajcata.txtRed ones\nunder window twice garden green paper paper soon friend maybe station friend green soon garden under maybe under table twice paper station garden green morning paper green garden soon little twice window quiet under maybe maybe quiet soon later morning little maybe quiet under table quiet quiet under under round ticket later window table\nPK\u0003\u0004\u0014\u0000\u0000\b\u0000\u0000\u0000`!\\\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0014\u0000\u0000\u0000Zahrada 2023/semena/PK\u0003\u0004\u0014\u0000\u0000\b\u0000\u0000\u0000`!\\\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\r\u0000\u0000\u0000Zahrada 2023/PK\u0001\u0002?\u0000\u0014\u0000\u0000\b\u0000\u0000\u0000`!\\n\u0017s 7\u0000\u0000\u00007\u0000\u0000\u0000\u0015\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000 \u0000\u0000\u0000\u0000\u0000\u0000\u0000Zahrada 2023/plan.txtPK\u0001\u0002?\u0000\u0014\u0000\u0000\b\u0000\u0000\u0000`!\\RXT\u0010]\u0001\u0000\u0000]\u0001\u0000\u0000\u001f\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000 \u0000\u0000\u0000j\u0000\u0000\u0000Zahrada 2023/semena/rajcata.txtPK\u0001\u0002\u001e\u0000\u0014\u0000\u0000\b\u0000\u0000\u0000`!\\\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0014\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0010\u0000\u0000\u0000\u0004\u0002\u0000\u0000Zahrada 2023/semena/PK\u0001\u0002\u001e\u0000\u0014\u0000\u0000\b\u0000\u0000\u0000`!\\\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\r\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0010\u0000\u0000\u00006\u0002\u0000\u0000Zahrada 2023/PK\u0005\u0006\u0000\u0000\u0000\u0000\u0004\u0000\u0004\u0000\r\u0001\u0000\u0000a\u0002\u0000\u0000\u0000\u0000"
+   }
+  ],
+  "expect": {
+   "again": true,
+   "refused": [],
+   "why": "The zip names the subfolder only after the file in it, and both programs cope with that."
+  }
+ },
+ {
+  "id": "g055",
+  "name": "DISK_A",
+  "files": [
+   {
+    "years": 14,
+    "path": "LETTER.TXT",
+    "text": "Dear all\ngarden friend later ticket window river paper quiet soon little river round quiet friend maybe friend twice garden twice green friend little maybe twice window round green ticket green river morning later soon maybe maybe round twice station station later round\n"
+   },
+   {
+    "years": 14,
+    "path": "BUDGET.TXT",
+    "text": "Rent and food\ngarden window green green under round quiet paper morning green maybe round little window later friend\n"
+   }
+  ],
+  "beside": [
+   {
+    "years": 14,
+    "path": "DISK_A.zip",
+    "text": "PK\u0003\u0004\u0014\u0000\u0000\b\u0000\u0000\u0000`!\\\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0006\u0000\u0000\u0000DISK_APK\u0003\u0004\u0014\u0000\u0000\b\u0000\u0000\u0000`!\\{p\u001dM\u000f\u0001\u0000\u0000\u000f\u0001\u0000\u0000\u0011\u0000\u0000\u0000DISK_A/LETTER.TXTDear all\ngarden friend later ticket window river paper quiet soon little river round quiet friend maybe friend twice garden twice green friend little maybe twice window round green ticket green river morning later soon maybe maybe round twice station station later round\nPK\u0003\u0004\u0014\u0000\u0000\b\u0000\u0000\u0000`!\\\u0015}&ku\u0000\u0000\u0000u\u0000\u0000\u0000\u0011\u0000\u0000\u0000DISK_A/BUDGET.TXTRent and food\ngarden window green green under round quiet paper morning green maybe round little window later friend\nPK\u0001\u0002\u001e\u0000\u0014\u0000\u0000\b\u0000\u0000\u0000`!\\\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0006\u0000\t\u0000\u0000\u0000\u0000\u0000\u0000\u0000\b\u0000\u0000\u0000\u0000\u0000\u0000\u0000DISK_AUT\u0005\u0000\u0003aaaaPK\u0001\u0002?\u0000\u0014\u0000\u0000\b\u0000\u0000\u0000`!\\{p\u001dM\u000f\u0001\u0000\u0000\u000f\u0001\u0000\u0000\u0011\u0000\t\u0000\u0000\u0000\u0000\u0000\u0000\u0000 \u0000\u0000\u0000$\u0000\u0000\u0000DISK_A/LETTER.TXTUT\u0005\u0000\u0003aaaaPK\u0001\u0002?\u0000\u0014\u0000\u0000\b\u0000\u0000\u0000`!\\\u0015}&ku\u0000\u0000\u0000u\u0000\u0000\u0000\u0011\u0000?\u0000\u0000\u0000\u0000\u0000\u0000\u0000 \u0000\u0000\u0000b\u0001\u0000\u0000DISK_A/BUDGET.TXTUT\u0005\u0000\u0003aaaaUT\u0005\u0000\u0003aaaaUT\u0005\u0000\u0003aaaaUT\u0005\u0000\u0003aaaaUT\u0005\u0000\u0003aaaaUT\u0005\u0000\u0003aaaaUT\u0005\u0000\u0003aaaaPK\u0005\u0006\u0000\u0000\u0000\u0000\u0003\u0000\u0003\u0000\u0003\u0001\u0000\u0000\u0006\u0002\u0000\u0000\u0000\u0000"
+   }
+  ],
+  "expect": {
+   "again": false,
+   "refused": [],
+   "why": "The zip begins with the name of the old floppy disk, which ditto takes for a file, and then it can make no folder of that name."
+  }
+ },
+ {
+  "id": "g056",
+  "name": "node_modules",
+  "npm": {
+   "packages": {
+    "ratio-pictures": "0.8.0",
+    "hover-sheets-css": "2.1.0"
+   },
+   "years": 0.6
+  },
+  "files": [
+   {
+    "years": 0.6,
+    "path": "ratio-pictures/16:9.svg",
+    "text": "<svg/>\n",
+    "packed": true
+   },
+   {
+    "years": 0.6,
+    "path": "ratio-pictures/4:3.svg",
+    "text": "<svg></svg>\n",
+    "packed": true
+   },
+   {
+    "years": 0.6,
+    "path": "hover-sheets-css/css/a:focus.css",
+    "text": "a{outline:1px solid}\n",
+    "packed": true
+   },
+   {
+    "years": 0.6,
+    "path": "hover-sheets-css/css/a:visited.css",
+    "text": "a{color:purple}\n",
+    "packed": true
+   }
+  ],
+  "expect": {
+   "again": true,
+   "refused": [],
+   "why": "Names like 16:9.svg and css/a:focus.css keep their colon, because npm cuts off only a single letter with a colon at the very start."
+  }
+ },
+ {
+  "id": "g057",
+  "name": "node_modules",
+  "npm": {
+   "packages": {
+    "quay-times": "5.1.0",
+    "tide-math": "0.9.2"
+   },
+   "app": {
+    "name": "@marina/quay-board",
+    "version": "2.0.0"
+   },
+   "years": 1.1
+  },
+  "files": [],
+  "expect": {
+   "again": true,
+   "refused": [],
+   "why": "The project got a new version number and a new name after the installation, and npm's list in the folder does not take these from there."
+  }
+ },
+ {
+  "id": "g058",
+  "name": "stamp album",
+  "files": [
+   {
+    "years": 10,
+    "path": "europe.txt",
+    "text": "Two pages\nriver friend round quiet twice\n"
+   },
+   {
+    "years": 10,
+    "path": "asia.txt",
+    "text": "One page\nquiet table maybe twice later little window river ticket table later table later quiet ticket twice window maybe morning twice little green maybe quiet green soon little little twice station quiet garden ticket green paper little window garden garden garden soon table window window paper green round soon little little maybe paper maybe later table little\n"
+   }
+  ],
+  "beside": [
+   {
+    "years": 10,
+    "path": "stamp album.zip",
+    "text": "PK00PK\u0003\u0004\u0014\u0000\u0000\b\u0000\u0000\u0000`!\\kZMU)\u0000\u0000\u0000)\u0000\u0000\u0000\u0016\u0000\u0000\u0000stamp album/europe.txtTwo pages\nriver friend round quiet twice\nPK\u0003\u0004\u0014\u0000\u0000\b\u0000\u0000\u0000`!\\\u00017v\u000en\u0001\u0000\u0000n\u0001\u0000\u0000\u0014\u0000\u0000\u0000stamp album/asia.txtOne page\nquiet table maybe twice later little window river ticket table later table later quiet ticket twice window maybe morning twice little green maybe quiet green soon little little twice station quiet garden ticket green paper little window garden garden garden soon table window window paper green round soon little little maybe paper maybe later table little\nPK\u0001\u0002\u001e\u0003\u0014\u0000\u0000\b\u0000\u0000\u0000`!\\kZMU)\u0000\u0000\u0000)\u0000\u0000\u0000\u0016\u0000\t\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u1901\u0004\u0000\u0000\u0000stamp album/europe.txtUT\u0005\u0000\u0003aaaaPK\u0001\u0002\u001e\u0003\u0014\u0000\u0000\b\u0000\u0000\u0000`!\\\u00017v\u000en\u0001\u0000\u0000n\u0001\u0000\u0000\u0014\u0000u\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u1901a\u0000\u0000\u0000stamp album/asia.txtUT\u0005\u0000\u0003aaaaUT\u0005\u0000\u0003aaaaUT\u0005\u0000\u0003aaaaUT\u0005\u0000\u0003aaaaUT\u0005\u0000\u0003aaaaUT\u0005\u0000\u0003aaaaUT\u0005\u0000\u0003aaaaUT\u0005\u0000\u0003aaaaUT\u0005\u0000\u0003aaaaUT\u0005\u0000\u0003aaaaUT\u0005\u0000\u0003aaaaUT\u0005\u0000\u0003aaaaUT\u0005\u0000\u0003aaaaPK\u0005\u0006\u0000\u0000\u0000\u0000\u0002\u0000\u0002\u0000\u0004\u0001\u0000\u0000\u0001\u0002\u0000\u0000\u0000\u0000"
+   }
+  ],
+  "expect": {
+   "again": false,
+   "refused": [],
+   "why": "The zip was once meant for several floppy disks and begins with a mark for that, at which ditto gives up."
+  }
+ },
+ {
+  "id": "g059",
+  "name": "Wappen Vorlagen",
+  "files": [
+   {
+    "years": 4.1,
+    "path": "Adler/adler.txt",
+    "text": "Schwarz auf Gold\nTisch gestern klein Regen Regen Papier Bahnhof rund Abend gestern langsam klein Papier\n"
+   },
+   {
+    "years": 4.1,
+    "path": "loewe.txt",
+    "text": "Gold auf Rot\nklein vielleicht heute langsam Papier Papier\n"
+   }
+  ],
+  "beside": [
+   {
+    "years": 4.1,
+    "path": "Wappen Vorlagen.zip",
+    "text": "PK\u0003\u0004\u0014\u0000\u0000\b\u0000\u0000\u0000`!\\\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0010\u0000\u0000\u0000Wappen Vorlagen/PK\u0003\u0004\u0014\u0000\u0000\b\u0000\u0000\u0000`!\\\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0016\u0000\u0000\u0000Wappen Vorlagen/Adler/PK\u0003\u0004\u0014\u0000\u0000\b\u0000\u0000\u0000`!\\=j\u0018Zh\u0000\u0000\u0000h\u0000\u0000\u0000\u001f\u0000\u0000\u0000Wappen Vorlagen/Adler/adler.txtSchwarz auf Gold\nTisch gestern klein Regen Regen Papier Bahnhof rund Abend gestern langsam klein Papier\nPK\u0003\u0004\u0014\u0000\u0000\b\u0000\u0000\u0000`!\\K,\u001c\u001f:\u0000\u0000\u0000:\u0000\u0000\u0000\u0019\u0000\u0000\u0000Wappen Vorlagen/loewe.txtGold auf Rot\nklein vielleicht heute langsam Papier Papier\nPK\u0001\u0002\u001e\u0000\u0014\u0000\u0000\b\u0000\u0000\u0000`!\\\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0010\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0010\u0000\u0000\u0000\u0000\u0000\u0000\u0000Wappen Vorlagen/PK\u0001\u0002\u001e\u0000\u0014\u0000\u0000\b\u0000\u0000\u0000`!\\\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0016\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0011\u0000\u0000\u0000.\u0000\u0000\u0000Wappen Vorlagen/Adler/PK\u0001\u0002?\u0000\u0014\u0000\u0000\b\u0000\u0000\u0000`!\\=j\u0018Zh\u0000\u0000\u0000h\u0000\u0000\u0000\u001f\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000 \u0000\u0000\u0000b\u0000\u0000\u0000Wappen Vorlagen/Adler/adler.txtPK\u0001\u0002?\u0000\u0014\u0000\u0000\b\u0000\u0000\u0000`!\\K,\u001c\u001f:\u0000\u0000\u0000:\u0000\u0000\u0000\u0019\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000 \u0000\u0000\u0000\u0007\u0001\u0000\u0000Wappen Vorlagen/loewe.txtPK\u0005\u0006\u0000\u0000\u0000\u0000\u0004\u0000\u0004\u0000\u0016\u0001\u0000\u0000x\u0001\u0000\u0000\u0000\u0000"
+   }
+  ],
+  "expect": {
+   "again": false,
+   "refused": [],
+   "why": "Windows marks a folder with its own icon as read-only, and unzip then makes a folder that nobody can put anything into."
+  }
+ },
+ {
+  "id": "g060",
+  "name": "node_modules",
+  "npm": {
+   "packages": {
+    "soup-of-day": "3.1.0",
+    "ladle": "1.0.4"
+   },
+   "years": 0.8
+  },
+  "files": [],
+  "extras": [
+   {
+    "do": "empty",
+    "path": ".bin"
+   }
+  ],
+  "expect": {
+   "again": false,
+   "refused": [],
+   "why": "The only package with a program was taken out, and its folder for links stayed behind empty."
+  }
+ },
+ {
+  "id": "g061",
+  "name": "node_modules",
+  "npm": {
+   "packages": {
+    "bread-dates": "1.0.0"
+   },
+   "years": 2.5
+  },
+  "files": [
+   {
+    "years": 2.5,
+    "path": ".yarn-integrity",
+    "text": "{\n  \"systemParams\": \"darwin-arm64-115\",\n  \"topLevelPatterns\": [\"bread-dates@^1.0.0\"]\n}\n"
+   }
+  ],
+  "expect": {
+   "again": false,
+   "refused": [],
+   "why": "yarn left its own note here from the time before the project went over to npm."
+  }
+ },
+ {
+  "id": "g062",
+  "name": "target",
+  "files": [
+   {
+    "years": 0.2,
+    "path": "debug/tide",
+    "size": 61000
+   },
+   {
+    "years": 0.2,
+    "path": "CACHEDIR.TAG",
+    "text": "Signature: 8a477f597d28d172789f06886806bc55\n"
+   }
+  ],
+  "beside": [
+   {
+    "years": 0.2,
+    "path": "Cargo.toml",
+    "text": "[package]\nname = \"tide\"\n"
+   }
+  ],
+  "expect": {
+   "again": false,
+   "refused": [],
+   "why": "Rust built this folder, and nothing here can say that it would come out the same again."
+  }
+ },
+ {
+  "id": "g063",
+  "name": "__pycache__",
+  "files": [
+   {
+    "years": 0.7,
+    "path": "plot.cpython-315.pyc",
+    "size": 812
+   }
+  ],
+  "beside": [
+   {
+    "years": 0.7,
+    "path": "plot.py/readme.txt",
+    "text": "the figures are in here\n"
+   }
+  ],
+  "expect": {
+   "again": false,
+   "refused": [],
+   "why": "What is called plot.py is a folder, so there is no script that this file could be made from."
+  }
+ },
+ {
+  "id": "g064",
+  "name": "node_modules",
+  "npm": {
+   "packages": {
+    "sprout-forms": "3.3.3"
+   },
+   "years": 0.5
+  },
+  "files": [],
+  "beside": [
+   {
+    "years": 0.5,
+    "path": "pnpm-lock.yaml",
+    "text": "lockfileVersion: '9.0'\n"
+   },
+   {
+    "years": 0.5,
+    "path": ".nvmrc",
+    "text": "12\n"
+   },
+   {
+    "years": 0.5,
+    "path": ".editorconfig",
+    "text": "root = true\n"
+   }
+  ],
+  "expect": {
+   "again": true,
+   "refused": [],
+   "why": "The files of other tools beside the folder, for pnpm, nvm and an editor, mean nothing to npm."
+  }
+ },
+ {
+  "id": "g065",
+  "name": "node_modules",
+  "npm": {
+   "packages": {
+    "prettier-verse": "1.4.0"
+   },
+   "says": {
+    "prettier-verse": {
+     "bin": {
+      "verse": "bin/verse.js"
+     }
+    }
+   },
+   "years": 0.7
+  },
+  "files": [
+   {
+    "years": 0.7,
+    "path": "prettier-verse/bin/verse.js",
+    "text": "#!/usr/bin/env node\nrequire('..')\n",
+    "packed": true
+   }
+  ],
+  "extras": [
+   {
+    "do": "link",
+    "path": ".bin/Verse",
+    "to": "../prettier-verse/bin/verse.js"
+   },
+   {
+    "do": "mode",
+    "path": "prettier-verse/bin/verse.js",
+    "to": "755"
+   }
+  ],
+  "expect": {
+   "again": false,
+   "refused": [],
+   "why": "The link to the program begins with a capital, as somebody typed it, and npm writes it small."
+  }
+ },
+ {
+  "id": "g066",
+  "name": "timetable feed",
+  "files": [
+   {
+    "years": 0.5,
+    "path": "stops.csv",
+    "text": "id,name\r\n1,Mill\r\nticket morning river green later\r\n"
+   },
+   {
+    "years": 0.5,
+    "path": "trips.csv",
+    "text": "id,stop\n7,1\nstation maybe under little friend quiet soon ticket window friend table river table paper paper\n"
+   }
+  ],
+  "beside": [
+   {
+    "years": 0.5,
+    "path": "timetable feed.zip",
+    "text": "PK\u0003\u0004\u0014\u0000\u0000\b\u0000\u0000\u0000`!\\tD\u0019*0\u0000\u0000\u00000\u0000\u0000\u0000\u0018\u0000\u0000\u0000timetable feed/stops.csvid,name\n1,Mill\nticket morning river green later\nPK\u0003\u0004\u0014\u0000\u0000\b\u0000\u0000\u0000`!\\p4}'l\u0000\u0000\u0000l\u0000\u0000\u0000\u0018\u0000\u0000\u0000timetable feed/trips.csvid,stop\n7,1\nstation maybe under little friend quiet soon ticket window friend table river table paper paper\nPK\u0001\u0002\u001e\u0003\u0014\u0000\u0000\b\u0000\u0000\u0000`!\\tD\u0019*0\u0000\u0000\u00000\u0000\u0000\u0000\u0018\u0000\t\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u1901\u0000\u0000\u0000\u0000timetable feed/stops.csvUT\u0005\u0000\u0003aaaaPK\u0001\u0002\u001e\u0003\u0014\u0000\u0000\b\u0000\u0000\u0000`!\\p4}'l\u0000\u0000\u0000l\u0000\u0000\u0000\u0018\u0000l\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u1901f\u0000\u0000\u0000timetable feed/trips.csvUT\u0005\u0000\u0003aaaaUT\u0005\u0000\u0003aaaaUT\u0005\u0000\u0003aaaaUT\u0005\u0000\u0003aaaaUT\u0005\u0000\u0003aaaaUT\u0005\u0000\u0003aaaaUT\u0005\u0000\u0003aaaaUT\u0005\u0000\u0003aaaaUT\u0005\u0000\u0003aaaaUT\u0005\u0000\u0003aaaaUT\u0005\u0000\u0003aaaaUT\u0005\u0000\u0003aaaaPK\u0005\u0006\u0000\u0000\u0000\u0000\u0002\u0000\u0002\u0000\u0001\u0001\u0000\u0000\b\u0001\u0000\u0000\u0000\u0000"
+   }
+  ],
+  "expect": {
+   "again": false,
+   "refused": [],
+   "why": "An office program saved one table with Windows line ends, and the zip has the plain ones."
+  }
+ },
+ {
+  "id": "g067",
+  "name": "loft plans",
+  "files": [
+   {
+    "years": 1.3,
+    "path": "stairs.txt",
+    "text": "14 steps\n"
+   },
+   {
+    "years": 1.3,
+    "path": "beam.txt",
+    "text": "20 by 24\n"
+   }
+  ],
+  "beside": [
+   {
+    "years": 1.3,
+    "path": "loft plans.zip/stairs.txt",
+    "text": "14 steps\n"
+   },
+   {
+    "years": 1.3,
+    "path": "loft plans.zip/beam.txt",
+    "text": "20 by 24\n"
+   }
+  ],
+  "expect": {
+   "again": false,
+   "refused": [],
+   "why": "What is called loft plans.zip is a folder, not a zip."
+  }
+ },
+ {
+  "id": "g068",
+  "name": "__PYCACHE__",
+  "files": [
+   {
+    "years": 2.0,
+    "path": "rope.cpython-312.pyc",
+    "compiled_from": "rope.py"
+   }
+  ],
+  "beside": [
+   {
+    "years": 2.0,
+    "path": "rope.py",
+    "text": "LENGTH = 40\n"
+   }
+  ],
+  "expect": {
+   "again": false,
+   "refused": [],
+   "why": "The folder's name is in capitals, and Python would make one in small letters."
+  }
+ },
+ {
+  "id": "g069",
+  "name": "pusty projekt",
+  "files": [
+   {
+    "years": 0.9,
+    "path": "szkic.txt",
+    "text": "trzy pomysly\n"
+   }
+  ],
+  "beside": [
+   {
+    "years": 0.9,
+    "path": "pusty projekt.zip",
+    "text": "PK\u0005\u0006\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000"
+   }
+  ],
+  "expect": {
+   "again": false,
+   "refused": [],
+   "why": "The zip is there but empty, since the program that packed it found nothing."
+  }
+ },
+ {
+  "id": "g070",
+  "name": "node_modules",
+  "npm": {
+   "packages": {
+    "umask-poll": "2.0.0",
+    "ballot-box": "1.1.1"
+   },
+   "app": {
+    "dependencies": {
+     "umask-poll": "^2.0.0"
+    }
+   },
+   "says": {
+    "umask-poll": {
+     "dependencies": {
+      "ballot-box": "^1.1.1"
+     }
+    }
+   },
+   "years": 0.7
+  },
+  "files": [],
+  "beside": [
+   {
+    "years": 0.7,
+    "path": ".npmrc",
+    "text": "umask=0077\n"
+   }
+  ],
+  "expect": {
+   "again": false,
+   "refused": [],
+   "why": "The settings file now tells npm to make files that only their owner can read, and these here everybody can read."
+  }
+ },
+ {
+  "id": "g071",
+  "name": "__pycache__",
+  "files": [
+   {
+    "years": 1.2,
+    "path": "stop_the_pump.cpython-312.pyc",
+    "compiled_from": "stop_the_pump.py"
+   },
+   {
+    "years": 1.2,
+    "path": "needs_scales.cpython-312.pyc",
+    "compiled_from": "needs_scales.py"
+   }
+  ],
+  "beside": [
+   {
+    "years": 1.2,
+    "path": "stop_the_pump.py",
+    "text": "import sys\n\nprint('stopping')\nsys.exit(0)\n"
+   },
+   {
+    "years": 1.2,
+    "path": "needs_scales.py",
+    "text": "import scales_driver_2003\n\nPORT = 3\n"
+   }
+  ],
+  "expect": {
+   "again": true,
+   "refused": [],
+   "why": "One script ends at once and the other misses a part, but Python writes its compiled files before it runs a script."
+  }
+ },
+ {
+  "id": "g072",
+  "name": "node_modules",
+  "npm": {
+   "packages": {
+    "olive-press": "0.9.0"
+   },
+   "years": 0.4
+  },
+  "files": [
+   {
+    "years": 0.4,
+    "path": ".modules.yaml",
+    "text": "layoutVersion: 5\nnodeLinker: hoisted\n"
+   }
+  ],
+  "expect": {
+   "again": false,
+   "refused": [],
+   "why": "pnpm wrote its list of settings into the folder, and npm does not make that file."
+  }
+ },
+ {
+  "id": "g073",
+  "name": "node_modules",
+  "npm": {
+   "packages": {
+    "file-watch-native-less": "2.2.0"
+   },
+   "says": {
+    "file-watch-native-less": {
+     "os": [
+      "!win32"
+     ],
+     "cpu": [
+      "!ia32",
+      "!x64"
+     ]
+    }
+   },
+   "years": 0.4
+  },
+  "files": [],
+  "expect": {
+   "again": true,
+   "refused": [],
+   "why": "The package says only where it does not work, on Windows and on Intel, and this Mac is neither."
+  }
+ },
+ {
+  "id": "g074",
+  "name": "zip format talk",
+  "files": [
+   {
+    "years": 1.5,
+    "path": "slides.txt",
+    "text": "Page one\ntable friend round station twice maybe friend river\n"
+   },
+   {
+    "years": 1.5,
+    "path": "questions.txt",
+    "text": "Why so old\nriver green ticket paper ticket little green later maybe paper under\n"
+   }
+  ],
+  "beside": [
+   {
+    "years": 1.5,
+    "path": "zip format talk.zip",
+    "text": "PK\u0003\u0004\u0014\u0000\u0000\b\u0000\u0000\u0000`!\\\u00108h(=\u0000\u0000\u0000=\u0000\u0000\u0000\u001a\u0000\u0000\u0000zip format talk/slides.txtPage one\ntable friend round station twice maybe friend river\nPK\u0003\u0004\u0014\u0000\u0000\b\u0000\u0000\u0000`!\\'C8sP\u0000\u0000\u0000P\u0000\u0000\u0000\u001d\u0000\u0000\u0000zip format talk/questions.txtWhy so old\nriver green ticket paper ticket little green later maybe paper under\nPK\u0001\u0002\u001e\u0003\u0014\u0000\u0000\b\u0000\u0000\u0000`!\\\u00108h(=\u0000\u0000\u0000=\u0000\u0000\u0000\u001a\u0000\t\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u1901\u0000\u0000\u0000\u0000zip format talk/slides.txtUT\u0005\u0000\u0003aaaaPK\u0001\u0002\u001e\u0003\u0014\u0000\u0000\b\u0000\u0000\u0000`!\\'C8sP\u0000\u0000\u0000P\u0000\u0000\u0000\u001d\u0000l\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u1901u\u0000\u0000\u0000zip format talk/questions.txtUT\u0005\u0000\u0003aaaaUT\u0005\u0000\u0003aaaaUT\u0005\u0000\u0003aaaaUT\u0005\u0000\u0003aaaaUT\u0005\u0000\u0003aaaaUT\u0005\u0000\u0003aaaaUT\u0005\u0000\u0003aaaaUT\u0005\u0000\u0003aaaaUT\u0005\u0000\u0003aaaaUT\u0005\u0000\u0003aaaaUT\u0005\u0000\u0003aaaaUT\u0005\u0000\u0003aaaaPK\u0005\u0006\u0000\u0000\u0000\u0000\u0002\u0000\u0002\u0000\b\u0001\u0000\u0000\u0000\u0001\u0000\u0000P\u0000The end of a zip is marked by PK\u0005\u0006 and then come eighteen more bytes, as you see"
+   }
+  ],
+  "expect": {
+   "again": false,
+   "refused": [],
+   "why": "The remark at the end of the zip quotes the sign that ends a zip, and unzip takes the quote for the real end."
+  }
+ },
+ {
+  "id": "g075",
+  "name": "Mueller Umlaute",
+  "files": [
+   {
+    "years": 3.4,
+    "path": "Meier.txt",
+    "text": "Bis bald\nGarten morgen Tisch Tisch Tisch Garten gestern Papier Bahnhof gestern Garten gestern morgen Garten klein Regen\n"
+   },
+   {
+    "years": 3.4,
+    "path": "M\u00fcller 1917.txt",
+    "text": "Guten Tag\nlangsam Regen Regen gestern Papier\n"
+   }
+  ],
+  "beside": [
+   {
+    "years": 3.4,
+    "path": "Mueller Umlaute.zip",
+    "text": "PK\u0003\u0004\u0014\u0000\u0000\u0000\u0000\u0000\u0000`!\\}BXf-\u0000\u0000\u0000-\u0000\u0000\u0000 \u0000\u0000\u0000Mueller Umlaute/Mueller 1917.txtGuten Tag\nlangsam Regen Regen gestern Papier\nPK\u0003\u0004\u0014\u0000\u0000\u0000\u0000\u0000\u0000`!\\iR;\u0006x\u0000\u0000\u0000x\u0000\u0000\u0000\u0019\u0000\u0000\u0000Mueller Umlaute/Meier.txtBis bald\nGarten morgen Tisch Tisch Tisch Garten gestern Papier Bahnhof gestern Garten gestern morgen Garten klein Regen\nPK\u0001\u0002\u001e\u0003\u0014\u0000\u0000\u0000\u0000\u0000\u0000`!\\}BXf-\u0000\u0000\u0000-\u0000\u0000\u0000 \u0000)\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u1901\u0000\u0000\u0000\u0000Mueller Umlaute/Mueller 1917.txtup%\u0000\u00018\u007f\u06e5Mueller Umlaute/M\u00fcller 1917.txtPK\u0001\u0002\u001e\u0003\u0014\u0000\u0000\u0000\u0000\u0000\u0000`!\\iR;\u0006x\u0000\u0000\u0000x\u0000\u0000\u0000\u0019\u0000H\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u1901k\u0000\u0000\u0000Mueller Umlaute/Meier.txtUT\u0005\u0000\u0003aaaaUT\u0005\u0000\u0003aaaaUT\u0005\u0000\u0003aaaaUT\u0005\u0000\u0003aaaaUT\u0005\u0000\u0003aaaaUT\u0005\u0000\u0003aaaaUT\u0005\u0000\u0003aaaaUT\u0005\u0000\u0003aaaaPK\u0005\u0006\u0000\u0000\u0000\u0000\u0002\u0000\u0002\u0000\u0006\u0001\u0000\u0000\u001a\u0001\u0000\u0000\u0000\u0000"
+   }
+  ],
+  "expect": {
+   "again": false,
+   "refused": [],
+   "why": "The zip gives the name once without and once with the umlaut, and both programs take the plain one, while the file here has the umlaut."
+  }
+ },
+ {
+  "id": "g076",
+  "name": "__pycache__",
+  "files": [
+   {
+    "years": 6.2,
+    "path": "thermostat.cpython-312.pyc",
+    "compiled_from": "thermostat.py"
+   }
+  ],
+  "beside": [
+   {
+    "years": 6.2,
+    "path": "thermostat.py",
+    "text": "def on(t):\n    if t < 18:\n\treturn True\n        return False\n"
+   }
+  ],
+  "expect": {
+   "again": false,
+   "refused": [],
+   "why": "Tabs and blanks are mixed at the start of the lines, and Python does not guess which was meant."
+  }
+ },
+ {
+  "id": "g077",
+  "name": "node_modules",
+  "npm": {
+   "packages": {
+    "stitch-count": "0.6.0"
+   },
+   "years": 0.7
+  },
+  "files": [],
+  "extras": [
+   {
+    "do": "mode",
+    "path": "../package.json",
+    "to": "000"
+   }
+  ],
+  "expect": {
+   "again": false,
+   "refused": [],
+   "why": "The project's own package.json may be read by nobody, so npm does not even begin."
+  }
+ },
+ {
+  "id": "g078",
+  "name": "__pycache__",
+  "files": [
+   {
+    "years": 1.8,
+    "path": "\u0131\u015f\u0131k.cpython-312.pyc",
+    "compiled_from": "\u0131\u015f\u0131k.py"
+   },
+   {
+    "years": 1.8,
+    "path": "stra\u00dfenbahn.cpython-312.pyc",
+    "compiled_from": "stra\u00dfenbahn.py"
+   },
+   {
+    "years": 1.8,
+    "path": "\u03bc\u03ad\u03c4\u03c1\u03b1.cpython-312.pyc",
+    "compiled_from": "\u03bc\u03ad\u03c4\u03c1\u03b1.py"
+   },
+   {
+    "years": 1.8,
+    "path": "donn\u00e9es_\u00e9t\u00e9.cpython-312.pyc",
+    "compiled_from": "donn\u00e9es_\u00e9t\u00e9.py"
+   }
+  ],
+  "beside": [
+   {
+    "years": 1.8,
+    "path": "\u0131\u015f\u0131k.py",
+    "text": "L\u00dcKS = 500\n"
+   },
+   {
+    "years": 1.8,
+    "path": "stra\u00dfenbahn.py",
+    "text": "LINIEN = (1, 4, 9)\n"
+   },
+   {
+    "years": 1.8,
+    "path": "\u03bc\u03ad\u03c4\u03c1\u03b1.py",
+    "text": "\u039c\u0397\u039a\u039f\u03a3 = 12.5\n"
+   },
+   {
+    "years": 1.8,
+    "path": "donn\u00e9es_\u00e9t\u00e9.py",
+    "text": "MOIS = [6, 7, 8]\n"
+   }
+  ],
+  "expect": {
+   "again": true,
+   "refused": [],
+   "why": "Python takes letters of many alphabets in a name, and these stay as they are written."
+  }
+ },
+ {
+  "id": "g079",
+  "name": "ballot count",
+  "files": [
+   {
+    "years": 0.4,
+    "path": "hall b.txt",
+    "text": "198 votes\nquiet green round twice friend paper table\n"
+   },
+   {
+    "years": 0.4,
+    "path": "hall a.txt",
+    "text": "212 votes\nticket round station green later soon green soon morning later friend under round round ticket twice maybe soon morning table round morning paper garden morning under under garden ticket quiet maybe round table garden table river window paper quiet maybe green ticket green under later quiet round later twice ticket green ticket twice table green friend maybe\n"
+   }
+  ],
+  "beside": [
+   {
+    "years": 0.4,
+    "path": "ballot count.zip",
+    "text": "PK\u0003\u0004\u0014\u0000\u0000\b\u0000\u0000\u0000`!\\\u0016}_k5\u0000\u0000\u00005\u0000\u0000\u0000\u0017\u0000\u0000\u0000ballot count/hall b.txt198 votes\nquiet green round twice friend paper table\nPK\u0003\u0004\u0014\u0000\u0000\b\u0000\u0000\u0000`!\\\u0001Qxfs\u0001\u0000\u0000s\u0001\u0000\u0000\u0017\u0000\u0000\u0000ballot count/hall a.txt212 votes\nticket round station green later soon green soon morning later friend under round round ticket twice maybe soon morning table round morning paper garden morning under under garden ticket quiet maybe round table garden table river window paper quiet maybe green ticket green under later quiet round later twice ticket green ticket twice table green friend maybe\nPK\u0003\u0004\u0014\u0000\u0000\b\u0000\u0000\u0000`!\\\u0016}_k5\u0000\u0000\u00005\u0000\u0000\u0000\u0017\u0000\u0000\u0000ballot count/hall b.txt198 votes\nquiet green round twice friend paper table\nPK\u0001\u0002\u001e\u0003\u0014\u0000\u0000\b\u0000\u0000\u0000`!\\\u0016}_k5\u0000\u0000\u00005\u0000\u0000\u0000\u0017\u0000\t\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u1901\u0000\u0000\u0000\u0000ballot count/hall b.txtUT\u0005\u0000\u0003aaaaPK\u0001\u0002\u001e\u0003\u0014\u0000\u0000\b\u0000\u0000\u0000`!\\\u0001Qxfs\u0001\u0000\u0000s\u0001\u0000\u0000\u0017\u0000\t\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u1901j\u0000\u0000\u0000ballot count/hall a.txtUT\u0005\u0000\u0003aaaaPK\u0001\u0002\u001e\u0003\u0014\u0000\u0000\b\u0000\u0000\u0000`!\\\u0016}_k5\u0000\u0000\u00005\u0000\u0000\u0000\u0017\u0000$\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u1901\u0012\u0002\u0000\u0000ballot count/hall b.txtUT\u0005\u0000\u0003aaaaUT\u0005\u0000\u0003aaaaUT\u0005\u0000\u0003aaaaUT\u0005\u0000\u0003aaaaPK\u0005\u0006\u0000\u0000\u0000\u0000\u0003\u0000\u0003\u0000\u0005\u0001\u0000\u0000|\u0002\u0000\u0000\u0000\u0000"
+   }
+  ],
+  "expect": {
+   "again": false,
+   "refused": [],
+   "why": "One file lies in the zip twice with the same text, and unzip stops to ask whether to replace it."
+  }
+ },
+ {
+  "id": "g080",
+  "name": "node_modules",
+  "npm": {
+   "packages": {
+    "pager-mini-css": "1.9.4",
+    "@korona/buttons": "0.4.0"
+   },
+   "years": 0.9
+  },
+  "files": [],
+  "extras": [
+   {
+    "do": "locked",
+    "path": "../package-lock.json"
+   }
+  ],
+  "expect": {
+   "again": true,
+   "refused": [],
+   "why": "The lock file beside the folder is locked in the Finder, but npm only reads it."
+  }
+ },
+ {
+  "id": "g081",
+  "name": "opskrifter 2020",
+  "files": [
+   {
+    "years": 4.8,
+    "path": "brod.txt",
+    "text": "To dage\nunder maybe station river table quiet under\n"
+   },
+   {
+    "years": 4.8,
+    "path": "suppe.txt",
+    "text": "En time\nlittle morning twice garden green morning maybe round soon quiet ticket friend under friend maybe\n"
+   }
+  ],
+  "beside": [
+   {
+    "years": 4.8,
+    "path": "opskrifter 2020.zip",
+    "text": "PK\u0003\u0004\u0014\u0000\u0000\b\u0000\u0000\u0000`!\\HN.u4\u0000\u0000\u00004\u0000\u0000\u0000\u0018\u0000\u0000\u0000opskrifter 2020/brod.txtTo dage\nunder maybe station river table quiet under\nPK\u0003\u0004\u0014\u0000\u0000\b\u0000\u0000\u0000`!\\I{\u001f)j\u0000\u0000\u0000j\u0000\u0000\u0000\u0019\u0000\u0000\u0000opskrifter 2020/suppe.txtEn time\nlittle morning twice garden green morning maybe round soon quiet ticket friend under friend maybe\nPK\u0001\u0002\u001e\u0003\u0014\u0000\u0000\b\u0000\u0000\u0000`!\\HN.u4\u0000\u0000\u00004\u0000\u0000\u0000\u0018\u0000\t\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u1901\u0000\u0000\u0000\u0000opskrifter 2020/brod.txtUT\u0005\u0000\u0003aaaaPK\u0001\u0002\u001e\u0003\u0014\u0000\u0000\b\u0000\u0000\u0000`!\\I{\u001f)j\u0000\u0000\u0000j\u0000\u0000\u0000\u0019\u0000l\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u1901j\u0000\u0000\u0000opskrifter 2020/suppe.txtUT\u0005\u0000\u0003aaaaUT\u0005\u0000\u0003aaaaUT\u0005\u0000\u0003aaaaUT\u0005\u0000\u0003aaaaUT\u0005\u0000\u0003aaaaUT\u0005\u0000\u0003aaaaUT\u0005\u0000\u0003a"
+   }
+  ],
+  "expect": {
+   "again": false,
+   "refused": [],
+   "why": "The download of the zip broke off near its end, and without the end unzip opens nothing."
+  }
+ },
+ {
+  "id": "g082",
+  "name": "node_modules",
+  "npm": {
+   "packages": {
+    "etiquetas-qr": "4.4.0",
+    "papel-a4": "0.1.9"
+   },
+   "app": {
+    "dependencies": {
+     "etiquetas-qr": "^4.4.0"
+    }
+   },
+   "says": {
+    "etiquetas-qr": {
+     "dependencies": {
+      "papel-a4": "^0.1.9"
+     }
+    }
+   },
+   "years": 0.2
+  },
+  "files": [],
+  "beside": [
+   {
+    "years": 0.2,
+    "path": ".npmrc",
+    "text": "package-lock-only=true\n"
+   }
+  ],
+  "expect": {
+   "again": false,
+   "refused": [],
+   "why": "A settings file tells npm to look after the lock file only, so it makes no folder."
+  }
+ },
+ {
+  "id": "g083",
+  "name": "__pycache__",
+  "files": [
+   {
+    "years": 0.5,
+    "path": "linecache.cpython-312.pyc",
+    "compiled_from": "linecache.py"
+   }
+  ],
+  "beside": [
+   {
+    "years": 0.5,
+    "path": "linecache.py",
+    "text": "FISHING = ['spool', 'float']\n"
+   }
+  ],
+  "expect": {
+   "again": false,
+   "refused": [],
+   "why": "This version of Python has begun to load a part called linecache on every start, so an import does not get to the script."
+  }
+ },
+ {
+  "id": "g084",
+  "name": "node_modules",
+  "npm": {
+   "packages": {
+    "wetter-heute": "2.2.2"
+   },
+   "without": [
+    "package.json"
+   ],
+   "years": 1.6
+  },
+  "files": [],
+  "beside": [
+   {
+    "years": 1.6,
+    "path": "package.json",
+    "text": "{\r\n  \"name\": \"app\",\r\n  \"version\": \"1.0.0\",\r\n  \"dependencies\": {\r\n    \"wetter-heute\": \"2.2.2\"\r\n  }\r\n}\r\n"
+   }
+  ],
+  "expect": {
+   "again": false,
+   "refused": [],
+   "why": "package.json got Windows line ends on the way through Git, and npm would now write its own list in the folder with these too."
+  }
+ },
+ {
+  "id": "g085",
+  "name": "__pycache__",
+  "files": [
+   {
+    "years": 0.3,
+    "path": "bakery.cpython-312.pyc",
+    "compiled_from": "bakery.py"
+   },
+   {
+    "years": 0.3,
+    "path": "bakery.cpython-315t.pyc",
+    "size": 640
+   }
+  ],
+  "beside": [
+   {
+    "years": 0.3,
+    "path": "bakery.py",
+    "text": "LOAVES = 80\n"
+   }
+  ],
+  "expect": {
+   "again": false,
+   "refused": [],
+   "why": "One file is from the version of Python without its big lock, which writes a t after the number, and the usual one does not make it."
+  }
+ },
+ {
+  "id": "g086",
+  "name": "__pycache__",
+  "files": [
+   {
+    "years": 0.5,
+    "path": "weights.cpython-312.pyc",
+    "compiled_from": "weights.py"
+   },
+   {
+    "years": 0.5,
+    "path": "label_check.cpython-312.pyc",
+    "compiled_from": "label_check.py"
+   }
+  ],
+  "beside": [
+   {
+    "years": 0.5,
+    "path": "weights.py",
+    "text": "import re\n\nKG = re.compile('\\d+\\s*kg')\n"
+   },
+   {
+    "years": 0.5,
+    "path": "label_check.py",
+    "text": "def ok(text):\n    assert (len(text) < 40, 'too long')\n    return True\n"
+   }
+  ],
+  "expect": {
+   "again": true,
+   "refused": [],
+   "why": "Python grumbles about two doubtful places in the scripts, but it compiles them all the same."
+  }
+ },
+ {
+  "id": "g087",
+  "name": "__pycache__",
+  "files": [
+   {
+    "years": 0.9,
+    "path": "shifts.cpython-312.pyc",
+    "compiled_from": "shifts.py"
+   }
+  ],
+  "beside": [
+   {
+    "years": 0.9,
+    "path": "shifts.py",
+    "text": "NIGHT = 3\n"
+   }
+  ],
+  "extras": [
+   {
+    "do": "mode",
+    "path": "../shifts.py",
+    "to": "664"
+   },
+   {
+    "do": "mode",
+    "path": "shifts.cpython-312.pyc",
+    "to": "664"
+   }
+  ],
+  "expect": {
+   "again": false,
+   "refused": [],
+   "why": "Script and compiled file came from a server where the group may write both, but Python does not give that right here."
+  }
+ },
+ {
+  "id": "g088",
+  "name": "__pycache__",
+  "files": [
+   {
+    "years": 1.1,
+    "path": "buoys.cpython-312.pyc",
+    "compiled_from": "buoys.py"
+   },
+   {
+    "years": 1.1,
+    "path": "__pycache__/buoys.cpython-312.pyc",
+    "compiled_from": "buoys.py"
+   }
+  ],
+  "beside": [
+   {
+    "years": 1.1,
+    "path": "buoys.py",
+    "text": "RED = 7\n"
+   }
+  ],
+  "expect": {
+   "again": false,
+   "refused": [],
+   "why": "Copying put a second folder of the same name into this one, and Python makes no such thing."
+  }
+ },
+ {
+  "id": "g089",
+  "name": "__pycache__",
+  "files": [
+   {
+    "years": 1.9,
+    "path": "kiln.cpython-312.pyc",
+    "compiled_from": "kiln.py"
+   }
+  ],
+  "beside": [
+   {
+    "years": 1.9,
+    "path": "kiln.py",
+    "text": "TOP = 1240\n"
+   },
+   {
+    "years": 1.9,
+    "path": "kiln/__init__.pyc",
+    "text": "left by an old Python"
+   }
+  ],
+  "expect": {
+   "again": false,
+   "refused": [],
+   "why": "A folder of the same name holds only a compiled starting file, and for Python that is enough to take the folder and not the script."
+  }
+ },
+ {
+  "id": "g090",
+  "name": "__pycache__",
+  "files": [
+   {
+    "years": 0.6,
+    "path": "__debug__.cpython-312.pyc",
+    "compiled_from": "__debug__.py"
+   }
+  ],
+  "beside": [
+   {
+    "years": 0.6,
+    "path": "__debug__.py",
+    "text": "LEVEL = 2\n"
+   }
+  ],
+  "expect": {
+   "again": false,
+   "refused": [],
+   "why": "The script has a name that Python keeps for itself and refuses in an import."
+  }
+ },
+ {
+  "id": "g091",
+  "name": "inventory hall 3",
+  "files": [
+   {
+    "years": 1.2,
+    "path": "shelves.txt",
+    "text": "Twelve\ngarden soon table maybe ticket later morning friend\n"
+   },
+   {
+    "years": 1.2,
+    "path": "boxes.txt",
+    "text": "Ninety\ngarden ticket station under river morning paper little window little ticket paper\n"
+   }
+  ],
+  "beside": [
+   {
+    "years": 1.2,
+    "path": "inventory hall 3.zip",
+    "text": "PK\u0003\u0004\u0014\u0000\u0000\b\u0000\u0000\u0000`!\\.7\u001d.;\u0000\u0000\u0000;\u0000\u0000\u0000\u001c\u0000\u0000\u0000inventory hall 3/shelves.txtTwelve\ngarden soon table maybe ticket later morning friend\nPK\u0003\u0004\u0014\u0000\u0000\b\u0000\u0000\u0000`!\\DE@)Y\u0000\u0000\u0000Y\u0000\u0000\u0000\u001a\u0000\u0000\u0000inventory hall 3/boxes.txtNinety\ngarden ticket station under river morning paper little window little ticket paper\nPK\u0001\u0002\u001e\u0003\u0014\u0000\u0000\b\u0000\u0000\u0000`!\\.7\u001d.;\u0000\u0000\u0000;\u0000\u0000\u0000\u001c\u0000\t\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u1901\u0000\u0000\u0000\u0000inventory hall 3/shelves.txtUT\u0005\u0000\u0003aaaaPK\u0001\u0002\u001e\u0003\u0014\u0000\u0000\b\u0000\u0000\u0000`!\\DE@)Y\u0000\u0000\u0000Y\u0000\u0000\u0000\u001a\u0000l\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u1901u\u0000\u0000\u0000inventory hall 3/boxes.txtUT\u0005\u0000\u0003aaaaUT\u0005\u0000\u0003aaaaUT\u0005\u0000\u0003aaaaUT\u0005\u0000\u0003aaaaUT\u0005\u0000\u0003aaaaUT\u0005\u0000\u0003aaaaUT\u0005\u0000\u0003aaaaUT\u0005\u0000\u0003aaaaUT\u0005\u0000\u0003aaaaUT\u0005\u0000\u0003aaaaUT\u0005\u0000\u0003aaaaUT\u0005\u0000\u0003aaaaPK\u0005\u0006\u0000\u0000\u0000\u0000\u0003\u0000\u0003\u0000\u0007\u0001\u0000\u0000\u0006\u0001\u0000\u0000\u0000\u0000"
+   }
+  ],
+  "expect": {
+   "again": false,
+   "refused": [],
+   "why": "The end of the zip counts one file more than there is, and unzip reports an error."
+  }
+ },
+ {
+  "id": "g092",
+  "name": "node_modules",
+  "npm": {
+   "packages": {
+    "kalender-uke": "1.7.0"
+   },
+   "years": 0.6
+  },
+  "files": [
+   {
+    "years": 0.6,
+    "path": "kalender-uke/index.js",
+    "text": "\ufeffmodule.exports = 1\n"
+   }
+  ],
+  "expect": {
+   "again": false,
+   "refused": [],
+   "why": "An editor put an invisible mark at the start of one file when it was saved, and the package does not have that."
+  }
+ },
+ {
+  "id": "g093",
+  "name": "Stary komputer",
+  "files": [
+   {
+    "years": 8.2,
+    "path": "adresy.txt",
+    "text": "w szufladzie\n"
+   },
+   {
+    "years": 8.2,
+    "path": "obraz.bmp",
+    "size": 9100
+   }
+  ],
+  "beside": [
+   {
+    "years": 8.2,
+    "path": "Stary komputer.zip",
+    "text": "Rar!\u001a\u0007\u0001\u0000 packed by hand for the old computer"
+   }
+  ],
+  "expect": {
+   "again": false,
+   "refused": [],
+   "why": "The archive is one of WinRAR that somebody gave the ending of a zip, and neither ditto nor unzip opens it."
+  }
+ },
+ {
+  "id": "g094",
+  "name": "node_modules",
+  "npm": {
+   "packages": {
+    "mac-packed-theme": "0.2.0",
+    "name-zoo": "1.0.1"
+   },
+   "years": 2.8
+  },
+  "files": [
+   {
+    "years": 2.8,
+    "path": "mac-packed-theme/._index.js",
+    "text": "companion of index.js\n",
+    "packed": true
+   },
+   {
+    "years": 2.8,
+    "path": "mac-packed-theme/sub/.npmignore",
+    "text": "*.psd\n",
+    "packed": true
+   },
+   {
+    "years": 2.8,
+    "path": "name-zoo/end .js",
+    "text": "1\n",
+    "packed": true
+   },
+   {
+    "years": 2.8,
+    "path": "name-zoo/dot.",
+    "text": "2\n",
+    "packed": true
+   },
+   {
+    "years": 2.8,
+    "path": "name-zoo/\u00fcber/\u65e5\u672c.js",
+    "text": "3\n",
+    "packed": true
+   },
+   {
+    "years": 2.8,
+    "path": "name-zoo/long-long-long-long-long-long-long-long-long-long-long-long-long-long-long-long-long-long-long-long-long-long-long-long-long-long-long-long-long-long-long-long-long-long-long-long-long-long-long-long-x.js",
+    "text": "4\n",
+    "packed": true
+   }
+  ],
+  "expect": {
+   "again": true,
+   "refused": [],
+   "why": "The maker packed the packages on a Mac with small companion files, names with blanks and a name of 200 letters, and npm unpacks all of them as they are."
+  }
+ },
+ {
+  "id": "g095",
+  "name": "node_modules",
+  "npm": {
+   "packages": {
+    "assert-kindly": "2.0.0"
+   },
+   "app": {
+    "devDependencies": {
+     "assert-kindly": "2.0.0"
+    }
+   },
+   "years": 1.3
+  },
+  "files": [],
+  "expect": {
+   "again": false,
+   "refused": [],
+   "why": "The package stands in both lists of the project with the same version, and npm marks it in its list in another way than here."
+  }
+ },
+ {
+  "id": "g096",
+  "name": "__pycache__",
+  "files": [
+   {
+    "years": 0.2,
+    "path": "rainfall.cpython-312.pyc",
+    "compiled_from": "rainfall.py"
+   }
+  ],
+  "beside": [
+   {
+    "years": 0.2,
+    "path": "rainfall.py",
+    "text": "%matplotlib inline\nMONTHS = 12\n"
+   }
+  ],
+  "expect": {
+   "again": false,
+   "refused": [],
+   "why": "The script was saved from a notebook with a line that only the notebook understands, so Python cannot compile it."
+  }
+ },
+ {
+  "id": "g097",
+  "name": "Men\u00fa del d\u00eda",
+  "files": [
+   {
+    "years": 1.4,
+    "path": "caf\u00e9.txt",
+    "text": "Solo\ntarde tarde huerto\n"
+   },
+   {
+    "years": 1.4,
+    "path": "t\u00e9.txt",
+    "text": "Con leche\nmartes mesa poco ventana jueves huerto siempre tarde ventana amigo ventana poco amigo luego martes papel casa casa\n"
+   },
+   {
+    "years": 1.4,
+    "path": "pan.txt",
+    "text": "De ayer\nluego lluvia papel ventana poco lluvia mesa martes\n"
+   }
+  ],
+  "beside": [
+   {
+    "years": 1.4,
+    "path": "Men\u00fa del d\u00eda.zip",
+    "text": "PK\u0003\u0004\u0014\u0000\u0000\b\u0000\u0000\u0000`!\\,*'\u000e\u0018\u0000\u0000\u0000\u0018\u0000\u0000\u0000\u0019\u0000\u0000\u0000Men\u00fa del d\u00eda/cafe\u0301.txtSolo\ntarde tarde huerto\nPK\u0003\u0004\u0014\u0000\u0000\b\u0000\u0000\u0000`!\\\u0000h\u0006|}\u0000\u0000\u0000}\u0000\u0000\u0000\u0017\u0000\u0000\u0000Men\u00fa del d\u00eda/te\u0301.txtCon leche\nmartes mesa poco ventana jueves huerto siempre tarde ventana amigo ventana poco amigo luego martes papel casa casa\nPK\u0003\u0004\u0014\u0000\u0000\b\u0000\u0000\u0000`!\\XF/\u0005;\u0000\u0000\u0000;\u0000\u0000\u0000\u0016\u0000\u0000\u0000Men\u00fa del d\u00eda/pan.txtDe ayer\nluego lluvia papel ventana poco lluvia mesa martes\nPK\u0001\u0002\u001e\u0003\u0014\u0000\u0000\b\u0000\u0000\u0000`!\\,*'\u000e\u0018\u0000\u0000\u0000\u0018\u0000\u0000\u0000\u0019\u0000\t\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u1901\u0000\u0000\u0000\u0000Men\u00fa del d\u00eda/cafe\u0301.txtUT\u0005\u0000\u0003aaaaPK\u0001\u0002\u001e\u0003\u0014\u0000\u0000\b\u0000\u0000\u0000`!\\\u0000h\u0006|}\u0000\u0000\u0000}\u0000\u0000\u0000\u0017\u0000\t\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u1901O\u0000\u0000\u0000Men\u00fa del d\u00eda/te\u0301.txtUT\u0005\u0000\u0003aaaaPK\u0001\u0002\u001e\u0003\u0014\u0000\u0000\b\u0000\u0000\u0000`!\\XF/\u0005;\u0000\u0000\u0000;\u0000\u0000\u0000\u0016\u0000$\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u1901\u0001\u0001\u0000\u0000Men\u00fa del d\u00eda/pan.txtUT\u0005\u0000\u0003aaaaUT\u0005\u0000\u0003aaaaUT\u0005\u0000\u0003aaaaUT\u0005\u0000\u0003aaaaPK\u0005\u0006\u0000\u0000\u0000\u0000\u0003\u0000\u0003\u0000\u0006\u0001\u0000\u0000p\u0001\u0000\u0000\u0000\u0000"
+   }
+  ],
+  "expect": {
+   "again": false,
+   "refused": [],
+   "why": "The accents in the zip are separate signs and those here are not, so the names look alike and are not the same."
+  }
+ },
+ {
+  "id": "g098",
+  "name": "node_modules",
+  "npm": {
+   "packages": {
+    "lamp-switch": "1.0.0"
+   },
+   "years": 2.1
+  },
+  "files": [],
+  "extras": [
+   {
+    "do": "empty",
+    "path": "@types"
+   }
+  ],
+  "expect": {
+   "again": false,
+   "refused": [],
+   "why": "The empty folder @types is left from packages that were taken out, and npm would not make it."
+  }
+ },
+ {
+  "id": "g099",
+  "name": "__pycache__",
+  "files": [
+   {
+    "years": 0.9,
+    "path": "cgi.cpython-312.pyc",
+    "compiled_from": "cgi.py"
+   },
+   {
+    "years": 0.9,
+    "path": "imp.cpython-312.pyc",
+    "compiled_from": "imp.py"
+   },
+   {
+    "years": 0.9,
+    "path": "crypt.cpython-312.pyc",
+    "compiled_from": "crypt.py"
+   }
+  ],
+  "beside": [
+   {
+    "years": 0.9,
+    "path": "cgi.py",
+    "text": "FORM = 'bestellung'\n"
+   },
+   {
+    "years": 0.9,
+    "path": "imp.py",
+    "text": "IMPORTS = ['Tee', 'Reis']\n"
+   },
+   {
+    "years": 0.9,
+    "path": "crypt.py",
+    "text": "VAULTS = 3\n"
+   }
+  ],
+  "expect": {
+   "again": true,
+   "refused": [],
+   "why": "Python once had parts with these names, but this version has them no longer, so an import finds the scripts."
+  }
+ },
+ {
+  "id": "g100",
+  "name": "pixel fonts",
+  "files": [
+   {
+    "years": 3.0,
+    "path": "small.txt",
+    "text": "five by seven\ngreen paper morning table twice green\n"
+   },
+   {
+    "years": 3.0,
+    "path": "wide.txt",
+    "text": "eight by eight\ngarden morning quiet soon river morning maybe friend quiet morning round window\n"
+   }
+  ],
+  "beside": [
+   {
+    "years": 3.0,
+    "path": "pixel fonts.zip",
+    "text": "PK\u0003\u0004\u0014\u0000\u0000\b\u0000\u0000\u0000`!\\K\u0019.@4\u0000\u0000\u00004\u0000\u0000\u0000\u0015\u0000\u0000\u0000pixel fonts/small.txtfive by seven\ngreen paper morning table twice green\npadding!PK\u0003\u0004\u0014\u0000\u0000\b\u0000\u0000\u0000`!\\.5=\u0013_\u0000\u0000\u0000_\u0000\u0000\u0000\u0014\u0000\u0000\u0000pixel fonts/wide.txteight by eight\ngarden morning quiet soon river morning maybe friend quiet morning round window\nPK\u0001\u0002\u001e\u0003\u0014\u0000\u0000\b\u0000\u0000\u0000`!\\K\u0019.@4\u0000\u0000\u00004\u0000\u0000\u0000\u0015\u0000\t\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u1901\u0000\u0000\u0000\u0000pixel fonts/small.txtUT\u0005\u0000\u0003aaaaPK\u0001\u0002\u001e\u0003\u0014\u0000\u0000\b\u0000\u0000\u0000`!\\.5=\u0013_\u0000\u0000\u0000_\u0000\u0000\u0000\u0014\u0000u\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u1901o\u0000\u0000\u0000pixel fonts/wide.txtUT\u0005\u0000\u0003aaaaUT\u0005\u0000\u0003aaaaUT\u0005\u0000\u0003aaaaUT\u0005\u0000\u0003aaaaUT\u0005\u0000\u0003aaaaUT\u0005\u0000\u0003aaaaUT\u0005\u0000\u0003aaaaUT\u0005\u0000\u0003aaaaUT\u0005\u0000\u0003aaaaUT\u0005\u0000\u0003aaaaUT\u0005\u0000\u0003aaaaUT\u0005\u0000\u0003aaaaUT\u0005\u0000\u0003aaaaPK\u0005\u0006\u0000\u0000\u0000\u0000\u0002\u0000\u0002\u0000\u0003\u0001\u0000\u0000\u0000\u0001\u0000\u0000\u0000\u0000"
+   }
+  ],
+  "expect": {
+   "again": false,
+   "refused": [],
+   "why": "A few stray signs lie between two files in the zip, over which unzip skips and ditto does not."
+  }
+ },
+ {
+  "id": "g101",
+  "name": "R\u00e9coltes",
+  "files": [
+   {
+    "years": 5.2,
+    "path": "ble\u0301.txt",
+    "text": "Trois sacs\nmaison table maison papier vert jeudi ami\n"
+   },
+   {
+    "years": 5.2,
+    "path": "pe\u0302ches.txt",
+    "text": "Dix paniers\ngare demain pluie toujours pluie pluie vert toujours mardi toujours vert pluie demain demain\n"
+   },
+   {
+    "years": 5.2,
+    "path": "mai\u0308s.txt",
+    "text": "Un champ\npluie soir petit gare jeudi petit gare papier gare pluie toujours vert jardin gare table maison pluie soir jeudi maison papier jeudi jardin mardi pluie petit mardi toujours maison pluie table mardi soir chemin maison table jeudi soir ami demain mardi toujours chemin jardin jardin\n"
+   }
+  ],
+  "beside": [
+   {
+    "years": 5.2,
+    "path": "R\u00e9coltes.zip",
+    "text": "PK\u0003\u0004\u0014\u0000\u0000\b\u0000\u0000\u0000`!\\2];65\u0000\u0000\u00005\u0000\u0000\u0000\u0013\u0000\u0000\u0000R\u00e9coltes/ble\u0301.txtTrois sacs\nmaison table maison papier vert jeudi ami\nPK\u0003\u0004\u0014\u0000\u0000\b\u0000\u0000\u0000`!\\w\u007f\u0014hi\u0000\u0000\u0000i\u0000\u0000\u0000\u0016\u0000\u0000\u0000R\u00e9coltes/pe\u0302ches.txtDix paniers\ngare demain pluie toujours pluie pluie vert toujours mardi toujours vert pluie demain demain\nPK\u0003\u0004\u0014\u0000\u0000\b\u0000\u0000\u0000`!\\\u0003;aV\"\u0001\u0000\u0000\"\u0001\u0000\u0000\u0014\u0000\u0000\u0000R\u00e9coltes/mai\u0308s.txtUn champ\npluie soir petit gare jeudi petit gare papier gare pluie toujours vert jardin gare table maison pluie soir jeudi maison papier jeudi jardin mardi pluie petit mardi toujours maison pluie table mardi soir chemin maison table jeudi soir ami demain mardi toujours chemin jardin jardin\nPK\u0001\u0002\u001e\u0003\u0014\u0000\u0000\b\u0000\u0000\u0000`!\\2];65\u0000\u0000\u00005\u0000\u0000\u0000\u0013\u0000\t\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u1901\u0000\u0000\u0000\u0000R\u00e9coltes/ble\u0301.txtUT\u0005\u0000\u0003aaaaPK\u0001\u0002\u001e\u0003\u0014\u0000\u0000\b\u0000\u0000\u0000`!\\w\u007f\u0014hi\u0000\u0000\u0000i\u0000\u0000\u0000\u0016\u0000\t\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u1901f\u0000\u0000\u0000R\u00e9coltes/pe\u0302ches.txtUT\u0005\u0000\u0003aaaaPK\u0001\u0002\u001e\u0003\u0014\u0000\u0000\b\u0000\u0000\u0000`!\\\u0003;aV\"\u0001\u0000\u0000\"\u0001\u0000\u0000\u0014\u0000-\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u1901\u0003\u0001\u0000\u0000R\u00e9coltes/mai\u0308s.txtUT\u0005\u0000\u0003aaaaUT\u0005\u0000\u0003aaaaUT\u0005\u0000\u0003aaaaUT\u0005\u0000\u0003aaaaUT\u0005\u0000\u0003aaaaPK\u0005\u0006\u0000\u0000\u0000\u0000\u0003\u0000\u0003\u0000\u0006\u0001\u0000\u0000W\u0002\u0000\u0000\u0000\u0000"
+   }
+  ],
+  "expect": {
+   "again": true,
+   "refused": [],
+   "why": "The names in the zip and in the folder have their accents as separate signs, as an older Mac wrote them."
+  }
+ },
+ {
+  "id": "g102",
+  "name": "Umzug Hamburg",
+  "files": [
+   {
+    "years": 2.4,
+    "path": "Kartons.txt",
+    "text": "Nummer 1 bis 40\nheute klein\n"
+   },
+   {
+    "years": 2.4,
+    "path": "Schluessel.txt",
+    "text": "Beim Nachbarn\ngestern gestern langsam Tisch Fenster Garten Tisch Abend Fenster Garten Abend\n"
+   },
+   {
+    "years": 2.4,
+    "path": "Listen/Keller.txt",
+    "text": "Fahrrad, Leiter\ngestern rund Regen Papier wieder Abend Garten wieder wieder Garten langsam langsam heute\n"
+   }
+  ],
+  "beside": [
+   {
+    "years": 2.4,
+    "path": "Umzug Hamburg.zip",
+    "text": "PK\u0003\u0004\u0014\u0000\u0000\b\u0000\u0000\u0000`!\\\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u000e\u0000\u0000\u0000Umzug Hamburg/PK\u0003\u0004\u0014\u0000\u0000\b\u0000\u0000\u0000`!\\U}Zv\u001c\u0000\u0000\u0000\u001c\u0000\u0000\u0000\u0019\u0000\u0000\u0000Umzug Hamburg/Kartons.txtNummer 1 bis 40\nheute klein\nPK\u0003\u0004\u0014\u0000\u0000\b\u0000\u0000\u0000`!\\\u0015\n\u000bL\\\u0000\u0000\u0000\\\u0000\u0000\u0000\u001c\u0000\u0000\u0000Umzug Hamburg/Schluessel.txtBeim Nachbarn\ngestern gestern langsam Tisch Fenster Garten Tisch Abend Fenster Garten Abend\nPK\u0003\u0004\u0014\u0000\u0000\b\u0000\u0000\u0000`!\\\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0019\u0000\u0000\u0000Umzug Hamburg/Fotos leer/PK\u0003\u0004\u0014\u0000\u0000\b\u0000\u0000\u0000`!\\\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0015\u0000\u0000\u0000Umzug Hamburg/Listen/PK\u0003\u0004\u0014\u0000\u0000\b\u0000\u0000\u0000`!\\\u0000\u0018$\u0014i\u0000\u0000\u0000i\u0000\u0000\u0000\u001f\u0000\u0000\u0000Umzug Hamburg/Listen/Keller.txtFahrrad, Leiter\ngestern rund Regen Papier wieder Abend Garten wieder wieder Garten langsam langsam heute\nPK\u0001\u0002\u001e\u0000\u0014\u0000\u0000\b\u0000\u0000\u0000`!\\\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u000e\u0000\t\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0010\u0000\u0000\u0000\u0000\u0000\u0000\u0000Umzug Hamburg/UT\u0005\u0000\u0003aaaaPK\u0001\u0002?\u0000\u0014\u0000\u0000\b\u0000\u0000\u0000`!\\U}Zv\u001c\u0000\u0000\u0000\u001c\u0000\u0000\u0000\u0019\u0000\t\u0000\u0000\u0000\u0000\u0000\u0000\u0000 \u0000\u0000\u0000,\u0000\u0000\u0000Umzug Hamburg/Kartons.txtUT\u0005\u0000\u0003aaaaPK\u0001\u0002?\u0000\u0014\u0000\u0000\b\u0000\u0000\u0000`!\\\u0015\n\u000bL\\\u0000\u0000\u0000\\\u0000\u0000\u0000\u001c\u0000\t\u0000\u0000\u0000\u0000\u0000\u0000\u0000 \u0000\u0000\u0000\u007f\u0000\u0000\u0000Umzug Hamburg/Schluessel.txtUT\u0005\u0000\u0003aaaaPK\u0001\u0002\u001e\u0000\u0014\u0000\u0000\b\u0000\u0000\u0000`!\\\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0019\u0000\t\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0010\u0000\u0000\u0000\u0015\u0001\u0000\u0000Umzug Hamburg/Fotos leer/UT\u0005\u0000\u0003aaaaPK\u0001\u0002\u001e\u0000\u0014\u0000\u0000\b\u0000\u0000\u0000`!\\\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0015\u0000\t\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0010\u0000\u0000\u0000L\u0001\u0000\u0000Umzug Hamburg/Listen/UT\u0005\u0000\u0003aaaaPK\u0001\u0002?\u0000\u0014\u0000\u0000\b\u0000\u0000\u0000`!\\\u0000\u0018$\u0014i\u0000\u0000\u0000i\u0000\u0000\u0000\u001f\u00006\u0000\u0000\u0000\u0000\u0000\u0000\u0000 \u0000\u0000\u0000\u007f\u0001\u0000\u0000Umzug Hamburg/Listen/Keller.txtUT\u0005\u0000\u0003aaaaUT\u0005\u0000\u0003aaaaUT\u0005\u0000\u0003aaaaUT\u0005\u0000\u0003aaaaUT\u0005\u0000\u0003aaaaUT\u0005\u0000\u0003aaaaPK\u0005\u0006\u0000\u0000\u0000\u0000\u0006\u0000\u0006\u0000\u0007\u0002\u0000\u0000%\u0002\u0000\u0000\u0000\u0000"
+   }
+  ],
+  "extras": [
+   {
+    "do": "empty",
+    "path": "Fotos leer"
+   }
+  ],
+  "expect": {
+   "again": true,
+   "refused": [],
+   "why": "The zip from Windows names every folder too, so the empty one comes back as well."
+  }
+ },
+ {
+  "id": "g103",
+  "name": "node_modules",
+  "npm": {
+   "packages": {
+    "tram-map": "1.0.0"
+   },
+   "years": 3.0
+  },
+  "files": [
+   {
+    "years": 3.0,
+    "path": "README.md",
+    "text": "# tram-map\n\nCopied from the wiki, please keep.\n"
+   }
+  ],
+  "expect": {
+   "again": false,
+   "refused": [],
+   "why": "A text about the packages lies loose in the folder, and it belongs to none of them."
+  }
+ },
+ {
+  "id": "g104",
+  "name": "node_modules",
+  "npm": {
+   "packages": {
+    "bunting-ui": "0.1.0"
+   },
+   "app": {
+    "devEngines": {
+     "runtime": {
+      "name": "bun"
+     }
+    }
+   },
+   "years": 0.2
+  },
+  "files": [],
+  "expect": {
+   "again": false,
+   "refused": [],
+   "why": "The project says that it is run with Bun and not with Node, and npm stops at that."
+  }
+ },
+ {
+  "id": "g105",
+  "name": "__pycache__",
+  "files": [
+   {
+    "years": 1.4,
+    "path": "sitecustomize.cpython-312.pyc",
+    "compiled_from": "sitecustomize.py"
+   }
+  ],
+  "beside": [
+   {
+    "years": 1.4,
+    "path": "sitecustomize.py",
+    "text": "print('hello from the workshop Mac')\n"
+   }
+  ],
+  "expect": {
+   "again": false,
+   "refused": [],
+   "why": "The Python here brings a part of this name and loads it on every start, so an import never gets to this script."
+  }
+ },
+ {
+  "id": "g106",
+  "name": "crossword drafts",
+  "files": [
+   {
+    "years": 0.5,
+    "path": "one.txt",
+    "text": "Nine across\nunder little under little river\n"
+   },
+   {
+    "years": 0.5,
+    "path": "two.txt",
+    "text": "Four down\ntable little station soon round morning garden twice morning morning quiet twice ticket friend window soon friend\n"
+   },
+   {
+    "years": 0.5,
+    "path": "three.txt",
+    "text": "Empty yet\nquiet soon\n"
+   }
+  ],
+  "beside": [
+   {
+    "years": 0.5,
+    "path": "crossword drafts.zip",
+    "text": "PK\u0003\u0004\u0014\u0000\u0000\b\u0000\u0000\u0000`!\\=mIQ,\u0000\u0000\u0000,\u0000\u0000\u0000\u0018\u0000\u0000\u0000crossword drafts/one.txtNine across\nunder little under little river\nPK\u0003\u0004?\u0000\u0000\b\u0000\u0000\u0000`!\\\"*\u001a\"|\u0000\u0000\u0000|\u0000\u0000\u0000\u0018\u0000\u0000\u0000crossword drafts/two.txtFour down\ntable little station soon round morning garden twice morning morning quiet twice ticket friend window soon friend\nPK\u0003\u0004\u0014\u0000\u0000\b\u0000\u0000\u0000`!\\\u0011\r\u0011<\u0015\u0000\u0000\u0000\u0015\u0000\u0000\u0000\u001a\u0000\u0000\u0000crossword drafts/three.txtEmpty yet\nquiet soon\nPK\u0001\u0002\u001e\u0003\u0014\u0000\u0000\b\u0000\u0000\u0000`!\\=mIQ,\u0000\u0000\u0000,\u0000\u0000\u0000\u0018\u0000\t\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u1901\u0000\u0000\u0000\u0000crossword drafts/one.txtUT\u0005\u0000\u0003aaaaPK\u0001\u0002\u001e\u0003?\u0000\u0000\b\u0000\u0000\u0000`!\\\"*\u001a\"|\u0000\u0000\u0000|\u0000\u0000\u0000\u0018\u0000\t\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u1901b\u0000\u0000\u0000crossword drafts/two.txtUT\u0005\u0000\u0003aaaaPK\u0001\u0002\u001e\u0003\u0014\u0000\u0000\b\u0000\u0000\u0000`!\\\u0011\r\u0011<\u0015\u0000\u0000\u0000\u0015\u0000\u0000\u0000\u001a\u0000\u001b\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u1901\u0014\u0001\u0000\u0000crossword drafts/three.txtUT\u0005\u0000\u0003aaaaUT\u0005\u0000\u0003aaaaUT\u0005\u0000\u0003aaaaPK\u0005\u0006\u0000\u0000\u0000\u0000\u0003\u0000\u0003\u0000\u0001\u0001\u0000\u0000a\u0001\u0000\u0000\u0000\u0000"
+   }
+  ],
+  "expect": {
+   "again": false,
+   "refused": [],
+   "why": "The zip asks for a newer kind of program for one file, and unzip leaves that one out."
+  }
+ },
+ {
+  "id": "g107",
+  "name": "course material",
+  "files": [
+   {
+    "years": 0.7,
+    "path": "week1.txt",
+    "text": "Read chapter 2\n"
+   },
+   {
+    "years": 0.7,
+    "path": "week2.txt",
+    "text": "Bring a ruler\n"
+   }
+  ],
+  "beside": [
+   {
+    "years": 0.7,
+    "path": "course material.zip",
+    "text": "<!DOCTYPE html>\n<html><head><title>Sign in</title></head><body>Your session has ended.</body></html>\n"
+   }
+  ],
+  "expect": {
+   "again": false,
+   "refused": [],
+   "why": "What was saved as the zip is only the page that asks for a password."
+  }
+ },
+ {
+  "id": "g108",
+  "name": "node_modules",
+  "npm": {
+   "packages": {
+    "starter-kiosk": "4.2.0"
+   },
+   "years": 0.9
+  },
+  "files": [
+   {
+    "years": 0.9,
+    "path": "starter-kiosk/.npmignore",
+    "text": "docs\n",
+    "packed": true
+   },
+   {
+    "years": 0.9,
+    "path": "starter-kiosk/template/.gitignore",
+    "text": "dist\n",
+    "packed": true
+   },
+   {
+    "years": 0.9,
+    "path": "starter-kiosk/template/index.html",
+    "text": "<p>kiosk</p>\n",
+    "packed": true
+   }
+  ],
+  "expect": {
+   "again": false,
+   "refused": [],
+   "why": "A folder deep in the package was copied by hand with its .gitignore, a name that npm changes when it unpacks."
+  }
+ },
+ {
+  "id": "g109",
+  "name": "__pycache__",
+  "files": [
+   {
+    "years": 9.0,
+    "path": "INVOICE.cpython-312.pyc",
+    "compiled_from": "INVOICE.PY"
+   }
+  ],
+  "beside": [
+   {
+    "years": 9.0,
+    "path": "INVOICE.PY",
+    "text": "VAT = 19\n"
+   }
+  ],
+  "expect": {
+   "again": false,
+   "refused": [],
+   "why": "The script's ending is in capitals, and an import looks only for small ones."
+  }
+ },
+ {
+  "id": "g110",
+  "name": "app-icons-mobile",
+  "files": [
+   {
+    "years": 0.4,
+    "path": "small.txt",
+    "text": "48 by 48\nlater quiet soon station ticket garden morning\n"
+   },
+   {
+    "years": 0.4,
+    "path": "middle.txt",
+    "text": "96 by 96\ntable maybe garden ticket window table station maybe ticket garden paper twice table river\n"
+   },
+   {
+    "years": 0.4,
+    "path": "large.txt",
+    "text": "192 by 192\ntwice quiet quiet twice little station little friend soon soon round maybe round table ticket quiet ticket quiet green quiet ticket paper green maybe twice garden later little ticket round green station maybe twice station under table later friend garden twice garden\n"
+   }
+  ],
+  "beside": [
+   {
+    "years": 0.4,
+    "path": "app-icons-mobile.zip",
+    "text": "PK\u0003\u0004\u0014\u0000\u0000\b\u0000\u0000\u0000`!\\ocP\r8\u0000\u0000\u00008\u0000\u0000\u0000\u001a\u0000\u0000\u0000app-icons-mobile/small.txt48 by 48\nlater quiet soon station ticket garden morning\nPK\u0003\u0004\u0014\u0000\u0000\b\u0000\u0000\u0000`!\\\u001a\tP\u001cd\u0000\u0000\u0000d\u0000\u0000\u0000\u001b\u0000\u0003\u0000app-icons-mobile/middle.txt\u0000\u0000\u000096 by 96\ntable maybe garden ticket window table station maybe ticket garden paper twice table river\nPK\u0003\u0004\u0014\u0000\u0000\b\u0000\u0000\u0000`!\\ nk-\u0017\u0001\u0000\u0000\u0017\u0001\u0000\u0000\u001a\u0000\u0001\u0000app-icons-mobile/large.txt\u0000192 by 192\ntwice quiet quiet twice little station little friend soon soon round maybe round table ticket quiet ticket quiet green quiet ticket paper green maybe twice garden later little ticket round green station maybe twice station under table later friend garden twice garden\nPK\u0001\u0002\u001e\u0003\u0014\u0000\u0000\b\u0000\u0000\u0000`!\\ocP\r8\u0000\u0000\u00008\u0000\u0000\u0000\u001a\u0000\t\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u1901\u0000\u0000\u0000\u0000app-icons-mobile/small.txtUT\u0005\u0000\u0003aaaaPK\u0001\u0002\u001e\u0003\u0014\u0000\u0000\b\u0000\u0000\u0000`!\\\u001a\tP\u001cd\u0000\u0000\u0000d\u0000\u0000\u0000\u001b\u0000\t\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u1901p\u0000\u0000\u0000app-icons-mobile/middle.txtUT\u0005\u0000\u0003aaaaPK\u0001\u0002\u001e\u0003\u0014\u0000\u0000\b\u0000\u0000\u0000`!\\ nk-\u0017\u0001\u0000\u0000\u0017\u0001\u0000\u0000\u001a\u0000\u001b\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u1901\u0010\u0001\u0000\u0000app-icons-mobile/large.txtUT\u0005\u0000\u0003aaaaUT\u0005\u0000\u0003aaaaUT\u0005\u0000\u0003aaaaPK\u0005\u0006\u0000\u0000\u0000\u0000\u0003\u0000\u0003\u0000\u0006\u0001\u0000\u0000`\u0002\u0000\u0000\u0000\u0000"
+   }
+  ],
+  "expect": {
+   "again": false,
+   "refused": [],
+   "why": "A tool for phone apps moved the files in the zip to round places with a few filling signs, and ditto stumbles over these."
+  }
+ }
+]
